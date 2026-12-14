@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: jc-autopilote
+    runtime: python
+    plan: free
+    rootDir: site
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /sante
+    envVars:
+      - {key: SITE_MOT_DE_PASSE, sync: false}
+      - {key: SECRET_KEY, generateValue: true}
+      - {key: BASE_URL, sync: false}
+      - {key: GITHUB_REPO, sync: false}
+      - {key: GITHUB_TOKEN, sync: false}
+      - {key: META_APP_ID, sync: false}
+      - {key: META_APP_SECRET, sync: false}

@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block contenu %}
+<div class="carte"><h2>Quelle Page doit être gérée ?</h2>
+{% for p in pages %}<p><b>{{ p.nom }}</b> {% if p.ig %}+ Instagram @{{ p.ig_nom }}{% else %}<span class="alerte">(aucun Instagram professionnel relié)</span>{% endif %}
+<form method="post" action="/choisir/{{ p.id }}"><button class="btn">Connecter cette Page</button></form></p>
+{% else %}<p class="erreur">Aucune Page trouvée : vérifie que tu as accepté toutes les autorisations.</p>{% endfor %}
+</div>{% endblock %}

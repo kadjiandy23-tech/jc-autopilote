@@ -1,0 +1,81 @@
+{
+ "id": "JC-F02",
+ "format": "extrait_avatar",
+ "titre": "L'étoile que tu portes",
+ "source": "sources_externes/sanogo_lot17nov/976279375270342.mp4",
+ "hook": {
+  "src": [
+   41.05,
+   47.1
+  ],
+  "txt": "Quelle *étoile* portes-tu ?"
+ },
+ "segments": [
+  [
+   47.15,
+   64.6
+  ],
+  [
+   188.95,
+   200.6
+  ],
+  [
+   283.45,
+   300.0
+  ]
+ ],
+ "mots": "sorties/JC-F02/tmp/mots.json",
+ "ambiance": "espoir",
+ "legende": "Tu crois que ta vie n'a pas d'importance ? Jésus a préparé ton chemin bien avant ta naissance ✨",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #destinee",
+ "corrections": [
+  [
+   "que ce que tu as mis en toi.",
+   "de ce que Dieu a mis en toi."
+  ],
+  [
+   "plus tu es au haut, plus tu as un impact, plus grande région.",
+   "plus tu es haut, plus tu as un impact sur une grande région."
+  ],
+  [
+   "Je dis à Jérémie, avant que tu ne l'aimes, Jérémie est un signe, je te connaissais,",
+   "Dieu dit à Jérémie, Jérémie 1, 5 : avant que tu sois né, je te connaissais,"
+  ],
+  [
+   "Jésus à l'âme, c'est ta destination.",
+   "Jérusalem, c'est ta destination."
+  ],
+  [
+   "Peut-être, c'est pas la vie de Jésus à l'âme,",
+   "Peut-être que ce n'est pas la ville de Jérusalem,"
+  ],
+  [
+   "Jésus ne pouvait pas rentrer en Jésus à l'âme sans lui.",
+   "Jésus ne pouvait pas entrer à Jérusalem sans l'ânon."
+  ],
+  [
+   "Et chacun d'eux va vous transporter quelque chose. Mais la plupart vous l'ignorez. Vous l'ignorez.",
+   "Et chacun de vous transporte quelque chose. Mais la plupart l'ignorent."
+  ],
+  [
+   "dans les ténères.",
+   "dans les ténèbres."
+  ],
+  [
+   "allait montrer",
+   "allait monter"
+  ],
+  [
+   "la légresse,",
+   "l'allégresse,"
+  ],
+  [
+   "il a préparé l'âne.",
+   "il a préparé l'ânon."
+  ],
+  [
+   "sur le dos de l'âne,",
+   "sur le dos de l'ânon,"
+  ]
+ ]
+}

@@ -1,0 +1,5 @@
+sources_externes/
+sorties/
+__pycache__/
+*.pyc
+.env

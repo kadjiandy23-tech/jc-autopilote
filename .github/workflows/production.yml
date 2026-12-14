@@ -1,0 +1,35 @@
+name: Production (sources, cerveau, montage)
+on:
+  schedule: [{cron: "30 1 * * *"}]
+  workflow_dispatch:
+    inputs:
+      besoin: {description: "Nombre de vidéos à préparer", default: "4"}
+concurrency: {group: etat, cancel-in-progress: false}
+permissions: {contents: write, models: read}
+jobs:
+  produire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Nouvelles prédications
+        run: cd cerveau && python sources.py --max 2
+      - name: Cerveau éditorial
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin || '4' }}
+      - name: Montage et mise en ligne
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: cd cerveau && python montage.py --max 4
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
+          git add donnees contenus && git commit -m "Production $(date -u +%F)" || exit 0
+          git pull --rebase && git push

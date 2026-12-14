@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block contenu %}
+<div class="carte" style="max-width:380px;margin:40px auto">
+<h2>Connexion</h2>
+<form method="post" style="display:grid;gap:10px">
+<input type="password" name="mdp" placeholder="Mot de passe du site" style="padding:10px;border-radius:8px;border:1px solid #ccc" autofocus>
+<button class="btn">Entrer</button>{% if erreur %}<p class="erreur">{{ erreur }}</p>{% endif %}
+</form></div>{% endblock %}

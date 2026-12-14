@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block entete %}
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<form method="post" action="/pause"><button class="btn gris">{{ "▶ Reprendre" if cfg.pause else "⏸ Pause" }}</button></form>
+<form method="post" action="/lancer/production"><button class="btn gris">Préparer des vidéos</button></form>
+<a class="btn gris" href="/connecter">Connecter Facebook / Instagram</a>
+</div>{% endblock %}
+{% block contenu %}
+{% if cfg.pause %}<div class="pause">⏸ <b>Pause activée</b> : aucune publication ne partira tant que tu ne cliques pas sur « Reprendre ».</div>{% endif %}
+{% if not cfg.page.facebook_page_id %}<div class="pause">Aucune Page connectée : clique sur « Connecter Facebook / Instagram ».</div>{% endif %}
+
+<div class="carte"><h2>Situation</h2><div class="chiffres">
+<div class="chiffre"><b>{{ stock.montee + stock.programmee }}</b><span>vidéos prêtes / programmées</span></div>
+<div class="chiffre"><b>{{ stock.fiche }}</b><span>en préparation</span></div>
+<div class="chiffre"><b>{{ stock.publiee }}</b><span>publiées</span></div>
+<div class="chiffre"><b class="{{ 'erreur' if stock.echec else '' }}">{{ stock.echec }}</b><span>refusées au contrôle</span></div>
+<div class="chiffre"><b>{{ (stats.abonnes[-1].followers_count if stats.abonnes else "—") }}</b><span>abonnés Facebook</span></div>
+</div><p class="petit">Page : {{ cfg.page.nom }} · Instagram {{ "connecté" if cfg.page.instagram_id else "non connecté" }} · créneaux {{ cfg.creneaux|join(", ") }}</p></div>
+
+<div class="grille">
+<div class="carte"><h2>Prochaines publications</h2><table>
+{% for i in a_venir[:12] %}<tr><td>{{ i.creneau[8:10] }}/{{ i.creneau[5:7] }} {{ i.creneau[11:16] }}</td>
+<td><b>{{ i.titre }}</b><br><span class="petit">{{ i.legende }}</span></td>
+<td>{% if i.video_url %}<a href="{{ i.video_url }}" target="_blank">voir</a>{% endif %}</td></tr>
+{% else %}<tr><td class="alerte">Rien de programmé. Le cerveau en prépare chaque nuit ; tu peux aussi cliquer sur « Préparer des vidéos ».</td></tr>{% endfor %}
+</table></div>
+
+<div class="carte"><h2>Ce que le cerveau a appris</h2>
+{% for c in lecons.conseils or [] %}<p>• {{ c }}</p>{% else %}<p class="petit">Les leçons apparaîtront après les premières publications.</p>{% endfor %}
+{% if lecons.meilleurs %}<p class="petit">Meilleurs Reels :</p><ol>{% for m in lecons.meilleurs[:3] %}<li>{{ m.titre }} — {{ m.vues }} vues</li>{% endfor %}</ol>{% endif %}
+{% if rapport %}<p class="petit">Rapport du {{ rapport.semaine }} : {{ rapport.abonnes_gagnes_7j if rapport.abonnes_gagnes_7j is not none else "?" }} abonnés gagnés en 7 jours.</p>{% endif %}
+</div></div>
+
+<div class="carte" id="partage"><h2>Kit de partage dans les groupes</h2>
+<p class="petit">Meta interdit aux applications de publier dans les groupes : copie le message, ouvre le groupe, colle le lien. Coche quand c'est fait.</p>
+{% for ident, k in kits %}<p><b>{{ k.titre }}</b> — <a href="{{ k.lien }}" target="_blank">{{ k.lien }}</a></p><table>
+{% for p in k.partages %}<tr><td>{{ p.groupe or ("Groupe " ~ loop.index) }}</td><td>{{ p.message }}</td>
+<td>{% if p.fait %}<span class="ok">✓</span>{% else %}<form method="post" action="/kit/{{ ident }}/{{ loop.index0 }}"><button class="btn gris">Fait</button></form>{% endif %}</td></tr>{% endfor %}</table>
+{% else %}<p class="petit">Le kit apparaît après chaque publication.</p>{% endfor %}</div>
+
+<div class="carte"><h2>Journal du système</h2><table>
+{% for l in journal %}<tr><td class="petit">{{ l.t[5:16].replace("T"," ") }}</td><td class="{{ 'erreur' if l.niveau=='erreur' else ('alerte' if l.niveau=='alerte' else '') }}">{{ l.message }}</td></tr>
+{% else %}<tr><td class="petit">Rien encore.</td></tr>{% endfor %}</table></div>
+{% endblock %}
