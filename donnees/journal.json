@@ -108,5 +108,10 @@
   "t": "2026-12-14T16:40:50+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0001 « Mets Dieu au centre » monté (80 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-14T16:57:10+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0001 « Mets Dieu au centre » envoyé à Make pour publication Facebook + Instagram"
  }
 ]
