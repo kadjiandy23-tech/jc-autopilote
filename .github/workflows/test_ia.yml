@@ -10,5 +10,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests
-      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+      - env: {GITHUB_TOKEN: "${{ github.token }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
         run: cd cerveau && python -c "import llm; print(llm.demander('Tu es bref.', 'Dis bonjour en une phrase.'))"

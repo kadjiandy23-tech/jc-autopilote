@@ -1,7 +1,7 @@
 """Le cerveau IA, en version gratuite.
 
-1er choix : GitHub Models (gratuit, quota journalier, utilise le GITHUB_TOKEN fourni automatiquement aux Actions).
-Secours : Google Gemini (clé gratuite GEMINI_API_KEY) si le quota GitHub est atteint.
+1er choix : Google Gemini (offre gratuite, clé GEMINI_API_KEY dans les secrets GitHub).
+Secours : GitHub Models, s'il redevient disponible.
 """
 import json
 import os
@@ -30,9 +30,12 @@ def _gemini(messages):
     if not cle:
         raise RuntimeError("pas de clé Gemini")
     texte = "\n\n".join(f"[{m['role']}]\n{m['content']}" for m in messages)
-    r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
-                      params={"key": cle}, json={"contents": [{"parts": [{"text": texte}]}]}, timeout=300)
-    r.raise_for_status()
+    modele = etat.config().get("ia", {}).get("gemini_modele", "gemini-flash-latest")
+    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent",
+                      params={"key": cle}, json={"contents": [{"parts": [{"text": texte}]}],
+                                                 "generationConfig": {"temperature": 0.3}}, timeout=300)
+    if r.status_code >= 400:
+        raise RuntimeError(f"{modele} → {r.status_code} {r.text[:300]}")
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 
@@ -40,6 +43,13 @@ def demander(systeme, utilisateur):
     ia = etat.config().get("ia", {})
     messages = [{"role": "system", "content": systeme}, {"role": "user", "content": utilisateur}]
     erreurs = []
+    if os.environ.get("GEMINI_API_KEY"):
+        for essai in range(3):
+            try:
+                return _gemini(messages)
+            except Exception as e:
+                erreurs.append(f"Gemini: {e}")
+                time.sleep(20 * (essai + 1))
     for modele in (ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini")):
         for essai in range(3):
             try:
@@ -50,10 +60,7 @@ def demander(systeme, utilisateur):
             except (requests.RequestException, ValueError, KeyError) as e:
                 erreurs.append(f"{modele}: {e}")
                 time.sleep(10 * (essai + 1))
-    try:
-        return _gemini(messages)
-    except Exception as e:
-        raise RuntimeError(" | ".join(erreurs[-3:] + [f"Gemini: {e}"]))
+    raise RuntimeError(" | ".join(erreurs[-4:]) or "aucune IA disponible (clé GEMINI_API_KEY manquante)")
 
 
 def demander_json(systeme, utilisateur):

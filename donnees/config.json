@@ -42,7 +42,8 @@
   "pasteur.landry.am"
  ],
  "ia": {
-  "fournisseur": "github_models",
+  "fournisseur": "gemini",
+  "gemini_modele": "gemini-flash-latest",
   "modele": "openai/gpt-4.1",
   "modele_secours": "openai/gpt-4.1-mini"
  },
