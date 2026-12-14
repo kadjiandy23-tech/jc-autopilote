@@ -168,5 +168,65 @@
   "t": "2026-12-14T20:52:41+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0003 « Quand la famille te blesse » monté (41 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-14T21:13:06+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : LA QUESTION QUI A OUVERT LA PORTE À AMALEK"
+ },
+ {
+  "t": "2026-12-14T21:15:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT GUÉRIR D'UN CŒUR BRISÉ ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-14T21:15:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA PAUVRETÉ ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-14T21:21:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TOUCHER VRAIMENT LE CŒUR DE DIEU ? » écarté par la relecture : Le segment manque d'unité et de sens complet : il juxtapose de manière décousue la notion d'honneur qui fait basculer une vie, une phrase tronquée ('c'est un état de cœur' sans lien direct avec ce qui précède) et une conclusion abrupte sur la définition du ministère. L'ensemble ne forme pas un message fluide avec une progression claire du début à la chute."
+ },
+ {
+  "t": "2026-12-14T21:25:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES OFFRANDES NE MARCHENT PAS ? » écarté par la relecture : La première phrase (« Ce n'est pas la quantité des offrandes ») est tronquée et commence au milieu d'une idée sans proposition principale achevée, ce qui enfreint la règle absolue d'avoir un sens complet et de ne jamais couper une phrase."
+ },
+ {
+  "t": "2026-12-14T21:33:10+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour -YjNaOI9yuc : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T21:40:44+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour 7T0Lb_9oR6s : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T21:48:21+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour CWRBBe0wJoA : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T21:55:51+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour UUw9kE8TySQ : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T22:03:22+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour XpYFvpAFLBo : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T22:10:52+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour Yl_6b4twsuo : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T22:10:52+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
  }
 ]
