@@ -57,5 +57,60 @@
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0004_compresse.mp4",
   "duree": 51.0
+ },
+ {
+  "id": "JC-AUTO-0005",
+  "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
+  "statut": "montee",
+  "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
+  "commentaire": "Jésus a le pouvoir royal d'annuler toutes les condamnations sur ta vie. Reçois Sa grâce aujourd'hui. Abonne-toi à Jeune Chrétien !",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pardon",
+  "source_id": "7T0Lb_9oR6s",
+  "etiquettes": {
+   "theme": "pardon",
+   "accroche": "question directe",
+   "duree": "moyenne (45-60 s)",
+   "legende": "mini-histoire",
+   "format_visuel": "cadre rouge"
+  },
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0005_compresse.mp4",
+  "duree": 45.8
+ },
+ {
+  "id": "JC-AUTO-0006",
+  "titre": "QUI ES-TU AUX YEUX DE DIEU ?",
+  "statut": "echec",
+  "legende": "Tu te croyais indigne et condamné, mais par Jésus, Dieu t'a déclaré juste. Ton identité est rachetée pour toujours ✨",
+  "commentaire": "Dieu ne te définit pas par tes faiblesses mais par la justice de Jésus. Approche-toi de Lui avec foi. Abonne-toi à Jeune Chrétien !",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "7T0Lb_9oR6s",
+  "etiquettes": {
+   "theme": "identité en Christ",
+   "accroche": "promesse (écoute jusqu'au bout)",
+   "duree": "courte (30-45 s)",
+   "legende": "mini-histoire",
+   "format_visuel": "plein écran"
+  },
+  "erreur_montage": "nudité détectée vers 20 s (FEMALE_BREAST_EXPOSED 0.66) : vidéo écartée"
+ },
+ {
+  "id": "JC-AUTO-0007",
+  "titre": "POURQUOI PANIQUER QUAND TU N'AS RIEN ?",
+  "statut": "montee",
+  "legende": "Tu paniques quand tes poches sont vides ? Place ta foi en Jésus : Il est ta vraie source, bien au-delà de l'argent 🙏",
+  "commentaire": "Quand l'argent vient à manquer, sur quoi s'appuie ta sécurité : ton compte en banque ou la fidélité de Dieu ? Abonne-toi à Jeune Chrétien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+  "source_id": "CWRBBe0wJoA",
+  "etiquettes": {
+   "theme": "argent",
+   "accroche": "phrase-choc du pasteur",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "images_ambigues": 0,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0007_compresse.mp4",
+  "duree": 34.3
  }
 ]

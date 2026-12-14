@@ -1,0 +1,71 @@
+{
+ "id": "JC-AUTO-0007",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI PANIQUER QUAND TU N'AS RIEN ?",
+ "source": "sources_externes/auto/CWRBBe0wJoA.mp4",
+ "source_id": "CWRBBe0wJoA",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   260.11,
+   266.67
+  ],
+  [
+   303.01,
+   309.01
+  ],
+  [
+   309.65,
+   314.13
+  ],
+  [
+   320.93,
+   330.49
+  ],
+  [
+   469.57,
+   477.33
+  ]
+ ],
+ "texte_ouverture": "Pourquoi paniquer pour l'*argent* ?",
+ "mots": "donnees/transcriptions/CWRBBe0wJoA.json",
+ "ambiance": "solennel",
+ "legende": "Tu paniques quand tes poches sont vides ? Place ta foi en Jésus : Il est ta vraie source, bien au-delà de l'argent 🙏",
+ "commentaire": "Quand l'argent vient à manquer, sur quoi s'appuie ta sécurité : ton compte en banque ou la fidélité de Dieu ? Abonne-toi à Jeune Chrétien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "Si Dieu est vraiment ta source pourquoi tu paniques pourquoi tu as peur quand tes poches sont vides?",
+   "Si Dieu est vraiment ta source, pourquoi tu paniques ? Pourquoi tu as peur quand tes poches sont vides ?"
+  ],
+  [
+   "Imagine que physiquement tu sois la fille du chef de l'État.",
+   "Imagine que physiquement, tu sois la fille du chef de l'État."
+  ],
+  [
+   "Est-ce que tu aurais peur pour ton logement?",
+   "Est-ce que tu aurais peur pour ton logement ?"
+  ],
+  [
+   "tout ce que tu as peur de perdre révèle que c'était niveau que tu n'es pas conscient de la présence de papa.",
+   "Tout ce que tu as peur de perdre révèle qu'à ce niveau tu n'es pas conscient de la présence de Papa."
+  ],
+  [
+   "tu en train de le faire monter dans ton coeur au dessus de tout ce que tu pensais être ta source",
+   "Tu es en train de le faire monter dans ton cœur au-dessus de tout ce que tu pensais être ta source."
+  ],
+  [
+   "que Tu es en train de le faire monter dans ton cœur au-dessus de tout ce que tu pensais être ta source.",
+   "Tu es en train de le faire monter dans ton cœur au-dessus de tout ce que tu pensais être ta source."
+  ]
+ ],
+ "texte_final": "Si Dieu est vraiment ta source, pourquoi tu paniques ? Pourquoi tu as peur quand tes poches sont vides ? Imagine que physiquement, tu sois la fille du chef de l'État. Est-ce que tu aurais peur pour ton logement ? Tout ce que tu as peur de perdre révèle qu'à ce niveau tu n'es pas conscient de la présence de Papa. Tu es en train de le faire monter dans ton cœur au-dessus de tout ce que tu pensais être ta source.",
+ "etiquettes": {
+  "theme": "argent",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}

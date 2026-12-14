@@ -1,0 +1,87 @@
+{
+ "id": "JC-AUTO-0006",
+ "format": "extrait_avatar",
+ "titre": "QUI ES-TU AUX YEUX DE DIEU ?",
+ "source": "sources_externes/auto/7T0Lb_9oR6s.mp4",
+ "source_id": "7T0Lb_9oR6s",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   558.11,
+   563.31
+  ],
+  [
+   565.33,
+   573.25
+  ],
+  [
+   586.73,
+   592.49
+  ],
+  [
+   595.87,
+   601.17
+  ],
+  [
+   601.95,
+   606.75
+  ],
+  [
+   532.77,
+   540.03
+  ]
+ ],
+ "texte_ouverture": "Ce que Dieu *déclare* sur toi",
+ "mots": "donnees/transcriptions/7T0Lb_9oR6s.json",
+ "ambiance": "espoir",
+ "legende": "Tu te croyais indigne et condamné, mais par Jésus, Dieu t'a déclaré juste. Ton identité est rachetée pour toujours ✨",
+ "commentaire": "Dieu ne te définit pas par tes faiblesses mais par la justice de Jésus. Approche-toi de Lui avec foi. Abonne-toi à Jeune Chrétien !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "L'honneur amène Dieu à tes sanctifiés lui-même.",
+   "L'honneur amène Dieu à te sanctifier Lui-même."
+  ],
+  [
+   "L'honneur amène Dieu à te donner la vie saine qu'il veut.",
+   "L'honneur amène Dieu à te donner la vie saine qu'Il veut."
+  ],
+  [
+   "Il y a un domaine où tu t'approches de Dieu. Dieu vient et puis il te donne.",
+   "Il y a un domaine où tu t'approches de Dieu : Dieu vient et puis Il te donne."
+  ],
+  [
+   "Et puis t'es regardé mais t'es il dit mon fils c'est sans pécher. Oh toi-même tu te regarde tu vois que t'es bizarre.",
+   "Dieu te regarde et Il dit : Mon fils est sans péché, alors que toi-même tu te regardes et tu vois tes limites."
+  ],
+  [
+   "L'honneur mêle.",
+   "L'honneur élève."
+  ],
+  [
+   "Yes.",
+   ""
+  ],
+  [
+   "Dieu se réveille. quand il dit il a imputé la justice.",
+   "Dieu se lève. Quand il dit qu'il a imputé la justice,"
+  ],
+  [
+   "C'est qu'il explique aux gens. Il dit il a rendu juste.",
+   "c'est qu'il explique aux gens, il dit qu'il a rendu juste."
+  ],
+  [
+   "si vous voulez",
+   "Si vous voulez"
+  ]
+ ],
+ "texte_final": "L'honneur élève. L'honneur amène Dieu à te sanctifier Lui-même. L'honneur amène Dieu à te donner la vie saine qu'Il veut. Ça veut dire Dieu se réveille le matin, Dieu se lève. Quand il dit qu'il a imputé la justice, c'est qu'il explique aux gens, il dit qu'il a rendu juste. Il y a un domaine où tu t'approches de Dieu : Dieu vient et puis Il te donne. Dieu te regarde et Il dit : Mon fils est sans péché, alors que toi-même tu te regardes et tu vois tes limites. Si vous voulez déclencher de la puissance de Dieu dans votre vie, ne vous limitez pas à votre vie de sanctification.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}
