@@ -36,6 +36,22 @@ def sources_autorisees(cfg):
 
 
 def lister(source, limite=40):
+    if source.get("type") == "facebook_liste":
+        # yt-dlp ne sait pas lister une Page Facebook : la liste est relevée dans Chrome par l'agent PC
+        # (donnees/sources_facebook.json), puis filtrée ici sur les titres (Sanogo uniquement).
+        p = etat.RACINE / source["liste"]
+        items = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+        out = []
+        for it in items[:limite]:
+            titre = it.get("titre", "").lower()
+            if not any(x in titre for x in source.get("titre_contient", [])):
+                continue
+            if any(x in titre for x in source.get("titre_exclut", [])):
+                continue
+            vid = "fb_" + it["url"].rstrip("/").split("/")[-1]
+            out.append({"id": vid, "title": it.get("titre"), "duration": it.get("duree"), "url": it["url"],
+                        "duree_max": source.get("duree_max")})
+        return out
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--playlist-end", str(limite),
                         source["url"]], capture_output=True, text=True, timeout=600)
     if r.returncode:
@@ -67,13 +83,15 @@ def role_pc(maximum=3):
                 return
             if e["id"] in faites or any(x in (e.get("title") or "").lower() for x in interdits):
                 continue
-            if e.get("duration") and not 120 <= e["duration"] <= 2400:
+            if e.get("duration") and not 120 <= e["duration"] <= (e.get("duree_max") or 2400):
                 continue  # trop court pour un extrait d'une minute, ou trop long à transcrire
             with tempfile.TemporaryDirectory() as tmp:
                 dest = Path(tmp) / f"{e['id']}.mp4"
-                r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "bv*[height<=1080]+ba/b",
+                facebook = e["id"].startswith("fb_")
+                hauteur = 720 if facebook else 1080  # émissions Facebook de 2-3 h : 720p pour rester < 2 Go
+                r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", f"bv*[height<={hauteur}]+ba/b[height<={hauteur}]/b",
                                     "--merge-output-format", "mp4", "-o", str(dest),
-                                    f"https://www.youtube.com/watch?v={e['id']}"], timeout=3600)
+                                    e.get("url") or f"https://www.youtube.com/watch?v={e['id']}"], timeout=3 * 3600)
                 if r.returncode or not dest.exists():
                     print(f"échec téléchargement {e['id']}")
                     continue
@@ -120,14 +138,16 @@ def role_github(maximum=2):
         return
     cfg = etat.config()
     reg = etat.lire("sources.json", {})
-    titres = {e["id"]: e.get("title", "") for s in sources_autorisees(cfg) for e in lister(s, 80)}
+    vues = {e["id"]: e for s in sources_autorisees(cfg) for e in lister(s, 80)}
+    titres = {k: e.get("title", "") for k, e in vues.items()}
     nouvelles = sorted(deja_deposees() - set(reg))
     if not nouvelles:
         etat.journal("Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps).", "alerte")
     for vid in nouvelles[:maximum]:
         try:
             transcrire(chemin_local(vid), etat.DONNEES / "transcriptions" / f"{vid}.json")
-            reg[vid] = {"titre": titres.get(vid, ""), "url": f"https://www.youtube.com/watch?v={vid}", "utilise": []}
+            reg[vid] = {"titre": titres.get(vid, ""), "utilise": [],
+                        "url": vues.get(vid, {}).get("url") or f"https://www.youtube.com/watch?v={vid}"}
             etat.journal(f"Prédication transcrite : {titres.get(vid, vid)}")
         except Exception as err:
             etat.journal(f"Transcription {vid} : échec ({err})", "erreur")

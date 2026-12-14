@@ -25,6 +25,24 @@
  },
  "sources": [
   {
+   "nom": "Mohammed Sanogo — Page Facebook officielle",
+   "type": "facebook_liste",
+   "url": "https://www.facebook.com/PasteurMohammedSanogo/videos",
+   "autorise": true,
+   "liste": "donnees/sources_facebook.json",
+   "titre_contient": [
+    "sanogo",
+    "mieux que 1000 ailleurs"
+   ],
+   "titre_exclut": [
+    "délivrance",
+    "delivrance",
+    "miracle",
+    "cri de"
+   ],
+   "duree_max": 10800
+  },
+  {
    "nom": "Mohammed Sanogo — Enseignement (YouTube)",
    "type": "youtube",
    "url": "https://www.youtube.com/@MohammedSanogoEnseignement/videos",
