@@ -1,0 +1,12 @@
+name: Test formats de liens Facebook
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: pip install -q yt-dlp
+      - run: |
+          for u in "https://www.facebook.com/207689899338299/posts/1716498353259715/" "https://www.facebook.com/reel/1716498353259715" "https://www.facebook.com/watch/?v=1716498353259715" "https://www.facebook.com/PasteurMohammedSanogo/posts/1716498353259715"; do
+            echo "== $u"; yt-dlp --skip-download --print "OK %(id)s %(duration)s s %(title).50s" "$u" 2>&1 | grep -E "^OK|ERROR" | cut -c1-160
+          done
