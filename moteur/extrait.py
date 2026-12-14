@@ -25,7 +25,16 @@ CROPS_PAR_LARGEUR = {720: "crop=653:712:67:0", 864: "crop=784:854:80:0", 1024: "
 class _Crops(dict):
     # Les sources 4:5 varient parfois de quelques pixels en hauteur (720x902) : on choisit par largeur.
     def __getitem__(self, taille):
-        return CROPS_PAR_LARGEUR[taille[0]]
+        w, h = taille[0], taille[1]
+        if w in CROPS_PAR_LARGEUR and w < h:
+            return CROPS_PAR_LARGEUR[w]
+        # Autre format (ex. YouTube 16:9) : recadrage centré au rapport de la fenêtre vidéo (890x970).
+        r = 890 / 970
+        if w / h > r:
+            cw = int(h * r) // 2 * 2
+            return f"crop={cw}:{h}:{(w - cw) // 2}:0"
+        ch = int(w / r) // 2 * 2
+        return f"crop={w}:{ch}:0:0"
 
 
 CROPS = _Crops()
