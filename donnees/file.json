@@ -23,7 +23,7 @@
  {
   "id": "JC-AUTO-0003",
   "titre": "Quand la famille te blesse",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Tes relations familiales te pèsent en ce moment ? Dépose tout aux pieds de Jésus et laisse Sa paix agir 🙏",
   "commentaire": "Quand tout semble bloqué en famille, choisis d'adorer Dieu au lieu de t'inquiéter. Prédication du Pasteur Mohammed Sanogo. Abonne-toi pour nourrir ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -37,7 +37,8 @@
   },
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0003_compresse.mp4",
-  "duree": 41.1
+  "duree": 41.1,
+  "raison": "ancien format (récit, image trop compressée) — remplacé par « paroles fortes »"
  },
  {
   "id": "JC-AUTO-0004",

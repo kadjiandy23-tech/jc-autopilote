@@ -244,13 +244,22 @@ def verifier_paroles_fortes(mots, clips, inten):
             return f"phrase {i + 1} de {b - a:.1f} s (2 à 20 s)"
         if any(a < d and c < b for j, (c, d) in enumerate(clips) if j != i):
             return "deux phrases se chevauchent"
-        if debut_faible(mots, [[a, b]]):
-            return f"phrase {i + 1} commence par un mot de liaison"
+        # La 1re phrase (l'accroche) doit partir net. Au milieu, « Mais… », « Et… », « Donc… » sont normaux chez un
+        # prédicateur : on ne rejette que les vrais mots vides (euh, bon, voilà…).
+        if debut_faible(mots, [[a, b]]) and (i == 0 or premier_mot(mots, a, b) in MOTS_VIDES):
+            return f"phrase {i + 1} commence par un mot faible"
     if inten:
         forces = [inten.moyenne(a, b) for a, b in clips]
         if forces[0] < float(np.median(forces)) - 1.0:
             return "l'accroche (1re phrase) est plus faible que le reste"
     return ""
+
+
+MOTS_VIDES = ("euh", "bon", "voilà", "hein", "bref", "enfin", "oui", "là", "ça", "ca")
+
+
+def premier_mot(mots, a, b):
+    return " ".join(x["w"] for x in mots_plats(mots, [[a, b]])[:1]).strip(" ,.").lower()
 
 
 def debut_faible(mots, clips):
