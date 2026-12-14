@@ -75,7 +75,8 @@ def connecte(f):
 def entree():
     erreur = ""
     if request.method == "POST":
-        if sec.compare_digest(request.form.get("mdp", ""), os.environ.get("SITE_MOT_DE_PASSE", "")):
+        attendu = os.environ.get("SITE_MOT_DE_PASSE", "")
+        if len(attendu) >= 8 and sec.compare_digest(request.form.get("mdp", ""), attendu):
             session["ok"] = True
             return redirect(url_for("accueil"))
         erreur = "Mot de passe incorrect"
