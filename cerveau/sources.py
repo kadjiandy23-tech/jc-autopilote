@@ -3,7 +3,10 @@
 • Sur le PC (`python cerveau/sources.py --pc`, tâche Windows quotidienne) : liste les nouveaux enseignements des
   chaînes autorisées, les télécharge (YouTube refuse les serveurs de GitHub, pas un PC ordinaire) et les dépose
   dans la release GitHub « sources ». Rien d'autre ne tourne sur le PC.
-• Sur GitHub (`python cerveau/sources.py`) : transcrit mot à mot les vidéos déposées et pas encore transcrites.
+• Sur GitHub (`python cerveau/sources.py`) : télécharge lui-même les émissions de la Page Facebook de Sanogo
+  (liste écrite chaque soir par la tâche cloud Metricool dans donnees/sources_facebook.json, la plus populaire
+  d'abord — GitHub a le droit de télécharger les vidéos Facebook publiques, testé le 14/12/2026), puis transcrit
+  mot à mot les vidéos pas encore transcrites. Aucun PC n'est nécessaire.
   Registre : donnees/sources.json ; transcriptions : donnees/transcriptions/<id>.json.
 """
 import json
@@ -50,7 +53,8 @@ def lister(source, limite=40):
                 continue
             vid = "fb_" + it["url"].rstrip("/").split("/")[-1]
             out.append({"id": vid, "title": it.get("titre"), "duration": it.get("duree"), "url": it["url"],
-                        "duree_max": source.get("duree_max")})
+                        "duree_max": source.get("duree_max"),
+                        "score": (it.get("reactions") or 0) + 3 * (it.get("partages") or 0)})
         return out
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--playlist-end", str(limite),
                         source["url"]], capture_output=True, text=True, timeout=600)
@@ -132,6 +136,42 @@ def chemin_local(vid):
     return dest
 
 
+def telecharger_facebook(cfg, deja, maximum=1):
+    """Télécharge sur GitHub la (les) émission(s) Facebook de Sanogo la(les) plus populaire(s) pas encore traitée(s)."""
+    repo = depot()
+    if subprocess.run(["gh", "release", "view", RELEASE, "-R", repo], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", RELEASE, "-R", repo, "--title", "Prédications sources",
+                        "--notes", "Déposées automatiquement"], check=True)
+    candidats = [e for s in sources_autorisees(cfg) if s.get("type") == "facebook_liste" for e in lister(s, 200)]
+    candidats = [e for e in candidats if e["id"] not in deja]
+    candidats.sort(key=lambda e: -(e.get("score") or 0))
+    faits = 0
+    for e in candidats:
+        if faits >= maximum:
+            break
+        try:
+            info = subprocess.run([sys.executable, "-m", "yt_dlp", "--skip-download", "--print", "%(duration)s",
+                                   e["url"]], capture_output=True, text=True, timeout=300)
+            duree = float((info.stdout.strip().splitlines() or ["0"])[-1] or 0)
+        except Exception:
+            duree = 0
+        if not 120 <= duree <= (e.get("duree_max") or 10800):
+            etat.journal(f"Émission Facebook ignorée (durée {duree:.0f} s) : {e.get('title', '')[:60]}")
+            deja.add(e["id"])
+            continue
+        DOSSIER.mkdir(parents=True, exist_ok=True)
+        dest = DOSSIER / f"{e['id']}.mp4"
+        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b",
+                            "--merge-output-format", "mp4", "-o", str(dest), e["url"]], timeout=3 * 3600)
+        if r.returncode or not dest.exists():
+            etat.journal(f"Téléchargement Facebook impossible : {e.get('title', '')[:60]}", "alerte")
+            continue
+        subprocess.run(["gh", "release", "upload", RELEASE, str(dest), "--clobber", "-R", repo], check=True)
+        etat.journal(f"Émission Facebook téléchargée : {e.get('title', '')[:80]} ({duree / 60:.0f} min)")
+        deja.add(e["id"])
+        faits += 1
+
+
 def role_github(maximum=2):
     if etat.config().get("pause") and not os.environ.get("FORCE"):
         print("Pause activée.")
@@ -140,7 +180,14 @@ def role_github(maximum=2):
     reg = etat.lire("sources.json", {})
     vues = {e["id"]: e for s in sources_autorisees(cfg) for e in lister(s, 80)}
     titres = {k: e.get("title", "") for k, e in vues.items()}
-    nouvelles = sorted(deja_deposees() - set(reg))
+    deposees = deja_deposees()
+    if not (deposees - set(reg)):
+        try:
+            telecharger_facebook(cfg, deposees | set(reg), maximum=1)
+        except Exception as err:
+            etat.journal(f"Recherche Facebook : échec ({str(err)[:200]})", "erreur")
+        deposees = deja_deposees()
+    nouvelles = sorted(deposees - set(reg))
     if not nouvelles:
         etat.journal("Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps).", "alerte")
     for vid in nouvelles[:maximum]:
