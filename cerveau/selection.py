@@ -56,6 +56,12 @@ def caler(mots, a, b):
     dans = [w for w in ws if a - 0.3 <= w["s"] < b + 0.3]
     if not dans:
         return None
+    # Toujours finir sur une fin de phrase : on prolonge (8 s max) jusqu'au prochain « . ! ? ».
+    if not dans[-1]["w"].rstrip().endswith((".", "!", "?", "…")):
+        suite = [w for w in ws if dans[-1]["s"] < w["s"] <= dans[-1]["s"] + 8]
+        fin_phrase = next((i for i, w in enumerate(suite) if w["w"].rstrip().endswith((".", "!", "?", "…"))), None)
+        if fin_phrase is not None:
+            dans += suite[:fin_phrase + 1]
     suivant = next((w for w in ws if w["s"] > dans[-1]["s"]), None)
     fin = min(dans[-1]["e"] + 0.05, suivant["s"] - 0.01) if suivant else dans[-1]["e"] + 0.05
     return [round(dans[0]["s"] - 0.03, 2), round(fin, 2)]
@@ -126,6 +132,7 @@ def main(besoin=4):
         if not propositions:
             info["epuise"] = True
         for p in propositions:
+          try:
             clips = [c for c in (caler(mots, a, b) for a, b in p["segments"]) if c]
             hook = caler(mots, *p["hook"]["src"])
             duree = sum(b - a for a, b in clips)
@@ -153,6 +160,8 @@ def main(besoin=4):
             info["utilise"] += clips
             crees += 1
             etat.journal(f"Nouvelle fiche {ident} « {p['titre']} » ({duree:.0f} s, {len(rejetees)} corrections écartées)")
+          except Exception as err:
+            etat.journal(f"Extrait « {p.get('titre')} » abandonné : {str(err)[:200]}", "alerte")
     etat.ecrire("sources.json", reg)
     etat.ecrire("file.json", file)
     if crees < besoin:

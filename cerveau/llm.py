@@ -12,6 +12,9 @@ import requests
 
 import etat
 
+_INTERVALLE = 8  # secondes minimum entre deux demandes à Gemini
+_dernier = 0.0
+
 
 def _github(messages, modele):
     r = requests.post("https://models.github.ai/inference/chat/completions",
@@ -34,6 +37,8 @@ def _gemini(messages):
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent",
                       params={"key": cle}, json={"contents": [{"parts": [{"text": texte}]}],
                                                  "generationConfig": {"temperature": 0.3}}, timeout=300)
+    if r.status_code == 429:
+        raise RuntimeError("Gemini 429 : trop de demandes, il faut patienter")
     if r.status_code >= 400:
         raise RuntimeError(f"{modele} → {r.status_code} {r.text[:300]}")
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
@@ -44,12 +49,17 @@ def demander(systeme, utilisateur):
     messages = [{"role": "system", "content": systeme}, {"role": "user", "content": utilisateur}]
     erreurs = []
     if os.environ.get("GEMINI_API_KEY"):
-        for essai in range(3):
+        for essai in range(5):
+            global _dernier
+            attente = _INTERVALLE - (time.time() - _dernier)
+            if attente > 0:
+                time.sleep(attente)  # offre gratuite : quelques demandes par minute seulement
             try:
+                _dernier = time.time()
                 return _gemini(messages)
             except Exception as e:
                 erreurs.append(f"Gemini: {e}")
-                time.sleep(20 * (essai + 1))
+                time.sleep(65 if "429" in str(e) else 20 * (essai + 1))
     for modele in (ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini")):
         for essai in range(3):
             try:
