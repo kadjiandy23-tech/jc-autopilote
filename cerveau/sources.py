@@ -1,44 +1,91 @@
-"""Agent sources : repère les nouvelles prédications (sources autorisées de donnees/config.json), les télécharge
-et les transcrit mot à mot. Registre : donnees/sources.json ; transcriptions : donnees/transcriptions/<id>.json.
+"""Agent sources, en deux rôles.
 
-Usage : python cerveau/sources.py [--max 2]
+• Sur le PC (`python cerveau/sources.py --pc`, tâche Windows quotidienne) : liste les nouveaux enseignements des
+  chaînes autorisées, les télécharge (YouTube refuse les serveurs de GitHub, pas un PC ordinaire) et les dépose
+  dans la release GitHub « sources ». Rien d'autre ne tourne sur le PC.
+• Sur GitHub (`python cerveau/sources.py`) : transcrit mot à mot les vidéos déposées et pas encore transcrites.
+  Registre : donnees/sources.json ; transcriptions : donnees/transcriptions/<id>.json.
 """
 import json
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+
+import requests
 
 import etat
 
 DOSSIER = etat.RACINE / "sources_externes" / "auto"
+RELEASE = "sources"
 
 
-def lister_nouvelles(source, deja, maximum):
-    """Liste les vidéos d'une page/chaîne sans les télécharger (yt-dlp --flat-playlist)."""
-    if not source.get("url"):
-        return []
-    r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "40", source["url"]],
-                       capture_output=True, text=True, timeout=600)
+def depot():
+    if os.environ.get("GITHUB_REPOSITORY"):
+        return os.environ["GITHUB_REPOSITORY"]
+    r = subprocess.run(["gh", "repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner"],
+                       capture_output=True, text=True, cwd=etat.RACINE, check=True)
+    return r.stdout.strip()
+
+
+def sources_autorisees(cfg):
+    interdits = [x.lower() for x in cfg.get("sources_interdites", [])]
+    return [s for s in cfg.get("sources", []) if s.get("autorise") and s.get("url")
+            and not any(x in (s.get("nom", "") + s["url"]).lower() for x in interdits)]
+
+
+def lister(source, limite=40):
+    r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--playlist-end", str(limite),
+                        source["url"]], capture_output=True, text=True, timeout=600)
     if r.returncode:
         etat.journal(f"Source « {source['nom']} » illisible : {r.stderr[-300:]}", "erreur")
         return []
-    entrees = json.loads(r.stdout).get("entries") or []
-    nouv = [e for e in entrees if e.get("id") and e["id"] not in deja]
-    return nouv[:maximum]
+    return [e for e in (json.loads(r.stdout).get("entries") or []) if e.get("id")]
 
 
-def telecharger(video_id, url):
-    DOSSIER.mkdir(parents=True, exist_ok=True)
-    dest = DOSSIER / f"{video_id}.mp4"
-    if not dest.exists():
-        subprocess.run(["yt-dlp", "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
-                        "-o", str(dest), url], check=True, timeout=3600)
-    return dest
+def deja_deposees():
+    r = subprocess.run(["gh", "release", "view", RELEASE, "--json", "assets", "-q", ".assets[].name", "-R", depot()],
+                       capture_output=True, text=True)
+    return {n.rsplit(".", 1)[0] for n in r.stdout.split()} if r.returncode == 0 else set()
 
+
+# ---------- Rôle PC ----------
+
+def role_pc(maximum=3):
+    cfg = etat.config()
+    repo = depot()
+    if subprocess.run(["gh", "release", "view", RELEASE, "-R", repo], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", RELEASE, "-R", repo, "--title", "Prédications sources",
+                        "--notes", "Déposées automatiquement par le PC"], check=True)
+    faites = deja_deposees() | set(etat.lire("sources.json", {}))
+    interdits = [x.lower() for x in cfg.get("sources_interdites", [])]
+    deposees = 0
+    for source in sources_autorisees(cfg):
+        for e in lister(source):
+            if deposees >= maximum:
+                return
+            if e["id"] in faites or any(x in (e.get("title") or "").lower() for x in interdits):
+                continue
+            if e.get("duration") and not 120 <= e["duration"] <= 2400:
+                continue  # trop court pour un extrait d'une minute, ou trop long à transcrire
+            with tempfile.TemporaryDirectory() as tmp:
+                dest = Path(tmp) / f"{e['id']}.mp4"
+                r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "bv*[height<=1080]+ba/b",
+                                    "--merge-output-format", "mp4", "-o", str(dest),
+                                    f"https://www.youtube.com/watch?v={e['id']}"], timeout=3600)
+                if r.returncode or not dest.exists():
+                    print(f"échec téléchargement {e['id']}")
+                    continue
+                subprocess.run(["gh", "release", "upload", RELEASE, str(dest), "--clobber", "-R", repo], check=True)
+            print(f"déposé : {e['id']} {e.get('title')}")
+            deposees += 1
+
+
+# ---------- Rôle GitHub ----------
 
 def transcrire(chemin, sortie):
-    from faster_whisper import WhisperModel  # import tardif : lourd, seulement ici
+    from faster_whisper import WhisperModel  # lourd : importé seulement ici
     modele = WhisperModel("small", device="cpu", compute_type="int8")
     segs, _ = modele.transcribe(str(chemin), language="fr", vad_filter=True, word_timestamps=True)
     res = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
@@ -48,39 +95,43 @@ def transcrire(chemin, sortie):
     sortie.write_text(json.dumps(res, ensure_ascii=False, indent=0), encoding="utf-8")
 
 
-def main(maximum=2):
+def chemin_local(vid):
+    """Retrouve la vidéo source (déposée dans la release) sur la machine du moment."""
+    DOSSIER.mkdir(parents=True, exist_ok=True)
+    dest = DOSSIER / f"{vid}.mp4"
+    if not dest.exists():
+        url = f"https://github.com/{depot()}/releases/download/{RELEASE}/{vid}.mp4"
+        with requests.get(url, stream=True, timeout=600) as r:
+            r.raise_for_status()
+            with open(dest, "wb") as f:
+                for bloc in r.iter_content(1 << 20):
+                    f.write(bloc)
+    return dest
+
+
+def role_github(maximum=2):
     if etat.config().get("pause") and not os.environ.get("FORCE"):
-        print("Pause activée."); return
+        print("Pause activée.")
+        return
     cfg = etat.config()
     reg = etat.lire("sources.json", {})
-    interdits = [x.lower() for x in cfg.get("sources_interdites", [])]
-    faits = 0
-    for source in cfg.get("sources", []):
-        if not source.get("autorise") or any(x in (source.get("nom", "") + source.get("url", "")).lower()
-                                             for x in interdits):
-            continue
-        for e in lister_nouvelles(source, reg, maximum - faits):
-            vid, url = e["id"], e.get("url") or e.get("webpage_url")
-            if any(x in (e.get("title") or "").lower() for x in interdits):
-                continue
-            try:
-                chemin = telecharger(vid, url)
-                transcrire(chemin, etat.DONNEES / "transcriptions" / f"{vid}.json")
-                reg[vid] = {"url": url, "titre": e.get("title", ""), "source": source["nom"], "utilise": []}
-                etat.journal(f"Nouvelle prédication transcrite : {e.get('title', vid)}")
-                faits += 1
-            except Exception as err:  # une vidéo ratée ne doit pas arrêter les autres
-                etat.journal(f"Source {vid} : échec ({err})", "erreur")
-            etat.ecrire("sources.json", reg)
-            if faits >= maximum:
-                return
-
-
-def chemin_local(vid):
-    """Pour le montage : retrouve (ou retélécharge) la vidéo source sur la machine du moment."""
-    reg = etat.lire("sources.json", {})
-    return telecharger(vid, reg[vid]["url"])
+    titres = {e["id"]: e.get("title", "") for s in sources_autorisees(cfg) for e in lister(s, 80)}
+    nouvelles = sorted(deja_deposees() - set(reg))
+    if not nouvelles:
+        etat.journal("Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps).", "alerte")
+    for vid in nouvelles[:maximum]:
+        try:
+            transcrire(chemin_local(vid), etat.DONNEES / "transcriptions" / f"{vid}.json")
+            reg[vid] = {"titre": titres.get(vid, ""), "url": f"https://www.youtube.com/watch?v={vid}", "utilise": []}
+            etat.journal(f"Prédication transcrite : {titres.get(vid, vid)}")
+        except Exception as err:
+            etat.journal(f"Transcription {vid} : échec ({err})", "erreur")
+        etat.ecrire("sources.json", reg)
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 2)
+    n = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else None
+    if "--pc" in sys.argv:
+        role_pc(n or 3)
+    else:
+        role_github(n or 2)
