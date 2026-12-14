@@ -72,6 +72,13 @@ def controle_algorithme(video):
     hauteurs = [int(h) for h in re.findall(r"crop=\d+:(\d+):", r)]
     if hauteurs and min(hauteurs) < 1600:
         pb.append(f"bandes noires (hauteur utile {min(hauteurs)} px)")
+    # Image figée (diapositive, plan fixe) : la zone vidéo ne bouge plus → les gens passent à la suivante.
+    r = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "crop=600:600:100:250,freezedetect=n=0.003:d=3", "-an",
+                        "-f", "null", "-"], capture_output=True, text=True).stderr
+    fige = sum(float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", r))
+    duree = float(info.get("format", {}).get("duration") or 0)
+    if duree and fige > 0.25 * duree:
+        pb.append(f"image figée {fige:.0f} s sur {duree:.0f} s")
     brut = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-frames:v", "1", "-vf", "scale=108:192",
                            "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
     if brut:

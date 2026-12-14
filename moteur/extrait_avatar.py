@@ -142,11 +142,16 @@ def draw_subs(frame, groups, t):
 def banner(txt, maxw=800):
     """Bandeau-question d'ouverture : boîte blanche, texte noir, mots *entre étoiles* en rouge."""
     f = font("black", 70)
-    toks = [(m.strip("*"), m.startswith("*")) for m in re.findall(r"\*[^*]+\*|\S+", txt)]
-    words = []
-    for t, red in toks:
-        for p in t.split():
-            words.append((p.upper(), red))
+    # Mots *entre étoiles* en rouge, même collés à une apostrophe (« L'*ARGENT* ») ; les étoiles ne s'affichent jamais.
+    words, rouge = [], False
+    for p in txt.replace('"', "").split():
+        n = p.count("*")
+        red = rouge or n > 0
+        if n % 2:
+            rouge = not rouge
+        mot = p.replace("*", "")
+        if mot:
+            words.append((mot.upper(), red))
     lines = wrap(words, f, maxw)
     lh = 84
     box = Image.new("RGBA", (maxw + 80, len(lines) * lh + 60), (0, 0, 0, 0))

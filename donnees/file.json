@@ -97,7 +97,7 @@
  {
   "id": "JC-AUTO-0007",
   "titre": "POURQUOI PANIQUER QUAND TU N'AS RIEN ?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Tu paniques quand tes poches sont vides ? Place ta foi en Jésus : Il est ta vraie source, bien au-delà de l'argent 🙏",
   "commentaire": "Quand l'argent vient à manquer, sur quoi s'appuie ta sécurité : ton compte en banque ou la fidélité de Dieu ? Abonne-toi à Jeune Chrétien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -111,6 +111,7 @@
   },
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0007_compresse.mp4",
-  "duree": 34.3
+  "duree": 34.3,
+  "raison": "diapositive fixe pendant 19 s sur 34 (mauvais pour la rétention) + coquille dans le texte d'ouverture"
  }
 ]
