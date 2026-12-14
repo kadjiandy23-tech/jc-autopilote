@@ -1,5 +1,5 @@
 {
- "pause": false,
+ "pause": true,
  "fuseau": "Africa/Abidjan",
  "creneaux": [
   "08:00",
