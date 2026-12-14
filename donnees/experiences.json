@@ -1,0 +1,38 @@
+{
+ "options": {
+  "theme": {
+   "argent": [],
+   "travail": [],
+   "famille": [],
+   "couple et pureté": [],
+   "découragement": [],
+   "peur": [],
+   "prière": [],
+   "identité en Christ": [],
+   "discipline": [],
+   "pardon": []
+  },
+  "accroche": {
+   "phrase-choc du pasteur": [],
+   "question directe": [],
+   "promesse (écoute jusqu'au bout)": [],
+   "émotion (phrase qui touche le cœur)": []
+  },
+  "duree": {
+   "courte (30-45 s)": [],
+   "moyenne (45-60 s)": [],
+   "longue (60-80 s)": []
+  },
+  "legende": {
+   "question sur une situation vécue": [],
+   "affirmation forte": [],
+   "mini-histoire": []
+  }
+ },
+ "mises_de_cote": {
+  "theme": {},
+  "accroche": {},
+  "duree": {},
+  "legende": {}
+ }
+}

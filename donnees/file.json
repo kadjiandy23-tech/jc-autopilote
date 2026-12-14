@@ -2,11 +2,12 @@
  {
   "id": "JC-AUTO-0001",
   "titre": "Mets Dieu au centre",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
   "source_id": "4T9_c-EDgek",
-  "duree": 80.3
+  "duree": 80.3,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0001_compresse.mp4"
  },
  {
   "id": "JC-AUTO-0002",
