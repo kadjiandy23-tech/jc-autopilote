@@ -9,11 +9,15 @@ Usage : python cerveau/selection.py [--besoin 4]
 """
 import json
 import os
+import subprocess
 import sys
+
+import numpy as np
 
 import etat
 import experiences
 import llm
+import sources
 
 sys.path.insert(0, str(etat.RACINE / "moteur"))
 from extrait_avatar import apply_corrections  # noqa: E402
@@ -34,8 +38,41 @@ Charte de la Page :
 """ + CHARTE
 
 
-def lignes(mots):
-    return "\n".join(f"{s['start']:.1f}-{s['end']:.1f} {s['text']}" for s in mots)
+MOTS_FAIBLES = ("ça", "ca", "donc", "et", "mais", "alors", "bon", "euh", "voilà", "parce", "puis", "là", "oui",
+                "hein", "bref", "enfin")
+
+
+class Intensite:
+    """Énergie réelle de la voix (dB RMS par tranche de 0,25 s) : repère objectivement où le pasteur monte en
+    puissance. Un moment « fort » = voix plus forte que 80 % de la prédication."""
+
+    def __init__(self, vid):
+        brut = subprocess.run(["ffmpeg", "-v", "error", "-i", str(sources.chemin_local(vid)), "-vn", "-ac", "1",
+                               "-ar", "8000", "-f", "s16le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(brut, dtype=np.int16).astype(np.float32) / 32768
+        pas = 2000
+        n = len(x) // pas
+        rms = np.sqrt((x[:n * pas].reshape(n, pas) ** 2).mean(axis=1)) + 1e-6
+        self.db = 20 * np.log10(rms)
+        parle = self.db[self.db > np.percentile(self.db, 20)]
+        self.seuils = np.percentile(parle, [50, 70, 85])
+
+    def moyenne(self, a, b):
+        z = self.db[int(a * 4):max(int(a * 4) + 1, int(b * 4))]
+        return float(np.mean(z)) if len(z) else -99.0
+
+    def niveau(self, a, b):
+        return int(np.searchsorted(self.seuils, self.moyenne(a, b)))  # 0 calme … 3 très fort
+
+
+def lignes(mots, inten=None):
+    out = []
+    for s in mots:
+        tag = ""
+        if inten:
+            tag = ["", "", " [FORT]", " [TRÈS FORT]"][inten.niveau(s["start"], s["end"])]
+        out.append(f"{s['start']:.1f}-{s['end']:.1f}{tag} {s['text']}")
+    return "\n".join(out)
 
 
 def mots_plats(mots, clips):
@@ -86,9 +123,10 @@ def chevauche(clips, utilises):
     return any(a < ub and ua < b for a, b in clips for ua, ub in utilises)
 
 
-def proposer(vid, mots, utilises, lecons, consignes):
-    demande = f"""Transcription horodatée (secondes) :
-{lignes(mots)}
+def proposer(vid, mots, utilises, lecons, consignes, inten=None):
+    demande = f"""Transcription horodatée (secondes). [FORT] / [TRÈS FORT] = mesure réelle de la voix : le pasteur
+monte en puissance, c'est là que se trouvent les moments qui accrochent :
+{lignes(mots, inten)}
 
 Passages déjà utilisés (à ne pas reprendre) : {utilises}
 Leçons tirées des résultats passés : {json.dumps(lecons, ensure_ascii=False)[:3000]}
@@ -97,10 +135,24 @@ Nous testons plusieurs stratégies pour devenir viraux. Voici les consignes de t
 {json.dumps(consignes, ensure_ascii=False, indent=1)}
 Propose jusqu'à {len(consignes)} extraits différents, chacun en suivant au mieux UNE consigne (thème, type d'accroche,
 durée, style de légende). Si la prédication ne contient pas le thème demandé, choisis le thème le plus proche
-présent et indique-le honnêtement dans "etiquettes". Les 3 premières secondes doivent arrêter le pouce.
+présent et indique-le honnêtement dans "etiquettes".
+
+L'ACCROCHE EST LE PLUS IMPORTANT (les gens décident en 2 secondes de rester ou de partir) :
+- choisis d'abord le MOMENT LE PLUS FORT de la prédication sur ce sujet : la phrase-choc, le cri du cœur, la
+  vérité qui frappe, là où l'émotion et la voix montent (de préférence une ligne [TRÈS FORT] ou [FORT]) ;
+- cette phrase-choc (2 à 7 s, une phrase complète et compréhensible seule) est jouée EN OUVERTURE comme une
+  bande-annonce, puis l'extrait démarre : elle doit donc venir de PLUS LOIN dans l'extrait (au moins 10 s après
+  son début) ou d'un autre moment de la prédication sur le même sujet — JAMAIS du début de l'extrait, sinon le
+  spectateur entend deux fois la même chose ;
+- propose 3 phrases-chocs candidates, de la plus forte à la moins forte ;
+- l'extrait lui-même commence par une vraie phrase qui pose le sujet, jamais par « ça », « donc », « et »,
+  « mais », « alors », « voilà » ni au milieu d'une idée ;
+- on ne prend pas un passage « parce qu'il faut en prendre un » : si la prédication n'a pas de moment fort,
+  renvoie moins d'extraits.
 Pour chacun, renvoie un objet :
 {{"titre": "3 à 6 mots", "segments": [[debut, fin], ...] (durée totale selon la consigne, coupes entre deux phrases),
- "hook": {{"src": [debut, fin] (2 à 6 s, la phrase la plus forte, prise dans l'extrait), "txt": "texte d'accroche court selon le type demandé, un *mot clé* entre astérisques"}},
+ "hooks": [[debut, fin], [debut, fin], [debut, fin]] (3 phrases-chocs candidates, 2 à 7 s chacune, voir règles),
+ "hook_txt": "texte écrit à l'écran pendant l'accroche, court, selon le type demandé, un *mot clé* entre astérisques",
  "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères)",
  "theme": "un hashtag sans #, ex. famille",
  "etiquettes": {{"theme": "...", "accroche": "...", "duree": "...", "legende": "..."}} (valeurs EXACTES des consignes, thème réellement traité),
@@ -117,6 +169,32 @@ def relire(texte):
 2. Ce texte respecte-t-il la charte (sens complet, aucun interdit) ?
 Renvoie {{"corrections": [...], "conforme": true|false, "raison": "..."}}""")
     return rep.get("corrections", []), bool(rep.get("conforme")), rep.get("raison", "")
+
+
+def choisir_hook(mots, candidats, clips, inten):
+    """Garde la phrase-choc la plus intense qui respecte les règles : 1,5-7,5 s, pas dans les 10 premières
+    secondes de l'extrait, et pas un simple début de phrase faible."""
+    debut = clips[0][0]
+    bons = []
+    for c in candidats or []:
+        try:
+            h = caler(mots, float(c[0]), float(c[1]))
+        except Exception:
+            continue
+        if not h or not 1.5 <= h[1] - h[0] <= 7.5:
+            continue
+        if debut - 1 <= h[0] < debut + 10:
+            continue
+        premier = " ".join(x["w"] for x in mots_plats(mots, [h])[:1]).strip(" ,.").lower()
+        if premier in MOTS_FAIBLES:
+            continue
+        bons.append((inten.moyenne(*h) if inten else 0.0, h))
+    return max(bons)[1] if bons else None
+
+
+def debut_faible(mots, clips):
+    premier = " ".join(x["w"] for x in mots_plats(mots, clips[:1])[:1]).strip(" ,.").lower()
+    return premier in MOTS_FAIBLES
 
 
 def main(besoin=4):
@@ -137,7 +215,13 @@ def main(besoin=4):
             continue
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
         try:
-            propositions = proposer(vid, mots, info["utilise"], lecons, lot[crees:crees + min(3, besoin - crees)])
+            inten = Intensite(vid)
+        except Exception as err:
+            inten = None
+            etat.journal(f"Intensité de la voix non mesurée pour {vid} : {str(err)[:150]}", "alerte")
+        try:
+            propositions = proposer(vid, mots, info["utilise"], lecons, lot[crees:crees + min(3, besoin - crees)],
+                                    inten)
         except Exception as err:
             etat.journal(f"Cerveau indisponible pour {vid} : {err}", "erreur")
             continue
@@ -146,8 +230,14 @@ def main(besoin=4):
         for p in propositions:
           try:
             clips = [c for c in (caler(mots, a, b) for a, b in p["segments"]) if c]
-            hook = caler(mots, *p["hook"]["src"])
+            hook = choisir_hook(mots, p.get("hooks"), clips, inten) if clips else None
             duree = sum(b - a for a, b in clips)
+            if clips and hook is None:
+                etat.journal(f"Extrait « {p.get('titre')} » écarté : aucune vraie phrase-choc (accroche) valable")
+                continue
+            if clips and debut_faible(mots, clips):
+                etat.journal(f"Extrait « {p.get('titre')} » écarté : commence par un mot de liaison")
+                continue
             etiq = {k: v for k, v in (p.get("etiquettes") or {}).items() if v in experiences.VARIABLES.get(k, [])}
             mini, maxi = experiences.BORNES_DUREE.get(etiq.get("duree"), (30, 85))
             if not clips or not hook or not mini <= duree <= maxi or chevauche(clips, info["utilise"]):
@@ -164,7 +254,7 @@ def main(besoin=4):
             numero += 1
             fiche = {"id": ident, "format": "extrait_avatar", "titre": p["titre"],
                      "source": f"sources_externes/auto/{vid}.mp4", "source_id": vid,
-                     "hook": {"src": hook, "txt": p["hook"]["txt"]}, "segments": clips,
+                     "hook": {"src": hook, "txt": p.get("hook_txt", "")}, "segments": clips,
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
                      "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,
