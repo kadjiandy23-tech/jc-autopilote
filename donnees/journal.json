@@ -428,5 +428,10 @@
   "t": "2026-12-14T23:01:12+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0007 « POURQUOI PANIQUER QUAND TU N'AS RIEN ? » monté (34 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-14T23:05:07+00:00",
+  "niveau": "info",
+  "message": "Metricool : 0 Reels Facebook, 0 Reels Instagram, 25 vidéos de Sanogo nouvelles (dont 21 clips)"
  }
 ]
