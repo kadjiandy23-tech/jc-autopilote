@@ -12,6 +12,7 @@ import os
 import sys
 
 import etat
+import experiences
 import llm
 
 sys.path.insert(0, str(etat.RACINE / "moteur"))
@@ -85,18 +86,24 @@ def chevauche(clips, utilises):
     return any(a < ub and ua < b for a, b in clips for ua, ub in utilises)
 
 
-def proposer(vid, mots, utilises, lecons, nombre):
+def proposer(vid, mots, utilises, lecons, consignes):
     demande = f"""Transcription horodatée (secondes) :
 {lignes(mots)}
 
 Passages déjà utilisés (à ne pas reprendre) : {utilises}
 Leçons tirées des résultats passés : {json.dumps(lecons, ensure_ascii=False)[:3000]}
 
-Propose jusqu'à {nombre} extraits différents. Pour chacun, renvoie un objet :
-{{"titre": "3 à 6 mots", "segments": [[debut, fin], ...] (55 à 75 s au total, coupes entre deux phrases),
- "hook": {{"src": [debut, fin] (2 à 6 s, la phrase la plus forte, prise dans l'extrait), "txt": "question courte, un *mot clé* entre astérisques"}},
- "legende": "question-accroche qui touche une situation réelle + lien à Jésus + 1 emoji (max 140 caractères)",
+Nous testons plusieurs stratégies pour devenir viraux. Voici les consignes de test (une par extrait) :
+{json.dumps(consignes, ensure_ascii=False, indent=1)}
+Propose jusqu'à {len(consignes)} extraits différents, chacun en suivant au mieux UNE consigne (thème, type d'accroche,
+durée, style de légende). Si la prédication ne contient pas le thème demandé, choisis le thème le plus proche
+présent et indique-le honnêtement dans "etiquettes". Les 3 premières secondes doivent arrêter le pouce.
+Pour chacun, renvoie un objet :
+{{"titre": "3 à 6 mots", "segments": [[debut, fin], ...] (durée totale selon la consigne, coupes entre deux phrases),
+ "hook": {{"src": [debut, fin] (2 à 6 s, la phrase la plus forte, prise dans l'extrait), "txt": "texte d'accroche court selon le type demandé, un *mot clé* entre astérisques"}},
+ "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères)",
  "theme": "un hashtag sans #, ex. famille",
+ "etiquettes": {{"theme": "...", "accroche": "...", "duree": "...", "legende": "..."}} (valeurs EXACTES des consignes, thème réellement traité),
  "ambiance": "solennel" | "espoir" | "doux",
  "corrections": [["texte EXACT tel qu'il apparaît dans la transcription", "texte corrigé"], ...]}}
 Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []}}."""
@@ -120,12 +127,17 @@ def main(besoin=4):
     lecons = etat.lire("lecons.json", {})
     numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] or [0])
     crees = 0
+    lot = experiences.plan(besoin)
+    # Doubler les gagnants : le premier extrait du lot reprend le thème d'un Reel qui a fait > 3× la médiane.
+    for i, g in enumerate(lecons.get("gagnants", [])[:max(1, besoin // 2)]):
+        if g.get("theme") in experiences.VARIABLES["theme"] and i < len(lot):
+            lot[i]["theme"] = g["theme"]
     for vid, info in reg.items():
         if crees >= besoin or info.get("epuise"):
             continue
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
         try:
-            propositions = proposer(vid, mots, info["utilise"], lecons, min(3, besoin - crees))
+            propositions = proposer(vid, mots, info["utilise"], lecons, lot[crees:crees + min(3, besoin - crees)])
         except Exception as err:
             etat.journal(f"Cerveau indisponible pour {vid} : {err}", "erreur")
             continue
@@ -136,7 +148,9 @@ def main(besoin=4):
             clips = [c for c in (caler(mots, a, b) for a, b in p["segments"]) if c]
             hook = caler(mots, *p["hook"]["src"])
             duree = sum(b - a for a, b in clips)
-            if not clips or not hook or not 45 <= duree <= 85 or chevauche(clips, info["utilise"]):
+            etiq = {k: v for k, v in (p.get("etiquettes") or {}).items() if v in experiences.VARIABLES.get(k, [])}
+            mini, maxi = experiences.BORNES_DUREE.get(etiq.get("duree"), (30, 85))
+            if not clips or not hook or not mini <= duree <= maxi or chevauche(clips, info["utilise"]):
                 etat.journal(f"Extrait « {p.get('titre')} » écarté (durée {duree:.0f} s ou passage déjà utilisé)")
                 continue
             texte, gardees, rejetees = appliquer(mots, [hook] + clips, p.get("corrections", []))
@@ -152,11 +166,11 @@ def main(besoin=4):
                      "hook": {"src": hook, "txt": p["hook"]["txt"]}, "segments": clips,
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
-                     "corrections": gardees2, "texte_final": texte}
+                     "corrections": gardees2, "texte_final": texte, "etiquettes": etiq}
             (etat.RACINE / "contenus" / f"{ident}.json").write_text(json.dumps(fiche, ensure_ascii=False, indent=1),
                                                                     encoding="utf-8")
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
-                         "hashtags": fiche["hashtags"], "source_id": vid})
+                         "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq})
             info["utilise"] += clips
             crees += 1
             etat.journal(f"Nouvelle fiche {ident} « {p['titre']} » ({duree:.0f} s, {len(rejetees)} corrections écartées)")

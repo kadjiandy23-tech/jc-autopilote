@@ -22,7 +22,7 @@ Chaque vidéo porte des **étiquettes** (ce qu'on teste) :
 | Variable | Options testées |
 |---|---|
 | Thème | argent, travail, famille, couple et pureté, découragement, peur, prière, identité en Christ, discipline, pardon |
-| Accroche (2-6 premières secondes) | phrase-choc du pasteur, question directe, promesse (« écoute jusqu'au bout »), verset |
+| Accroche (2-6 premières secondes) | phrase-choc du pasteur, question directe, promesse (« écoute jusqu'au bout »), émotion (jamais de verset inventé : uniquement des versets vérifiés) |
 | Durée | courte 30-45 s, moyenne 45-60 s, longue 60-80 s |
 | Légende | question qui touche une situation réelle, affirmation forte, mini-histoire |
 | Créneau | 08 h, 12 h, 16 h, 20 h (heure d'Abidjan) |

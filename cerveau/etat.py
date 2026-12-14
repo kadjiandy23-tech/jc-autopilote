@@ -59,3 +59,7 @@ def secret(nom):
     if not v:
         raise RuntimeError(f"Secret manquant : {nom} (à connecter depuis le site)")
     return v
+
+
+def secret_facultatif(nom):
+    return os.environ.get(nom, "").strip()

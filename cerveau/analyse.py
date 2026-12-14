@@ -1,75 +1,126 @@
-"""Agent analyse (1×/jour) : lit les statistiques réelles de chaque Reel publié, suit les abonnés, et en tire des
-leçons (donnees/lecons.json) que le cerveau éditorial utilise dès le lendemain. Le dimanche : rapport hebdomadaire.
+"""Agent analyse (1×/jour, 23 h 30) : l'analyste de données.
+
+1. Récupère les statistiques réelles des Reels publiés (sources possibles, toutes facultatives) :
+   - le canal Make « statistiques » (secret MAKE_STATS_URL) : renvoie les chiffres Facebook/Instagram ;
+   - donnees/stats_manuelles.json : chiffres relevés par Claude dans Meta Business Suite quand le PC est allumé.
+2. Calcule le score de chaque Reel 48 h après publication (STRATEGIE.md §1), le compare à la médiane des 14
+   derniers jours, et nourrit le moteur d'expériences (ce qui gagne est rejoué, ce qui perd est écarté).
+3. Repère les gagnants (> 3× la médiane) : le cerveau éditorial en refera sur le même thème.
+4. Écrit les leçons du jour (lecons.json) et, le dimanche, le rapport hebdomadaire (rapports.json).
 """
 import json
+import math
 import statistics
+from datetime import datetime, timedelta
+
+import requests
 
 import etat
+import experiences
 import llm
-import meta
+
+
+def score(s):
+    vues = s.get("vues") or 0
+    retention = min(1.0, s.get("retention") or 0)
+    return (vues * (1 + 3 * retention) + 20 * (s.get("partages") or 0) + 50 * (s.get("abonnes") or 0)
+            + 5 * (s.get("commentaires") or 0) + (s.get("reactions") or 0))
+
+
+def collecter(publies):
+    """Renvoie {id_reel: {vues, retention, partages, abonnes, commentaires, reactions}} (chiffres FB + IG)."""
+    stats = {}
+    url = etat.secret_facultatif("MAKE_STATS_URL")
+    if url and publies:
+        try:
+            r = requests.post(url, timeout=120, json={"reels": [
+                {"id": i["id"], "legende": i["legende"][:60], "fb_video_id": i.get("fb_video_id", ""),
+                 "ig_media_id": i.get("ig_media_id", "")} for i in publies]})
+            r.raise_for_status()
+            stats.update(r.json() if r.text.strip().startswith("{") else {})
+        except Exception as e:
+            etat.journal(f"Statistiques Make illisibles : {str(e)[:200]}", "alerte")
+    for ident, s in etat.lire("stats_manuelles.json", {}).items():
+        stats.setdefault(ident, {}).update(s)
+    return stats
 
 
 def main():
-    cfg = etat.config()
-    try:
-        token = etat.secret("META_PAGE_TOKEN")
-    except RuntimeError:
-        print("Pas d'accès direct aux statistiques Meta : analyse limitée.")
-        return
-    page_id, ig_id = cfg["page"]["facebook_page_id"], cfg["page"]["instagram_id"]
     file = etat.lire("file.json", [])
-    stats = etat.lire("stats.json", {"reels": {}, "abonnes": []})
+    hist = etat.lire("stats.json", {"reels": {}, "abonnes": []})
+    now = etat.maintenant()
+    publies = [i for i in file if i["statut"] == "publiee" and i.get("envoye_le")
+               and now - datetime.fromisoformat(i["envoye_le"]) < timedelta(days=15)]
+    nouvelles = collecter(publies)
 
-    for item in file:
-        if item["statut"] != "publiee":
+    for item in publies:
+        s = nouvelles.get(item["id"])
+        if not s:
             continue
-        s = stats["reels"].setdefault(item["id"], {"titre": item["titre"], "theme": item["hashtags"].split("#")[-1],
-                                                   "legende": item["legende"], "creneau": item.get("creneau")})
-        if item.get("fb_video_id"):
-            s["facebook"] = meta.stats_reel_facebook(item["fb_video_id"], token)
-        if item.get("ig_media_id"):
-            s["instagram"] = meta.stats_media_instagram(item["ig_media_id"], token)
+        h = hist["reels"].setdefault(item["id"], {"titre": item["titre"], "legende": item["legende"],
+                                                  "etiquettes": item.get("etiquettes", {}),
+                                                  "creneau": item.get("creneau"), "envoye_le": item["envoye_le"]})
+        h["stats"] = s
+        h["score"] = round(score(s))
+        h["mesure_le"] = now.isoformat(timespec="minutes")
 
-    try:
-        a = meta.abonnes_page(page_id, token)
-        stats["abonnes"].append({"date": etat.maintenant().date().isoformat(), **a})
-        stats["abonnes"] = stats["abonnes"][-400:]
-    except meta.MetaErreur as e:
-        etat.journal(f"Abonnés illisibles : {e}", "erreur")
-    etat.ecrire("stats.json", stats)
+    # Apprentissage : chaque Reel compte une seule fois, à 48 h ou plus.
+    recents = [h["score"] for h in hist["reels"].values() if h.get("score") is not None
+               and now - datetime.fromisoformat(h["envoye_le"]) < timedelta(days=14)]
+    mediane = statistics.median(recents) if recents else 0
+    gagnants = []
+    for ident, h in hist["reels"].items():
+        if h.get("score") is None:
+            continue
+        age = now - datetime.fromisoformat(h["envoye_le"])
+        if mediane > 0 and not h.get("appris") and age >= timedelta(hours=48):
+            rel = math.log((h["score"] + 1) / (mediane + 1))
+            experiences.enregistrer(h.get("etiquettes"), rel)
+            h["appris"] = True
+            h["score_relatif"] = round(rel, 2)
+        if mediane > 0 and h["score"] > 3 * mediane and age < timedelta(days=7):
+            gagnants.append({"id": ident, "titre": h["titre"], "theme": h.get("etiquettes", {}).get("theme"),
+                             "score": h["score"]})
+    etat.ecrire("stats.json", hist)
 
-    def vues(s):
-        fb = s.get("facebook") or {}
-        return fb.get("fb_reels_total_plays") or fb.get("blue_reels_play_count") or fb.get("total_video_views") or 0
-
-    par_theme = {}
-    for s in stats["reels"].values():
-        par_theme.setdefault(s["theme"], []).append(vues(s))
-    resume = {t: {"reels": len(v), "vues_moyennes": round(statistics.mean(v))} for t, v in par_theme.items() if v}
-    top = sorted(stats["reels"].values(), key=vues, reverse=True)
-    lecons = {"themes": resume,
-              "meilleurs": [{"titre": s["titre"], "legende": s["legende"], "vues": vues(s)} for s in top[:5]],
-              "moins_bons": [{"titre": s["titre"], "legende": s["legende"], "vues": vues(s)} for s in top[-5:]]}
-    try:
-        lecons["conseils"] = llm.demander_json(
-            "Tu analyses les performances des Reels d'une Page chrétienne pour guider le choix des prochains extraits.",
-            f"Données : {json.dumps(lecons, ensure_ascii=False)}\nDonne 5 conseils concrets (thèmes à privilégier, "
-            "type d'accroche, longueur) sous la forme {\"conseils\": [\"...\"]}.").get("conseils", [])
-    except Exception as err:
-        etat.journal(f"Analyse IA indisponible : {err}", "alerte")
+    classes = sorted((h for h in hist["reels"].values() if h.get("score") is not None),
+                     key=lambda h: h["score"], reverse=True)
+    lecons = {"date": now.date().isoformat(), "mediane_14j": round(mediane),
+              "gagnants": gagnants, "experiences": experiences.tableau(),
+              "meilleurs": [{"titre": h["titre"], "legende": h["legende"], "score": h["score"],
+                             "etiquettes": h.get("etiquettes")} for h in classes[:5]],
+              "moins_bons": [{"titre": h["titre"], "legende": h["legende"], "score": h["score"],
+                              "etiquettes": h.get("etiquettes")} for h in classes[-5:]]}
+    if classes:
+        try:
+            lecons["conseils"] = llm.demander_json(
+                "Tu es l'analyste de données d'une Page Facebook chrétienne qui veut devenir virale. Tu es concret.",
+                f"Données : {json.dumps(lecons, ensure_ascii=False)[:6000]}\nDonne 5 conseils précis pour les "
+                "prochains extraits (thèmes, accroches, durées, légendes) sous la forme {\"conseils\": [\"...\"]}."
+            ).get("conseils", [])
+        except Exception as err:
+            etat.journal(f"Analyse IA indisponible : {err}", "alerte")
     etat.ecrire("lecons.json", lecons)
-    etat.journal(f"Analyse du jour : {len(stats['reels'])} Reels suivis")
+    etat.journal(f"Analyse du jour : {len(nouvelles)} Reels mesurés, médiane {round(mediane)}, "
+                 f"{len(gagnants)} gagnant(s)")
+    if now.weekday() == 6:
+        rapport_hebdo(hist, lecons, file)
 
-    if etat.maintenant().weekday() == 6:
-        rapport_hebdo(stats, lecons)
 
-
-def rapport_hebdo(stats, lecons):
+def rapport_hebdo(hist, lecons, file):
+    now = etat.maintenant()
+    semaine = [h for h in hist["reels"].values()
+               if now - datetime.fromisoformat(h["envoye_le"]) < timedelta(days=7)]
+    publies = [i for i in file if i.get("envoye_le")
+               and now - datetime.fromisoformat(i["envoye_le"]) < timedelta(days=7)]
     rapports = etat.lire("rapports.json", [])
-    ab = stats["abonnes"]
-    gain = (ab[-1].get("followers_count", 0) - ab[-8].get("followers_count", 0)) if len(ab) >= 8 else None
-    rapports.append({"semaine": etat.maintenant().date().isoformat(), "abonnes_gagnes_7j": gain,
-                     "meilleurs": lecons.get("meilleurs", [])[:3], "conseils": lecons.get("conseils", [])})
+    rapports.append({
+        "semaine_du": (now - timedelta(days=6)).date().isoformat(), "au": now.date().isoformat(),
+        "reels_publies": len(publies),
+        "vues_totales": sum((h.get("stats") or {}).get("vues") or 0 for h in semaine),
+        "meilleurs": lecons.get("meilleurs", [])[:3], "gagnants": lecons.get("gagnants", []),
+        "experiences": lecons.get("experiences"), "decisions": lecons.get("conseils", []),
+    })
     etat.ecrire("rapports.json", rapports[-60:])
     etat.journal("Rapport hebdomadaire écrit")
 
