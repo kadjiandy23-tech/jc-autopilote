@@ -20,7 +20,8 @@ def _github(messages, modele):
                       json={"model": modele, "messages": messages, "temperature": 0.3}, timeout=300)
     if r.status_code == 429:
         raise RuntimeError("quota")
-    r.raise_for_status()
+    if r.status_code >= 400:
+        raise requests.RequestException(f"GitHub Models {modele} → {r.status_code} {r.text[:300]}")
     return r.json()["choices"][0]["message"]["content"]
 
 
@@ -38,15 +39,21 @@ def _gemini(messages):
 def demander(systeme, utilisateur):
     ia = etat.config().get("ia", {})
     messages = [{"role": "system", "content": systeme}, {"role": "user", "content": utilisateur}]
+    erreurs = []
     for modele in (ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini")):
         for essai in range(3):
             try:
                 return _github(messages, modele)
             except RuntimeError:
+                erreurs.append(f"{modele}: quota atteint")
                 break  # quota atteint pour ce modèle → modèle suivant
-            except requests.RequestException:
+            except (requests.RequestException, ValueError, KeyError) as e:
+                erreurs.append(f"{modele}: {e}")
                 time.sleep(10 * (essai + 1))
-    return _gemini(messages)
+    try:
+        return _gemini(messages)
+    except Exception as e:
+        raise RuntimeError(" | ".join(erreurs[-3:] + [f"Gemini: {e}"]))
 
 
 def demander_json(systeme, utilisateur):
