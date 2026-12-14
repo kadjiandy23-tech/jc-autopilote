@@ -3,9 +3,9 @@
  "fuseau": "Africa/Abidjan",
  "creneaux": [
   "08:00",
+  "10:00",
   "12:00",
-  "16:00",
-  "20:00"
+  "14:00"
  ],
  "stock_cible_jours": 3,
  "plateformes": {

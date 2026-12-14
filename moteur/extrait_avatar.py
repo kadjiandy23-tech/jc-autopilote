@@ -173,8 +173,23 @@ def title_pill(txt):
     return pill
 
 
+def crop_ratio(w, h, r):
+    """Recadrage au rapport r (largeur/hauteur) ; pour une source horizontale, on garde le haut (82 %)
+    pour éviter les bandeaux-titres incrustés en bas par les chaînes YouTube."""
+    if w / h > r:
+        hu = (int(h * 0.82) if w > h else h) // 2 * 2
+        cw = int(hu * r) // 2 * 2
+        return f"crop={cw}:{hu}:{(w - cw) // 2}:0"
+    ch = int(w / r) // 2 * 2
+    return f"crop={w}:{ch}:0:0"
+
+
 def build(cfg_path):
+    global SUB_CX, SUB_Y, SUB_W
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
+    plein = cfg.get("format_visuel") == "plein écran"   # test : pasteur en grand, sans cadre ni avatar
+    if plein:
+        SUB_CX, SUB_Y, SUB_W = 540, 1180, 940
     ident = cfg["id"]
     out_dir = ROOT / "sorties" / ident
     tmp = out_dir / "tmp"
@@ -206,9 +221,18 @@ def build(cfg_path):
           f"[{n_p + 1}:v]scale=1080:1920,setsar=1[ov];[s1][ov]overlay=0:0:shortest=1,fps={FPS},format=rgb24[v];"  # fps : sinon base à 25 i/s lue à 30 (image 1,2x trop rapide)
           f"[ca]loudnorm=I=-15:TP=-1.5[a]")
     base = tmp / "base.mp4"
-    ff(*ins, "-loop", "1", "-i", str(HAB / "bg_rouge.png"), "-loop", "1", "-i", str(overlay_haut()),
-       "-loop", "1", "-i", str(HAB / "mask_rouge.png"), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-       "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(base.with_suffix(".mkv")))
+    if plein:
+        w0, h0s = resolution(src)
+        fc = (f"{chain}concat=n={n_p}:v=1:a=1[cv][ca];[cv]split[c1][c2];"
+              f"[c1]{crop_ratio(w0, h0s, 1080 / 1350)},scale=1080:1350,setsar=1[fg];"
+              f"[c2]{crop_ratio(w0, h0s, 1080 / 1920)},scale=1080:1920,setsar=1,boxblur=28:2,eq=brightness=-0.18[fond];"
+              f"[fond][fg]overlay=0:250,fps={FPS},format=rgb24[v];[ca]loudnorm=I=-15:TP=-1.5[a]")
+        ff(*ins, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264",
+           "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(base.with_suffix(".mkv")))
+    else:
+        ff(*ins, "-loop", "1", "-i", str(HAB / "bg_rouge.png"), "-loop", "1", "-i", str(overlay_haut()),
+           "-loop", "1", "-i", str(HAB / "mask_rouge.png"), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+           "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(base.with_suffix(".mkv")))
     base = base.with_suffix(".mkv")
     voix = tmp / "voix_seule.wav"
     ff("-i", str(base), "-vn", "-ac", "1", "-ar", "44100", "-c:a", "pcm_s16le", str(voix))
@@ -307,11 +331,12 @@ def build(cfg_path):
             k = clamp((t - t0) / 0.3) if t0 > 0 else clamp(t / 0.35)
             s = (0.88 + 0.12 * ease_out_back(k)) * (1 + 0.015 * float(env[i]))
             dy = 5 * math.sin(t * 2.1) + 40 * (1 - ease_out(k))
-            paste_center(frame, im, AV_CX, AV_BOTTOM - im.height / 2 + dy, s, 1.0)
+            if not plein:
+                paste_center(frame, im, AV_CX, AV_BOTTOM - im.height / 2 + dy, s, 1.0)
             d = ImageDraw.Draw(frame)
-            # crédit discret dans le cadre
-            d.text((FRAME[0] + 26, FRAME[3] - 52), "Voix : Pasteur Mohammed Sanogo", font=fcred, fill=(255, 255, 255),
-                   stroke_width=3, stroke_fill=(0, 0, 0))
+            # crédit discret
+            d.text((40, 1545) if plein else (FRAME[0] + 26, FRAME[3] - 52), "Pasteur Mohammed Sanogo · Jeune Chrétien",
+                   font=fcred, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0))
             if ban is not None and t < h0 + 0.4:
                 kk = ease_out_back(clamp(t / 0.35))
                 fade = clamp((h0 + 0.4 - t) / 0.3)

@@ -19,7 +19,10 @@ VARIABLES = {
               "identité en Christ", "discipline", "pardon"],
     "accroche": ["phrase-choc du pasteur", "question directe", "promesse (écoute jusqu'au bout)",
                  "émotion (phrase qui touche le cœur)"],
-    "duree": ["courte (30-45 s)", "moyenne (45-60 s)", "longue (60-80 s)"],
+    # Données réelles (Metricool, oct-nov 2026) : temps moyen regardé ~9 s quelle que soit la durée → on ne teste
+    # plus les vidéos longues (60-80 s), le public décroche avant.
+    "duree": ["courte (30-45 s)", "moyenne (45-60 s)"],
+    "format_visuel": ["cadre rouge", "plein écran"],
     "legende": ["question sur une situation vécue", "affirmation forte", "mini-histoire"],
 }
 BORNES_DUREE = {"courte (30-45 s)": (30, 47), "moyenne (45-60 s)": (43, 63), "longue (60-80 s)": (58, 85)}

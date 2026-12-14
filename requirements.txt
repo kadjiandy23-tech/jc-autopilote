@@ -3,3 +3,4 @@ pillow
 requests
 faster-whisper
 yt-dlp
+nudenet

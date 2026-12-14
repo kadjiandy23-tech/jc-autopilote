@@ -159,6 +159,7 @@ def main(besoin=4):
             if not conforme:
                 etat.journal(f"Extrait « {p.get('titre')} » écarté par la relecture : {raison}")
                 continue
+            etiq["format_visuel"] = lot[min(crees, len(lot) - 1)].get("format_visuel", "cadre rouge")
             ident = f"JC-AUTO-{numero:04d}"
             numero += 1
             fiche = {"id": ident, "format": "extrait_avatar", "titre": p["titre"],
@@ -166,7 +167,8 @@ def main(besoin=4):
                      "hook": {"src": hook, "txt": p["hook"]["txt"]}, "segments": clips,
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
-                     "corrections": gardees2, "texte_final": texte, "etiquettes": etiq}
+                     "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,
+                     "format_visuel": etiq["format_visuel"]}
             (etat.RACINE / "contenus" / f"{ident}.json").write_text(json.dumps(fiche, ensure_ascii=False, indent=1),
                                                                     encoding="utf-8")
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],

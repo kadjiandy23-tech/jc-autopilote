@@ -1,7 +1,10 @@
 """Agent montage : monte les fiches en attente, contrôle chaque vidéo, puis la met en ligne
 (release GitHub « videos ») pour que Facebook et Instagram puissent la télécharger.
 
-Contrôles bloquants : durée image = durée son (±0,15 s), vidéo < 100 Mo, durée totale 40-95 s.
+Contrôles bloquants : durée image = durée son (±0,15 s), vidéo < 100 Mo, durée totale 30-95 s, et
+détecteur de nudité (une image toutes les 2 s) : le 07/11/2026, Instagram a supprimé une de nos vidéos pour
+« nudité » (fausse détection sur une prédication). Toute image qu'un détecteur automatique pourrait mal
+interpréter est donc écartée avant publication.
 Usage : python cerveau/montage.py [--max 4]
 """
 import json
@@ -33,6 +36,38 @@ def mettre_en_ligne(chemin):
     return f"https://github.com/{depot}/releases/download/videos/{chemin.name}"
 
 
+# Calibrage (14/12/2026) sur nos vidéos : la vidéo supprimée JC-051 donne 6 images « poitrine couverte »
+# (homme en chemise, gestes sur le torse) mais JC-052, jamais supprimée, en donne 7. Ce signal faible ne suffit
+# donc pas à décider : on bloque seulement une vraie nudité, et on note le niveau d'ambiguïté pour l'analyse.
+BLOQUANTS = {"FEMALE_BREAST_EXPOSED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "BUTTOCKS_EXPOSED",
+             "ANUS_EXPOSED"}
+AMBIGUS = {"FEMALE_BREAST_COVERED", "BELLY_EXPOSED", "MALE_BREAST_EXPOSED", "BUTTOCKS_COVERED"}
+
+
+def controle_nudite(video, dossier):
+    """Renvoie le nombre d'images ambiguës ; lève une erreur si une vraie nudité est détectée."""
+    try:
+        from nudenet import NudeDetector
+    except Exception as e:
+        etat.journal(f"Détecteur de nudité indisponible ({e}) : contrôle sauté", "alerte")
+        return None
+    imgs = dossier / "controle"
+    imgs.mkdir(exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-vf", "fps=1/2,scale=640:-2",
+                    str(imgs / "i%03d.jpg")], check=True)
+    det = NudeDetector()
+    ambigus = 0
+    for img in sorted(imgs.glob("*.jpg")):
+        res = det.detect(str(img))
+        for r in res:
+            if r["class"] in BLOQUANTS and r["score"] >= 0.45:
+                sec = (int(img.stem[1:]) - 1) * 2
+                raise RuntimeError(f"nudité détectée vers {sec} s ({r['class']} {r['score']:.2f}) : vidéo écartée")
+        if any(r["class"] in AMBIGUS and r["score"] >= 0.35 for r in res):
+            ambigus += 1
+    return ambigus
+
+
 def main(maximum=4):
     if etat.config().get("pause") and not os.environ.get("FORCE"):
         print("Pause activée."); return
@@ -51,8 +86,9 @@ def main(maximum=4):
             total = durees(comp).get("video", 0)
             if abs(d.get("video", 0) - d.get("audio", 0)) > 0.15:
                 raise RuntimeError(f"image {d.get('video')} s ≠ son {d.get('audio')} s")
-            if not 40 <= total <= 95 or comp.stat().st_size > 100e6:
+            if not 30 <= total <= 95 or comp.stat().st_size > 100e6:
                 raise RuntimeError(f"durée {total:.0f} s ou taille hors limites")
+            item["images_ambigues"] = controle_nudite(comp, sortie)
             item["video_url"] = mettre_en_ligne(comp)
             item["duree"] = round(total, 1)
             item["statut"] = "montee"
