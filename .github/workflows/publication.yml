@@ -1,13 +1,16 @@
-name: Publication (toutes les heures)
+name: Publication (à l'heure exacte)
 on:
-  schedule: [{cron: "2 * * * *"}]
+  # Lancée 25 et 10 min avant chaque heure : le script attend lui-même l'heure exacte du créneau, ce qui absorbe
+  # les retards de démarrage de GitHub (souvent 5 à 30 min). Plus un passage à :05 en secours.
+  schedule: [{cron: "35 * * * *"}, {cron: "50 * * * *"}, {cron: "5 * * * *"}]
   workflow_dispatch:
-concurrency: {group: etat, cancel-in-progress: false}
+# File d'attente à part : la production de nuit (jusqu'à 5 h 40) ne bloque plus jamais une publication.
+concurrency: {group: publication, cancel-in-progress: false}
 permissions: {contents: write, models: read}
 jobs:
   publier:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

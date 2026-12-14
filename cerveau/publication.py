@@ -1,11 +1,13 @@
 """Agent publication — tourne toutes les heures.
 
 1. Attribue chaque vidéo montée (statut « montee ») au prochain créneau libre (config : 08/10/12/14 h, heure d'Abidjan).
-2. Quand l'heure d'un créneau est arrivée (et au plus 90 min après), envoie la vidéo au scénario Make
+2. Lancé 25 et 10 min avant chaque heure : si un créneau tombe dans les 40 prochaines minutes, le script ATTEND
+   l'heure exacte puis envoie (au plus 90 min de retard sinon la vidéo est reprogrammée) ; il envoie la vidéo au scénario Make
    « jc-autopilote publication » (secret MAKE_WEBHOOK_URL), qui publie le Reel sur la Page Facebook puis sur
    Instagram, et poste le premier commentaire de la Page sous chaque vidéo avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
 Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le journal.
 """
+import time
 from datetime import datetime
 
 import requests
@@ -47,13 +49,18 @@ def main():
         return
     file = etat.lire("file.json", [])
     attribuer_creneaux(file, cfg)
-    now = etat.maintenant()
-    for item in file:
-        if item["statut"] != "programmee" or not item.get("creneau"):
-            continue
+    etat.ecrire("file.json", file)  # créneaux attribués enregistrés avant l'attente
+    a_venir = sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
+                     key=lambda i: i["creneau"])
+    for item in a_venir:
+        attente = (datetime.fromisoformat(item["creneau"]) - etat.maintenant()).total_seconds()
+        if attente > 40 * 60:
+            break  # créneau trop lointain : un prochain passage s'en chargera
+        if attente > 0:
+            print(f"{item['id']} : attente de {attente / 60:.1f} min jusqu'à {item['creneau']}")
+            time.sleep(attente + 5)
+        now = etat.maintenant()
         retard = (now - datetime.fromisoformat(item["creneau"])).total_seconds()
-        if retard < 0:
-            continue
         if retard > 90 * 60:
             item["statut"] = "montee"  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
             item.pop("creneau", None)

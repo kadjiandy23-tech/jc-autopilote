@@ -230,6 +230,14 @@ def main(besoin=4):
         print("Pause activée."); return
     reg = etat.lire("sources.json", {})
     file = etat.lire("file.json", [])
+    # Ne fabriquer que ce qui manque pour garder le stock cible (3 jours d'avance par défaut).
+    cfg = etat.config()
+    cible = len(cfg["creneaux"]) * cfg.get("stock_cible_jours", 3)
+    stock = sum(1 for i in file if i.get("statut") in ("fiche", "montee", "programmee"))
+    if not os.environ.get("FORCE"):
+        besoin = max(0, min(besoin, cible - stock))
+        if besoin == 0:
+            print(f"Stock suffisant ({stock}/{cible}) : rien à fabriquer."); return
     lecons = etat.lire("lecons.json", {})
     numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] or [0])
     crees = 0

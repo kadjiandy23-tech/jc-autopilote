@@ -1,6 +1,7 @@
 name: Production (sources, cerveau, montage)
 on:
-  schedule: [{cron: "30 1 * * *"}]
+  # 2 passages par jour : si l'IA ou une source a échoué la nuit, le passage de l'après-midi rattrape le stock.
+  schedule: [{cron: "30 1 * * *"}, {cron: "30 13 * * *"}]
   workflow_dispatch:
     inputs:
       besoin: {description: "Nombre de vidéos à préparer", default: "4"}
