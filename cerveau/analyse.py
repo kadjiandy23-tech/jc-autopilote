@@ -11,7 +11,11 @@ import meta
 
 def main():
     cfg = etat.config()
-    token = etat.secret("META_PAGE_TOKEN")
+    try:
+        token = etat.secret("META_PAGE_TOKEN")
+    except RuntimeError:
+        print("Pas d'accès direct aux statistiques Meta : analyse limitée.")
+        return
     page_id, ig_id = cfg["page"]["facebook_page_id"], cfg["page"]["instagram_id"]
     file = etat.lire("file.json", [])
     stats = etat.lire("stats.json", {"reels": {}, "abonnes": []})

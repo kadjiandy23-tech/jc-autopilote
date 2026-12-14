@@ -25,7 +25,8 @@ def main():
                 "Format : {\"messages\": [\"...\"]}").get("messages", [])
         except Exception:
             messages = [item["legende"]] * nb
-        lien = f"https://www.facebook.com/reel/{item['fb_video_id']}" if item.get("fb_video_id") else ""
+        lien = (f"https://www.facebook.com/reel/{item['fb_video_id']}" if item.get("fb_video_id")
+                else "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab")
         kits[item["id"]] = {"titre": item["titre"], "lien": lien, "date": aujourd_hui,
                             "partages": [{"groupe": (groupes[i]["nom"] if i < len(groupes) else ""),
                                           "url_groupe": (groupes[i].get("url", "") if i < len(groupes) else ""),

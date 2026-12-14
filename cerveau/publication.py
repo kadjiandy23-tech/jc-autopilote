@@ -1,14 +1,16 @@
 """Agent publication — tourne toutes les heures.
 
 1. Attribue chaque vidéo montée (statut « montee ») au prochain créneau libre (08/12/16/20 h, heure d'Abidjan).
-2. Facebook : programme le Reel tout de suite chez Meta (Meta le publiera même si ce système tombe en panne).
-3. Instagram : pas de programmation possible par API → publie quand l'heure du créneau est arrivée.
-Toute erreur est notée dans le journal et la vidéo est marquée, jamais ignorée en silence.
+2. Quand l'heure d'un créneau est arrivée (et au plus 90 min après), envoie la vidéo au scénario Make
+   « jc-autopilote publication » (secret MAKE_WEBHOOK_URL), qui publie le Reel sur la Page Facebook puis sur
+   Instagram avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
+Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le journal.
 """
 from datetime import datetime
 
+import requests
+
 import etat
-import meta
 
 
 def legende(item, cfg):
@@ -23,7 +25,18 @@ def attribuer_creneaux(file, cfg):
             break
         c = libres.pop(0)
         item["creneau"] = c.isoformat()
+        item["statut"] = "programmee"
         etat.journal(f"{item['id']} « {item['titre']} » → créneau {c:%d/%m %Hh%M}")
+
+
+def envoyer_a_make(item, cfg):
+    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
+        "id": item["id"], "titre": item["titre"], "video_url": item["video_url"],
+        "legende": legende(item, cfg),
+        "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": bool(cfg["plateformes"].get("instagram")),
+    })
+    if r.status_code >= 300:
+        raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 
 
 def main():
@@ -33,43 +46,26 @@ def main():
         return
     file = etat.lire("file.json", [])
     attribuer_creneaux(file, cfg)
-    page_id, ig_id = cfg["page"]["facebook_page_id"], cfg["page"]["instagram_id"]
-    token = etat.secret("META_PAGE_TOKEN")
     now = etat.maintenant()
-
     for item in file:
-        if not item.get("creneau") or item["statut"] in ("publiee", "echec"):
+        if item["statut"] != "programmee" or not item.get("creneau"):
             continue
-        c = datetime.fromisoformat(item["creneau"])
-        texte = legende(item, cfg)
-
-        if cfg["plateformes"].get("facebook") and not item.get("fb_video_id") and (c - now).total_seconds() > 15 * 60:
-            try:
-                item["fb_video_id"] = meta.publier_reel_facebook(page_id, token, item["video_url"], texte,
-                                                                 quand=c.timestamp(),
-                                                                 playlist_id=cfg["page"].get("playlist_facebook_id"))
-                etat.journal(f"{item['id']} programmé sur Facebook pour {c:%d/%m %Hh%M}")
-            except meta.MetaErreur as e:
-                item["erreur_fb"] = str(e)[:400]
-                etat.journal(f"{item['id']} Facebook : {e}", "erreur")
-
-        if cfg["plateformes"].get("instagram") and ig_id and not item.get("ig_media_id"):
-            retard = (now - c).total_seconds()
-            if 0 <= retard <= 90 * 60:
-                try:
-                    item["ig_media_id"] = meta.publier_reel_instagram(ig_id, token, item["video_url"], texte)
-                    etat.journal(f"{item['id']} publié sur Instagram")
-                except meta.MetaErreur as e:
-                    item["erreur_ig"] = str(e)[:400]
-                    etat.journal(f"{item['id']} Instagram : {e}", "erreur")
-
-        ig_fini = (not cfg["plateformes"].get("instagram") or not ig_id or item.get("ig_media_id")
-                   or (now - c).total_seconds() > 90 * 60)
-        if now >= c and ig_fini and (item.get("fb_video_id") or not cfg["plateformes"].get("facebook")):
+        retard = (now - datetime.fromisoformat(item["creneau"])).total_seconds()
+        if retard < 0:
+            continue
+        if retard > 90 * 60:
+            item["statut"] = "montee"  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
+            item.pop("creneau", None)
+            etat.journal(f"{item['id']} : créneau manqué, reprogrammé", "alerte")
+            continue
+        try:
+            envoyer_a_make(item, cfg)
             item["statut"] = "publiee"
-        elif item.get("fb_video_id"):
-            item["statut"] = "programmee"
-
+            item["envoye_le"] = now.isoformat(timespec="seconds")
+            etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook + Instagram")
+        except Exception as e:
+            item["erreur_publication"] = str(e)[:300]
+            etat.journal(f"{item['id']} : envoi à Make impossible ({e})", "erreur")
     etat.ecrire("file.json", file)
 
 

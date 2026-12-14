@@ -1,6 +1,6 @@
 name: Publication (toutes les heures)
 on:
-  schedule: [{cron: "5 * * * *"}]
+  schedule: [{cron: "2 * * * *"}]
   workflow_dispatch:
 concurrency: {group: etat, cancel-in-progress: false}
 permissions: {contents: write, models: read}
@@ -15,7 +15,7 @@ jobs:
       - run: pip install requests numpy pillow
       - name: Publier aux créneaux
         env:
-          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
