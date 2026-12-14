@@ -65,5 +65,46 @@
   "modele": "openai/gpt-4.1",
   "modele_secours": "openai/gpt-4.1-mini"
  },
- "groupes_partage": []
+ "groupes_partage": [
+  {
+   "nom": "Groupe chrétiens"
+  },
+  {
+   "nom": "Actualité Gospel"
+  },
+  {
+   "nom": "LES AMOUREUX DE JÉSUS-CHRIST"
+  },
+  {
+   "nom": "Les amis qui aiment pasteur mohamed sanogo"
+  },
+  {
+   "nom": "Jesus christ"
+  },
+  {
+   "nom": "CHRÉTIENS DE TOUTES LES NATIONS"
+  },
+  {
+   "nom": "L'Évangile de Dieu"
+  },
+  {
+   "nom": "Prêcher l'Évangile du Royaume"
+  },
+  {
+   "nom": "Pasteur Marcello Tunasi"
+  },
+  {
+   "nom": "JÉSUS-CHRIST notre Seigneur et Sauveur personnel"
+  },
+  {
+   "nom": "Trace Gospel praise worship"
+  },
+  {
+   "nom": "TOP CHRÉTIEN"
+  },
+  {
+   "nom": "Ami du pasteur marcello tunasi en cote d'ivoire"
+  }
+ ],
+ "notification_github": "kadjiandy23-tech"
 }

@@ -2,8 +2,45 @@
 (un message différent par groupe + lien du Reel). Le partage lui-même reste un geste humain : Meta n'autorise
 plus aucune application à publier dans les groupes, et un robot imitant l'utilisateur ferait bloquer son compte.
 """
+import os
+
+import requests
+
 import etat
 import llm
+
+DEPOT = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
+
+
+def notifier(item, kit, cfg):
+    """Prévient l'utilisateur à chaque publication : un « ticket » GitHub (= e-mail + notification sur l'appli
+    GitHub du téléphone), avec le lien de la vidéo et un message prêt à copier pour chaque groupe."""
+    jeton = os.environ.get("GITHUB_TOKEN")
+    if not jeton:
+        return
+    qui = cfg.get("notification_github", "")
+    lignes = [f"@{qui} une nouvelle vidéo vient d'être publiée sur Facebook, Instagram et TikTok.", "",
+              f"**Lien de la vidéo :** {kit['lien']}", "",
+              "**À partager dans les groupes** (un message différent par groupe, 15 à 20 min d'écart) :", ""]
+    for p in kit["partages"]:
+        lignes += [f"- **{p['groupe'] or 'Groupe au choix'}** :", f"  > {p['message']}", ""]
+    lignes += ["_Ferme ce ticket quand les partages sont faits._"]
+    h = {"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"}
+    r = requests.post(f"https://api.github.com/repos/{DEPOT}/issues", headers=h, timeout=30,
+                      json={"title": f"📢 À partager : {item['titre']}", "body": "\n".join(lignes)})
+    if r.status_code >= 300:
+        etat.journal(f"Notification impossible pour {item['id']} : {r.status_code} {r.text[:200]}", "erreur")
+        return
+    kit["notification"] = r.json().get("html_url")
+    # Les tickets de plus de 2 jours sont fermés d'eux-mêmes pour ne pas encombrer.
+    vieux = requests.get(f"https://api.github.com/repos/{DEPOT}/issues", headers=h, timeout=30,
+                         params={"state": "open", "per_page": 50}).json()
+    limite = etat.maintenant().timestamp() - 2 * 86400
+    from datetime import datetime
+    for v in vieux if isinstance(vieux, list) else []:
+        if v.get("title", "").startswith("📢") and \
+                datetime.fromisoformat(v["created_at"].replace("Z", "+00:00")).timestamp() < limite:
+            requests.patch(v["url"], headers=h, json={"state": "closed"}, timeout=30)
 
 
 def main():
@@ -31,6 +68,10 @@ def main():
                             "partages": [{"groupe": (groupes[i]["nom"] if i < len(groupes) else ""),
                                           "url_groupe": (groupes[i].get("url", "") if i < len(groupes) else ""),
                                           "message": m, "fait": False} for i, m in enumerate(messages[:nb])]}
+        try:
+            notifier(item, kits[item["id"]], cfg)
+        except Exception as err:
+            etat.journal(f"Notification impossible pour {item['id']} : {str(err)[:200]}", "erreur")
     etat.ecrire("kits_partage.json", dict(list(kits.items())[-60:]))
 
 

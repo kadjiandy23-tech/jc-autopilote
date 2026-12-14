@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 # File d'attente à part : la production de nuit (jusqu'à 5 h 40) ne bloque plus jamais une publication.
 concurrency: {group: publication, cancel-in-progress: false}
-permissions: {contents: write, models: read}
+permissions: {contents: write, models: read, issues: write}
 jobs:
   publier:
     runs-on: ubuntu-latest
