@@ -85,9 +85,14 @@ def role_pc(maximum=3):
 # ---------- Rôle GitHub ----------
 
 def transcrire(chemin, sortie):
+    import numpy as np
     from faster_whisper import WhisperModel  # lourd : importé seulement ici
+    # Le son est décodé par FFmpeg (16 kHz mono) : évite les incompatibilités de versions de PyAV.
+    brut = subprocess.run(["ffmpeg", "-v", "error", "-i", str(chemin), "-vn", "-ac", "1", "-ar", "16000",
+                           "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    audio = np.frombuffer(brut, dtype=np.int16).astype(np.float32) / 32768
     modele = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = modele.transcribe(str(chemin), language="fr", vad_filter=True, word_timestamps=True)
+    segs, _ = modele.transcribe(audio, language="fr", vad_filter=True, word_timestamps=True)
     res = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
             "words": [{"w": w.word.strip(), "s": round(w.start, 2), "e": round(w.end, 2)} for w in s.words]}
            for s in segs]
