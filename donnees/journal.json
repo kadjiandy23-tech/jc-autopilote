@@ -93,5 +93,10 @@
   "t": "2026-12-14T16:18:07+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0001 « Mets Dieu au centre » monté (80 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-14T16:28:39+00:00",
+  "niveau": "info",
+  "message": "Statistiques Metricool : 0 Reels Facebook, 0 Reels Instagram"
  }
 ]
