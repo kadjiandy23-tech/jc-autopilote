@@ -5,7 +5,7 @@ from faster_whisper import WhisperModel
 ids = sys.argv[1:]
 m = WhisperModel("small", compute_type="int8")
 for i in ids:
-    url = f"https://www.facebook.com/PasteurMohammedSanogo/videos/{i}/"
+    url = f"https://www.facebook.com/PasteurMohammedSanogo/posts/{i}/"
     subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "b[height<=1080]/bv*+ba", "--merge-output-format", "mp4",
                     "-o", f"{i}.mp4", url], check=False)
     try:
