@@ -8,6 +8,7 @@ puis relue une seconde fois par l'IA. Une fiche qui échoue est écartée, jamai
 Usage : python cerveau/selection.py [--besoin 4]
 """
 import json
+import os
 import sys
 
 import etat
@@ -106,7 +107,7 @@ Renvoie {{"corrections": [...], "conforme": true|false, "raison": "..."}}""")
 
 
 def main(besoin=4):
-    if etat.config().get("pause"):
+    if etat.config().get("pause") and not os.environ.get("FORCE"):
         print("Pause activée."); return
     reg = etat.lire("sources.json", {})
     file = etat.lire("file.json", [])

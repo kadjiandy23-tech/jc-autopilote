@@ -1,0 +1,31 @@
+name: Essai de production (sans publication)
+on:
+  workflow_dispatch:
+    inputs:
+      besoin: {description: "Nombre de fiches à créer", default: "2"}
+concurrency: {group: etat, cancel-in-progress: false}
+permissions: {contents: write, models: read}
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env: {FORCE: "1"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - run: cd cerveau && python sources.py --max 1
+      - env: {GITHUB_TOKEN: "${{ github.token }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+        run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin }}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: cd cerveau && python montage.py --max 1
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: planches, path: "sorties/*/planche.jpg", if-no-files-found: ignore}
+      - if: always()
+        run: |
+          git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
+          git add donnees contenus && git commit -m "Essai de production $(date -u +%F)" || exit 0
+          git pull --rebase && git push

@@ -25,10 +25,16 @@
  },
  "sources": [
   {
-   "nom": "Pasteur Mohammed Sanogo",
-   "type": "facebook_videos",
-   "url": "",
+   "nom": "Mohammed Sanogo — Enseignement (YouTube)",
+   "type": "youtube",
+   "url": "https://www.youtube.com/@MohammedSanogoEnseignement/videos",
    "autorise": true
+  },
+  {
+   "nom": "Mohammed Sanogo — Messages (YouTube)",
+   "type": "youtube",
+   "url": "https://www.youtube.com/@MohammedSanogoMessages-v8i/videos",
+   "autorise": false
   }
  ],
  "sources_interdites": [

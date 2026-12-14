@@ -34,7 +34,7 @@ def mettre_en_ligne(chemin):
 
 
 def main(maximum=4):
-    if etat.config().get("pause"):
+    if etat.config().get("pause") and not os.environ.get("FORCE"):
         print("Pause activée."); return
     file = etat.lire("file.json", [])
     faits = 0

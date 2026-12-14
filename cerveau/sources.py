@@ -4,6 +4,7 @@ et les transcrit mot à mot. Registre : donnees/sources.json ; transcriptions : 
 Usage : python cerveau/sources.py [--max 2]
 """
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -48,7 +49,7 @@ def transcrire(chemin, sortie):
 
 
 def main(maximum=2):
-    if etat.config().get("pause"):
+    if etat.config().get("pause") and not os.environ.get("FORCE"):
         print("Pause activée."); return
     cfg = etat.config()
     reg = etat.lire("sources.json", {})
