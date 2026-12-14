@@ -83,5 +83,15 @@
   "t": "2026-12-14T16:04:54+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0002 : montage refusé (Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUTO-0002.json']' returned non-zero exit status 1.)"
+ },
+ {
+  "t": "2026-12-14T16:13:03+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : POURQUOI TA SAINTETÉ NE PEUT PAS ATTIRER LA GLOIRE DE DIEU"
+ },
+ {
+  "t": "2026-12-14T16:18:07+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0001 « Mets Dieu au centre » monté (80 s) et mis en ligne"
  }
 ]
