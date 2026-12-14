@@ -106,5 +106,11 @@
    "nom": "Ami du pasteur marcello tunasi en cote d'ivoire"
   }
  ],
- "notification_github": "kadjiandy23-tech"
+ "notification_github": "kadjiandy23-tech",
+ "ordre_creneaux": [
+  "08:00",
+  "12:00",
+  "10:00",
+  "14:00"
+ ]
 }

@@ -19,16 +19,44 @@ def legende(item, cfg):
     return f"{item['legende']} {cfg['legende']['appel']} {item['hashtags']}".strip()
 
 
+def prevision(item):
+    """Note de prévision d'une vidéo : ce que les leçons des jours précédents disent de ses choix (thème, type
+    d'accroche, durée, légende, format), plus le succès de la vidéo source chez Sanogo."""
+    import math
+    import experiences
+    import sources
+    opts = experiences.charger()["options"]
+    note = 0.0
+    for var, val in (item.get("etiquettes") or {}).items():
+        scores = opts.get(var, {}).get(val) or []
+        if scores:
+            note += sum(scores) / len(scores)
+    gagnants = {g.get("theme") for g in etat.lire("lecons.json", {}).get("gagnants", [])}
+    if (item.get("etiquettes") or {}).get("theme") in gagnants:
+        note += 0.5  # thème d'un Reel qui a fait plus de 3 fois la médiane
+    note += 0.1 * math.log1p(sources.score_succes(item.get("source_id", "")))
+    return round(note, 3)
+
+
 def attribuer_creneaux(file, cfg):
+    """Plan du jour (fait au premier passage après minuit, juste après l'analyse de 23 h 30 et la production) :
+    seuls les créneaux d'AUJOURD'HUI sont attribués, et les vidéos les mieux notées par les leçons d'hier vont
+    aux meilleures heures (config « ordre_creneaux », d'après nos vrais chiffres : 08 h puis 12 h)."""
     pris = {i["creneau"] for i in file if i.get("creneau")}
-    libres = [c for c in etat.prochains_creneaux(cfg.get("stock_cible_jours", 3)) if c.isoformat() not in pris]
-    for item in sorted((i for i in file if i["statut"] == "montee" and not i.get("creneau")), key=lambda i: i["id"]):
-        if not libres:
-            break
-        c = libres.pop(0)
+    ordre = cfg.get("ordre_creneaux", cfg["creneaux"])
+    libres = sorted((c for c in etat.prochains_creneaux(0) if c.isoformat() not in pris),
+                    key=lambda c: ordre.index(f"{c:%H:%M}") if f"{c:%H:%M}" in ordre else 99)
+    pretes = [i for i in file if i["statut"] == "montee" and not i.get("creneau")]
+    for i in pretes:
+        i["prevision"] = prevision(i)
+    pretes.sort(key=lambda i: (-i["prevision"], i["id"]))
+    plan = []
+    for item, c in zip(pretes, libres):
         item["creneau"] = c.isoformat()
         item["statut"] = "programmee"
-        etat.journal(f"{item['id']} « {item['titre']} » → créneau {c:%d/%m %Hh%M}")
+        plan.append(f"{c:%Hh%M} {item['id']} « {item['titre']} » (note {item['prevision']:+.2f})")
+    if plan:
+        etat.journal("Plan du jour : " + " · ".join(sorted(plan)))
 
 
 def envoyer_a_make(item, cfg):
