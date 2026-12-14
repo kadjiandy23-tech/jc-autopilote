@@ -40,6 +40,21 @@ def collecter(publies):
             stats.update(r.json() if r.text.strip().startswith("{") else {})
         except Exception as e:
             etat.journal(f"Statistiques Make illisibles : {str(e)[:200]}", "alerte")
+    # Chiffres Metricool déposés chaque soir par la tâche cloud (donnees/stats_metricool.json) :
+    # [{"plateforme": "facebook"|"instagram", "date": "...", "texte": "légende publiée", "vues": n,
+    #   "temps_moyen": secondes, "partages": n, "commentaires": n, "reactions": n}]
+    def cle(t):
+        return " ".join((t or "").lower().split())[:50]
+    lignes = etat.lire("stats_metricool.json", [])
+    for item in publies:
+        k = cle(item["legende"])
+        for l in lignes:
+            if k and cle(l.get("texte")) == k:
+                s = stats.setdefault(item["id"], {"vues": 0, "partages": 0, "commentaires": 0, "reactions": 0})
+                for champ in ("vues", "partages", "commentaires", "reactions", "abonnes"):
+                    s[champ] = (s.get(champ) or 0) + (l.get(champ) or 0)
+                if l.get("plateforme") == "facebook" and l.get("temps_moyen") and item.get("duree"):
+                    s["retention"] = l["temps_moyen"] / item["duree"]
     for ident, s in etat.lire("stats_manuelles.json", {}).items():
         stats.setdefault(ident, {}).update(s)
     return stats
