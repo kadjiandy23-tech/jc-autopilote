@@ -165,11 +165,21 @@ function resultats() {
 
 function alertes() {
   const j = [...(donnees.journal || [])].reverse();
-  const graves = j.filter(x => x.niveau !== "info").slice(0, 20);
+  // Un problème est « réglé » si une réussite de même nature est arrivée après lui (vidéo montée, publiée…).
+  const reussite = (x, apres) => j.some(y => y.t > x.t && y.niveau === "info" &&
+      (/Cerveau|Stock|fiche/.test(x.message) ? /Nouvelle fiche|monté/.test(y.message)
+       : /Make|publi/i.test(x.message) ? /publiée|envoyée|Envoyé/i.test(y.message) : false));
+  const simple = m => /^Cerveau indisponible/.test(m) ? "L'IA gratuite était saturée pour une prédication (le système réessaie seul sur d'autres modèles)."
+      : /^Stock insuffisant/.test(m) ? m.replace(" — il faut de nouvelles prédications.", " : moins de vidéos que prévu.") : m;
+  const depuis = new Date(Date.now() - 36 * 3600e3).toISOString();
+  const graves = j.filter(x => x.niveau !== "info" && x.t > depuis);
+  const ouverts = graves.filter(x => !reussite(x)), regles = graves.filter(x => reussite(x));
+  const vus = new Set(), uniques = l => l.filter(x => { const m = simple(x.message); if (vus.has(m)) return false; vus.add(m); return true; });
   const recents = j.slice(0, 15);
-  return `<div class="carte"><h2>Problèmes</h2>${graves.length ? graves.map(x =>
-      `<div class="carte ${x.niveau === "erreur" ? "erreur" : "alerte"}" style="margin:8px 0"><div class="meta" style="margin:0">${heure(x.t)}</div>${echap(x.message)}</div>`).join("")
-      : `<div class="meta">Aucun problème signalé 👍</div>`}</div>
+  return `<div class="carte"><h2>Problèmes en cours</h2>${ouverts.length ? uniques(ouverts).slice(0, 10).map(x =>
+      `<div class="carte ${x.niveau === "erreur" ? "erreur" : "alerte"}" style="margin:8px 0"><div class="meta" style="margin:0">${heure(x.t)}</div>${echap(simple(x.message))}</div>`).join("")
+      : `<div class="meta">Aucun problème en cours 👍</div>`}
+    ${regles.length ? `<div class="meta" style="margin-top:10px">✅ ${regles.length} problème(s) des dernières 36 h déjà réglé(s) depuis.</div>` : ""}</div>
     <div class="carte"><h2>Activité récente</h2><table>${recents.map(x =>
       `<tr><td style="white-space:nowrap">${heure(x.t)}</td><td>${echap(x.message)}</td></tr>`).join("")}</table></div>`;
 }
