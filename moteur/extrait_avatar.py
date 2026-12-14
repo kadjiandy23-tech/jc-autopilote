@@ -206,9 +206,16 @@ def build(cfg_path):
 
     # 1) vidéo de base : extraits concaténés dans le cadre rouge
     parts = []
+    w_src, h_src = resolution(src)
     for i, (a, b) in enumerate(clips):
         p = tmp / f"c{i}.mp4"
-        ff("-ss", str(a), "-i", src, "-t", f"{b - a:.3f}", "-vf", "fps=30", "-c:v", "libx264", "-preset", "fast",
+        # Montage vivant (comme les clips de Sanogo qui marchent, filmés à plusieurs caméras) : une phrase sur deux
+        # est cadrée plus serrée (zoom 1,2x sur le visage) → chaque coupe change de plan.
+        vf = "fps=30"
+        if i % 2 == 1:
+            vf = (f"crop=trunc(iw/1.2/2)*2:trunc(ih/1.2/2)*2:(iw-ow)/2:(ih-oh)*0.25,"
+                  f"scale={w_src}:{h_src}:flags=lanczos,setsar=1,fps=30")
+        ff("-ss", str(a), "-i", src, "-t", f"{b - a:.3f}", "-vf", vf, "-c:v", "libx264", "-preset", "fast",
            "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "1", str(p))
         parts.append(p)
     ins = sum((["-i", str(p)] for p in parts), [])
@@ -371,9 +378,10 @@ def build(cfg_path):
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-c:a", "aac", "-b:a", "128k",
        "-t", f"{tot:.3f}", "-movflags", "+faststart", str(final))
     comp = out_dir / f"{ident}_compresse.mp4"
-    br = int(min(1400, 9.0e6 * 8 / tot / 1000 - 110))
-    ff("-i", str(final), "-c:v", "libx264", "-preset", "medium", "-b:v", f"{br}k", "-maxrate", f"{int(br * 1.25)}k",
-       "-bufsize", f"{br * 2}k", "-c:a", "aac", "-b:a", "96k", "-t", f"{tot:.3f}", "-movflags", "+faststart", str(comp))
+    # Qualité d'abord (14/12) : Make transmet un lien, Facebook/Instagram récupèrent le fichier eux-mêmes — plus de
+    # limite de 10 Mo. Haute qualité (CRF 19, jusqu'à 8 Mbit/s), comme les Reels qui marchent.
+    ff("-i", str(final), "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-maxrate", "8000k", "-bufsize", "16000k",
+       "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{tot:.3f}", "-movflags", "+faststart", str(comp))
     planche(str(comp), str(out_dir / "planche.jpg"))
     print(f"OK {ident} : {tot:.1f} s, {comp.stat().st_size / 1e6:.1f} Mo")
 

@@ -40,14 +40,15 @@ def sources_autorisees(cfg):
 
 def lister(source, limite=40):
     if source.get("type") == "facebook_liste":
-        # yt-dlp ne sait pas lister une Page Facebook : la liste est relevée dans Chrome par l'agent PC
-        # (donnees/sources_facebook.json), puis filtrée ici sur les titres (Sanogo uniquement).
+        # yt-dlp ne sait pas lister une Page Facebook : la liste est relevée chaque soir dans Metricool par la
+        # tâche cloud (donnees/sources_facebook.json), puis filtrée ici sur les titres (Sanogo uniquement).
         p = etat.RACINE / source["liste"]
         items = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
         out = []
         for it in items[:limite]:
             titre = it.get("titre", "").lower()
-            if not any(x in titre for x in source.get("titre_contient", [])):
+            # Un « clip » (extrait court de Sanogo, ≥ 2000 réactions) est retenu par la tâche Metricool elle-même.
+            if it.get("type") != "clip" and not any(x in titre for x in source.get("titre_contient", [])):
                 continue
             if any(x in titre for x in source.get("titre_exclut", [])):
                 continue
@@ -136,6 +137,18 @@ def chemin_local(vid):
     return dest
 
 
+def score_succes(vid):
+    """Succès de la vidéo source chez Sanogo (réactions + 3 × partages), d'après la liste Metricool."""
+    try:
+        liste = json.loads((etat.DONNEES / "sources_facebook.json").read_text(encoding="utf-8"))
+    except Exception:
+        return 0
+    for it in liste:
+        if vid == "fb_" + it["url"].rstrip("/").split("/")[-1]:
+            return (it.get("reactions") or 0) + 3 * (it.get("partages") or 0)
+    return 0
+
+
 def telecharger_facebook(cfg, deja, maximum=1):
     """Télécharge sur GitHub la (les) émission(s) Facebook de Sanogo la(les) plus populaire(s) pas encore traitée(s)."""
     repo = depot()
@@ -155,13 +168,14 @@ def telecharger_facebook(cfg, deja, maximum=1):
             duree = float((info.stdout.strip().splitlines() or ["0"])[-1] or 0)
         except Exception:
             duree = 0
-        if not 120 <= duree <= (e.get("duree_max") or 10800):
+        if not 30 <= duree <= (e.get("duree_max") or 10800):
             etat.journal(f"Émission Facebook ignorée (durée {duree:.0f} s) : {e.get('title', '')[:60]}")
             deja.add(e["id"])
             continue
         DOSSIER.mkdir(parents=True, exist_ok=True)
         dest = DOSSIER / f"{e['id']}.mp4"
-        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b",
+        h = 1080 if duree <= 3600 else 720  # une release GitHub est limitée à 2 Go par fichier
+        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-f", f"bv*[height<={h}]+ba/b[height<={h}]/b",
                             "--merge-output-format", "mp4", "-o", str(dest), e["url"]], timeout=3 * 3600)
         if r.returncode or not dest.exists():
             etat.journal(f"Téléchargement Facebook impossible : {e.get('title', '')[:60]}", "alerte")
@@ -187,7 +201,7 @@ def role_github(maximum=2):
         except Exception as err:
             etat.journal(f"Recherche Facebook : échec ({str(err)[:200]})", "erreur")
         deposees = deja_deposees()
-    nouvelles = sorted(deposees - set(reg))
+    nouvelles = sorted(deposees - set(reg), key=lambda v: -score_succes(v))  # ce qui a le mieux marché d'abord
     if not nouvelles:
         etat.journal("Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps).", "alerte")
     for vid in nouvelles[:maximum]:

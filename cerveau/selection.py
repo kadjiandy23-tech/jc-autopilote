@@ -1,7 +1,8 @@
 """Agent sélection (le cerveau éditorial).
 
-Pour chaque prédication transcrite pas encore épuisée : l'IA choisit 1 à 3 passages (~55-75 s, sens complet,
-Jésus au centre, charte respectée), écrit l'accroche, la légende, le thème, et corrige les erreurs de transcription.
+Pour chaque prédication transcrite pas encore épuisée (les plus populaires d'abord) : l'IA compose 1 à 3 vidéos
+« paroles fortes » (4 à 8 phrases-chocs du pasteur enchaînées, la 1re = l'accroche, Jésus au centre, charte
+respectée), écrit la légende, le thème, et corrige les erreurs de transcription.
 Chaque fiche est ensuite vérifiée mécaniquement (corrections réellement appliquées, durée, segments non réutilisés)
 puis relue une seconde fois par l'IA. Une fiche qui échoue est écartée, jamais montée.
 
@@ -25,9 +26,9 @@ from extrait_avatar import apply_corrections  # noqa: E402
 CHARTE = (etat.DONNEES / "CHARTE_CONTENUS.md").read_text(encoding="utf-8")[:9000]
 
 SYSTEME = """Tu es le responsable éditorial de la Page Facebook « Jeune Chrétien » (Côte d'Ivoire, jeunes adultes).
-Tu découpes des extraits de prédications du Pasteur Mohammed Sanogo en Reels d'environ une minute.
+Tu composes des Reels de 30 à 60 s à partir des phrases les plus fortes des prédications du Pasteur Mohammed Sanogo.
 Règles absolues :
-- sens complet : l'extrait se comprend seul, du début à la fin ; il ne coupe jamais une phrase ;
+- sens complet : chaque phrase se comprend seule et l'ensemble forme un message clair ; on ne coupe jamais une phrase ;
 - relier explicitement le message à Jésus (dans l'extrait ou la légende) ;
 - vie réelle : argent, travail, famille, discipline, découragement, pureté, foi au quotidien ;
 - interdits : passages de délivrance, prophéties ou déclarations (« je déclare… », « au nom de Jésus, reçois… »),
@@ -123,6 +124,9 @@ def chevauche(clips, utilises):
     return any(a < ub and ua < b for a, b in clips for ua, ub in utilises)
 
 
+MODELES = (etat.DONNEES / "modeles_accroches.md")
+
+
 def proposer(vid, mots, utilises, lecons, consignes, inten=None):
     demande = f"""Transcription horodatée (secondes). [FORT] / [TRÈS FORT] = mesure réelle de la voix : le pasteur
 monte en puissance, c'est là que se trouvent les moments qui accrochent :
@@ -137,22 +141,24 @@ Propose jusqu'à {len(consignes)} extraits différents, chacun en suivant au mie
 durée, style de légende). Si la prédication ne contient pas le thème demandé, choisis le thème le plus proche
 présent et indique-le honnêtement dans "etiquettes".
 
-L'ACCROCHE EST LE PLUS IMPORTANT (les gens décident en 2 secondes de rester ou de partir) :
-- choisis d'abord le MOMENT LE PLUS FORT de la prédication sur ce sujet : la phrase-choc, le cri du cœur, la
-  vérité qui frappe, là où l'émotion et la voix montent (de préférence une ligne [TRÈS FORT] ou [FORT]) ;
-- cette phrase-choc (2 à 7 s, une phrase complète et compréhensible seule) est jouée EN OUVERTURE comme une
-  bande-annonce, puis l'extrait démarre : elle doit donc venir de PLUS LOIN dans l'extrait (au moins 10 s après
-  son début) ou d'un autre moment de la prédication sur le même sujet — JAMAIS du début de l'extrait, sinon le
-  spectateur entend deux fois la même chose ;
-- propose 3 phrases-chocs candidates, de la plus forte à la moins forte ;
-- l'extrait lui-même commence par une vraie phrase qui pose le sujet, jamais par « ça », « donc », « et »,
-  « mais », « alors », « voilà » ni au milieu d'une idée ;
-- on ne prend pas un passage « parce qu'il faut en prendre un » : si la prédication n'a pas de moment fort,
-  renvoie moins d'extraits.
+FORMAT « PAROLES FORTES » (décision du 14/12 : nos vidéos entières sont des accroches) :
+une vidéo = un ENCHAÎNEMENT de 4 à 8 phrases fortes du pasteur sur UN même sujet, mises bout à bout, sans
+rien entre elles. Chaque phrase est vivante, puissante, se comprend seule et donne envie d'écouter la suivante.
+{{MODELES}}
+Règles :
+- la 1re phrase EST l'accroche : la plus forte de toutes ([TRÈS FORT] de préférence), une interpellation, une
+  question qui touche une douleur réelle, ou une vérité qui choque — jamais une phrase d'introduction ;
+- chaque phrase : 2,5 à 12 s, complète (début et fin de phrase), de préférence [FORT] ou [TRÈS FORT] ;
+- ON N'INCLUT JAMAIS : les phrases d'installation (« je voudrais vous parler de… »), les anecdotes et récits
+  (« quand j'étais plus jeune… »), les explications longues, les répétitions, les « amen ? », les blagues ;
+- les phrases peuvent venir de toute la prédication, mais l'ordre doit former une progression claire :
+  choc → vérité → ce que Jésus change → appel concret (la dernière phrase laisse une impression forte) ;
+- aucune phrase ne commence par « ça », « donc », « et », « mais », « alors », « voilà », ni ne renvoie à
+  quelque chose que le spectateur n'a pas entendu (« comme je disais », « cet homme-là ») ;
+- on ne prend pas un passage « parce qu'il faut en prendre un » : s'il n'y a pas au moins 4 phrases vraiment
+  fortes sur un sujet, renvoie moins d'extraits.
 Pour chacun, renvoie un objet :
-{{"titre": "3 à 6 mots", "segments": [[debut, fin], ...] (durée totale selon la consigne, coupes entre deux phrases),
- "hooks": [[debut, fin], [debut, fin], [debut, fin]] (3 phrases-chocs candidates, 2 à 7 s chacune, voir règles),
- "hook_txt": "texte écrit à l'écran pendant l'accroche, court, selon le type demandé, un *mot clé* entre astérisques",
+{{"titre": "3 à 8 mots, une question ou un ordre comme dans les modèles (COMMENT… ?, POURQUOI… ?, ARRÊTE DE… !)", "segments": [[debut, fin], ...] (4 à 8 phrases fortes, dans l'ordre de la vidéo, durée totale selon la consigne),
  "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères)",
  "commentaire": "premier commentaire de la Page sous la vidéo (max 200 caractères) : une vraie question de réflexion liée au message OU la phrase-clé à retenir avec la référence de la prédication, puis une invitation sobre à suivre la Page ; jamais d'appât (« tape amen », « partage sinon… »)",
  "theme": "un hashtag sans #, ex. famille",
@@ -160,6 +166,8 @@ Pour chacun, renvoie un objet :
  "ambiance": "solennel" | "espoir" | "doux",
  "corrections": [["texte EXACT tel qu'il apparaît dans la transcription", "texte corrigé"], ...]}}
 Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []}}."""
+    modeles = MODELES.read_text(encoding="utf-8") if MODELES.exists() else ""
+    demande = demande.replace("{MODELES}", modeles)
     return llm.demander_json(SYSTEME, demande).get("extraits", [])
 
 
@@ -193,6 +201,25 @@ def choisir_hook(mots, candidats, clips, inten):
     return max(bons)[1] if bons else None
 
 
+def verifier_paroles_fortes(mots, clips, inten):
+    """Contrôle mécanique du format : 4-8 phrases complètes de 2-14 s, aucune qui se chevauche, aucune qui
+    commence par un mot de liaison, et une 1re phrase (l'accroche) au moins aussi forte que la moyenne."""
+    if not 4 <= len(clips) <= 8:
+        return f"{len(clips)} phrases (il en faut 4 à 8)"
+    for i, (a, b) in enumerate(clips):
+        if not 2.0 <= b - a <= 14.5:
+            return f"phrase {i + 1} de {b - a:.1f} s (2 à 14 s)"
+        if any(a < d and c < b for j, (c, d) in enumerate(clips) if j != i):
+            return "deux phrases se chevauchent"
+        if debut_faible(mots, [[a, b]]):
+            return f"phrase {i + 1} commence par un mot de liaison"
+    if inten:
+        forces = [inten.moyenne(a, b) for a, b in clips]
+        if forces[0] < float(np.median(forces)) - 1.0:
+            return "l'accroche (1re phrase) est plus faible que le reste"
+    return ""
+
+
 def debut_faible(mots, clips):
     premier = " ".join(x["w"] for x in mots_plats(mots, clips[:1])[:1]).strip(" ,.").lower()
     return premier in MOTS_FAIBLES
@@ -211,7 +238,7 @@ def main(besoin=4):
     for i, g in enumerate(lecons.get("gagnants", [])[:max(1, besoin // 2)]):
         if g.get("theme") in experiences.VARIABLES["theme"] and i < len(lot):
             lot[i]["theme"] = g["theme"]
-    for vid, info in reg.items():
+    for vid, info in sorted(reg.items(), key=lambda kv: -sources.score_succes(kv[0])):  # les plus populaires d'abord
         if crees >= besoin or info.get("epuise"):
             continue
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
@@ -231,22 +258,20 @@ def main(besoin=4):
         for p in propositions:
           try:
             clips = [c for c in (caler(mots, a, b) for a, b in p["segments"]) if c]
-            hook = choisir_hook(mots, p.get("hooks"), clips, inten) if clips else None
+            hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
-            if clips and hook is None:
-                etat.journal(f"Extrait « {p.get('titre')} » écarté : aucune vraie phrase-choc (accroche) valable")
-                continue
-            if clips and debut_faible(mots, clips):
-                etat.journal(f"Extrait « {p.get('titre')} » écarté : commence par un mot de liaison")
+            probleme = verifier_paroles_fortes(mots, clips, inten)
+            if probleme:
+                etat.journal(f"Extrait « {p.get('titre')} » écarté : {probleme}")
                 continue
             etiq = {k: v for k, v in (p.get("etiquettes") or {}).items() if v in experiences.VARIABLES.get(k, [])}
             mini, maxi = experiences.BORNES_DUREE.get(etiq.get("duree"), (30, 85))
-            if not clips or not hook or not mini <= duree <= maxi or chevauche(clips, info["utilise"]):
+            if not clips or not mini <= duree <= maxi or chevauche(clips, info["utilise"]):
                 etat.journal(f"Extrait « {p.get('titre')} » écarté (durée {duree:.0f} s ou passage déjà utilisé)")
                 continue
-            texte, gardees, rejetees = appliquer(mots, [hook] + clips, p.get("corrections", []))
+            texte, gardees, rejetees = appliquer(mots, clips, p.get("corrections", []))
             corr2, conforme, raison = relire(texte)
-            texte, gardees2, _ = appliquer(mots, [hook] + clips, gardees + corr2)
+            texte, gardees2, _ = appliquer(mots, clips, gardees + corr2)
             if not conforme:
                 etat.journal(f"Extrait « {p.get('titre')} » écarté par la relecture : {raison}")
                 continue
@@ -255,7 +280,7 @@ def main(besoin=4):
             numero += 1
             fiche = {"id": ident, "format": "extrait_avatar", "titre": p["titre"],
                      "source": f"sources_externes/auto/{vid}.mp4", "source_id": vid,
-                     "hook": {"src": hook, "txt": p.get("hook_txt", "")}, "segments": clips,
+                     "structure": "paroles fortes", "segments": clips,
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "commentaire": p.get("commentaire", ""), "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
                      "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,
