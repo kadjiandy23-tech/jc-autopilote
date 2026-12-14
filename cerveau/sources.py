@@ -203,7 +203,7 @@ def role_github(maximum=2):
         deposees = deja_deposees()
     nouvelles = sorted(deposees - set(reg), key=lambda v: -score_succes(v))  # ce qui a le mieux marché d'abord
     if not nouvelles:
-        etat.journal("Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps).", "alerte")
+        etat.journal("Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve).", "info")
     for vid in nouvelles[:maximum]:
         try:
             transcrire(chemin_local(vid), etat.DONNEES / "transcriptions" / f"{vid}.json")

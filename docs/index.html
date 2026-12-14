@@ -167,7 +167,7 @@ function alertes() {
   const j = [...(donnees.journal || [])].reverse();
   // Un problème est « réglé » si une réussite de même nature est arrivée après lui (vidéo montée, publiée…).
   const reussite = (x, apres) => j.some(y => y.t > x.t && y.niveau === "info" &&
-      (/Cerveau|Stock|fiche/.test(x.message) ? /Nouvelle fiche|monté/.test(y.message)
+      (!/Make|publi/i.test(x.message) ? /Nouvelle fiche|monté/.test(y.message)
        : /Make|publi/i.test(x.message) ? /publiée|envoyée|Envoyé/i.test(y.message) : false));
   const simple = m => /^Cerveau indisponible/.test(m) ? "L'IA gratuite était saturée pour une prédication (le système réessaie seul sur d'autres modèles)."
       : /^Stock insuffisant/.test(m) ? m.replace(" — il faut de nouvelles prédications.", " : moins de vidéos que prévu.") : m;
