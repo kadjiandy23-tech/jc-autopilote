@@ -25,7 +25,7 @@ VARIABLES = {
     "format_visuel": ["cadre rouge", "plein écran"],
     "legende": ["question sur une situation vécue", "affirmation forte", "mini-histoire"],
 }
-BORNES_DUREE = {"courte (30-45 s)": (30, 47), "moyenne (45-60 s)": (43, 63), "longue (60-80 s)": (58, 85)}
+BORNES_DUREE = {"courte (30-45 s)": (24, 47), "moyenne (45-60 s)": (43, 63), "longue (60-80 s)": (58, 85)}
 EXPLORATION = 0.25
 MIN_ESSAIS = 3          # jamais de conclusion avant 3 vidéos
 ESSAIS_ABANDON = 8      # perdante confirmée après 8 essais

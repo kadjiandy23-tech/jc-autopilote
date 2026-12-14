@@ -35,6 +35,8 @@ Règles absolues :
   attaques contre d'autres églises ou religions, politique, collectes d'argent ;
 - les sous-titres doivent être en français correct : corrige chaque erreur de transcription (noms bibliques,
   mots déformés) sans changer le sens de ce que dit le pasteur.
+Ce que les algorithmes (Facebook, Instagram, TikTok) récompensent — à respecter dans chaque choix :
+""" + (etat.DONNEES / "ALGORITHME.md").read_text(encoding="utf-8")[:6000] + """
 Charte de la Page :
 """ + CHARTE
 
@@ -155,11 +157,15 @@ Règles :
   choc → vérité → ce que Jésus change → appel concret (la dernière phrase laisse une impression forte) ;
 - aucune phrase ne commence par « ça », « donc », « et », « mais », « alors », « voilà », ni ne renvoie à
   quelque chose que le spectateur n'a pas entendu (« comme je disais », « cet homme-là ») ;
+- penser comme l'algorithme : 25 à 45 s au total ; la 1re phrase doit empêcher de « swiper » ; le sujet est une
+  situation réelle qu'on a envie d'ENVOYER à quelqu'un ; la dernière phrase conclut fort et fait écho à la 1re
+  (la vidéo boucle et se fait revoir) ;
 - on ne prend pas un passage « parce qu'il faut en prendre un » : s'il n'y a pas au moins 4 phrases vraiment
   fortes sur un sujet, renvoie moins d'extraits.
 Pour chacun, renvoie un objet :
 {{"titre": "3 à 8 mots, une question ou un ordre comme dans les modèles (COMMENT… ?, POURQUOI… ?, ARRÊTE DE… !)", "segments": [[debut, fin], ...] (4 à 8 phrases fortes, dans l'ordre de la vidéo, durée totale selon la consigne),
- "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères)",
+ "texte_ouverture": "3 à 7 mots écrits en grand sur la 1re image (visible avant même le son) : la question ou le choc de la vidéo, avec le mot que les gens chercheraient, un *mot clé* entre astérisques",
+ "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères), avec les mots que les gens tapent dans la recherche (ex. argent, famille, foi, Jésus), sans lien ni appât",
  "commentaire": "premier commentaire de la Page sous la vidéo (max 200 caractères) : une vraie question de réflexion liée au message OU la phrase-clé à retenir avec la référence de la prédication, puis une invitation sobre à suivre la Page ; jamais d'appât (« tape amen », « partage sinon… »)",
  "theme": "un hashtag sans #, ex. famille",
  "etiquettes": {{"theme": "...", "accroche": "...", "duree": "...", "legende": "..."}} (valeurs EXACTES des consignes, thème réellement traité),
@@ -201,14 +207,26 @@ def choisir_hook(mots, candidats, clips, inten):
     return max(bons)[1] if bons else None
 
 
+def fusionner(clips):
+    """Une phrase prolongée jusqu'à son point final peut mordre sur la suivante : on les réunit (dans l'ordre de
+    la vidéo) au lieu de jeter l'extrait."""
+    out = []
+    for a, b in clips:
+        if out and out[-1][0] <= a < out[-1][1] + 0.3:
+            out[-1] = [out[-1][0], max(out[-1][1], b)]
+        else:
+            out.append([a, b])
+    return out
+
+
 def verifier_paroles_fortes(mots, clips, inten):
     """Contrôle mécanique du format : 4-8 phrases complètes de 2-14 s, aucune qui se chevauche, aucune qui
     commence par un mot de liaison, et une 1re phrase (l'accroche) au moins aussi forte que la moyenne."""
-    if not 4 <= len(clips) <= 8:
-        return f"{len(clips)} phrases (il en faut 4 à 8)"
+    if not 3 <= len(clips) <= 8:
+        return f"{len(clips)} passages (il en faut 3 à 8)"
     for i, (a, b) in enumerate(clips):
-        if not 2.0 <= b - a <= 14.5:
-            return f"phrase {i + 1} de {b - a:.1f} s (2 à 14 s)"
+        if not 2.0 <= b - a <= 20:
+            return f"phrase {i + 1} de {b - a:.1f} s (2 à 20 s)"
         if any(a < d and c < b for j, (c, d) in enumerate(clips) if j != i):
             return "deux phrases se chevauchent"
         if debut_faible(mots, [[a, b]]):
@@ -265,7 +283,7 @@ def main(besoin=4):
             info["epuise"] = True
         for p in propositions:
           try:
-            clips = [c for c in (caler(mots, a, b) for a, b in p["segments"]) if c]
+            clips = fusionner([c for c in (caler(mots, a, b) for a, b in p["segments"]) if c])
             hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
             probleme = verifier_paroles_fortes(mots, clips, inten)
@@ -289,6 +307,7 @@ def main(besoin=4):
             fiche = {"id": ident, "format": "extrait_avatar", "titre": p["titre"],
                      "source": f"sources_externes/auto/{vid}.mp4", "source_id": vid,
                      "structure": "paroles fortes", "segments": clips,
+                     "texte_ouverture": p.get("texte_ouverture") or p["titre"],
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "commentaire": p.get("commentaire", ""), "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
                      "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,

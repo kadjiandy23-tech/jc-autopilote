@@ -23,7 +23,8 @@ import llm
 def score(s):
     vues = s.get("vues") or 0
     retention = min(1.0, s.get("retention") or 0)
-    return (vues * (1 + 3 * retention) + 20 * (s.get("partages") or 0) + 50 * (s.get("abonnes") or 0)
+    # Pondération « algorithme » (donnees/ALGORITHME.md) : rétention et partages d'abord, les vues seules comptent peu.
+    return (vues * (1 + 4 * retention) + 30 * (s.get("partages") or 0) + 50 * (s.get("abonnes") or 0)
             + 5 * (s.get("commentaires") or 0) + (s.get("reactions") or 0))
 
 

@@ -310,7 +310,10 @@ def build(cfg_path):
     # 4) calques animés image par image par-dessus la base
     imgs = {p: load_pose(p) for _, p in slots}
     imgs = {p: im.resize((int(im.width * AV_SCALE), int(im.height * AV_SCALE)), Image.LANCZOS) for p, im in imgs.items()}
-    ban = banner(hook["txt"]) if hook else None
+    ban = banner(hook["txt"]) if hook else (banner(cfg["texte_ouverture"]) if cfg.get("texte_ouverture") else None)
+    # Algorithme : le texte d'accroche est visible DÈS la 1re image (sans animation d'entrée) et reste ~3 s.
+    h_txt = h0 if hook else (3.0 if ban is not None else 0.0)
+    abo = title_pill("Abonne-toi à Jeune Chrétien") if cfg.get("structure") == "paroles fortes" else None
     pill = title_pill(cfg["titre"]) if cfg.get("titre") else None
     fcred = font("bold", 26)
     nf = int(dur * FPS)
@@ -344,20 +347,25 @@ def build(cfg_path):
             # crédit discret
             d.text((40, 1545) if plein else (FRAME[0] + 26, FRAME[3] - 52), "Pasteur Mohammed Sanogo · Jeune Chrétien",
                    font=fcred, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0))
-            if ban is not None and t < h0 + 0.4:
-                kk = ease_out_back(clamp(t / 0.35))
-                fade = clamp((h0 + 0.4 - t) / 0.3)
+            if ban is not None and t < h_txt + 0.4:
+                kk = ease_out_back(clamp(t / 0.35)) if hook else 1.0
+                fade = clamp((h_txt + 0.4 - t) / 0.3)
                 b = ban.copy()
                 if fade < 1:
                     b.putalpha(b.split()[3].point(lambda a: int(a * fade)))
                 paste_center(frame, b, W / 2, FRAME[1] + 40 + ban.height / 2, 0.7 + 0.3 * kk, 1.0)
             elif pill is not None:
-                kk = ease_out_back(clamp((t - h0 - 0.4) / 0.35))
+                kk = ease_out_back(clamp((t - h_txt - 0.4) / 0.35))
                 paste_center(frame, pill, W / 2, FRAME[1] + 10, 0.6 + 0.4 * kk, 1.0)
+            # Invitation à s'abonner PENDANT les 3 dernières secondes de parole (pas d'écran de fin : il fait
+            # partir les gens avant la fin et casse la boucle).
+            if abo is not None and t > dur - 3.0:
+                kk = ease_out_back(clamp((t - dur + 3.0) / 0.35))
+                paste_center(frame, abo, W / 2, 1300, 0.6 + 0.4 * kk, 1.0)
             draw_subs(frame, groups, t)
             d = ImageDraw.Draw(frame)
             d.rectangle((0, 0, int(W * t / dur), 8), fill=RED)
-            fl = max(1 - t / 0.22, 1 - abs(t - h0) / 0.15) if h0 and t < h0 + 0.15 else 0
+            fl = (1 - abs(t - h0) / 0.15) if h0 and abs(t - h0) < 0.15 else 0  # flash seulement à la coupe accroche → extrait
             if fl > 0:
                 frame = Image.blend(frame, Image.new("RGBA", (W, H), (255, 255, 255, 255)), min(fl, 1) * 0.8)
             wr.stdin.write(frame.convert("RGB").tobytes())
@@ -371,8 +379,12 @@ def build(cfg_path):
 
     # 5) écran de fin, compression, planche
     final = out_dir / f"{ident}.mp4"
-    tot = dur + OUTRO_DUREE
-    ff("-i", str(main), "-i", OUTRO, "-filter_complex",
+    outro = cfg.get("structure") != "paroles fortes"
+    tot = dur + (OUTRO_DUREE if outro else 0)
+    if not outro:
+        ff("-i", str(main), "-c", "copy", "-movflags", "+faststart", str(final))
+    else:
+      ff("-i", str(main), "-i", OUTRO, "-filter_complex",
        "[0:v]fps=30,setsar=1[v0];[1:v]fps=30,setsar=1[v1];[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];"
        "[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-c:a", "aac", "-b:a", "128k",

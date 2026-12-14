@@ -44,6 +44,43 @@ BLOQUANTS = {"FEMALE_BREAST_EXPOSED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALI
 AMBIGUS = {"FEMALE_BREAST_COVERED", "BELLY_EXPOSED", "MALE_BREAST_EXPOSED", "BUTTOCKS_COVERED"}
 
 
+def controle_algorithme(video):
+    """Ce que les algorithmes pénalisent, vérifié avant publication (voir donnees/ALGORITHME.md) : format
+    vertical 1080 × 1920, image nette, son présent et assez fort, pas de bandes noires, 1re image lisible
+    (ni blanche ni noire). Renvoie la liste des problèmes (vide = bon)."""
+    import re
+    pb = []
+    info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json",
+                                      str(video)], capture_output=True, text=True).stdout or "{}")
+    v = next((s for s in info.get("streams", []) if s.get("codec_type") == "video"), {})
+    a = next((s for s in info.get("streams", []) if s.get("codec_type") == "audio"), None)
+    if (v.get("width"), v.get("height")) != (1080, 1920):
+        pb.append(f"format {v.get('width')}x{v.get('height')} au lieu de 1080x1920")
+    debit = int(info.get("format", {}).get("bit_rate") or 0)
+    if debit < 1_500_000:
+        pb.append(f"image trop compressée ({debit / 1e6:.1f} Mbit/s)")
+    if a is None:
+        pb.append("pas de son")
+    else:
+        r = subprocess.run(["ffmpeg", "-i", str(video), "-af", "volumedetect", "-vn", "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+        m = re.search(r"mean_volume: (-?[\d.]+) dB", r)
+        if m and float(m.group(1)) < -30:
+            pb.append(f"son trop faible ({m.group(1)} dB)")
+    r = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "fps=1/5,cropdetect=limit=20:round=2", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    hauteurs = [int(h) for h in re.findall(r"crop=\d+:(\d+):", r)]
+    if hauteurs and min(hauteurs) < 1600:
+        pb.append(f"bandes noires (hauteur utile {min(hauteurs)} px)")
+    brut = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-frames:v", "1", "-vf", "scale=108:192",
+                           "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    if brut:
+        moyenne = sum(brut) / len(brut)
+        if not 20 <= moyenne <= 235:
+            pb.append(f"1re image illisible (luminosité {moyenne:.0f}/255)")
+    return pb
+
+
 def controle_nudite(video, dossier):
     """Renvoie le nombre d'images ambiguës ; lève une erreur si une vraie nudité est détectée."""
     try:
@@ -86,8 +123,11 @@ def main(maximum=4):
             total = durees(comp).get("video", 0)
             if abs(d.get("video", 0) - d.get("audio", 0)) > 0.15:
                 raise RuntimeError(f"image {d.get('video')} s ≠ son {d.get('audio')} s")
-            if not 30 <= total <= 95 or comp.stat().st_size > 100e6:
+            if not 20 <= total <= 95 or comp.stat().st_size > 200e6:
                 raise RuntimeError(f"durée {total:.0f} s ou taille hors limites")
+            problemes = controle_algorithme(comp)
+            if problemes:
+                raise RuntimeError("contrôle algorithme : " + " ; ".join(problemes))
             item["images_ambigues"] = controle_nudite(comp, sortie)
             item["video_url"] = mettre_en_ligne(comp)
             item["duree"] = round(total, 1)

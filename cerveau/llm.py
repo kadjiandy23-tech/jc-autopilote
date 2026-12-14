@@ -28,12 +28,12 @@ def _github(messages, modele):
     return r.json()["choices"][0]["message"]["content"]
 
 
-def _gemini(messages):
+def _gemini(messages, modele=None):
     cle = os.environ.get("GEMINI_API_KEY")
     if not cle:
         raise RuntimeError("pas de clé Gemini")
     texte = "\n\n".join(f"[{m['role']}]\n{m['content']}" for m in messages)
-    modele = etat.config().get("ia", {}).get("gemini_modele", "gemini-flash-latest")
+    modele = modele or etat.config().get("ia", {}).get("gemini_modele", "gemini-flash-latest")
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent",
                       params={"key": cle}, json={"contents": [{"parts": [{"text": texte}]}],
                                                  "generationConfig": {"temperature": 0.3}}, timeout=300)
@@ -49,17 +49,23 @@ def demander(systeme, utilisateur):
     messages = [{"role": "system", "content": systeme}, {"role": "user", "content": utilisateur}]
     erreurs = []
     if os.environ.get("GEMINI_API_KEY"):
-        for essai in range(5):
-            global _dernier
-            attente = _INTERVALLE - (time.time() - _dernier)
-            if attente > 0:
-                time.sleep(attente)  # offre gratuite : quelques demandes par minute seulement
-            try:
-                _dernier = time.time()
-                return _gemini(messages)
-            except Exception as e:
-                erreurs.append(f"Gemini: {e}")
-                time.sleep(65 if "429" in str(e) else 20 * (essai + 1))
+        # Chaque modèle Gemini gratuit a son propre quota : quand l'un est épuisé (429), on passe au suivant.
+        modeles = ia.get("gemini_modeles", ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash",
+                                             "gemini-2.5-flash-lite"])
+        for modele in modeles:
+            for essai in range(2):
+                global _dernier
+                attente = _INTERVALLE - (time.time() - _dernier)
+                if attente > 0:
+                    time.sleep(attente)  # offre gratuite : quelques demandes par minute seulement
+                try:
+                    _dernier = time.time()
+                    return _gemini(messages, modele)
+                except Exception as e:
+                    erreurs.append(f"{modele}: {e}")
+                    if "429" in str(e) or "404" in str(e):
+                        break  # quota de ce modèle épuisé → modèle suivant tout de suite
+                    time.sleep(20 * (essai + 1))
     for modele in (ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini")):
         for essai in range(3):
             try:
