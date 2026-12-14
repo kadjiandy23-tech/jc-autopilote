@@ -228,5 +228,100 @@
   "t": "2026-12-14T22:10:52+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-14T22:22:36+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : POURQUOI DIEU NE DESCEND PAS COMME ROI DANS NOS CULTES"
+ },
+ {
+  "t": "2026-12-14T22:25:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT GUÉRIR D'UN CŒUR BRISÉ ? » écarté (durée 51 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-14T22:26:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DIEU REFUSE TES LARMES ? » écarté : phrase 1 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:26:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVAILLER POUR DIEU SANS SE TROMPER ? » écarté : phrase 4 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:26:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU COMPTES SUR LES HOMMES ? » écarté : phrase 1 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:26:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LA SOURCE DE TA FOI ? » écarté : phrase 1 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:28:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE LOUER SANS TON CŒUR ! » écarté : phrase 6 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:28:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE TE SUFFIT PAS ? » écarté : phrase 5 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:28:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu paniques quand tes poches sont vides ? » écarté : phrase 1 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:28:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment surmonter les blocages et les limites de ton passé ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-14T22:29:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES EFFORTS SONT BLOQUÉS ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-14T22:29:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-14T22:29:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes prières ne changent pas ta situation ? » écarté par la relecture : Le sens global du segment est confus et décousu (enchaînement sur les prisonniers, la pauvreté et les pauvres sans transition claire). Il ne forme pas un message complet, unifié et centré explicitement sur Jésus comme l'exige la charte éditoriale."
+ },
+ {
+  "t": "2026-12-14T22:29:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment briser les chaînes de ta famille ? » écarté : phrase 2 commence par un mot de liaison"
+ },
+ {
+  "t": "2026-12-14T22:30:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE D'OUBLIER CE QUE DIEU A FAIT ! » écarté par la relecture : Le segment commence au milieu d'une phrase (absence de début net), ce qui contrevient à la règle du sens complet et de la compréhension immédiate pour l'auditeur. De plus, il n'y a pas de lien explicite et direct avec Jésus-Christ dans cet extrait précis."
+ },
+ {
+  "t": "2026-12-14T22:30:48+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » (51 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-14T22:31:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SON TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-14T22:31:10+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-14T22:35:21+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » monté (51 s) et mis en ligne"
  }
 ]
