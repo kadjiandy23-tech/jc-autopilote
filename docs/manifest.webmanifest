@@ -1,0 +1,15 @@
+{
+ "name": "Jeune Chrétien – Pilote",
+ "short_name": "JC Pilote",
+ "description": "Vidéos à partager, programme, résultats et alertes de la Page Jeune Chrétien",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#c8101e",
+ "lang": "fr",
+ "icons": [
+  {"src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+ ]
+}

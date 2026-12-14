@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c8101e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>JC Pilote</title>
+<style>
+  :root { --rouge: #c8101e; --fond: #f6f6f7; --texte: #1b1b1f; --gris: #6b6b75; --carte: #fff; --ligne: #e6e6ea; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fond);
+         color: var(--texte); padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  header { background: var(--rouge); color: #fff; padding: calc(14px + env(safe-area-inset-top)) 16px 14px;
+           display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 5; }
+  header img { width: 34px; height: 34px; border-radius: 50%; background: #fff; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header button { background: rgba(255,255,255,.18); border: 0; color: #fff; border-radius: 8px; padding: 8px 10px;
+                  font-size: 14px; }
+  main { padding: 14px; max-width: 640px; margin: 0 auto; }
+  .etat { font-size: 13px; color: var(--gris); margin: 0 0 12px; }
+  .carte { background: var(--carte); border: 1px solid var(--ligne); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+  .carte h2 { font-size: 17px; margin: 0 0 4px; }
+  .meta { font-size: 13px; color: var(--gris); margin-bottom: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; border-radius: 10px;
+         padding: 10px 14px; font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .btn-rouge { background: var(--rouge); color: #fff; }
+  .btn-clair { background: #f1e3e4; color: var(--rouge); }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .groupe { border-top: 1px solid var(--ligne); padding: 10px 0; display: grid; grid-template-columns: 26px 1fr; gap: 8px; }
+  .groupe input { width: 22px; height: 22px; accent-color: var(--rouge); margin-top: 2px; }
+  .groupe .nom { font-weight: 600; font-size: 14px; }
+  .groupe .msg { font-size: 14px; margin: 4px 0 8px; line-height: 1.4; }
+  .groupe.fait .msg, .groupe.fait .nom { color: var(--gris); text-decoration: line-through; }
+  .petit { padding: 7px 11px; font-size: 13px; }
+  .progression { height: 6px; background: var(--ligne); border-radius: 3px; overflow: hidden; margin: 6px 0 10px; }
+  .progression div { height: 100%; background: var(--rouge); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  td, th { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--ligne); vertical-align: top; }
+  th { color: var(--gris); font-weight: 600; font-size: 12px; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .alerte { border-left: 4px solid #d98a00; }
+  .erreur { border-left: 4px solid var(--rouge); }
+  .vide { text-align: center; color: var(--gris); padding: 30px 10px; }
+  nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--ligne);
+        display: flex; padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
+  nav button { flex: 1; border: 0; background: none; padding: 10px 0 12px; font-size: 12px; color: var(--gris); }
+  nav button b { display: block; font-size: 20px; margin-bottom: 2px; }
+  nav button.actif { color: var(--rouge); font-weight: 700; }
+  #toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: #1b1b1f; color: #fff;
+           padding: 10px 16px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  #toast.vu { opacity: 1; }
+  #installer { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icone-192.png" alt="">
+  <h1>Jeune Chrétien · Pilote</h1>
+  <button id="installer">Installer</button>
+  <button onclick="charger()">↻</button>
+</header>
+<main>
+  <p class="etat" id="etat">Chargement…</p>
+  <section id="vue"></section>
+</main>
+<nav>
+  <button data-onglet="partager" class="actif"><b>📢</b>À partager</button>
+  <button data-onglet="programme"><b>🗓️</b>Programme</button>
+  <button data-onglet="resultats"><b>📈</b>Résultats</button>
+  <button data-onglet="alertes"><b>⚠️</b>Alertes</button>
+</nav>
+<div id="toast"></div>
+<script>
+const SOURCE = "https://raw.githubusercontent.com/kadjiandy23-tech/jc-autopilote/main/donnees/";
+let donnees = {}, onglet = "partager";
+const faits = JSON.parse(localStorage.getItem("faits") || "{}");
+
+const echap = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const heure = iso => { try { return new Date(iso).toLocaleString("fr-FR", {weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit", timeZone:"Africa/Abidjan"}); } catch { return iso; } };
+function toast(t) { const e = document.getElementById("toast"); e.textContent = t; e.classList.add("vu"); setTimeout(() => e.classList.remove("vu"), 1600); }
+
+async function lire(nom, defaut) {
+  try { const r = await fetch(SOURCE + nom + "?t=" + Date.now(), {cache: "no-store"}); if (!r.ok) throw 0; return await r.json(); }
+  catch { return defaut; }
+}
+
+async function charger() {
+  document.getElementById("etat").textContent = "Mise à jour…";
+  const [kits, file, stats, journal] = await Promise.all([
+    lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", [])]);
+  donnees = {kits, file, stats, journal};
+  document.getElementById("etat").textContent = "Mis à jour à " + new Date().toLocaleTimeString("fr-FR", {hour:"2-digit", minute:"2-digit"});
+  afficher();
+}
+
+function afficher() {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("actif", b.dataset.onglet === onglet));
+  const v = document.getElementById("vue");
+  v.innerHTML = ({partager, programme, resultats, alertes})[onglet]();
+}
+
+function partager() {
+  const kits = Object.entries(donnees.kits || {}).reverse().slice(0, 8);
+  if (!kits.length) return `<div class="carte vide">Aucune vidéo à partager pour l'instant.<br>Elles apparaîtront ici dès leur publication.</div>`;
+  return kits.map(([id, k]) => {
+    const p = k.partages || [], n = p.filter((_, i) => faits[id + ":" + i]).length;
+    return `<div class="carte">
+      <h2>${echap(k.titre)}</h2>
+      <div class="meta">Publiée le ${echap(k.date)} · ${n}/${p.length} groupes faits</div>
+      <div class="progression"><div style="width:${p.length ? 100 * n / p.length : 0}%"></div></div>
+      <div class="actions">
+        <a class="btn btn-rouge" href="${echap(k.lien)}" target="_blank" rel="noopener">▶ Voir la vidéo</a>
+        <a class="btn btn-clair" href="https://www.facebook.com/groups/feed/" target="_blank" rel="noopener">Mes groupes</a>
+      </div>
+      ${p.map((g, i) => `<div class="groupe ${faits[id + ":" + i] ? "fait" : ""}">
+        <input type="checkbox" ${faits[id + ":" + i] ? "checked" : ""} onchange="cocher('${id}', ${i}, this.checked)">
+        <div><div class="nom">${echap(g.groupe || "Groupe " + (i + 1))}</div>
+          <div class="msg">${echap(g.message)}</div>
+          <div class="actions" style="margin:0">
+            <button class="btn btn-clair petit" onclick="copier('${id}', ${i})">Copier le message</button>
+            <button class="btn btn-clair petit" onclick="envoyer('${id}', ${i})">Partager…</button>
+          </div></div></div>`).join("")}
+    </div>`;
+  }).join("");
+}
+
+function texte(id, i) { const k = donnees.kits[id]; return k.partages[i].message + "\n\n" + k.lien; }
+async function copier(id, i) {
+  try { await navigator.clipboard.writeText(texte(id, i)); toast("Message + lien copiés"); }
+  catch { prompt("Copie ce texte :", texte(id, i)); }
+}
+async function envoyer(id, i) {
+  if (navigator.share) { try { await navigator.share({text: texte(id, i)}); } catch {} }
+  else copier(id, i);
+}
+function cocher(id, i, oui) { faits[id + ":" + i] = oui; localStorage.setItem("faits", JSON.stringify(faits)); afficher(); }
+
+function programme() {
+  const libelle = {fiche: "En montage", montee: "Prête", programmee: "Programmée", publiee: "Publiée", rejetee: "Écartée"};
+  const items = [...(donnees.file || [])].filter(i => i.statut !== "rejetee")
+    .sort((a, b) => (b.creneau || "9") < (a.creneau || "9") ? -1 : 1).slice(0, 30);
+  if (!items.length) return `<div class="carte vide">Aucune vidéo en préparation.</div>`;
+  return `<div class="carte"><table><tr><th>Quand</th><th>Vidéo</th><th>État</th></tr>${items.map(i => `
+    <tr><td>${i.creneau ? heure(i.creneau) : "—"}</td><td>${echap(i.titre)}${i.tiktok === "programme" ? " · TikTok ✓" : ""}</td>
+    <td>${libelle[i.statut] || echap(i.statut)}</td></tr>`).join("")}</table></div>`;
+}
+
+function resultats() {
+  const s = [...(donnees.stats || [])];
+  if (!s.length) return `<div class="carte vide">Les statistiques arrivent chaque soir à 23 h (Metricool).</div>`;
+  const fb = s.filter(x => x.plateforme === "facebook");
+  const total = fb.reduce((a, x) => a + (x.vues || 0), 0);
+  const top = [...s].sort((a, b) => (b.vues || 0) - (a.vues || 0)).slice(0, 15);
+  return `<div class="carte"><h2>15 derniers jours</h2>
+    <div class="meta">${fb.length} Reels Facebook · ${total.toLocaleString("fr-FR")} vues au total</div></div>
+    <div class="carte"><h2>Meilleures vidéos</h2><table><tr><th>Vidéo</th><th>Vues</th><th>Regardé</th></tr>
+    ${top.map(x => `<tr><td>${x.plateforme === "instagram" ? "📷 " : ""}${echap((x.texte || "").slice(0, 60))}</td>
+      <td class="num">${(x.vues || 0).toLocaleString("fr-FR")}</td><td class="num">${Math.round(x.temps_moyen || 0)} s</td></tr>`).join("")}
+    </table></div>`;
+}
+
+function alertes() {
+  const j = [...(donnees.journal || [])].reverse();
+  const graves = j.filter(x => x.niveau !== "info").slice(0, 20);
+  const recents = j.slice(0, 15);
+  return `<div class="carte"><h2>Problèmes</h2>${graves.length ? graves.map(x =>
+      `<div class="carte ${x.niveau === "erreur" ? "erreur" : "alerte"}" style="margin:8px 0"><div class="meta" style="margin:0">${heure(x.t)}</div>${echap(x.message)}</div>`).join("")
+      : `<div class="meta">Aucun problème signalé 👍</div>`}</div>
+    <div class="carte"><h2>Activité récente</h2><table>${recents.map(x =>
+      `<tr><td style="white-space:nowrap">${heure(x.t)}</td><td>${echap(x.message)}</td></tr>`).join("")}</table></div>`;
+}
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; afficher(); scrollTo(0, 0); });
+
+// Installation sur l'écran d'accueil (Android/Chrome). Sur iPhone : Partager > « Sur l'écran d'accueil ».
+let invite;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); invite = e; document.getElementById("installer").style.display = "block"; });
+document.getElementById("installer").onclick = async () => { if (invite) { invite.prompt(); invite = null; document.getElementById("installer").style.display = "none"; } };
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+document.addEventListener("visibilitychange", () => { if (!document.hidden) charger(); });
+charger();
+</script>
+</body>
