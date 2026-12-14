@@ -70,7 +70,8 @@ def demander(systeme, utilisateur):
             except (requests.RequestException, ValueError, KeyError) as e:
                 erreurs.append(f"{modele}: {e}")
                 time.sleep(10 * (essai + 1))
-    raise RuntimeError(" | ".join(erreurs[-4:]) or "aucune IA disponible (clé GEMINI_API_KEY manquante)")
+    erreurs = list(dict.fromkeys(erreurs))  # garder aussi la vraie erreur de Gemini, pas seulement les secours
+    raise RuntimeError(" | ".join(erreurs[:3] + erreurs[-2:]) or "aucune IA disponible (clé GEMINI_API_KEY manquante)")
 
 
 def demander_json(systeme, utilisateur):
