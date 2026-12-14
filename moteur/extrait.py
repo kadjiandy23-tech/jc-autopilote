@@ -29,10 +29,12 @@ class _Crops(dict):
         if w in CROPS_PAR_LARGEUR and w < h:
             return CROPS_PAR_LARGEUR[w]
         # Autre format (ex. YouTube 16:9) : recadrage centré au rapport de la fenêtre vidéo (890x970).
+        # On garde le haut de l'image (82 %) : les chaînes YouTube incrustent souvent un bandeau-titre en bas.
         r = 890 / 970
         if w / h > r:
-            cw = int(h * r) // 2 * 2
-            return f"crop={cw}:{h}:{(w - cw) // 2}:0"
+            hu = int(h * 0.82) // 2 * 2
+            cw = int(hu * r) // 2 * 2
+            return f"crop={cw}:{hu}:{(w - cw) // 2}:0"
         ch = int(w / r) // 2 * 2
         return f"crop={w}:{ch}:0:0"
 

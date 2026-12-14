@@ -1,0 +1,82 @@
+# Stratégie de croissance — Jeune Chrétien (autopilote)
+
+But : **toucher le maximum de personnes et construire une vraie audience** (pas seulement publier).
+Le système travaille comme une petite équipe média : rédacteur, monteur, programmateur, analyste de données,
+community manager. Il apprend chaque jour : on garde ce qui marche, on abandonne ce qui ne marche pas.
+
+## 1. Ce qu'on mesure (une seule boussole)
+
+Score d'un Reel, mesuré 48 h après publication (Facebook + Instagram) :
+
+    score = vues × (1 + 3 × taux de rétention) + 20 × partages + 50 × abonnés gagnés + 5 × commentaires
+
+- **vues** = portée brute ; **rétention** = durée moyenne regardée / durée de la vidéo (Facebook pousse les
+  vidéos regardées jusqu'au bout) ; **partages** et **abonnés** = ce qui fait grandir la Page.
+- On compare toujours à la **médiane des 14 derniers jours**, pas à un chiffre absolu.
+- Un Reel qui fait plus de **3 fois la médiane** est un **gagnant** : on en fait d'autres sur le même sujet.
+
+## 2. On teste plusieurs stratégies en même temps (expériences)
+
+Chaque vidéo porte des **étiquettes** (ce qu'on teste) :
+
+| Variable | Options testées |
+|---|---|
+| Thème | argent, travail, famille, couple et pureté, découragement, peur, prière, identité en Christ, discipline, pardon |
+| Accroche (2-6 premières secondes) | phrase-choc du pasteur, question directe, promesse (« écoute jusqu'au bout »), verset |
+| Durée | courte 30-45 s, moyenne 45-60 s, longue 60-80 s |
+| Légende | question qui touche une situation réelle, affirmation forte, mini-histoire |
+| Créneau | 08 h, 12 h, 16 h, 20 h (heure d'Abidjan) |
+
+Méthode (« bandit » statistique, utilisée par les plateformes elles-mêmes) :
+- **75 % des vidéos** utilisent les options qui gagnent le plus en ce moment (on exploite ce qui marche) ;
+- **25 %** testent des options moins essayées (on continue d'explorer, les goûts du public bougent) ;
+- une option n'est jamais jugée sur moins de **3 vidéos** ; une option clairement perdante après 8 essais est
+  mise de côté (retestée 1 fois par mois).
+
+## 3. Leviers de viralité appliqués à chaque vidéo
+
+1. **Les 3 premières secondes décident de tout** : la phrase la plus forte en ouverture, grosse accroche texte
+   dans la zone haute, jamais d'écran calme au début.
+2. **Sens complet** : l'extrait se comprend seul et finit sur une phrase complète (pas de frustration).
+3. **Sous-titres lisibles**, jamais dans le quart bas de l'écran (interface Facebook).
+4. **Légende courte** qui parle d'une situation vécue + lien à Jésus + 1 emoji + hashtags ciblés.
+5. **Régularité absolue** : 4 Reels/jour, tous les jours, sans trou (les trous de plusieurs jours ont déjà fait
+   chuter la portée de 3 171 à 94 vues/jour en novembre).
+6. **Doubler les gagnants** : un gagnant → 2 nouveaux extraits du même thème dans les 3 jours.
+7. **Recycler les gagnants** : un Reel gagnant de plus de 45 jours peut être republié une fois, autre légende.
+8. **Pas d'appât à l'engagement** (« tape amen », « partage sinon… ») : Facebook le pénalise et c'est interdit
+   par notre charte. Les vraies questions sont autorisées.
+
+## 4. Construire une communauté (pas seulement des vues)
+
+- **Réponses aux commentaires** : chaque jour, l'IA répond à quelques commentaires sincères (prière, question,
+  témoignage), avec chaleur et sans copier-coller ; jamais aux spams ; ~12 par semaine (objectif Meta).
+- **Story quotidienne** : une citation forte du jour (texte seul, jamais de photo de personne) en story Facebook
+  et Instagram → nourrit les objectifs hebdomadaires « stories ».
+- **Séries reconnaissables** : un même habillage rouge, un nom de série par thème, pour que le public reconnaisse
+  la Page au premier coup d'œil.
+
+## 5. Objectifs hebdomadaires Meta (Tableau de bord > progression)
+
+Meta ne donne pas ces objectifs par son API : le système les couvre **par construction** :
+- Reels : 28 par semaine (4/jour) → largement au-dessus de tout objectif « publier X Reels » ;
+- Publications : chaque Reel compte aussi comme publication du fil ;
+- Stories : 1 par jour (7/semaine) ;
+- Réponses aux commentaires : ~12/semaine ;
+- Régularité (« publier X jours de suite ») : tous les jours.
+Quand le PC est allumé, Claude vérifie aussi le vrai tableau de bord dans Business Suite et ajuste la semaine.
+Ce qui reste impossible à automatiser : **les directs (lives)** et le partage dans les groupes (interdit aux robots).
+
+## 6. Rapport
+
+- **Chaque jour (23 h 30)** : statistiques réelles, mise à jour des expériences, leçons pour le lendemain.
+- **Chaque dimanche** : rapport sur le site — abonnés gagnés, vues, meilleures vidéos, ce qui gagne/perd,
+  décisions pour la semaine suivante.
+
+## 7. Ce qu'on pourra tester ensuite (selon les données)
+
+- Format **plein écran** (vidéo du pasteur sans cadre) contre le format **cadre rouge** actuel.
+- **Voix de l'utilisateur** : une courte introduction signature (« Écoute bien ça… ») — à tester seulement si
+  les données montrent que l'accroche est le point faible ; le format avatar a déjà été moins bon (2-5 s
+  regardées contre 10-21 s pour les vrais extraits).
+- Autres prédicateurs autorisés pour varier les voix (à valider avec l'utilisateur).
