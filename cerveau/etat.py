@@ -63,3 +63,18 @@ def secret(nom):
 
 def secret_facultatif(nom):
     return os.environ.get(nom, "").strip()
+
+
+def notifier(titre, corps):
+    """Prévient l'utilisateur : crée un ticket GitHub qui le mentionne (= e-mail + notification de l'appli GitHub
+    sur son téléphone). Renvoie le lien du ticket, ou None si impossible."""
+    import requests
+    jeton = os.environ.get("GITHUB_TOKEN")
+    if not jeton:
+        return None
+    depot = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
+    qui = config().get("notification_github", "")
+    r = requests.post(f"https://api.github.com/repos/{depot}/issues", timeout=30,
+                      headers={"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"},
+                      json={"title": titre, "body": (f"@{qui} " if qui else "") + corps})
+    return r.json().get("html_url") if r.status_code < 300 else None

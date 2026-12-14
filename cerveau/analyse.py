@@ -121,6 +121,35 @@ def main():
                  f"{len(gagnants)} gagnant(s)")
     if now.weekday() == 6:
         rapport_hebdo(hist, lecons, file)
+    alertes_du_jour(file)
+
+
+def alertes_du_jour(file):
+    """Chaque soir : si quelque chose a bloqué dans les dernières 24 h, l'utilisateur est prévenu (une seule
+    notification par jour, et seulement s'il y a un vrai problème)."""
+    now = etat.maintenant()
+    j = etat.lire("journal.json", [])
+    graves = [x for x in j if x.get("niveau") in ("erreur", "alerte")
+              and now - datetime.fromisoformat(x["t"]) < timedelta(hours=24)]
+    demain = (now + timedelta(days=1)).date()
+    pretes = [i for i in file if i.get("statut") in ("montee", "programmee")]
+    if len(pretes) < len(etat.config()["creneaux"]):
+        graves.append({"t": now.isoformat(), "message": f"Seulement {len(pretes)} vidéo(s) prête(s) pour "
+                       f"demain ({demain:%d/%m}) : il en faut {len(etat.config()['creneaux'])}."})
+    if etat.config().get("pause"):
+        graves.append({"t": now.isoformat(), "message": "La publication est en PAUSE : rien ne sort."})
+    if not graves:
+        return
+    lignes = ["Voici ce qui a coincé ces dernières 24 h (le système continue de travailler seul) :", ""]
+    vus = set()
+    for x in graves[-15:]:
+        m = x["message"][:220]
+        if m not in vus:
+            vus.add(m)
+            lignes.append(f"- {x['t'][11:16]} — {m}")
+    lignes += ["", "Détails dans l'application JC Pilote, onglet Alertes : "
+               "https://kadjiandy23-tech.github.io/jc-autopilote/"]
+    etat.notifier(f"⚠️ Problèmes du {now:%d/%m}", "\n".join(lignes))
 
 
 def rapport_hebdo(hist, lecons, file):
@@ -138,7 +167,15 @@ def rapport_hebdo(hist, lecons, file):
         "experiences": lecons.get("experiences"), "decisions": lecons.get("conseils", []),
     })
     etat.ecrire("rapports.json", rapports[-60:])
-    etat.journal("Rapport hebdomadaire écrit")
+    r = rapports[-1]
+    lignes = [f"**Rapport de la semaine du {r['semaine_du']} au {r['au']}**", "",
+              f"- Reels publiés : **{r['reels_publies']}**", f"- Vues totales mesurées : **{r['vues_totales']}**", "",
+              "**Meilleures vidéos :**"]
+    lignes += [f"- {m.get('titre')} (score {m.get('score')})" for m in r["meilleurs"]] or ["- pas encore de mesure"]
+    lignes += ["", "**Décisions pour la semaine prochaine :**"]
+    lignes += [f"- {c}" for c in r["decisions"]] or ["- continuer les tests en cours"]
+    etat.notifier(f"📊 Rapport de la semaine ({r['au']})", "\n".join(lignes))
+    etat.journal("Rapport hebdomadaire écrit et envoyé")
 
 
 if __name__ == "__main__":

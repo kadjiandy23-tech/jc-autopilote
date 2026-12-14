@@ -112,5 +112,37 @@
   "12:00",
   "10:00",
   "14:00"
+ ],
+ "temps_forts": [
+  {
+   "du": "12-18",
+   "au": "12-26",
+   "theme": "Noël : la naissance de Jésus, Dieu qui vient dans nos vies, la joie et l'espoir pour ceux qui passent les fêtes seuls, endettés ou loin de leur famille",
+   "hashtags": "#Noël #Jésus"
+  },
+  {
+   "du": "12-27",
+   "au": "01-03",
+   "theme": "Nouvelle année : laisser le passé, nouveaux départs avec Jésus, discipline, vision, prière pour l'année",
+   "hashtags": "#NouvelAn #2027"
+  },
+  {
+   "du": "02-10",
+   "au": "02-15",
+   "theme": "Saint-Valentin : l'amour vrai, le couple, la pureté, l'attente avec Dieu",
+   "hashtags": "#amour #couple"
+  },
+  {
+   "du": "04-01",
+   "au": "04-06",
+   "theme": "Pâques : la croix, la résurrection de Jésus, une seconde chance",
+   "hashtags": "#Pâques #Jésus"
+  },
+  {
+   "du": "09-01",
+   "au": "09-15",
+   "theme": "Rentrée : études, travail, recommencer avec Dieu",
+   "hashtags": "#rentrée #foi"
+  }
  ]
 }

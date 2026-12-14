@@ -129,6 +129,16 @@ def chevauche(clips, utilises):
 MODELES = (etat.DONNEES / "modeles_accroches.md")
 
 
+def temps_fort():
+    """Moment de l'année en cours (Noël, Nouvel An…) d'après config « temps_forts » (dates MM-JJ)."""
+    auj = etat.maintenant().strftime("%m-%d")
+    for m in etat.config().get("temps_forts", []):
+        dans = m["du"] <= auj <= m["au"] if m["du"] <= m["au"] else (auj >= m["du"] or auj <= m["au"])
+        if dans:
+            return m
+    return None
+
+
 def proposer(vid, mots, utilises, lecons, consignes, inten=None):
     demande = f"""Transcription horodatée (secondes). [FORT] / [TRÈS FORT] = mesure réelle de la voix : le pasteur
 monte en puissance, c'est là que se trouvent les moments qui accrochent :
@@ -173,6 +183,11 @@ Pour chacun, renvoie un objet :
  "corrections": [["texte EXACT tel qu'il apparaît dans la transcription", "texte corrigé"], ...]}}
 Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []}}."""
     modeles = MODELES.read_text(encoding="utf-8") if MODELES.exists() else ""
+    moment = temps_fort()
+    if moment:
+        modeles += (f"\nTEMPS FORT DU MOMENT (les gens cherchent ce sujet en ce moment, l'algorithme le pousse) : "
+                    f"{moment['theme']}. Si la prédication contient des phrases fortes sur ce sujet, fais-en au moins "
+                    f"une vidéo et ajoute {moment.get('hashtags', '')} aux hashtags.\n")
     demande = demande.replace("{MODELES}", modeles)
     return llm.demander_json(SYSTEME, demande).get("extraits", [])
 

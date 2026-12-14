@@ -3,7 +3,7 @@ on:
   schedule: [{cron: "30 23 * * *"}]
   workflow_dispatch:
 concurrency: {group: etat, cancel-in-progress: false}
-permissions: {contents: write, models: read}
+permissions: {contents: write, models: read, issues: write}
 jobs:
   analyser:
     runs-on: ubuntu-latest
