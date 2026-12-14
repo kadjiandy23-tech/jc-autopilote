@@ -1,9 +1,9 @@
 """Agent publication — tourne toutes les heures.
 
-1. Attribue chaque vidéo montée (statut « montee ») au prochain créneau libre (08/12/16/20 h, heure d'Abidjan).
+1. Attribue chaque vidéo montée (statut « montee ») au prochain créneau libre (config : 08/10/12/14 h, heure d'Abidjan).
 2. Quand l'heure d'un créneau est arrivée (et au plus 90 min après), envoie la vidéo au scénario Make
    « jc-autopilote publication » (secret MAKE_WEBHOOK_URL), qui publie le Reel sur la Page Facebook puis sur
-   Instagram avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
+   Instagram, et poste le premier commentaire de la Page sous chaque vidéo avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
 Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le journal.
 """
 from datetime import datetime
@@ -33,6 +33,7 @@ def envoyer_a_make(item, cfg):
     r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
         "id": item["id"], "titre": item["titre"], "video_url": item["video_url"],
         "legende": legende(item, cfg),
+        "commentaire": item.get("commentaire") or f"Quelle phrase t'a le plus touché ? 🙏 {cfg['legende']['appel']}",
         "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": bool(cfg["plateformes"].get("instagram")),
     })
     if r.status_code >= 300:

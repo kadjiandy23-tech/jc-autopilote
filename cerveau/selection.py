@@ -154,6 +154,7 @@ Pour chacun, renvoie un objet :
  "hooks": [[debut, fin], [debut, fin], [debut, fin]] (3 phrases-chocs candidates, 2 à 7 s chacune, voir règles),
  "hook_txt": "texte écrit à l'écran pendant l'accroche, court, selon le type demandé, un *mot clé* entre astérisques",
  "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères)",
+ "commentaire": "premier commentaire de la Page sous la vidéo (max 200 caractères) : une vraie question de réflexion liée au message OU la phrase-clé à retenir avec la référence de la prédication, puis une invitation sobre à suivre la Page ; jamais d'appât (« tape amen », « partage sinon… »)",
  "theme": "un hashtag sans #, ex. famille",
  "etiquettes": {{"theme": "...", "accroche": "...", "duree": "...", "legende": "..."}} (valeurs EXACTES des consignes, thème réellement traité),
  "ambiance": "solennel" | "espoir" | "doux",
@@ -256,12 +257,13 @@ def main(besoin=4):
                      "source": f"sources_externes/auto/{vid}.mp4", "source_id": vid,
                      "hook": {"src": hook, "txt": p.get("hook_txt", "")}, "segments": clips,
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
-                     "legende": p["legende"], "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
+                     "legende": p["legende"], "commentaire": p.get("commentaire", ""), "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
                      "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,
                      "format_visuel": etiq["format_visuel"]}
             (etat.RACINE / "contenus" / f"{ident}.json").write_text(json.dumps(fiche, ensure_ascii=False, indent=1),
                                                                     encoding="utf-8")
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
+                         "commentaire": p.get("commentaire", ""),
                          "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq})
             info["utilise"] += clips
             crees += 1
