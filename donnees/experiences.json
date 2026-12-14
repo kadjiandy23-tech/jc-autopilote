@@ -27,12 +27,17 @@
    "question sur une situation vécue": [],
    "affirmation forte": [],
    "mini-histoire": []
+  },
+  "format_visuel": {
+   "cadre rouge": [],
+   "plein écran": []
   }
  },
  "mises_de_cote": {
   "theme": {},
   "accroche": {},
   "duree": {},
-  "legende": {}
+  "legende": {},
+  "format_visuel": {}
  }
 }

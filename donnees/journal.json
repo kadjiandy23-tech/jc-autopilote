@@ -113,5 +113,45 @@
   "t": "2026-12-14T16:57:10+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0001 « Mets Dieu au centre » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-14T17:26:14+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : LES PETITES CLAQUES DE DIEU QUAND TU N'ÉCOUTES PAS"
+ },
+ {
+  "t": "2026-12-14T17:29:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « Quand ta famille te blesse » écarté par la relecture : Le segment ne respecte pas la règle du sens complet : il démarre par une phrase tronquée et incohérente (« mal je sais que tu as des complications au lycée, tu as des complications avec ta famille, avec tes parents tu es ») avant de basculer brusquement sur « Il y a des années ». Il faut couper ce résidu initial pour commencer proprement au début de la phrase."
+ },
+ {
+  "t": "2026-12-14T17:35:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « Ce que Dieu attend vraiment » écarté par la relecture : L'extrait est coupé au début en plein milieu d'une phrase (« compte que, dans le fond... »), ce qui enfreint la règle absolue d'un sens complet dès le départ sans début tronqué."
+ },
+ {
+  "t": "2026-12-14T17:42:38+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour -YjNaOI9yuc : openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T17:53:02+00:00",
+  "niveau": "alerte",
+  "message": "Extrait « La gloire dans ton couple » abandonné : openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt"
+ },
+ {
+  "t": "2026-12-14T17:59:53+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour CWRBBe0wJoA : openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T18:07:21+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour UUw9kE8TySQ : openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-14T18:07:21+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
  }
 ]
