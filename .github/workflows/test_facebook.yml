@@ -1,0 +1,17 @@
+name: Test source Facebook
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: pip install -q yt-dlp && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Télécharger une vidéo connue
+        run: yt-dlp -f "b[height<=720]/b" -o v.mp4 "https://www.facebook.com/PasteurMohammedSanogo/videos/4152534511713161" && ls -la v.mp4 || echo ECHEC_VIDEO
+      - name: Lister la page (HTML public)
+        run: |
+          curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -H "Accept-Language: fr-FR" "https://www.facebook.com/PasteurMohammedSanogo/videos" -o page.html
+          ls -la page.html; grep -o 'videos/[0-9]\{10,20\}' page.html | sort -u | head -20; grep -o '"video_id":"[0-9]*"' page.html | sort -u | head -20; grep -c login page.html || true
+      - name: Lister via mbasic / reels
+        run: |
+          curl -sL -A "Mozilla/5.0 (Linux; Android 10)" "https://m.facebook.com/PasteurMohammedSanogo/videos" -o m.html; grep -o '/videos/[0-9]\{10,20\}\|video_id=[0-9]*' m.html | sort -u | head; ls -la m.html
