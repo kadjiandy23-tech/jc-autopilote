@@ -48,6 +48,8 @@ def transcrire(chemin, sortie):
 
 
 def main(maximum=2):
+    if etat.config().get("pause"):
+        print("Pause activée."); return
     cfg = etat.config()
     reg = etat.lire("sources.json", {})
     interdits = [x.lower() for x in cfg.get("sources_interdites", [])]

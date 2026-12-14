@@ -106,6 +106,8 @@ Renvoie {{"corrections": [...], "conforme": true|false, "raison": "..."}}""")
 
 
 def main(besoin=4):
+    if etat.config().get("pause"):
+        print("Pause activée."); return
     reg = etat.lire("sources.json", {})
     file = etat.lire("file.json", [])
     lecons = etat.lire("lecons.json", {})

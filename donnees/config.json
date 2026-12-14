@@ -1,9 +1,18 @@
 {
- "pause": false,
+ "pause": true,
  "fuseau": "Africa/Abidjan",
- "creneaux": ["08:00", "12:00", "16:00", "20:00"],
+ "creneaux": [
+  "08:00",
+  "12:00",
+  "16:00",
+  "20:00"
+ ],
  "stock_cible_jours": 3,
- "plateformes": {"facebook": true, "instagram": true, "tiktok": false},
+ "plateformes": {
+  "facebook": true,
+  "instagram": true,
+  "tiktok": false
+ },
  "page": {
   "nom": "Jeune Chrétien",
   "facebook_page_id": "",
@@ -15,9 +24,21 @@
   "hashtags_base": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus"
  },
  "sources": [
-  {"nom": "Pasteur Mohammed Sanogo", "type": "facebook_videos", "url": "", "autorise": true}
+  {
+   "nom": "Pasteur Mohammed Sanogo",
+   "type": "facebook_videos",
+   "url": "",
+   "autorise": true
+  }
  ],
- "sources_interdites": ["Amon Landry", "pasteur.landry.am"],
- "ia": {"fournisseur": "github_models", "modele": "openai/gpt-4.1", "modele_secours": "openai/gpt-4.1-mini"},
+ "sources_interdites": [
+  "Amon Landry",
+  "pasteur.landry.am"
+ ],
+ "ia": {
+  "fournisseur": "github_models",
+  "modele": "openai/gpt-4.1",
+  "modele_secours": "openai/gpt-4.1-mini"
+ },
  "groupes_partage": []
 }

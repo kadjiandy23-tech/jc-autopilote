@@ -29,7 +29,7 @@ def attribuer_creneaux(file, cfg):
 def main():
     cfg = etat.config()
     if cfg.get("pause"):
-        etat.journal("Pause activée depuis le site : aucune publication.")
+        print("Pause activée : aucune publication.")
         return
     file = etat.lire("file.json", [])
     attribuer_creneaux(file, cfg)
