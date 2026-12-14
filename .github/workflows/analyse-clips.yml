@@ -1,0 +1,20 @@
+name: Analyse des clips Sanogo
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "ids vidéo Facebook séparés par des espaces"}
+permissions: {contents: write}
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q yt-dlp faster-whisper
+      - run: mkdir w && cd w && python ../outils/analyse_clips.py ${{ github.event.inputs.ids }}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release view analyse >/dev/null 2>&1 || gh release create analyse --title "Analyse" --notes "images d'analyse"
+          gh release upload analyse w/planche_*.jpg --clobber
