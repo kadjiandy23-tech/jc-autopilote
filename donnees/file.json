@@ -19,5 +19,24 @@
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
   "source_id": "1C6s_T3Jsw4",
   "raison": "accroche = début de l'extrait répété (ancien cerveau)"
+ },
+ {
+  "id": "JC-AUTO-0003",
+  "titre": "Quand la famille te blesse",
+  "statut": "montee",
+  "legende": "Tes relations familiales te pèsent en ce moment ? Dépose tout aux pieds de Jésus et laisse Sa paix agir 🙏",
+  "commentaire": "Quand tout semble bloqué en famille, choisis d'adorer Dieu au lieu de t'inquiéter. Prédication du Pasteur Mohammed Sanogo. Abonne-toi pour nourrir ta foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "4T9_c-EDgek",
+  "etiquettes": {
+   "theme": "famille",
+   "accroche": "promesse (écoute jusqu'au bout)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0003_compresse.mp4",
+  "duree": 41.1
  }
 ]

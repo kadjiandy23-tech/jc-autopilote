@@ -1,0 +1,84 @@
+{
+ "id": "JC-AUTO-0003",
+ "format": "extrait_avatar",
+ "titre": "Quand la famille te blesse",
+ "source": "sources_externes/auto/4T9_c-EDgek.mp4",
+ "source_id": "4T9_c-EDgek",
+ "hook": {
+  "src": [
+   336.83,
+   342.07
+  ],
+  "txt": "Écoute bien : Dieu va *apaiser* les tensions dans ta maison."
+ },
+ "segments": [
+  [
+   474.04,
+   506.4
+  ]
+ ],
+ "mots": "donnees/transcriptions/4T9_c-EDgek.json",
+ "ambiance": "espoir",
+ "legende": "Tes relations familiales te pèsent en ce moment ? Dépose tout aux pieds de Jésus et laisse Sa paix agir 🙏",
+ "commentaire": "Quand tout semble bloqué en famille, choisis d'adorer Dieu au lieu de t'inquiéter. Prédication du Pasteur Mohammed Sanogo. Abonne-toi pour nourrir ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Il a des années",
+   "Il y a des années,"
+  ],
+  [
+   "s'est resté plus jeune.",
+   "quand j'étais plus jeune,"
+  ],
+  [
+   "J'ai fait de nombreux challenges",
+   "j'avais de nombreux défis,"
+  ],
+  [
+   "et puis Dieu m'a exoté",
+   "et puis Dieu m'a exhorté,"
+  ],
+  [
+   "mais je ne comprenais pas les présidents",
+   "mais je ne comprenais pas les principes."
+  ],
+  [
+   "tu as des complications en lycée",
+   "tu as des complications au lycée,"
+  ],
+  [
+   "tu te sens quelquefois rigéter",
+   "tu te sens quelquefois rejeté,"
+  ],
+  [
+   "et il m'a dit, aujourd'hui, il me demande rien",
+   "et Il m'a dit : Aujourd'hui, ne me demande rien,"
+  ],
+  [
+   "nous, moi.",
+   "loue-Moi."
+  ],
+  [
+   "La biblie que",
+   "La Bible dit que"
+  ],
+  [
+   "Jésus Christ",
+   "Jésus-Christ"
+  ],
+  [
+   "c'est l'esprit du Seigneur et celui de moi",
+   "l'Esprit du Seigneur est sur moi"
+  ]
+ ],
+ "texte_final": "La Bible dit que Jésus-Christ est venu pour délivrer les captifs. Jésus a dit que l'Esprit du Seigneur est sur moi Il y a des années, quand j'étais plus jeune, j'avais de nombreux défis, et puis Dieu m'a exhorté, et m'a amené à utiliser la même méthode mais je ne comprenais pas les principes. Il m'a dit, je sais que tu souffres, je sais que tu as mal je sais que tu as des complications au lycée, tu as des complications avec ta famille, avec tes parents tu es triste, tu as pris des coups tu te sens quelquefois rejeté, même peut-être dans l'église je sais, mon fils je sais que tu as de nombreux sujets et je me souviens d'une veille personnelle et Il m'a dit : Aujourd'hui, ne me demande rien, loue-Moi.",
+ "etiquettes": {
+  "theme": "famille",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}
