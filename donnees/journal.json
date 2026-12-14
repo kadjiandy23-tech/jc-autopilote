@@ -28,5 +28,20 @@
   "t": "2026-12-14T14:23:34+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-14T14:27:18+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : LA MÉTHODE DE PAUL ET SILAS POUR SORTIR DE PRISON"
+ },
+ {
+  "t": "2026-12-14T14:29:20+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour 4T9_c-EDgek : pas de clé Gemini"
+ },
+ {
+  "t": "2026-12-14T14:29:20+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
  }
 ]
