@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "id": "JC-AUTO-0001",
+  "titre": "Mets Dieu au centre",
+  "statut": "echec",
+  "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+  "source_id": "4T9_c-EDgek",
+  "erreur_montage": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUTO-0001.json']' returned non-zero exit status 1."
+ },
+ {
+  "id": "JC-AUTO-0002",
+  "titre": "Honorer Dieu dans son quotidien",
+  "statut": "echec",
+  "legende": "Comment honores-tu Jésus au travail et dans ton quotidien ? Tout commence par l'état de ton cœur 🙏",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+  "source_id": "1C6s_T3Jsw4",
+  "erreur_montage": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUTO-0002.json']' returned non-zero exit status 1."
+ }
+]

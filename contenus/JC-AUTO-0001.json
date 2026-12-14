@@ -1,0 +1,83 @@
+{
+ "id": "JC-AUTO-0001",
+ "format": "extrait_avatar",
+ "titre": "Mets Dieu au centre",
+ "source": "sources_externes/auto/4T9_c-EDgek.mp4",
+ "source_id": "4T9_c-EDgek",
+ "hook": {
+  "src": [
+   526.33,
+   532.75
+  ],
+  "txt": "Pourquoi tes *soucis* prennent toute la place ?"
+ },
+ "segments": [
+  [
+   526.33,
+   596.67
+  ]
+ ],
+ "mots": "donnees/transcriptions/4T9_c-EDgek.json",
+ "ambiance": "doux",
+ "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+ "corrections": [
+  [
+   "il a dit, est-ce que tu peux",
+   "Il a dit : est-ce que tu peux"
+  ],
+  [
+   "même moi au centre",
+   "mets-moi au centre"
+  ],
+  [
+   "sans que je suis là",
+   "sens que je suis là"
+  ],
+  [
+   "tu m'aimes là",
+   "je suis même là"
+  ],
+  [
+   "je ne te ressérais plus",
+   "je ne te laisserai plus"
+  ],
+  [
+   "et papa m'a dit ça",
+   "Et Papa m'a dit ça"
+  ],
+  [
+   "et je commençais à louer seul",
+   "et j'ai commencé à louer seul"
+  ],
+  [
+   "j'ai dansé avec la sœur",
+   "j'ai dansé avec ferveur"
+  ],
+  [
+   "pour s'éloigner ta grandeur",
+   "pour célébrer ta grandeur"
+  ],
+  [
+   "papa tu es au dessus de tout",
+   "Papa, Tu es au-dessus de tout"
+  ],
+  [
+   "tout avait changé toujours le lendemain",
+   "tout avait changé dès le lendemain"
+  ],
+  [
+   "t'ont mal traité",
+   "t'ont maltraité"
+  ],
+  [
+   "au dessus de tout",
+   "au-dessus de tout"
+  ],
+  [
+   "des des fauteuils",
+   "des fauteuils"
+  ]
+ ],
+ "texte_final": "ça Il a dit : est-ce que tu peux oublier tes sujets à un moment mets-moi au centre ça Il a dit : est-ce que tu peux oublier tes sujets à un moment mets-moi au centre tes sujets te mettent au centre mets-moi au centre sens que je suis là je suis là avec toi je suis là dans ta tristesse je suis là dans tes larmes je suis là quand tu te sens seul je suis là quand tu es brisé je suis même là quand les gens t'ont maltraité je suis là quand les gens racontent des choses négatives sur toi je t'ai dit, je ne te laisserai plus jamais seul, je suis avec toi Et Papa m'a dit ça à un point et j'ai commencé à louer seul toute la nuit j'ai dansé toute la nuit j'étais seul, j'ai dansé avec ferveur je me tourne autour des fauteuils du salon j'ai pas d'instruments en ce moment je ne jouais pas de la guitare donc je ne jouais de rien j'avais juste ma voix pour célébrer ta grandeur pour dire que tu es au-dessus de tout Papa, Tu es au-dessus de tout et le lendemain 2 ou 3 jours après j'ai constaté ceci toute l'atmosphère avait changé tout avait changé dès le lendemain"
+}
