@@ -29,4 +29,4 @@ jobs:
         run: |
           git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
           git add donnees contenus && git commit -m "Essai de production $(date -u +%F)" || exit 0
-          git pull --rebase && git push
+          git pull --rebase -X theirs && git push
