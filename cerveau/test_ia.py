@@ -11,6 +11,8 @@ for nom_cle, base, modeles in llm.OUVERTS:
     if not cle:
         print(f"{nom_cle} : pas de clé (fournisseur inactif)")
         continue
+    modeles = llm.modeles_disponibles(base, cle, modeles)
+    print(nom_cle, 'modèles :', modeles)
     for m in modeles:
         try:
             print("OK ", m, llm.lire_json(llm._ouvert(msg, base, cle, m, True)))

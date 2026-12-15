@@ -38,7 +38,7 @@ def _github(messages, modele):
 # Un fournisseur n'est utilisé que si sa clé existe ; un modèle retiré par le fournisseur est simplement sauté.
 OUVERTS = [
     ("GROQ_API_KEY", "https://api.groq.com/openai/v1",
-     ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"]),
+     ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "qwen/qwen3-32b"]),
     ("CEREBRAS_API_KEY", "https://api.cerebras.ai/v1",
      ["llama-3.3-70b", "qwen-3-235b-a22b-instruct-2507", "gpt-oss-120b"]),
     ("MISTRAL_API_KEY", "https://api.mistral.ai/v1",
@@ -50,6 +50,29 @@ OUVERTS = [
 ]
 LOCAL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 MODELE_LOCAL = os.environ.get("OLLAMA_MODELE", "qwen2.5:7b")
+
+
+_DISPO = {}
+EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus")
+
+
+def modeles_disponibles(base, cle, preferes):
+    """Les modèles changent souvent de nom : on demande au fournisseur sa liste, on garde nos préférés qui
+    existent encore, puis on complète avec ses autres grands modèles de texte (découverte automatique)."""
+    if base not in _DISPO:
+        try:
+            r = requests.get(f"{base}/models", headers={"Authorization": f"Bearer {cle}"}, timeout=30)
+            ids = [m["id"] for m in r.json().get("data", [])] if r.ok else []
+        except Exception:
+            ids = []
+        if not ids:
+            _DISPO[base] = list(preferes)
+        else:
+            gardes = [m for m in preferes if m in ids]
+            autres = [m for m in ids if m not in gardes and not any(x in m.lower() for x in EXCLUS)]
+            autres.sort(key=lambda m: -max([int(n) for n in re.findall(r"(\d+)b", m.lower())] or [0]))
+            _DISPO[base] = gardes + autres[:4]
+    return _DISPO[base]
 
 
 def _ouvert(messages, base, cle, modele, json_attendu=False):
@@ -145,7 +168,7 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
                     erreurs.append(f"{modele}: {str(e)[:120]}")
         for nom_cle, base, modeles in OUVERTS:
             cle = os.environ.get(nom_cle, "").strip()
-            for modele in modeles if cle else []:
+            for modele in modeles_disponibles(base, cle, modeles) if cle else []:
                 if time.time() > fin or modele in sauter:
                     continue
                 try:
