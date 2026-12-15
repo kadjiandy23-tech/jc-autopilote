@@ -455,13 +455,43 @@
   "message": "TikTok : JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » programmé à 12h00 (1/20 ce mois) — rattrapage manuel"
  },
  {
-  "t": "2026-12-15T09:59:27+00:00",
+  "t": "2026-12-15T10:20:16+00:00",
   "niveau": "info",
-  "message": "Stories Facebook + Instagram ajoutées à la publication TikTok de 12h00 (JC-AUTO-0005), même post Metricool"
+  "message": "Prédication transcrite : Dois-je honorer les sorciers de ma famille ? | MIEUX QUE 1000 AILLEURS"
  },
  {
-  "t": "2026-12-15T10:16:13+00:00",
+  "t": "2026-12-15T10:23:15+00:00",
   "niveau": "info",
-  "message": "Notifications : 1 téléphone(s) abonné(s)"
+  "message": "Prédication transcrite : 99 % DES BLOCAGES S’EXPLIQUENT PAR CE VERSET"
+ },
+ {
+  "t": "2026-12-15T10:26:34+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour fb_1103843232675465 : Unterminated string starting at: line 13 column 18 (char 452)"
+ },
+ {
+  "t": "2026-12-15T10:27:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:27:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU SI BRISÉ ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:27:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LA PAIX ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:27:29+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour 1C6s_T3Jsw4 : Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-15T10:30:19+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
