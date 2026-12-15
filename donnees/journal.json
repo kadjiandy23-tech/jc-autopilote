@@ -843,5 +843,10 @@
   "t": "2026-12-15T11:16:16+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T11:37:54+00:00",
+  "niveau": "info",
+  "message": "Notifications : 2 téléphone(s) abonné(s)"
  }
 ]
