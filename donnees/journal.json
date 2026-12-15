@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-14T22:28:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu paniques quand tes poches sont vides ? » écarté : phrase 1 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:28:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter les blocages et les limites de ton passé ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-14T22:29:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES EFFORTS SONT BLOQUÉS ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-14T22:29:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-14T22:29:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes prières ne changent pas ta situation ? » écarté par la relecture : Le sens global du segment est confus et décousu (enchaînement sur les prisonniers, la pauvreté et les pauvres sans transition claire). Il ne forme pas un message complet, unifié et centré explicitement sur Jésus comme l'exige la charte éditoriale."
- },
- {
-  "t": "2026-12-14T22:29:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment briser les chaînes de ta famille ? » écarté : phrase 2 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:30:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE D'OUBLIER CE QUE DIEU A FAIT ! » écarté par la relecture : Le segment commence au milieu d'une phrase (absence de début net), ce qui contrevient à la règle du sens complet et de la compréhension immédiate pour l'auditeur. De plus, il n'y a pas de lien explicite et direct avec Jésus-Christ dans cet extrait précis."
- },
- {
-  "t": "2026-12-14T22:30:48+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » (51 s, 2 corrections écartées)"
- },
- {
   "t": "2026-12-14T22:31:10+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT HONORER DIEU DANS SON TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
@@ -1495,8 +1455,48 @@
   "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » monté (25 s) et mis en ligne"
  },
  {
+  "t": "2026-12-15T14:57:32+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?"
+ },
+ {
+  "t": "2026-12-15T14:57:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU TOURNES EN ROND DANS TA VIE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:57:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONSTRUIRE SA FAMILLE AVEC DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:57:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TOUCHER LE CŒUR DE TON MARI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:58:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT ÉVITER LE PIÈGE DE LA FAMILIARITÉ AVEC DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:58:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LA BIBLE EST TON SEUL BOUCLIER FACE AU MENSONGE » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
   "t": "2026-12-15T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-15T15:03:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « TRANSFORME TON CŒUR MAINTENANT ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:04:22+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
