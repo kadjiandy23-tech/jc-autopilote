@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-15T12:14:37Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49537541218",
-   "etape": "Recherche de nouvelles prédications",
-   "n": 5,
+   "etape": "Choix des meilleurs passages (IA)",
+   "n": 6,
    "total": 12,
    "etapes": [
     {
@@ -51,16 +51,16 @@
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-15T12:17:24Z",
-     "fin": null
+     "fin": "2026-12-15T12:20:10Z"
     },
     {
      "nom": "Choix des meilleurs passages (IA)",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-15T12:20:10Z",
      "fin": null
     },
     {
@@ -99,7 +99,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-15T12:17:24Z"
+   "etape_depuis": "2026-12-15T12:20:10Z"
   }
  ],
  "stock": {
@@ -115,5 +115,5 @@
   "creneau": "2026-12-15T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-15T12:14:36+00:00",
- "maj": "2026-12-15T12:19:55+00:00"
+ "maj": "2026-12-15T12:20:59+00:00"
 }
