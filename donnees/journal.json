@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:16:44+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 18h00 JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » (note +0.00)"
- },
- {
   "t": "2026-12-15T12:17:42+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : LE TYPE DE PRIÈRE QUI FAIT VIVRE L'ILLIMITÉ DE DIEU (5 min)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T20:11:44+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » monté (31 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T20:14:11+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0022 « COMMENT HONORER PARENTS ? » monté (35 s) et mis en ligne"
  }
 ]
