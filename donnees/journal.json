@@ -1450,16 +1450,6 @@
   "message": "Nouvelle fiche JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » (31 s, 1 corrections écartées)"
  },
  {
-  "t": "2026-12-15T19:40:16+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-15T19:40:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la discipline mène à la gloire? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T19:30:41+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE CROISER L'ARGENT » écarté : trop de retouches nécessaires (choix faible)"
@@ -1493,6 +1483,11 @@
   "t": "2026-12-15T19:40:16+00:00",
   "niveau": "info",
   "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
+ },
+ {
+  "t": "2026-12-15T19:40:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la discipline mène à la gloire? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
   "t": "2026-12-15T19:40:21+00:00",
