@@ -1220,7 +1220,7 @@
    ],
    "le": "2026-12-15T18:51:51+00:00"
   },
-  "prevision": 0.898,
+  "prevision": 0.899,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4"
  },
  {
@@ -1358,7 +1358,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": 0.976,
+  "prevision": 0.979,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
  },
  {
@@ -1632,7 +1632,7 @@
    ],
    "le": "2026-12-15T18:58:44+00:00"
   },
-  "prevision": 0.898,
+  "prevision": 0.899,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4"
  },
  {
@@ -2126,7 +2126,8 @@
     }
    ],
    "le": "2026-12-15T20:11:44+00:00"
-  }
+  },
+  "prevision": 0.939
  },
  {
   "id": "JC-AUTO-0022",
