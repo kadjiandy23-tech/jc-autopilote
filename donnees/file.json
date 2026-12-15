@@ -1755,7 +1755,7 @@
  {
   "id": "JC-AUTO-0019",
   "titre": "COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Quand la fatigue et le découragement pèsent sur ton *travail*, où trouves-tu…",
   "commentaire": "Es-tu fatigué de lutter au quotidien dans ton travail sans voir de changement ? Jésus connaît ta fatigue et veut te redonner des forces. Abonne-toi à Jeune Chrétien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -1768,8 +1768,126 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 744.7,
-  "v": 1,
-  "statut_le": "2026-12-15T18:02:16+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T18:41:54+00:00",
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0019_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@13702a7a3a78bccef10cea66320c3c145e2a5fe5/JC-AUTO-0019_apercu.mp4",
+  "duree": 20.8,
+  "algorithme": {
+   "score": 86,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "moyen",
+     "detail": "2.6 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -14 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 21 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 76/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "moyen",
+     "detail": "21 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Fatigué au *travail* ? »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ko",
+     "detail": "Jésus n'est pas nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Es-tu fatigué de lutter au quotidien dans ton travail sans voir de changement ? Jésus conn"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
+    }
+   ],
+   "le": "2026-12-15T18:41:54+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0020",
