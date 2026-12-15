@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:11:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS SA VIE ? » écarté : phrase 4 de 1.6 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:11:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE VALEUR DONNES-TU À DIEU ? » écarté : phrase 1 de 1.8 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:11:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE LIMITER LA GRÂCE DE DIEU ! » écarté : phrase 2 de 2.0 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:15:08+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour ooUTkou2O0E, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
-  "t": "2026-12-15T11:15:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton travail est bloqué depuis si longtemps ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T11:15:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « Qui es-tu aux yeux de Dieu ? » écarté : phrase 1 de 1.4 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:15:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « Arrête de mépriser ce que Dieu te donne ! » écarté : 2 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-15T11:15:28+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
- },
- {
   "t": "2026-12-15T11:16:16+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-15T17:42:02+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0018 « Pourquoi la paix de Christ compte-t-elle? » (30 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T17:42:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi partager équitablement? » écarté par la relecture : Le texte ne fait pas référence à Jésus ni à la foi chrétienne, ce qui viole la charte de la page qui exige un lien explicite avec Jésus dans chaque Reel. Il ne respecte donc pas les règles éditoriales."
+ },
+ {
+  "t": "2026-12-15T17:43:17+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour ooUTkou2O0E (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:43:25+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:43:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ne mets pas Dieu au-dessus de tout? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T17:43:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ne pas être béni? » écarté par la relecture : Le texte est incohérent et confus. Il mélange des concepts théologiques de manière erronée (assimiler le manque de sainteté à un 'problème d'honneur' et citer une 'loi numéro 13' qui n'existe pas dans le Décalogue standard de Malachie ou de l'Ancien Testament de manière claire). La phrase finale est grammaticalement incorrecte et le sens est obscur. De plus, le début 'Pourquoi en fait vous prier' est mal formulé et ne constitue pas une accroche forte ni un message clair sur la vie réelle (travail, famille, etc.) tel que demandé par la charte. Le message n'est pas complet ni clair."
+ },
+ {
+  "t": "2026-12-15T17:43:27+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 3/6 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T17:43:27+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 3 fiche(s) en 49 min · IA : openai/gpt-oss-120b ×33 (2 s), openai/gpt-oss-20b ×29 (1 s), qwen/qwen3.8-27b ×14 (1 s)"
+ },
+ {
+  "t": "2026-12-15T17:44:33+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » monté (25 s) et mis en ligne"
  }
 ]

@@ -1,0 +1,93 @@
+{
+ "gemini-flash-latest": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797353990.348332
+ },
+ "gemini-flash-lite-latest": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797354051.282911
+ },
+ "gemini-2.5-flash": {
+  "ok": 0.0,
+  "ko": 1.0,
+  "temps": 30,
+  "ko_suite": 1,
+  "dernier_ko": 1797353673.3706791
+ },
+ "gemini-2.5-flash-lite": {
+  "ok": 0.0,
+  "ko": 1.0,
+  "temps": 30,
+  "ko_suite": 1,
+  "dernier_ko": 1797353681.3664274
+ },
+ "gemini-2.0-flash": {
+  "ok": 0.0,
+  "ko": 1.0,
+  "temps": 30,
+  "ko_suite": 1,
+  "dernier_ko": 1797353689.357285
+ },
+ "mistral-small-latest": {
+  "ok": 0.0,
+  "ko": 1.0,
+  "temps": 30,
+  "ko_suite": 1,
+  "dernier_ko": 1797353690.2077072
+ },
+ "nvidia/nemotron-3-ultra-550b-a55b:free": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797354565.2715209
+ },
+ "google/gemma-4-31b-it:free": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797354051.5504007
+ },
+ "google/gemma-4-26b-a4b-it:free": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797354051.880676
+ },
+ "meta/muse-ember-1.1:free": {
+  "ok": 0.0,
+  "ko": 2.71,
+  "temps": 30,
+  "ko_suite": 3,
+  "dernier_ko": 1797354612.0586095
+ },
+ "openai/gpt-oss-120b": {
+  "ok": 7.536967900839037,
+  "ko": 2.3433069473353427,
+  "temps": 2.0,
+  "ko_suite": 1,
+  "dernier_ko": 1797356596.7255461
+ },
+ "qwen/qwen3.8-27b": {
+  "ok": 6.652614796754694,
+  "ko": 1.996533485572315,
+  "temps": 1.4,
+  "ko_suite": 0,
+  "dernier_ko": 1797356518.688755
+ },
+ "openai/gpt-oss-20b": {
+  "ok": 7.434699971569343,
+  "ko": 2.362544432526205,
+  "temps": 0.7,
+  "ko_suite": 1,
+  "dernier_ko": 1797356605.129608
+ }
+}

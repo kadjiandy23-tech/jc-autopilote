@@ -1457,7 +1457,7 @@
  {
   "id": "JC-AUTO-0016",
   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
   "commentaire": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -1470,8 +1470,125 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": -0.0,
-  "v": 1,
-  "statut_le": "2026-12-15T17:13:24+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T17:44:33+00:00",
+  "images_ambigues": 0,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0016_compresse.mp4",
+  "duree": 24.7,
+  "algorithme": {
+   "score": 92,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "moyen",
+     "detail": "2.9 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -16 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 25 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 70/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "moyen",
+     "detail": "25 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« *postes* élevés, prépare-toi »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "moyen",
+     "detail": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vé"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "ok",
+     "detail": "contrôle nudité passé"
+    }
+   ],
+   "le": "2026-12-15T17:44:33+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0017",
