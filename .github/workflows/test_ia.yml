@@ -4,12 +4,12 @@ permissions: {contents: read, models: read}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q requests
+      - run: pip install -q -r requirements.txt
       - name: IA open source locale (secours sans limite)
         continue-on-error: true
         run: |
@@ -24,4 +24,5 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          TEST_LONG: "1"
         run: cd cerveau && python test_ia.py
