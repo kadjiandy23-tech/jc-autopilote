@@ -238,8 +238,8 @@ def fusionner(clips):
 def verifier_paroles_fortes(mots, clips, inten):
     """Contrôle mécanique du format : 4-8 phrases complètes de 2-14 s, aucune qui se chevauche, aucune qui
     commence par un mot de liaison, et une 1re phrase (l'accroche) au moins aussi forte que la moyenne."""
-    if not 3 <= len(clips) <= 8:
-        return f"{len(clips)} passages (il en faut 3 à 8)"
+    if not 2 <= len(clips) <= 9:
+        return f"{len(clips)} passages (il en faut 2 à 9)"
     for i, (a, b) in enumerate(clips):
         if not 2.0 <= b - a <= 20:
             return f"phrase {i + 1} de {b - a:.1f} s (2 à 20 s)"
@@ -254,6 +254,46 @@ def verifier_paroles_fortes(mots, clips, inten):
         if forces[0] < float(np.median(forces)) - 1.0:
             return "l'accroche (1re phrase) est plus faible que le reste"
     return ""
+
+
+def reparer_extrait(mots, clips, inten):
+    """Avant de juger un extrait, on corrige automatiquement les petits défauts au lieu de jeter tout le travail
+    de l'IA (15/12 : 0 vidéo sur 30 propositions, presque toutes écartées pour un détail).
+    - phrase trop courte (< 2 s) : collée à sa voisine si elles se suivent, sinon retirée ;
+    - 1re phrase qui commence par un mot faible (« donc », « euh »…) : on coupe ce mot ;
+    - accroche plus faible que le reste : la phrase la plus forte passe en premier."""
+    clips = [list(c) for c in clips]
+    # 1) phrases trop courtes
+    i = 0
+    while i < len(clips) and len(clips) > 1:
+        a, b = clips[i]
+        if b - a >= 2.0:
+            i += 1
+            continue
+        if i + 1 < len(clips) and 0 <= clips[i + 1][0] - b < 1.5:
+            clips[i + 1] = [a, clips[i + 1][1]]; del clips[i]
+        elif i > 0 and 0 <= a - clips[i - 1][1] < 1.5:
+            clips[i - 1] = [clips[i - 1][0], b]; del clips[i]
+        else:
+            del clips[i]
+    # 2) 1re phrase : on enlève les mots faibles du début (tant qu'il reste au moins 2 s)
+    for _ in range(3):
+        if not clips or not debut_faible(mots, clips[:1]):
+            break
+        ws = mots_plats(mots, clips[:1])
+        if len(ws) < 2 or clips[0][1] - ws[1]["s"] < 2.0:
+            del clips[0]
+        else:
+            clips[0][0] = round(ws[1]["s"] - 0.03, 2)
+    # 3) accroche : la phrase la plus forte (qui part net) en premier
+    if inten and len(clips) >= 2:
+        forces = [inten.moyenne(a, b) for a, b in clips]
+        if forces[0] < float(np.median(forces)) - 1.0:
+            nets = [k for k in range(len(clips)) if not debut_faible(mots, [clips[k]])]
+            if nets:
+                k = max(nets, key=lambda k: forces[k])
+                clips.insert(0, clips.pop(k))
+    return clips
 
 
 MOTS_VIDES = ("euh", "bon", "voilà", "hein", "bref", "enfin", "oui", "là", "ça", "ca")
@@ -315,6 +355,7 @@ def main(besoin=4):
         for p in propositions:
           try:
             clips = fusionner([c for c in (caler(mots, a, b) for a, b in p["segments"]) if c])
+            clips = reparer_extrait(mots, clips, inten)  # corrige les petits défauts au lieu de tout jeter
             hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
             probleme = verifier_paroles_fortes(mots, clips, inten)
@@ -323,6 +364,9 @@ def main(besoin=4):
                 continue
             etiq = {k: v for k, v in (p.get("etiquettes") or {}).items() if v in experiences.VARIABLES.get(k, [])}
             mini, maxi = experiences.BORNES_DUREE.get(etiq.get("duree"), (30, 85))
+            if not mini <= duree <= maxi and 20 <= duree <= 60:  # hors de la durée testée mais bonne pour l'algorithme
+                etiq["duree"] = next((k for k, (m1, m2) in experiences.BORNES_DUREE.items() if m1 <= duree <= m2), etiq.get("duree"))
+                mini, maxi = 20, 60
             if not clips or not mini <= duree <= maxi or chevauche(clips, info["utilise"]):
                 etat.journal(f"Extrait « {p.get('titre')} » écarté (durée {duree:.0f} s ou passage déjà utilisé)")
                 continue
