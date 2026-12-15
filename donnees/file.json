@@ -2269,23 +2269,21 @@
   },
   "debut_passage": 90.9,
   "v": 1,
-  "statut_le": "2026-12-15T19:24:27+00:00",
-  "notation": {
-   "moyenne": 6.9,
-   "notes": {
-    "accroche": 9,
-    "clarté": 10,
-    "utilité concrète": 9,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 9,
-    "rythme": 8,
-    "originalité": 7,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Débit très rapide (4.8 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "statut_le": "2026-12-15T19:24:27+00:00"
+ },
+ {
+  "id": "JC-AUTO-0022",
+  "titre": "COMMENT HONORER PARENTS ?",
+  "statut": "fiche",
+  "legende": "Honore tes parents comme Jésus l'enseigne 🙏",
+  "commentaire": "Quel impact cela aurait‑il sur ta vie quotidienne ? Réfléchis et rejoins-nous pour grandir ensemble dans la foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "fb_1463360635369374",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 1327.7,
+  "v": 1,
+  "statut_le": "2026-12-15T19:39:29+00:00"
  }
 ]

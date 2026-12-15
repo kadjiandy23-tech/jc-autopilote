@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:01:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DIEU BLOQUE-T-IL TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:01:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE NÉGLIGER LA PAROLE DE DIEU ! » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:01:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAITER LA PRÉSENCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:03:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:03:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté par la relecture : Le texte extrait présente des coupures et un manque de fluidité qui nuisent au sens complet exigé par la charte, notamment avec la phrase finale incomplète (« afin que vous fassiez descendre sa puissance royale. C »)."
- },
- {
-  "t": "2026-12-15T12:03:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TE NOYER DANS LA PEUR ! » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:04:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES PRISONS SATANIQUES ? » écarté (durée 37 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:04:25+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE MÉPRISER LA PRÉSENCE DE DIEU ! » écarté par la relecture : Le texte extrait présente des incohérences syntaxiques majeures et des erreurs de transcription importantes qui nuisent au sens complet et à la fluidité exigés par la charte."
- },
- {
   "t": "2026-12-15T12:04:40+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0009 « POURQUOI AS-TU PEUR DANS LES ÉPREUVES ? » (27 s, 0 corrections écartées)"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-15T19:24:27+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » (31 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T19:26:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PERDRE TON TRAVAIL ! » écarté par la relecture : Le texte contient des erreurs de transcription majeures ('Mahdiens' au lieu de 'l'argent' ou 'les biens') qui rendent le sens incohérent. De plus, la phrase 'Donc quelqu'un qui travaille est moi' est grammaticalement incorrecte et confuse. Enfin, la transition vers le sujet du mariage en fin de phrase est abrupte et n'est pas développée, ce qui viole la règle du 'sens complet' et de la fin forte. Le message n'est pas relié explicitement à Jésus dans l'extrait fourni."
+ },
+ {
+  "t": "2026-12-15T19:28:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la discipline mène à la gloire? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T19:30:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CROISER L'ARGENT » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T19:32:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'amour se perd-il ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T19:34:45+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T19:36:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'argent n'est pas la clé? » écarté par la relecture : Le texte contient plusieurs incohérences de sens, des phrases incomplètes et des répétitions qui nuisent à la clarté. Il ne respecte pas le principe de sens complet et ne forme pas un message clair et cohérent."
+ },
+ {
+  "t": "2026-12-15T19:39:27+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T19:39:29+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0022 « COMMENT HONORER PARENTS ? » (35 s, 0 corrections écartées)"
  }
 ]
