@@ -5,17 +5,13 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 7,
   "en_montage": 0,
-  "besoin": 9
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0010",
-  "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
-  "creneau": "2026-12-15T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-15T17:39:02+00:00",
- "maj": "2026-12-15T17:56:56+00:00"
+ "maj": "2026-12-15T18:00:25+00:00"
 }
