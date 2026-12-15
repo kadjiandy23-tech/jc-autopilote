@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-15T19:14:39Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49624780627",
-   "etape": "Installation du montage vidéo",
-   "n": 2,
+   "etape": "Recherche de nouvelles prédications",
+   "n": 5,
    "total": 12,
    "etapes": [
     {
@@ -30,30 +30,30 @@
     },
     {
      "nom": "Installation du montage vidéo",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-15T19:14:51Z",
-     "fin": null
+     "fin": "2026-12-15T19:15:20Z"
     },
     {
      "nom": "Installation de l'IA",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-15T19:15:20Z",
+     "fin": "2026-12-15T19:15:33Z"
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-15T19:15:33Z",
+     "fin": "2026-12-15T19:15:58Z"
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-15T19:15:58Z",
      "fin": null
     },
     {
@@ -99,7 +99,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-15T19:14:51Z"
+   "etape_depuis": "2026-12-15T19:15:58Z"
   }
  ],
  "stock": {
@@ -111,5 +111,5 @@
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-15T17:39:02+00:00",
- "maj": "2026-12-15T19:15:16+00:00"
+ "maj": "2026-12-15T19:16:20+00:00"
 }
