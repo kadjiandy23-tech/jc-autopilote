@@ -963,5 +963,85 @@
   "t": "2026-12-15T11:48:21+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » (35 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T11:48:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:48:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qui est ta véritable source dans les épreuves ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:48:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment briser les limites de ton passé ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:48:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DIEU PARLE À CEUX QUI NE L'ÉCOUTENT PAS ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T11:48:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES FINANCES SONT-ELLES BLOQUÉES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:48:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CONSIDÉRER DIEU COMME UN HOMME ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI BRISE LES FORTERESSES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT COMMENCER LA PRIÈRE AVEC DIEU ? » écarté (durée 11 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:49:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST TA CONSCIENCE DE LA PRÉSENCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « LA VRAIE CLÉ DE LA VICTOIRE EN CHRIST » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:49:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU MANQUES DE PUISSANCE DANS TA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA PAUVRETÉ SPIRITUELLE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:49:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « CONNAIS-TU TON VRAI STATUT EN CHRIST ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:50:32+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
