@@ -75,6 +75,12 @@ def _en_pause(modele):
 
 def _echec(modele, e):
     t = str(e)
+    if "404" in t or "not found" in t.lower():
+        _PAUSE[modele] = time.time() + 24 * 3600  # modèle retiré par le fournisseur
+        return
+    if "réponse vide" in t:
+        _PAUSE[modele] = time.time() + 300
+        return
     if any(k in t for k in ("429", "quota", "503", "502", "504", "Timeout", "timed out", "overloaded")):
         # Quota PAR MINUTE (cas le plus fréquent, Groq/OpenRouter) : il se libère en ~1 min → courte pause.
         # Une pause de 10 min (version du matin) mettait Groq hors jeu toute la fabrication : c'était l'erreur.
@@ -91,7 +97,8 @@ def _succes(modele, debut):
 
 def resume_stats():
     return ", ".join(f"{m} ×{n} ({t / n:.0f} s)" for m, (n, t) in sorted(STATS.items(), key=lambda x: -x[1][0])) or "aucune"
-EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus")
+EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus",
+          "omni", "nano", "reasoning")  # 15/12 : nemotron-nano-omni-reasoning = 4 à 8 min par réponse, illisible
 
 
 def modeles_disponibles(base, cle, preferes):
@@ -125,16 +132,28 @@ def _ouvert(messages, base, cle, modele, json_attendu=False):
     if limite and taille(messages) + 1500 > limite:
         raise RuntimeError(f"demande trop longue pour {modele} ({taille(messages)} jetons)")
     sortie = min(8192, limite - taille(messages)) if limite else 8192
+    extras = {}
+    if "groq" in base and "gpt-oss" in modele:
+        extras = {"reasoning_effort": "low", "include_reasoning": False}  # sinon la réflexion mange la réponse
+    elif "groq" in base and "qwen" in modele:
+        extras = {"reasoning_format": "hidden"}
     r = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {cle}", "Content-Type": "application/json"},
-                      json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": sortie,
+                      json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": sortie, **extras,
                             **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=120)
+    if r.status_code == 400 and extras:  # paramètre refusé par ce modèle : on redemande sans
+        r = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {cle}", "Content-Type": "application/json"},
+                          json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": sortie,
+                                **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=120)
     if r.status_code == 400 and json_attendu:  # certains modèles refusent le mode JSON : on redemande sans
         return _ouvert(messages, base, cle, modele, False)
     if r.status_code in (401, 402, 403):  # clé refusée ou abonnement requis : tout le fournisseur est sauté
         _BLOQUES.add(base)
     if r.status_code >= 400:
         raise RuntimeError(f"{modele} → {r.status_code} {r.text[:200]}")
-    return r.json()["choices"][0]["message"]["content"]
+    texte = (r.json()["choices"][0]["message"].get("content") or "").strip()
+    if not texte:
+        raise RuntimeError(f"{modele} : réponse vide (réponse coupée)")
+    return texte
 
 
 def _local(messages, json_attendu=False):
@@ -256,6 +275,7 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
 
 def lire_json(rep):
     """Lit une réponse JSON en tolérant les défauts courants : bloc ```json```, texte autour, virgule finale."""
+    rep = re.sub(r"<think>.*?</think>", "", rep or "", flags=re.S)  # modèles qui écrivent leur réflexion
     m = re.search(r"```(?:json)?\s*(.*?)```", rep or "", re.S)
     texte = (m.group(1) if m else rep or "").strip()
     try:
@@ -268,7 +288,7 @@ def lire_json(rep):
     return json.loads(texte)
 
 
-def demander_json(systeme, utilisateur, essais=4):
+def demander_json(systeme, utilisateur, essais=6):
     """Réponse attendue en JSON. Si la réponse est vide, coupée ou mal formée, on redemande à un AUTRE modèle
     (jusqu'à 4 fois) au lieu d'abandonner : une réponse illisible n'arrête plus jamais le travail."""
     sauter, erreurs = [], []
