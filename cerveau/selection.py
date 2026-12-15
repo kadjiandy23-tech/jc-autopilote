@@ -538,7 +538,11 @@ def main(besoin=4):
     erreurs = erreurs_recentes()
     if erreurs:
         lecons = {"erreurs_a_eviter (nos rejets récents, ne les refais pas)": erreurs, **lecons}
-    numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] or [0])
+    # Numéro : on regarde AUSSI les fiches déjà écrites dans contenus/ (15/12 : deux fabrications ont créé chacune
+    # une JC-AUTO-0018 ; la 2e a écrasé la vidéo de la 1re → légende et vidéo ne correspondaient plus).
+    deja = [int(p.stem.split("-")[-1]) for p in (etat.RACINE / "contenus").glob("JC-AUTO-*.json")
+            if p.stem.split("-")[-1].isdigit()]
+    numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] + deja or [0])
     crees = 0
     lot = experiences.plan(besoin)
     limite = time.time() + 45 * 60  # au-delà, on s'arrête et on monte ce qui est prêt (l'IA gratuite peut saturer)
@@ -606,6 +610,9 @@ def main(besoin=4):
                 etat.journal(f"Extrait « {p.get('titre')} » écarté par la relecture : {raison}")
                 continue
             etiq["format_visuel"] = lot[min(crees, len(lot) - 1)].get("format_visuel", "cadre rouge")
+            subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"], cwd=etat.RACINE, capture_output=True)
+            while (etat.RACINE / "contenus" / f"JC-AUTO-{numero:04d}.json").exists():
+                numero += 1  # jamais deux vidéos avec le même numéro
             ident = f"JC-AUTO-{numero:04d}"
             numero += 1
             import publication
