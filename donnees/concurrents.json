@@ -1,0 +1,94 @@
+{
+ "note": "Pages suivies pour la veille concurrentielle. Ajout/retrait : l'admin change 'statut' (suivi/retire) ou ajoute une entrée ; les chiffres viennent de Metricool (plan gratuit : 5 pages Facebook max, non retirables dans Metricool).",
+ "suivis": [
+  {
+   "nom": "Pasteur Mohammed Sanogo",
+   "plateforme": "facebook",
+   "lien": "https://www.facebook.com/207689899338299",
+   "theme": "prédication évangélique, vie chrétienne",
+   "type_contenu": "extraits de prédication, émissions, lives",
+   "zone": "Côte d'Ivoire / Afrique francophone",
+   "pourquoi": "notre source de contenu autorisée : mesurer ce qui marche chez lui",
+   "statut": "suivi",
+   "ajoute_le": "2026-12-14"
+  },
+  {
+   "nom": "Influenceur Chrétien",
+   "plateforme": "facebook",
+   "lien": "https://www.facebook.com/210638134298596",
+   "theme": "vie chrétienne, conseils aux jeunes",
+   "type_contenu": "citations, vidéos courtes, textes",
+   "zone": "Côte d'Ivoire (Bouaké)",
+   "pourquoi": "page de même niche et de taille proche (≈ 4× nous)",
+   "statut": "suivi",
+   "ajoute_le": "2026-12-15"
+  },
+  {
+   "nom": "Pasteur Marcello tunasi",
+   "plateforme": "facebook",
+   "lien": "https://www.facebook.com/665152753528669",
+   "theme": "prédication évangélique",
+   "type_contenu": "extraits de prédication, lives",
+   "zone": "RDC / Afrique francophone",
+   "pourquoi": "plus grande audience de prédication francophone africaine (3,7 M)",
+   "statut": "suivi",
+   "ajoute_le": "2026-12-15"
+  },
+  {
+   "nom": "Yvan Castanou",
+   "plateforme": "facebook",
+   "lien": "https://www.facebook.com/97435171885",
+   "theme": "prédication, motivation chrétienne",
+   "type_contenu": "extraits courts, enseignements",
+   "zone": "France / francophonie internationale",
+   "pourquoi": "prédicateur francophone international très présent en vidéo courte",
+   "statut": "suivi",
+   "ajoute_le": "2026-12-15"
+  }
+ ],
+ "place_libre_metricool": 1,
+ "candidats_non_suivis": [
+  {
+   "nom": "Pasteur Joëlle Gloria M.Kabasele",
+   "abonnes": "434 K",
+   "pourquoi": "prédicatrice francophone, thèmes famille/femmes"
+  },
+  {
+   "nom": "La Jeunesse chretienne",
+   "abonnes": "106 K",
+   "pourquoi": "communauté jeunesse chrétienne"
+  },
+  {
+   "nom": "TopChrétien",
+   "abonnes": "1,1 M",
+   "pourquoi": "média chrétien francophone (textes/méditations)"
+  },
+  {
+   "nom": "Nation Chrétienne",
+   "abonnes": "159 K",
+   "pourquoi": "page chrétienne francophone (France)"
+  }
+ ],
+ "instantanes": [
+  {
+   "date": "2026-12-15",
+   "nom": "Pasteur Mohammed Sanogo",
+   "abonnes": 1477523
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Influenceur Chrétien",
+   "abonnes": 87577
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Pasteur Marcello tunasi",
+   "abonnes": 3758511
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Yvan Castanou",
+   "abonnes": 1289013
+  }
+ ]
+}

@@ -48,10 +48,22 @@ def collecter(publies):
         # Les 35 premiers caractères suffisent : la légende publiée = légende (+ appel) + hashtags.
         return " ".join((t or "").lower().replace("…", "").split())[:35]
     lignes = etat.lire("stats_metricool.json", [])
+
+    def meme_moment(item, l):
+        # Secours si la légende a été retouchée : même plateforme, publié à moins de 20 min d'écart.
+        try:
+            d = datetime.strptime(str(l.get("date"))[:12], "%Y%m%d%H%M").replace(tzinfo=etat.maintenant().tzinfo)
+            return abs((d - datetime.fromisoformat(item["envoye_le"])).total_seconds()) < 1200
+        except Exception:
+            return False
+
     for item in publies:
         k = cle(item["legende"])
-        for l in lignes:
-            if k and cle(l.get("texte")) == k:
+        trouves = [l for l in lignes if k and cle(l.get("texte")) == k]
+        if not trouves:
+            trouves = [l for l in lignes if l.get("plateforme") == "facebook" and meme_moment(item, l)][:1]
+        for l in trouves:
+            if True:
                 s = stats.setdefault(item["id"], {"vues": 0, "partages": 0, "commentaires": 0, "reactions": 0})
                 for champ in ("vues", "partages", "commentaires", "reactions", "abonnes"):
                     s[champ] = (s.get(champ) or 0) + (l.get(champ) or 0)
