@@ -91,7 +91,7 @@ def reparer(en_cours, st, memo):
     import publication
     if etat.config().get("pause") or any(t["fichier"] == "production.yml" for t in en_cours):
         return None
-    dispo = st.get("conformes", st["programmees"] + st["pretes"] + st["en_montage"])
+    dispo = st["programmees"] + st["pretes"] + st["en_montage"]  # 15/12 soir : toutes les vidéos comptent
     if dispo >= st["besoin"]:
         return None
     now = etat.maintenant()
@@ -107,7 +107,7 @@ def reparer(en_cours, st, memo):
     publication.lancer_workflow("production.yml")
     rep["nombre"] += 1
     rep["derniere"] = now.isoformat(timespec="seconds")
-    msg = (f"Réparation automatique : {dispo} vidéo(s) conforme(s) (ouverture en question) pour {st['besoin']} créneaux "
+    msg = (f"Réparation automatique : {dispo} vidéo(s) disponible(s) pour {st['besoin']} créneaux "
            f"(aujourd'hui + demain) → fabrication relancée")
     etat.journal(msg, "alerte" if st["programmees"] < st["creneaux_restants"] else "info")
     return msg

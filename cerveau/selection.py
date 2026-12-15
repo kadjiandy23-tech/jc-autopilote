@@ -269,7 +269,7 @@ Règles :
   est-ce que…, combien…, qu'est-ce que… — la transcription oublie souvent le « ? », fie-toi aux mots), qui touche
   une douleur réelle, et à laquelle la suite répond ; jamais « amen ? », « vous comprenez ? ». Si tu ne trouves pas
   de question, propose quand même tes meilleurs passages : le système ira chercher lui-même une question du pasteur
-  sur le même sujet et la placera au début (règle du 15/12 : chaque vidéo s'ouvre sur une question prononcée) ;
+  sur le même sujet et la placera au début s'il y en a une (priorité, pas obligation) ;
 - chaque phrase : 2,5 à 12 s, complète (début et fin de phrase), de préférence [FORT] ou [TRÈS FORT] ;
 - ON N'INCLUT JAMAIS : les phrases d'installation (« je voudrais vous parler de… »), les anecdotes et récits
   (« quand j'étais plus jeune… »), les explications longues, les répétitions, les « amen ? », les blagues ;
@@ -444,8 +444,6 @@ def verifier_paroles_fortes(mots, clips, inten):
         forces = [inten.moyenne(a, b) for a, b in clips]
         if forces[0] < float(np.median(forces)) - 1.0 and not commence_par_question(mots, clips):
             return "l'accroche (1re phrase) est plus faible que le reste"
-    if not commence_par_question(mots, clips):
-        return "la vidéo ne commence pas par une question prononcée par le pasteur"
     return ""
 
 
@@ -731,12 +729,11 @@ def main(besoin=4):
             if sum(b - a for a, b in clips) < 0.75 * avant:
                 etat.journal(f"Extrait « {p.get('titre')} » écarté : trop de retouches nécessaires (choix faible)")
                 continue
+            # Règle du 15/12 (assouplie le soir même par l'utilisateur) : on ouvre sur une question du pasteur
+            # quand il y en a une sur le sujet ; sinon on garde quand même le passage tel quel (comme avant).
             ouvert = ouvrir_par_question(mots, clips, info["utilise"])
-            if not ouvert:
-                etat.journal(f"Extrait « {p.get('titre')} » écarté : aucune question prononcée par le pasteur pour "
-                             f"ouvrir la vidéo (règle du 15/12)")
-                continue
-            clips = ouvert
+            avec_question = bool(ouvert)
+            clips = ouvert or clips
             hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
             probleme = verifier_paroles_fortes(mots, clips, inten)
@@ -788,7 +785,7 @@ def main(besoin=4):
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
                          "commentaire": p.get("commentaire", ""),
                          "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq,
-                         "debut_passage": round(min(c[0] for c in clips), 1), "v": 1, "ouvre_question": True,
+                         "debut_passage": round(min(c[0] for c in clips), 1), "v": 1, "ouvre_question": avec_question,
                          "notation": {"moyenne": note["moyenne"],
                                       "notes": {k: v["note"] for k, v in note["notes"].items()},
                                       "faiblesses": note["faiblesses"][:3]},
