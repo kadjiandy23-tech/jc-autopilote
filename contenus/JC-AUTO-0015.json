@@ -1,0 +1,53 @@
+{
+ "id": "JC-AUTO-0015",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi persévérer quand on est frappé ?",
+ "source": "sources_externes/auto/4T9_c-EDgek.mp4",
+ "source_id": "4T9_c-EDgek",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   -0.03,
+   13.35
+  ],
+  [
+   24.96,
+   34.28
+  ],
+  [
+   55.56,
+   61.68
+  ],
+  [
+   84.63,
+   86.87
+  ]
+ ],
+ "texte_ouverture": "Pourquoi persévérer ? *discipline*",
+ "mots": "donnees/transcriptions/4T9_c-EDgek.json",
+ "ambiance": "espoir",
+ "legende": "Quand la vie te frappe, garde les mains levées vers Jésus ✝️",
+ "commentaire": "Comment gardes‑tu tes mains levées face aux épreuves ? Suis‑nous pour plus de foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #discipline",
+ "corrections": [
+  [
+   "On l'a frappé, on l'a battu, on l'a ajouté dans la prison intérieure et malgré cet injustice, il avait les mains levées avec son ami Sylas en train de louer Dieu, en train de louer, en train de louer.",
+   "On l'a frappé, on l'a battu, on l'a ajouté dans la prison intérieure et malgré cette injustice, il avait les mains levées avec son ami Sylas en train de louer Dieu, en train de louer, en train de louer."
+  ],
+  [
+   "On l'a frappé, on l'a battu, on l'a ajouté dans la prison intérieure et malgré cette injustice, il avait les mains levées avec son ami Sylas en train de louer Dieu, en train de louer, en train de louer.",
+   "On l'a frappé, on l'a battu, on l'a mis dans la prison intérieure et, malgré cette injustice, il tenait les mains levées avec son ami Sylas, en train de louer Dieu, en train de louer, en train de louer."
+  ],
+  [
+   "Ce matin, on a apporté une forme d'intercession qui permet de sortir de toutes formes de limitation.",
+   "Ce matin, une forme d'intercession a été apportée pour permettre de sortir de toutes formes de limitation."
+  ]
+ ],
+ "texte_final": "On l'a frappé, on l'a battu, on l'a mis dans la prison intérieure et, malgré cette injustice, il tenait les mains levées avec son ami Sylas, en train de louer Dieu, en train de louer, en train de louer. Ce matin, une forme d'intercession a été apportée pour permettre de sortir de toutes formes de limitation. l'esprit de Dieu m'a éclairé, m'a éclairé.'honneur. 21 lois. Vous avez 21 lois d'honneur.",
+ "etiquettes": {
+  "theme": "discipline",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge"
+}

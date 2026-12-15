@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-14T22:45:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-14T22:47:40+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » (46 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-14T22:47:58+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0006 « QUI ES-TU AUX YEUX DE DIEU ? » (36 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-14T22:49:37+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0007 « POURQUOI PANIQUER QUAND TU N'AS RIEN ? » (34 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-14T22:50:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES MIRACLES SONT BLOQUÉS ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-14T22:50:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 2 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-14T22:51:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LE MÉPRIS DANS TA FOI ? » écarté par la relecture : Le texte se termine par une phrase tronquée et inachevée (« quel que soit le sujet de prière que tu vas faire dans le lieu secret et de réaliser que Dieu est là »), ce qui enfreint la règle absolue imposant un sens complet et l'interdiction formelle de couper une phrase au milieu d'une idée."
- },
- {
-  "t": "2026-12-14T22:51:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU MANQUES DE PUISSANCE AU QUOTIDIEN ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-14T22:52:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU DIEU ? » écarté : phrase 1 de 0.7 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-14T22:52:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU TRISTE ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-14T22:52:19+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 3/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-14T22:55:49+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » monté (46 s) et mis en ligne"
- },
- {
-  "t": "2026-12-14T22:58:59+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0006 : montage refusé (nudité détectée vers 20 s (FEMALE_BREAST_EXPOSED 0.66) : vidéo écartée)"
- },
- {
-  "t": "2026-12-14T23:01:12+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0007 « POURQUOI PANIQUER QUAND TU N'AS RIEN ? » monté (34 s) et mis en ligne"
- },
- {
-  "t": "2026-12-14T23:05:07+00:00",
-  "niveau": "info",
-  "message": "Metricool : 0 Reels Facebook, 0 Reels Instagram, 25 vidéos de Sanogo nouvelles (dont 21 clips)"
- },
- {
   "t": "2026-12-15T06:33:01+00:00",
   "niveau": "info",
   "message": "TikTok : aucune vidéo aujourd'hui"
@@ -1498,5 +1423,80 @@
   "t": "2026-12-15T15:16:03+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (25 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T15:18:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU DEMANDES DE L'ARGENT À DIEU ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T15:18:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER COMME UN ENFANT DE DIEU » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:18:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE COMPTER SEULEMENT SUR TES MOYENS » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:21:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI CETTE DOULEUR T'ARRÊTE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:21:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PERDRE TON FRUIT ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:25:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU ÉTONNÉ DE LA TRAHISON ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:25:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « SE PRÉPARER À LA GLOIRE ET AUX ENNEMIS » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:27:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI L'ARGENT TE PIÈGE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:27:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT CHANGER TA PRIÈRE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:27:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu n'arrives pas à avancer ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:27:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment surmonter le poids de la famille ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:27:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu tournes en rond dans ta vie » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:31:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST PRISONNIER ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T15:31:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « TU ES AU-DESSUS DE TOUT ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:31:44+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » (31 s, 0 corrections écartées)"
  }
 ]
