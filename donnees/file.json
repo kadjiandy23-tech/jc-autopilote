@@ -1220,7 +1220,7 @@
    ],
    "le": "2026-12-15T18:51:51+00:00"
   },
-  "prevision": 0.899,
+  "prevision": 0.898,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4"
  },
  {
@@ -1358,7 +1358,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": 0.979,
+  "prevision": 0.976,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
  },
  {
@@ -1632,7 +1632,7 @@
    ],
    "le": "2026-12-15T18:58:44+00:00"
   },
-  "prevision": 0.899,
+  "prevision": 0.898,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4"
  },
  {
@@ -1970,7 +1970,7 @@
  {
   "id": "JC-AUTO-0021",
   "titre": "ARRÊTE DE PRIER POUR L'ARGENT!",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Demande à Jésus la vraie provision, pas seulement l'argent ✨",
   "commentaire": "Comment formules‑tu tes prières? Réfléchis à demander ce dont tu as besoin, pas ce qui te coûte. Suis notre page pour d’autres enseignements bibliques.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -1979,8 +1979,154 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
-  "v": 1,
-  "statut_le": "2026-12-15T19:24:27+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T20:11:44+00:00",
+  "images_ambigues": 3,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0021_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@d332c723c143679460c0f56054503a89d868e82d/JC-AUTO-0021_apercu.mp4",
+  "duree": 31.0,
+  "algorithme": {
+   "score": 97,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "ok",
+     "detail": "3.8 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -16 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 31 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 94/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "ok",
+     "detail": "31 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« prière authentique »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "ARRÊTE DE PRIER POUR L'ARGENT!"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Comment formules‑tu tes prières? Réfléchis à demander ce dont tu as besoin, pas ce qui te "
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (3 image(s) ambiguë(s))"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "moyen",
+     "detail": "24.6 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "4 changement(s) de plan, soit 7.7/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « Pas. Tu ne… » · fin « …que sur l’argent. »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
+     "info": true
+    }
+   ],
+   "le": "2026-12-15T20:11:44+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0022",

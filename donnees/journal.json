@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:14:39+00:00",
-  "niveau": "alerte",
-  "message": "Réparation automatique : 2 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T12:15:49+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » monté (31 s) et mis en ligne"
- },
- {
   "t": "2026-12-15T12:16:44+00:00",
   "niveau": "info",
   "message": "Plan du jour : 18h00 JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » (note +0.00)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-15T20:09:25+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0024 « Pourquoi Jésus ne fait pas de miracles ici? » (33 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T20:09:26+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 4 fiche(s) en 52 min · IA : openai/gpt-oss-20b ×37 (1 s), qwen/qwen3.8-27b ×15 (1 s), openai/gpt-oss-120b ×7 (2 s)"
+ },
+ {
+  "t": "2026-12-15T20:11:44+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » monté (31 s) et mis en ligne"
  }
 ]
