@@ -1,5 +1,8 @@
 name: Test du cerveau IA
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      long: {description: "Vrai travail (groq / local / vide)", default: ""}
 permissions: {contents: read, models: read}
 jobs:
   test:
@@ -24,4 +27,5 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          TEST_LONG: ${{ github.event.inputs.long }}
         run: cd cerveau && python test_ia.py

@@ -31,12 +31,15 @@ if os.environ.get("TEST_LONG"):
     import selection
     vid = "4T9_c-EDgek"
     mots = json.loads((selection.etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
-    llm.OUVERTS = []
+    if os.environ["TEST_LONG"] != "groq":
+        llm.OUVERTS = []
+    else:
+        os.environ.pop("CI", None)  # pas d'IA locale : on mesure Groq seul
     os.environ.pop("GEMINI_API_KEY", None); os.environ.pop("GITHUB_TOKEN", None)
     t = time.time()
     try:
         props = selection.proposer(vid, mots, [], {}, experiences.plan(2))
-        print(f"OK  IA locale, travail réel : {len(props)} extrait(s) en {time.time() - t:.0f} s")
+        print(f"OK  {llm.dernier_modele}, travail réel : {len(props)} extrait(s) en {time.time() - t:.0f} s")
         for p in props:
             print("   ", p.get("titre"), p.get("segments"))
     except Exception as e:
