@@ -18,11 +18,11 @@
  "stock": {
   "creneaux_restants": 0,
   "programmees": 0,
-  "pretes": 5,
-  "en_montage": 3,
+  "pretes": 6,
+  "en_montage": 2,
   "besoin": 8
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-15T17:39:02+00:00",
- "maj": "2026-12-15T20:10:35+00:00"
+ "maj": "2026-12-15T20:12:43+00:00"
 }
