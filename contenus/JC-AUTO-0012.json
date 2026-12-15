@@ -1,0 +1,55 @@
+{
+ "id": "JC-AUTO-0012",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi tu limites Dieu dans ta vie ?",
+ "source": "sources_externes/auto/lf_Dk-un7MM.mp4",
+ "source_id": "lf_Dk-un7MM",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   372.32,
+   374.96
+  ],
+  [
+   217.64,
+   220.66
+  ],
+  [
+   233.12,
+   238.04
+  ],
+  [
+   238.8,
+   241.78
+  ],
+  [
+   385.0,
+   394.64
+  ]
+ ],
+ "texte_ouverture": "Tu limites Dieu à ton *argent*",
+ "mots": "donnees/transcriptions/lf_Dk-un7MM.json",
+ "ambiance": "solennel",
+ "legende": "Jésus brise tes limites, ton *argent* ne définit pas sa *foi*. ✝️",
+ "commentaire": "Jésus n'est pas limité par tes comptes en bancaires. As-tu tendance à douter de sa puissance quand les ressources manquent ? Abonne-toi pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "tu as battu",
+   "tu es abattu"
+  ],
+  [
+   "résolu financièrement",
+   "résolue financièrement"
+  ]
+ ],
+ "texte_final": "dans ta vie que le coût que tu lui donnes. Tu as limité Dieu. Tu as limité Dieu. Et tant que l'argent ne vient pas, tant que ta situation n'est pas résolue financièrement tu es triste et tu es abattu Alors Dieu peut faire tout comme ça, en une seconde. Parce que la valeur que tu lui donnes c'est qu'il est limité à agir comme tous les humains qu'on ne peut pas avoir une maison si on n'est pas passé par l'argent.",
+ "etiquettes": {
+  "theme": "peur",
+  "accroche": "question directe",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge"
+}

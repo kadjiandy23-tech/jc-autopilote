@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-14T14:15:58+00:00",
-  "niveau": "erreur",
-  "message": "Source ooUTkou2O0E : échec (Command '['yt-dlp', '-f', 'bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/jc-autopilote/jc-autopilote/sources_externes/auto/ooUTkou2O0E.mp4', 'https://www.youtube.com/watch?v=ooUTkou2O0E']' returned non-zero exit status 1.)"
- },
- {
-  "t": "2026-12-14T14:15:59+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
   "t": "2026-12-14T14:21:13+00:00",
   "niveau": "alerte",
   "message": "Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps)."
@@ -1353,5 +1343,160 @@
   "t": "2026-12-15T12:21:27+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0011 « COMMENT PRIER POUR SES FINANCES ? » (35 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T12:21:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LA PEUR LIMITE TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:22:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DU BLOCAGE FAMILIAL ? » écarté par la relecture : Le texte contient une déclaration directe interdite par la charte (\"je déclare\") ainsi qu'une coupure en plein milieu d'une idée, ce qui contrevient à la règle du sens complet et à l'interdiction des déclarations prophétiques ou autoritaires."
+ },
+ {
+  "t": "2026-12-15T12:22:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PERDU TON ARGENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:22:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RETROUVER SA FORCE AU TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:22:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR D'UNE PRISON INVISIBLE ? » écarté par la relecture : Le segment contient des mentions de délivrance et de prison (« délivrer les captifs », « fondements de la prison ont tremblé ») qui se rapprochent de thèmes de délivrance, et la première phrase manque de clarté contextuelle pour former un message de vie quotidienne complet et percutant."
+ },
+ {
+  "t": "2026-12-15T12:22:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU DANS LE DÉCOURAGEMENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes prières ne changent pas ta vie ? » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T12:23:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Arrête de donner à Dieu ce que tu veux ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment honorer Dieu dans ton travail » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu cherches le secours ailleurs ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T12:23:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment trouver l'abondance avec Dieu ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T12:23:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est placée ta confiance pour réussir ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T12:23:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU ENCORE DANS LE DOUTE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « DIEU A-T-IL PRÉVU DE TE RENDRE RICHE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LA PAIX AU TRAVAIL ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI AS-TU PEUR QUAND TES POCHES SONT VIDES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LA PAUVRETÉ LIMITE TA FOI EN JÉSUS » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:23:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RENVERSER LES LIMITES DE TON *TRAVAIL* » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PRIÈRES RESTENT SANS RÉPONSE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS CHAQUE SITUATION ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE NÉGLIGER LA PAROLE DE DIEU ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LIBÉRER LA PUISSANCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA *SOUFRANCE* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:24:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES PRISONS DE LA PEUR ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T12:24:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « DIEU REGARDE-T-IL À TES FINANCES ? » écarté par la relecture : Le sujet aborde les offrandes, ce qui entre en tension directe avec l'interdit de la charte concernant les collectes d'argent, même s'il s'agit ici de l'attitude du cœur. De plus, le texte comporte une coupure abrupte et manque de clarté pour un Reel de jeunes adultes sur la vie quotidienne."
+ },
+ {
+  "t": "2026-12-15T12:24:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LA FORCE DANS LE TRAVAIL ? » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T12:31:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LA CRAINTE BRISERA TES CHAÎNES ? » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T12:31:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE D'ÊTRE UNE ÉPOUSE DE SECONDE ZONE ! » écarté : phrase 2 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T12:31:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU PRÊCHES SANS ONCTION ? » écarté par la relecture : Le texte contient des erreurs de transcription majeures et des phrases incohérentes ('télémates', 't'abis quoi', 'tu ne t'es pas rancé'), ce qui ne permet pas d'avoir un sens complet et correct pour un public de jeunes adultes, en violation des règles de qualité des sous-titres."
+ },
+ {
+  "t": "2026-12-15T12:32:19+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0012 « Pourquoi tu limites Dieu dans ta vie ? » (23 s, 2 corrections écartées)"
  }
 ]
