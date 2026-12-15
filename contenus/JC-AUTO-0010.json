@@ -1,0 +1,63 @@
+{
+ "id": "JC-AUTO-0010",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
+ "source": "sources_externes/auto/ooUTkou2O0E.mp4",
+ "source_id": "ooUTkou2O0E",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   129.26,
+   135.14
+  ],
+  [
+   189.23,
+   197.41
+  ],
+  [
+   211.56,
+   219.8
+  ],
+  [
+   276.56,
+   279.92
+  ],
+  [
+   284.86,
+   290.18
+  ]
+ ],
+ "texte_ouverture": "Pourquoi ta *tristesse* dépend des autres ?",
+ "mots": "donnees/transcriptions/ooUTkou2O0E.json",
+ "ambiance": "solennel",
+ "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
+ "commentaire": "À qui donnes-tu le contrôle de ta joie aujourd'hui ? Dis-le-nous en commentaire, et abonne-toi à Jeune Chrétien pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Je vais te poser la question pourquoi tu es triste ?",
+   "Je vais te poser la question : pourquoi es-tu triste ?"
+  ],
+  [
+   "La joie ne dépend pas de ce homme qui t'a récité.",
+   "La joie ne dépend pas de cet homme qui t'a blessé."
+  ],
+  [
+   "La joie et la tristesse, ta joie, ta souce, c'est ton père qui est dans les yeux.",
+   "La joie et la tristesse, ta source, c'est ton Père qui est dans les cieux."
+  ],
+  [
+   "tu en polais",
+   "tu te troubles"
+  ]
+ ],
+ "texte_final": "Je vais te poser la question : pourquoi es-tu triste ? Pourquoi tu te troubles ? De manière inconsciente, tu es en train de dire que ta joie, ta paix, ta provision dépend de personnes que tu es en train d'accuser. C'est que cette chose qui a causé la tristesse est une source de joie pour toi. La joie ne dépend pas de cet homme qui t'a blessé. La joie et la tristesse, ta source, c'est ton Père qui est dans les cieux.",
+ "etiquettes": {
+  "theme": "discipline",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge"
+}

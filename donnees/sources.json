@@ -208,7 +208,28 @@
  },
  "ooUTkou2O0E": {
   "titre": "CE VILLAGE N'A PAS LE RÈGNE SUR TA VIE",
-  "utilise": [],
+  "utilise": [
+   [
+    129.26,
+    135.14
+   ],
+   [
+    189.23,
+    197.41
+   ],
+   [
+    211.56,
+    219.8
+   ],
+   [
+    276.56,
+    279.92
+   ],
+   [
+    284.86,
+    290.18
+   ]
+  ],
   "url": "https://www.youtube.com/watch?v=ooUTkou2O0E"
  },
  "fb_1103843232675465": {
