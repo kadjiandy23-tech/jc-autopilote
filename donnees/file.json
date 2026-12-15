@@ -2500,5 +2500,39 @@
   },
   "prevision": 0.0,
   "raison": "Retirée au contrôle du 15/12 : hors charte : la légende promet des miracles"
+ },
+ {
+  "id": "JC-AUTO-0025",
+  "titre": "ARRÊTE DE CHERCHER DES RELATIONS !",
+  "statut": "fiche",
+  "legende": "Jésus ouvre les portes que les hommes ferment. ✝️",
+  "commentaire": "Qui est ta vraie source de puissance ? Rejoins-nous pour une foi ancrée dans la réalité.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #confiance",
+  "source_id": "-YjNaOI9yuc",
+  "etiquettes": {
+   "format_visuel": "cadre rouge"
+  },
+  "debut_passage": 148.1,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.1,
+   "notes": {
+    "accroche": 7,
+    "clarté": 8,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 9,
+    "rythme": 10,
+    "originalité": 8,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (règle du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-15T21:58:02+00:00"
  }
 ]

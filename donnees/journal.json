@@ -1,115 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:22:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RETROUVER SA FORCE AU TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:22:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR D'UNE PRISON INVISIBLE ? » écarté par la relecture : Le segment contient des mentions de délivrance et de prison (« délivrer les captifs », « fondements de la prison ont tremblé ») qui se rapprochent de thèmes de délivrance, et la première phrase manque de clarté contextuelle pour former un message de vie quotidienne complet et percutant."
- },
- {
-  "t": "2026-12-15T12:22:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU DANS LE DÉCOURAGEMENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes prières ne changent pas ta vie ? » écarté : phrase 4 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T12:23:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « Arrête de donner à Dieu ce que tu veux ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment honorer Dieu dans ton travail » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu cherches le secours ailleurs ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:23:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment trouver l'abondance avec Dieu ? » écarté (durée 12 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:23:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où est placée ta confiance pour réussir ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-15T12:23:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU ENCORE DANS LE DOUTE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « DIEU A-T-IL PRÉVU DE TE RENDRE RICHE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA PAIX AU TRAVAIL ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI AS-TU PEUR QUAND TES POCHES SONT VIDES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LA PAUVRETÉ LIMITE TA FOI EN JÉSUS » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:23:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RENVERSER LES LIMITES DE TON *TRAVAIL* » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PRIÈRES RESTENT SANS RÉPONSE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS CHAQUE SITUATION ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE NÉGLIGER LA PAROLE DE DIEU ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LIBÉRER LA PUISSANCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE LA *SOUFRANCE* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:24:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES PRISONS DE LA PEUR ? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-15T12:24:56+00:00",
   "niveau": "info",
   "message": "Extrait « DIEU REGARDE-T-IL À TES FINANCES ? » écarté par la relecture : Le sujet aborde les offrandes, ce qui entre en tension directe avec l'interdit de la charte concernant les collectes d'argent, même s'il s'agit ici de l'attitude du cœur. De plus, le texte comporte une coupure abrupte et manque de clarté pour un Reel de jeunes adultes sur la vie quotidienne."
@@ -1498,5 +1388,115 @@
   "t": "2026-12-15T20:53:26+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 89 %"
+ },
+ {
+  "t": "2026-12-15T20:55:04+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T20:55:15+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : COMMENT TRIOMPHER DE CES 3 VOLEURS DE GRÂCES ? (8 min)"
+ },
+ {
+  "t": "2026-12-15T20:58:11+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : COMMENT TRIOMPHER DE CES 3 VOLEURS DE GRÂCES ?"
+ },
+ {
+  "t": "2026-12-15T21:00:31+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1695244722051745 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:02:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1716498353259715 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:04:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu demandes l'argent à Dieu ? » écarté (durée 43 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T21:19:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE SEMER ? » écarté : 25 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T21:29:00+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:31:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1717555723153978 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:33:02+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1719082949667922 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:35:03+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:37:05+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709047427338141 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:39:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708557240720493 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:47:31+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709684770607740 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:48:07+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:48:37+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:48:40+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 4T9_c-EDgek (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:51:29+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:51:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PENSER À DIEU? » écarté par la relecture : Le texte contient des erreurs de transcription majeures qui rendent le sens incohérent (notamment 'monore d'élève' et 'à l'âle'). De plus, la première phrase semble être une citation biblique déformée (probablement Ézéchiel 36:27 ou similaire) qui n'est pas claire et ne respecte pas la règle de citation exacte Louis Segond 1910 si elle est présentée comme telle, ou bien elle est trop fragmentée pour avoir un sens complet autonome sans contexte. Le message sur l'adoration est pertinent, mais la qualité du texte source est trop faible pour être publiée telle quelle sans une retranscription complète et vérifiée du passage original."
+ },
+ {
+  "t": "2026-12-15T21:54:18+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T21:54:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE HONORER TES PROBLÈMES ! » écarté par la relecture : Le texte souffre d'une incohérence majeure de sens et de pronoms (alternance entre 'vous' et 'tu', 'Moi' majuscule suggérant Dieu parlant mais le contexte est celui du pasteur parlant de Dieu). La phrase 'tu l'as dans le bras' est inintelligible (probablement 'tu l'as dans le cœur' ou une méprise de transcription pour 'tu l'as dans tes bras' au sens de protection, mais ici c'est confus). De plus, la transition entre l'allégorie de Moïse et l'application directe à la vie du jeune chrétien est abrupte et mal articulée dans cette coupe. Le message final 'tu es plus sur leur dos que l'honneur de ton créateur' est grammaticalement incorrect et difficile à comprendre sans le contexte audio manquant. Il manque une clôture forte et claire qui relie explicitement le tout à Jésus de manière compréhensible pour un public qui ne connaît pas le contexte de la prédication complète. Le sens n'est pas 'complet' et clair seul."
+ },
+ {
+  "t": "2026-12-15T21:58:02+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0025 « ARRÊTE DE CHERCHER DES RELATIONS ! » (32 s, 0 corrections écartées)"
  }
 ]

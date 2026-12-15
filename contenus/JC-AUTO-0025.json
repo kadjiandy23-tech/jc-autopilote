@@ -1,0 +1,109 @@
+{
+ "id": "JC-AUTO-0025",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE CHERCHER DES RELATIONS !",
+ "source": "sources_externes/auto/-YjNaOI9yuc.mp4",
+ "source_id": "-YjNaOI9yuc",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   148.07,
+   151.88
+  ],
+  [
+   152.94,
+   155.14
+  ],
+  [
+   156.48,
+   161.0
+  ],
+  [
+   161.4,
+   167.68
+  ],
+  [
+   169.02,
+   175.1
+  ],
+  [
+   177.29,
+   186.41
+  ]
+ ],
+ "texte_ouverture": "Tes *relations* ne suffisent pas",
+ "mots": "donnees/transcriptions/-YjNaOI9yuc.json",
+ "ambiance": "solennel",
+ "legende": "Jésus ouvre les portes que les hommes ferment. ✝️",
+ "commentaire": "Qui est ta vraie source de puissance ? Rejoins-nous pour une foi ancrée dans la réalité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #confiance",
+ "corrections": [
+  [
+   "les hommes idolatrent les relations",
+   "les hommes idolâtrent les relations"
+  ],
+  [
+   "plus des dieux, plus des dieux",
+   "plus de dieux, plus de dieux"
+  ],
+  [
+   "dieux",
+   "Dieu"
+  ]
+ ],
+ "texte_final": "comment dirais-je, qui peut m'aider à avoir le visa. Je n'ai pas des relations pour m'entourner dans tel endroit. Donc sur la terre, les hommes idolâtrent les relations Vous savez, chaque fois que vous dites, je ne peux pas aller dans tel endroit parce que je ne connais personne. Tu as mis plus de Dieu plus de Dieu veut dire que tu devrais dire à Dieu qu'en fait, lui n'a pas le pouvoir d'ouvrir les portes, ça ne lui appartient pas. Ça appartient à des humains.",
+ "etiquettes": {
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 7,
+    "justification": "1re phrase : « comment dirais-je, qui peut m'aider à avoir le visa. » (9 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "32 s, 2.7 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 20 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.1,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (règle du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
