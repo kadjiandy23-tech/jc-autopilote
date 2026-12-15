@@ -72,23 +72,39 @@
  "instantanes": [
   {
    "date": "2026-12-15",
-   "nom": "Pasteur Mohammed Sanogo",
-   "abonnes": 1477523
-  },
-  {
-   "date": "2026-12-15",
-   "nom": "Influenceur Chrétien",
-   "abonnes": 87577
-  },
-  {
-   "date": "2026-12-15",
    "nom": "Pasteur Marcello tunasi",
-   "abonnes": 3758511
+   "abonnes": 3758511,
+   "publications_30j": 88,
+   "reactions_moy": 12190.0341,
+   "partages_moy": 235.8295,
+   "page_id": "665152753528669"
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Pasteur Mohammed Sanogo",
+   "abonnes": 1477523,
+   "publications_30j": 74,
+   "reactions_moy": 3066.3378,
+   "partages_moy": 295.9865,
+   "page_id": "207689899338299"
   },
   {
    "date": "2026-12-15",
    "nom": "Yvan Castanou",
-   "abonnes": 1289013
+   "abonnes": 1289013,
+   "publications_30j": 72,
+   "reactions_moy": 1356.9583,
+   "partages_moy": 95.9861,
+   "page_id": "97435171885"
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Influenceur Chrétien",
+   "abonnes": 87577,
+   "publications_30j": 126,
+   "reactions_moy": 289.7222,
+   "partages_moy": 8.619,
+   "page_id": "210638134298596"
   }
  ]
 }
