@@ -1,0 +1,62 @@
+{
+ "id": "JC-AUTO-0017",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE DÉPENDRE DES RELATIONS !",
+ "source": "sources_externes/auto/-YjNaOI9yuc.mp4",
+ "source_id": "-YjNaOI9yuc",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   258.85,
+   264.27
+  ],
+  [
+   265.57,
+   274.87
+  ],
+  [
+   281.85,
+   286.21
+  ],
+  [
+   241.97,
+   245.75
+  ],
+  [
+   247.87,
+   251.86
+  ],
+  [
+   252.16,
+   254.87
+  ]
+ ],
+ "texte_ouverture": "Arrête *relations* toxiques",
+ "mots": "donnees/transcriptions/-YjNaOI9yuc.json",
+ "ambiance": "solennel",
+ "legende": "Tes relations contrôlent ta vie ? Jésus te libère ✝️ #relations",
+ "commentaire": "Réfléchis : tes amitiés te rapprochent‑elles de Jésus ? Suis-nous pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #relations",
+ "corrections": [
+  [
+   "glorie",
+   "gloire"
+  ],
+  [
+   "Tu dépend de Lui.",
+   "Tu ne dépends pas de Lui."
+  ],
+  [
+   "Ta vie ne dépend pas de Dieu dans ce cas de figure.",
+   "Ta vie dépend de Dieu dans ce cas de figure."
+  ]
+ ],
+ "texte_final": "Les relations, c'est Dieu qui a créé les amitiés. C'est Dieu qui a créé les relations. Et c'est Dieu qui a donné une partie de sa gloire aux relations pour qu'elles puissent te permettre de courir vers ta destinée. Donc Dieu utilise des sombres pour ouvrir des portes. Tu ne dépends pas de Lui. Ta vie dépend de Dieu dans ce cas de figure. Si j'en ai, si j'ai de bonnes relations, elles me donneront une meilleure vie. Si j'ai de mauvaises relations, elles vont me donner une mauvaise vie.",
+ "etiquettes": {
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}

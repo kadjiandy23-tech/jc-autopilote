@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-15T10:45:22+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (1 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-15T10:46:58+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER"
- },
- {
-  "t": "2026-12-15T10:49:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS SONT BLOQUÉS ? » écarté : 2 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-15T10:49:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI COMMANDE DANS TON HISTOIRE ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T10:49:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BÂTIR SUR UN HÉRITAGE SAIN ? » écarté : 2 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-15T10:52:24+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour fb_1103843232675465, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
-  "t": "2026-12-15T10:52:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR D'UNE PRISON INVISIBLE ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-15T10:52:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU SI BRISÉ ? » écarté : 2 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-15T10:52:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SURMONTER LA PAUVRETÉ ET LE STRESS ? » écarté : deux phrases se chevauchent"
- },
- {
   "t": "2026-12-15T10:55:54+00:00",
   "niveau": "info",
   "message": "Cerveau : pas de réponse lisible pour 1C6s_T3Jsw4, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
@@ -1498,5 +1453,50 @@
   "t": "2026-12-15T17:13:24+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (25 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T17:15:30+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1717555723153978 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:17:34+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1719082949667922 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:19:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « PEUR DE RECOMMENCER ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:22:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi te défier ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:22:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « LE FEU EST‑IL SUR TA LAMPE ? » écarté par la relecture : Le texte comporte des erreurs de transcription (manque de préposition « que » après « afin », ponctuation manquante, majuscule après le chiffre, phrase incomplète à la fin). De plus, le segment final est tronqué et ne forme pas un sens complet, violant la règle du sens complet exigée par la charte."
+ },
+ {
+  "t": "2026-12-15T17:24:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « ES‑TU ENCHAÎNÉ AU TRAVAIL ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:30:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi sacrifier sans savoir ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:30:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE VIVRE SANS PEUR ! » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:32:24+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0017 « ARRÊTE DE DÉPENDRE DES RELATIONS ! » (30 s, 1 corrections écartées)"
  }
 ]
