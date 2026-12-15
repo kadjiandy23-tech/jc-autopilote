@@ -238,8 +238,9 @@ def fusionner(clips):
 def verifier_paroles_fortes(mots, clips, inten):
     """Contrôle mécanique du format : 4-8 phrases complètes de 2-14 s, aucune qui se chevauche, aucune qui
     commence par un mot de liaison, et une 1re phrase (l'accroche) au moins aussi forte que la moyenne."""
-    if not 2 <= len(clips) <= 9:
-        return f"{len(clips)} passages (il en faut 2 à 9)"
+    # Niveau des vidéos réussies du 15/12 (97 % et 89 % au bilan) : 5 à 8 phrases fortes de 3 à 11 s.
+    if not 4 <= len(clips) <= 9:
+        return f"{len(clips)} passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
     for i, (a, b) in enumerate(clips):
         if not 2.0 <= b - a <= 20:
             return f"phrase {i + 1} de {b - a:.1f} s (2 à 20 s)"
@@ -355,7 +356,13 @@ def main(besoin=4):
         for p in propositions:
           try:
             clips = fusionner([c for c in (caler(mots, a, b) for a, b in p["segments"]) if c])
+            avant = sum(b - a for a, b in clips)
             clips = reparer_extrait(mots, clips, inten)  # corrige les petits défauts au lieu de tout jeter
+            # Garde-fou qualité : une réparation ne doit être qu'une retouche. Si elle a dû enlever plus d'un
+            # quart du passage, c'est que le choix de l'IA était faible : on l'écarte.
+            if sum(b - a for a, b in clips) < 0.75 * avant:
+                etat.journal(f"Extrait « {p.get('titre')} » écarté : trop de retouches nécessaires (choix faible)")
+                continue
             hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
             probleme = verifier_paroles_fortes(mots, clips, inten)

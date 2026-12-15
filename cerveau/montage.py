@@ -143,6 +143,15 @@ def main(maximum=4):
                 item["algorithme"] = bilan.bilan(item, comp)  # détail critère par critère, visible dans l'appli
             except Exception as e:
                 etat.journal(f"{item['id']} : bilan algorithme impossible ({str(e)[:120]})", "alerte")
+            score = (item.get("algorithme") or {}).get("score")
+            if score is not None and score < etat.config().get("score_minimum", 80):
+                # Seuil « haut niveau » : nos vidéos réussies font 89-97 %. En dessous de 80 %, on ne publie pas.
+                ko = [c["critere"] for c in item["algorithme"]["criteres"] if c["etat"] == "ko"]
+                item["raison"] = f"bilan algorithme {score} % (< {etat.config().get('score_minimum', 80)} %) : {', '.join(ko)[:200]}"
+                etat.changer_statut(item, "rejetee")
+                etat.journal(f"{item['id']} « {item['titre']} » non publiée : {item['raison']}", "info")
+                etat.enregistrer(f"Montage {item['id']}")
+                continue
             etat.changer_statut(item, "montee")
             faits += 1
             etat.journal(f"{item['id']} « {item['titre']} » monté ({total:.0f} s) et mis en ligne")
