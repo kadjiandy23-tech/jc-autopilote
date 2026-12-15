@@ -69,12 +69,60 @@ _PAUSE = {}
 STATS = {}
 
 
+# Mémoire de santé des IA (15/12) : chaque réussite / échec / durée est retenu d'une fabrication à l'autre
+# (donnees/ia_sante.json). Les IA sont essayées de la plus fiable et rapide à la moins bonne, et une IA qui
+# échoue sans arrêt est mise « sur le banc » 6 h. Le cerveau n'attend donc plus jamais derrière une IA lente.
+SANTE = etat.lire("ia_sante.json", {})
+
+
+def _note(modele):
+    h = SANTE.get(modele)
+    if not h:
+        return 0.5  # inconnue : on lui laisse sa chance, au milieu du classement
+    essais = h.get("ok", 0) + h.get("ko", 0)
+    reussite = (h.get("ok", 0) + 1) / (essais + 2)
+    lenteur = min(1.0, h.get("temps", 30) / 300)  # 5 min ou plus = très lent
+    return reussite - 0.5 * lenteur
+
+
+def _sur_le_banc(modele):
+    h = SANTE.get(modele) or {}
+    return h.get("ko_suite", 0) >= 3 and time.time() - h.get("dernier_ko", 0) < 6 * 3600
+
+
+def classer(modeles):
+    return sorted(modeles, key=lambda m: -_note(m))
+
+
+def _retenir(modele, ok, duree=None):
+    h = SANTE.setdefault(modele, {"ok": 0, "ko": 0, "temps": 30, "ko_suite": 0})
+    if ok:
+        h["ok"] = h.get("ok", 0) * 0.9 + 1  # mémoire qui s'efface doucement : les IA changent vite
+        h["ko"] = h.get("ko", 0) * 0.9
+        h["temps"] = round(0.7 * h.get("temps", duree) + 0.3 * duree, 1)
+        h["ko_suite"] = 0
+    else:
+        h["ko"] = h.get("ko", 0) * 0.9 + 1
+        h["ok"] = h.get("ok", 0) * 0.9
+        h["ko_suite"] = h.get("ko_suite", 0) + 1
+        h["dernier_ko"] = time.time()
+
+
+def sauver_sante():
+    try:
+        etat.ecrire("ia_sante.json", SANTE)
+    except Exception as e:
+        print("Santé des IA non enregistrée :", e)
+
+
 def _en_pause(modele):
-    return _PAUSE.get(modele, 0) > time.time()
+    return _PAUSE.get(modele, 0) > time.time() or _sur_le_banc(modele)
 
 
 def _echec(modele, e):
     t = str(e)
+    if "trop longue" not in t:  # « trop longue » n'est pas la faute de l'IA
+        _retenir(modele, False)
     if "404" in t or "not found" in t.lower():
         _PAUSE[modele] = time.time() + 24 * 3600  # modèle retiré par le fournisseur
         return
@@ -92,6 +140,7 @@ def _succes(modele, debut):
     d = time.time() - debut
     n, total = STATS.get(modele, (0, 0.0))
     STATS[modele] = (n + 1, total + d)
+    _retenir(modele, True, d)
     print(f"IA : {modele} a répondu en {d:.0f} s")
 
 
@@ -213,7 +262,7 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
                       "openai/gpt-4o-mini", "openai/gpt-4o", "meta/Llama-3.3-70B-Instruct",
                       "mistral-ai/mistral-small-2503", "microsoft/Phi-4"])
     global _dernier, dernier_modele
-    geminis = [m for m in geminis if m not in sauter] or geminis
+    geminis = classer([m for m in geminis if m not in sauter] or geminis)
     githubs = [m for m in githubs if m not in sauter] or githubs
     for tour in range(2):
         if os.environ.get("GEMINI_API_KEY"):
@@ -246,7 +295,7 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
                     erreurs.append(f"{modele}: {str(e)[:120]}")
         for nom_cle, base, modeles in OUVERTS:
             cle = os.environ.get(nom_cle, "").strip()
-            for modele in modeles_disponibles(base, cle, modeles) if cle else []:
+            for modele in classer(modeles_disponibles(base, cle, modeles)) if cle else []:
                 if time.time() > fin or modele in sauter or base in _BLOQUES or _en_pause(modele):
                     continue
                 try:
@@ -304,6 +353,8 @@ def demander_json(systeme, utilisateur, essais=6):
         except ValueError as e:
             erreurs.append(f"{dernier_modele}: {str(e)[:80]}")
             print(f"Réponse illisible de {dernier_modele} ({str(e)[:80]}) → autre modèle", flush=True)
+            if dernier_modele:
+                _retenir(dernier_modele, False)  # une réponse inutilisable compte comme un échec
             if dernier_modele:
                 sauter.append(dernier_modele)
     raise RuntimeError("réponses illisibles : " + " | ".join(erreurs))

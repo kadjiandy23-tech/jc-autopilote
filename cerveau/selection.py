@@ -519,6 +519,11 @@ def main(besoin=4):
     if crees < besoin:
         etat.journal(f"Stock insuffisant : {crees}/{besoin} fiches créées — il faut de nouvelles prédications.",
                      "alerte")
+    llm.sauver_sante()
+    if crees == 0 and besoin > 0:
+        etat.notifier_court("🧠 Cerveau : aucune vidéo cette fois",
+                            f"Aucun passage n'a atteint notre niveau ({str(erreurs_recentes()[:2])[:160]}). "
+                            f"IA : {llm.resume_stats()[:120]}. Nouvel essai automatique au prochain passage.")
     etat.journal(f"Cerveau : {crees} fiche(s) en {(time.time() - (limite - 45 * 60)) / 60:.0f} min · IA : {llm.resume_stats()}")
 
 

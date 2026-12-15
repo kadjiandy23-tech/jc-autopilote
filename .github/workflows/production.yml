@@ -5,7 +5,7 @@ on:
   push: {paths: ["declencheur/production"]}
   workflow_dispatch:
     inputs:
-      besoin: {description: "Nombre de vidéos à préparer", default: "4"}
+      besoin: {description: "Nombre de vidéos à préparer", default: "6"}
 concurrency: {group: etat, cancel-in-progress: false}
 permissions: {contents: write, models: read, actions: write}
 jobs:
@@ -42,7 +42,7 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-        run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin || '4' }}
+        run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin || '6' }}
       - name: Montage et mise en ligne
         timeout-minutes: 150
         env:

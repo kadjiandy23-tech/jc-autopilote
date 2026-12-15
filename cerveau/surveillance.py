@@ -77,7 +77,10 @@ def stock():
     pretes = [i for i in file if i.get("statut") == "montee" and not i.get("creneau")]
     fiches = [i for i in file if i.get("statut") == "fiche"]
     return {"creneaux_restants": len(aujourd_hui), "programmees": len(prog), "pretes": len(pretes),
-            "en_montage": len(fiches), "besoin": len(aujourd_hui) + len(etat.config()["creneaux"])}
+            "en_montage": len(fiches),
+            # Réserve (15/12) : toujours aujourd'hui + 2 JOURS d'avance. Si le cerveau ralentit un jour, les
+            # publications continuent sur la réserve pendant qu'il rattrape.
+            "besoin": len(aujourd_hui) + 2 * len(etat.config()["creneaux"])}
 
 
 def reparer(en_cours, st, memo):
@@ -105,6 +108,42 @@ def reparer(en_cours, st, memo):
            f"(aujourd'hui + demain) → fabrication relancée")
     etat.journal(msg, "alerte" if st["programmees"] < st["creneaux_restants"] else "info")
     return msg
+
+
+def prevenir(st, memo):
+    """Te prévient TOUT DE SUITE sur le téléphone (15/12) — sans que tu aies à aller vérifier :
+    - réserve basse (moins d'un jour d'avance) : une fois toutes les 6 h, avec ce que le système fait ;
+    - réserve rétablie : une fois, quand tout est revenu à la normale ;
+    - prochain créneau (dans moins de 3 h) sans aucune vidéo : une fois par créneau."""
+    now = etat.maintenant()
+    par_jour = max(1, len(etat.config()["creneaux"]))
+    dispo = st["programmees"] + st["pretes"]
+    avance = (dispo - st["creneaux_restants"]) / par_jour
+    p = memo.setdefault("prevention", {})
+    if dispo < st["creneaux_restants"] + par_jour:
+        dernier = p.get("basse")
+        if not dernier or now - datetime.fromisoformat(dernier) > timedelta(hours=6):
+            p["basse"] = now.isoformat(timespec="seconds")
+            etat.notifier_court("⚠️ Réserve de vidéos basse",
+                                f"{dispo} vidéo(s) prête(s) pour {st['creneaux_restants']} créneau(x) aujourd'hui + "
+                                f"{par_jour} demain ; {st['en_montage']} en montage. La fabrication est relancée "
+                                "automatiquement ; je te préviens dès que la réserve est rétablie.")
+            etat.journal(f"Réserve basse : {dispo} vidéo(s) prête(s), notification envoyée", "alerte")
+    elif p.get("basse") and avance >= 1:
+        p.pop("basse")
+        etat.notifier_court("✅ Réserve rétablie", f"{dispo} vidéos prêtes ({avance:.1f} jour(s) d'avance).")
+        etat.journal(f"Réserve rétablie : {dispo} vidéos prêtes")
+    file = etat.lire("file.json", [])
+    for c in etat.prochains_creneaux(0):
+        if not timedelta(0) < c - now <= timedelta(hours=3):
+            continue
+        pris = any(i.get("creneau") == c.isoformat() and i.get("statut") in ("programmee", "publiee") for i in file)
+        cle = c.isoformat()
+        if not pris and st["pretes"] == 0 and p.get("creneau_vide") != cle:
+            p["creneau_vide"] = cle
+            etat.notifier_court("⚠️ Créneau sans vidéo", f"Aucune vidéo prête pour {c:%H:%M}. La fabrication "
+                                "travaille ; si rien n'est prêt à temps, ce créneau sera simplement sauté.")
+            etat.journal(f"Créneau {c:%H:%M} sans vidéo prête : notification envoyée", "alerte")
 
 
 def tour(debut_veille=None, budget=None):
@@ -139,6 +178,10 @@ def tour(debut_veille=None, budget=None):
         reparation = reparer(en_cours, st, memo)
     except Exception as e:
         etat.journal(f"Réparation automatique impossible ({str(e)[:150]})", "erreur")
+    try:
+        prevenir(st, memo)
+    except Exception as e:
+        print("Prévention :", e)
     etat.ecrire("orchestre.json", memo)
 
     now = etat.maintenant()
