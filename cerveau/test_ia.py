@@ -38,6 +38,19 @@ if os.environ.get("TEST_LONG"):
     vid = "4T9_c-EDgek"
     mots = json.loads((selection.etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
     mode = os.environ["TEST_LONG"]
+    if mode == "planb":  # pire cas : toutes les IA en ligne en panne, seule l'IA locale du serveur répond
+        llm.OUVERTS = []
+        os.environ.pop("GEMINI_API_KEY", None); os.environ.pop("GITHUB_TOKEN", None)
+        for _ in range(60):  # attendre que l'IA locale soit téléchargée
+            if llm.local_pret() if hasattr(llm, "local_pret") else True:
+                break
+            time.sleep(10)
+        t = time.time()
+        props = selection.secours_sans_ia(vid, mots, [], None, nombre=2)
+        print(f"PLAN B : {len(props)} passage(s) en {time.time() - t:.0f} s")
+        for p in props:
+            print("   ", p.get("note"), p.get("titre"), p.get("segments"), p.get("legende"))
+        raise SystemExit
     if mode != "groq":
         llm.OUVERTS = []
     if mode != "local":

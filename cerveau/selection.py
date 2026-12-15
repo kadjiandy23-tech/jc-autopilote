@@ -287,6 +287,80 @@ Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []
     return llm.demander_json(SYSTEME_COURT if court else SYSTEME, demande).get("extraits", [])
 
 
+MOTS_CLES = ("jésus", "christ", "dieu", "seigneur", "foi", "prière", "prie", "argent", "travail", "famille",
+             "mari", "femme", "enfant", "destin", "combat", "victoire", "pardon", "amour", "peur", "échec", "avenir")
+INTERDITS_SECOURS = ("je déclare", "reçois", "au nom de jésus", "délivr", "démon", "sorcier", "prophét", "offrande",
+                     "dîme", "amen ?", "comme je disais")
+
+
+def secours_sans_ia(vid, mots, utilises, inten, nombre=2):
+    """Plan B (15/12) : quand AUCUNE grande IA ne peut lire la prédication, le cerveau ne s'arrête plus.
+    Il choisit lui-même, par calcul, les blocs de 30 à 50 s où le pasteur parle le plus fort (mesure réelle de
+    la voix) avec le plus de mots de vie réelle et de foi, sans passage interdit. Seuls le titre et la légende
+    sont demandés à une IA, en une toute petite demande que même l'IA locale du serveur sait traiter.
+    Ensuite l'extrait passe EXACTEMENT les mêmes contrôles que les autres (phrases, relecture, algorithme ≥ 80 %)."""
+    ph = [x for seg in mots for x in phrases(mots, seg["start"], seg["end"] + 0.01)]
+    ph = sorted({(round(a, 2), round(b, 2)) for a, b in ph})
+    def texte(a, b):
+        return " ".join(w["w"] for w in mots_plats(mots, [[a, b]])).lower()
+    candidats = []
+    for i in range(len(ph)):
+        if premier_mot(mots, *ph[i]) in MOTS_FAIBLES:
+            continue
+        for j in range(i + 3, min(len(ph), i + 12)):
+            a, b = ph[i][0], ph[j][1]
+            if b - a > 50:
+                break
+            if b - a < 30 or chevauche([[a, b]], utilises):
+                continue
+            t = texte(a, b)
+            if any(x in t for x in INTERDITS_SECOURS):
+                continue
+            force = inten.moyenne(a, b) if inten else 0
+            accroche = inten.moyenne(*ph[i]) if inten else 0
+            cles = sum(t.count(k) for k in MOTS_CLES)
+            candidats.append((force + 0.5 * accroche + 1.5 * min(cles, 6) + (4 if "jésus" in t else 0), a, b, t))
+    candidats.sort(reverse=True)
+    choisis = []
+    def passe_les_controles(a, b):
+        cl = fusionner([c for c in [caler(mots, a, b)] if c])
+        cl = reparer_extrait(mots, decouper_en_phrases(mots, cl), inten)
+        return cl and not verifier_paroles_fortes(mots, cl, inten) and 25 <= sum(y - x for x, y in cl) <= 60
+    for sc, a, b, t in candidats:
+        if not passe_les_controles(a, b):
+            continue
+        if not chevauche([[a, b]], [[x, y] for _, x, y, _ in choisis]):
+            choisis.append((sc, a, b, t))
+        if len(choisis) >= 3 * nombre:  # 3 candidats par vidéo voulue : l'IA garde seulement les meilleurs
+            break
+    out = []
+    for _, a, b, t in choisis:
+        try:
+            r = llm.demander_json(SYSTEME_COURT, f"""Extrait d'une prédication du Pasteur Mohammed Sanogo :
+« {t[:1500]} »
+Renvoie {{"titre": "3 à 8 mots en question ou ordre (COMMENT… ?, POURQUOI… ?, ARRÊTE DE… !)",
+"texte_ouverture": "3 à 7 mots avec un *mot clé*", "legende": "60 caractères max, lien à Jésus, 1 emoji",
+"commentaire": "une question de réflexion + invitation sobre à suivre la Page (200 car. max)",
+"theme": "un mot, ex. famille", "ambiance": "solennel" | "espoir" | "doux",
+"corrections": [["texte exact mal transcrit", "texte corrigé"], ...],
+"note": 1 à 10 (10 = message fort, complet, qui se comprend seul, relié à Jésus, qu'on a envie d'envoyer à
+quelqu'un ; 5 = récit ou explication qui dépend du contexte ; 1 = interdit par la charte). Sois sévère.}}""", essais=3)
+        except Exception as e:
+            print("Plan B : titre impossible :", str(e)[:120], flush=True)
+            continue
+        try:
+            note = float(r.get("note", 0))
+        except (TypeError, ValueError):
+            note = 0
+        if note < 7 or not r.get("titre"):
+            print(f"Plan B : passage {a:.0f}-{b:.0f} s jugé trop faible (note {note})", flush=True)
+            continue
+        out.append({**r, "segments": [[a, b]], "corrections": r.get("corrections") or [], "etiquettes": {},
+                    "secours": True, "note": note})
+    out.sort(key=lambda x: -x["note"])
+    return out[:nombre]
+
+
 def relire(texte):
     rep = llm.demander_json(SYSTEME_RELECTURE, f"""Voici les sous-titres finaux d'un Reel :
 « {texte} »
@@ -384,6 +458,11 @@ def reparer_extrait(mots, clips, inten):
             del clips[0]
         else:
             clips[0][0] = round(ws[1]["s"] - 0.03, 2)
+    # 2 bis) phrases du milieu : on enlève un « euh », « bon », « voilà »… du début (même règle que le contrôle)
+    for k in range(1, len(clips)):
+        ws = mots_plats(mots, clips[k:k + 1])
+        if len(ws) >= 2 and ws[0]["w"].strip(" ,.").lower() in MOTS_VIDES and clips[k][1] - ws[1]["s"] >= 2.0:
+            clips[k][0] = round(ws[1]["s"] - 0.03, 2)
     # 3) accroche : la phrase la plus forte (qui part net) en premier
     if inten and len(clips) >= 2:
         forces = [inten.moyenne(a, b) for a, b in clips]
@@ -396,6 +475,39 @@ def reparer_extrait(mots, clips, inten):
 
 
 MOTS_VIDES = ("euh", "bon", "voilà", "hein", "bref", "enfin", "oui", "là", "ça", "ca")
+
+
+def phrases(mots, a, b):
+    """Les phrases réelles (fin sur « . ! ? … ») contenues dans [a, b], avec leurs temps exacts."""
+    ws = [w for seg in mots for w in seg["words"] if a - 0.02 <= w["s"] < b]
+    out, cur = [], []
+    for w in ws:
+        cur.append(w)
+        if w["w"].rstrip().endswith((".", "!", "?", "…")):
+            out.append([cur[0]["s"], cur[-1]["e"]]); cur = []
+    if cur:
+        out.append([cur[0]["s"], cur[-1]["e"]])
+    return out
+
+
+def decouper_en_phrases(mots, clips):
+    """15/12 — 1re cause de rejet (« 2 ou 3 passages ») : l'IA choisit souvent un bloc continu de 30 s qui
+    contient en réalité 4 à 6 phrases fortes. Notre règle compte des PHRASES : on découpe donc chaque bloc à ses
+    fins de phrase (le son reste identique, sans aucune coupure audible). Une phrase de plus de 20 s est aussi
+    redécoupée, une phrase de moins de 2 s est collée à sa voisine."""
+    out = []
+    for a, b in clips:
+        ph = phrases(mots, a, b) or [[a, b]]
+        bloc = []
+        for x, y in ph:
+            if bloc and (y - x < 2.0 or bloc[-1][1] - bloc[-1][0] < 2.0) and (y - bloc[-1][0]) <= 20:
+                bloc[-1] = [bloc[-1][0], y]
+            else:
+                bloc.append([x, y])
+        bloc[0][0] = a
+        bloc[-1][1] = b
+        out += [[round(x, 2), round(y, 2)] for x, y in bloc]
+    return out
 
 
 def premier_mot(mots, a, b):
@@ -437,10 +549,11 @@ def main(besoin=4):
     for vid, info in sorted(reg.items(), key=lambda kv: -sources.score_succes(kv[0])):  # les plus populaires d'abord
         if crees >= besoin or info.get("epuise"):
             continue
-        if time.time() > limite:
-            etat.journal(f"Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec {crees}/{besoin} fiche(s). "
+        if time.time() > limite + 25 * 60:
+            etat.journal(f"Cerveau : 70 min écoulées, arrêt avec {crees}/{besoin} fiche(s). "
                          f"IA utilisées : {llm.resume_stats()}", "alerte")
             break
+        secours_seul = time.time() > limite  # après 45 min : plus d'attente derrière les grandes IA
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
         try:
             inten = Intensite(vid)
@@ -448,19 +561,24 @@ def main(besoin=4):
             inten = None
             etat.journal(f"Intensité de la voix non mesurée pour {vid} : {str(err)[:150]}", "alerte")
         try:
+            if secours_seul:
+                raise RuntimeError("45 min écoulées")
             propositions = proposer(vid, mots, info["utilise"], lecons, lot[crees:crees + min(3, besoin - crees)],
                                     inten)
         except Exception as err:
-            # Déjà 4 IA essayées sans réponse lisible : on passe à la prédication suivante (pas d'arrêt) ;
-            # s'il manque des vidéos à la fin, la surveillance relance la fabrication automatiquement.
-            etat.journal(f"Cerveau : pas de réponse lisible pour {vid}, prédication suivante ({str(err)[:150]})", "info")
-            continue
-        if not propositions:
+            # Plan B : les grandes IA ne répondent pas → le cerveau choisit lui-même les passages par calcul.
+            propositions = secours_sans_ia(vid, mots, info["utilise"], inten, nombre=min(2, besoin - crees))
+            etat.journal(f"Cerveau : IA indisponibles pour {vid} ({str(err)[:80]}) → plan B sans IA : "
+                         f"{len(propositions)} passage(s) choisi(s) par calcul", "info")
+            if not propositions:
+                continue
+        if not propositions and not secours_seul:
             info["epuise"] = True
         for p in propositions:
           try:
             clips = fusionner([c for c in (caler(mots, a, b) for a, b in p["segments"]) if c])
             avant = sum(b - a for a, b in clips)
+            clips = decouper_en_phrases(mots, clips)  # compte des phrases, pas des blocs
             clips = reparer_extrait(mots, clips, inten)  # corrige les petits défauts au lieu de tout jeter
             # Garde-fou qualité : une réparation ne doit être qu'une retouche. Si elle a dû enlever plus d'un
             # quart du passage, c'est que le choix de l'IA était faible : on l'écarte.
