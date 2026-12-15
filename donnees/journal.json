@@ -5,11 +5,6 @@
   "message": "Extrait « Arrête de donner à Dieu ce qu'il ne demande pas ! » écarté (durée 12 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-15T12:00:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu t'inquiètes pour ton avenir ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-15T12:00:45+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu cherches des relations partout ? » écarté : phrase 4 commence par un mot faible"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T18:58:58+00:00",
   "niveau": "alerte",
   "message": "JC-AUTO-0018 : nouveau format impossible (Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUT) → l'ancienne version est gardée"
+ },
+ {
+  "t": "2026-12-15T19:03:19+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 100 %"
  }
 ]

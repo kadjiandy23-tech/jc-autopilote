@@ -1637,11 +1637,11 @@
   "debut_passage": 242.4,
   "v": 2,
   "statut_le": "2026-12-15T17:46:56+00:00",
-  "images_ambigues": 0,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_compresse.mp4",
-  "duree": 29.5,
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_v2_compresse.mp4",
+  "duree": 29.7,
   "algorithme": {
-   "score": 97,
+   "score": 100,
    "criteres": [
     {
      "groupe": "Qualité",
@@ -1652,20 +1652,20 @@
     {
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
-     "etat": "moyen",
-     "detail": "2.1 Mbit/s"
+     "etat": "ok",
+     "detail": "3.0 Mbit/s"
     },
     {
      "groupe": "Qualité",
      "critere": "Son clair et assez fort",
      "etat": "ok",
-     "detail": "volume moyen -15 dB"
+     "detail": "volume moyen -14 dB"
     },
     {
      "groupe": "Qualité",
      "critere": "Pas de bandes noires",
      "etat": "ok",
-     "detail": "hauteur utile 1920 px"
+     "detail": "hauteur utile 1774 px"
     },
     {
      "groupe": "Rétention",
@@ -1677,7 +1677,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 84/255"
+     "detail": "luminosité 79/255"
     },
     {
      "groupe": "Rétention",
@@ -1689,13 +1689,13 @@
      "groupe": "Rétention",
      "critere": "Accroche écrite dès la 1re image",
      "etat": "ok",
-     "detail": "« Paix *familiale* »"
+     "detail": "« La *douleur* qui paralyse ta foi »"
     },
     {
      "groupe": "Rétention",
      "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
      "etat": "ok",
-     "detail": "Pourquoi la paix de Christ compte-t-elle?"
+     "detail": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?"
     },
     {
      "groupe": "Rétention",
@@ -1737,7 +1737,7 @@
      "groupe": "Partages & commentaires",
      "critere": "1er commentaire = vraie question",
      "etat": "ok",
-     "detail": "Vous sentez la tension dans votre famille? Jésus offre la réconciliation. Suivez notre pag"
+     "detail": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton app"
     },
     {
      "groupe": "Partages & commentaires",
@@ -1752,11 +1752,11 @@
      "detail": "contrôle nudité passé"
     }
    ],
-   "le": "2026-12-15T17:46:56+00:00"
+   "le": "2026-12-15T19:03:07+00:00"
   },
   "prevision": 0.923,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
-  "remonter": true
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0019",
