@@ -15,6 +15,13 @@ DEPOT = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
 def notifier(item, kit, cfg):
     """Prévient l'utilisateur à chaque publication : un « ticket » GitHub (= e-mail + notification sur l'appli
     GitHub du téléphone), avec le lien de la vidéo et un message prêt à copier pour chaque groupe."""
+    try:
+        import push
+        push.notifier(f"✅ Publiée : {item['titre']}"[:80],
+                      "La vidéo vient de partir sur Facebook et Instagram. Touche ici pour la partager dans les groupes.",
+                      "https://kadjiandy23-tech.github.io/jc-autopilote/", tag=item["id"])
+    except Exception as e:
+        print("Notification impossible :", e)
     jeton = os.environ.get("GITHUB_TOKEN")
     if not jeton:
         return

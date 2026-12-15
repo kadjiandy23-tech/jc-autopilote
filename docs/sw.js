@@ -1,5 +1,5 @@
 // Garde l'application installable et utilisable hors connexion (dernières données vues).
-const CACHE = "jc-pilote-v1";
+const CACHE = "jc-pilote-v2";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
 
 self.addEventListener("install", e => {
@@ -22,4 +22,18 @@ self.addEventListener("fetch", e => {
       return r;
     }).catch(() => caches.match(e.request))
   );
+});
+
+// Notifications envoyées par le système (publication faite, erreur, action à faire).
+self.addEventListener("push", e => {
+  let d = {};
+  try { d = e.data.json(); } catch (x) { d = {titre: "Jeune Chrétien", corps: e.data ? e.data.text() : ""}; }
+  e.waitUntil(self.registration.showNotification(d.titre || "Jeune Chrétien", {
+    body: d.corps || "", icon: "icone-192.png", badge: "icone-192.png", data: {url: d.url || "./"}, tag: d.tag
+  }));
+});
+
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  e.waitUntil(clients.openWindow(e.notification.data.url));
 });

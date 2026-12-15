@@ -18,13 +18,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
-      - run: pip install requests numpy pillow
+      - run: pip install requests numpy pillow pywebpush
       - name: Publier aux créneaux
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           RESTER_MIN: ${{ github.event_name == 'schedule' && '40' || '330' }}
           RELANCER: ${{ github.event_name != 'schedule' && '1' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           cd cerveau

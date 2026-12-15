@@ -49,6 +49,16 @@ def prochains_creneaux(jours=3):
 def journal(message, niveau="info"):
     """Trace lisible sur le site (donnees/journal.json, 300 dernières lignes)."""
     j = lire("journal.json", [])
+    if niveau in ("erreur", "alerte"):
+        # Notification immédiate sur le téléphone, une seule fois par problème identique sur 6 h.
+        limite = (maintenant() - timedelta(hours=6)).isoformat()
+        if not any(x.get("message") == message and x.get("t", "") > limite for x in j):
+            try:
+                import push
+                push.notifier("⚠️ Problème" if niveau == "erreur" else "⚠️ À surveiller", message,
+                              "https://kadjiandy23-tech.github.io/jc-autopilote/#alertes")
+            except Exception as e:
+                print("Notification impossible :", e)
     j.append({"t": maintenant().isoformat(timespec="seconds"), "niveau": niveau, "message": message})
     ecrire("journal.json", j[-300:])
     print(f"[{niveau}] {message}", flush=True)
@@ -67,8 +77,13 @@ def secret_facultatif(nom):
 
 def notifier(titre, corps):
     """Prévient l'utilisateur : crée un ticket GitHub qui le mentionne (= e-mail + notification de l'appli GitHub
-    sur son téléphone). Renvoie le lien du ticket, ou None si impossible."""
+    sur son téléphone) et envoie la notification de l'appli. Renvoie le lien du ticket, ou None si impossible."""
     import requests
+    try:
+        import push
+        push.notifier(titre, corps.replace("*", "")[:240])
+    except Exception as e:
+        print("Notification impossible :", e)
     jeton = os.environ.get("GITHUB_TOKEN")
     if not jeton:
         return None

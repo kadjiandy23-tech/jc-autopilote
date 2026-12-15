@@ -184,6 +184,13 @@ def main():
     while True:
         synchroniser()
         orchestrer()
+        if os.environ.get("VAPID_PRIVATE"):
+            try:
+                import push
+                push.recuperer_abonnes()
+                synchroniser("Abonnés aux notifications")
+            except Exception as e:
+                print("Abonnés aux notifications :", e)
         cfg = etat.config()
         if not cfg.get("pause"):
             publier_dus(cfg)

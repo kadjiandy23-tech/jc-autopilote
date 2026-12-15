@@ -25,6 +25,7 @@ jobs:
       - name: Cerveau éditorial
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
           GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin || '4' }}

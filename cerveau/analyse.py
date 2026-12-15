@@ -136,6 +136,14 @@ def alertes_du_jour(file):
     if len(pretes) < len(etat.config()["creneaux"]):
         graves.append({"t": now.isoformat(), "message": f"Seulement {len(pretes)} vidéo(s) prête(s) pour "
                        f"demain ({demain:%d/%m}) : il en faut {len(etat.config()['creneaux'])}."})
+    stats = etat.lire("stats.json", {"reels": {}}).get("reels", {})
+    for i in file:
+        if i.get("statut") == "publiee" and i.get("envoye_le"):
+            age = now - datetime.fromisoformat(i["envoye_le"])
+            if timedelta(hours=26) < age < timedelta(hours=74) and not (stats.get(i["id"], {}).get("stats") or {}).get("vues"):
+                etat.journal(f"« {i['titre']} » envoyée il y a {age.days * 24 + age.seconds // 3600} h mais introuvable "
+                             "sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi.",
+                             "alerte")
     if etat.config().get("pause"):
         graves.append({"t": now.isoformat(), "message": "La publication est en PAUSE : rien ne sort."})
     if not graves:

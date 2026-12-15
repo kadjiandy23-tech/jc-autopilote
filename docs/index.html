@@ -61,6 +61,7 @@
   <img src="icone-192.png" alt="">
   <h1>Jeune Chrétien · Pilote</h1>
   <button id="installer">Installer</button>
+  <button id="cloche" title="Notifications">🔕</button>
   <button onclick="charger()">↻</button>
 </header>
 <main>
@@ -81,7 +82,7 @@ const faits = JSON.parse(localStorage.getItem("faits") || "{}");
 
 const echap = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const heure = iso => { try { return new Date(iso).toLocaleString("fr-FR", {weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit", timeZone:"Africa/Abidjan"}); } catch { return iso; } };
-function toast(t) { const e = document.getElementById("toast"); e.textContent = t; e.classList.add("vu"); setTimeout(() => e.classList.remove("vu"), 1600); }
+function toast(t) { const e = document.getElementById("toast"); e.textContent = t; e.classList.add("vu"); setTimeout(() => e.classList.remove("vu"), Math.max(1600, t.length * 70)); }
 
 async function lire(nom, defaut) {
   try { const r = await fetch(SOURCE + nom + "?t=" + Date.now(), {cache: "no-store"}); if (!r.ok) throw 0; return await r.json(); }
@@ -191,6 +192,34 @@ let invite;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); invite = e; document.getElementById("installer").style.display = "block"; });
 document.getElementById("installer").onclick = async () => { if (invite) { invite.prompt(); invite = null; document.getElementById("installer").style.display = "none"; } };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+
+// 🔔 Notifications : chaque publication, chaque erreur, chaque action à faire (se reconnecter à Make…).
+// Sur iPhone, ça marche seulement depuis l'appli installée sur l'écran d'accueil (iOS 16.4 ou plus récent).
+const cloche = document.getElementById("cloche");
+const b64 = s => { s = s.replace(/-/g, "+").replace(/_/g, "/"); const r = atob(s + "=".repeat((4 - s.length % 4) % 4));
+  return Uint8Array.from(r, c => c.charCodeAt(0)); };
+function etatCloche() {
+  const ok = Notification && Notification.permission === "granted" && localStorage.getItem("jc_push") === "1";
+  cloche.textContent = ok ? "🔔" : "🔕";
+}
+async function activerNotifications() {
+  if (!("serviceWorker" in navigator) || !("PushManager" in window) || !window.Notification) {
+    return toast("Sur iPhone : installe d'abord l'appli (Partager › « Sur l'écran d'accueil »), puis ouvre-la depuis l'icône et touche 🔕.");
+  }
+  if (await Notification.requestPermission() !== "granted") return toast("Notifications refusées : autorise-les dans Réglages › Notifications.");
+  try {
+    const cfg = await (await fetch("push.json?" + Date.now())).json();
+    const reg = await navigator.serviceWorker.ready;
+    const abo = (await reg.pushManager.getSubscription()) ||
+      await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: b64(cfg.cle_publique)});
+    await fetch("https://ntfy.sh/" + cfg.canal, {method: "POST", body: JSON.stringify(abo)});
+    localStorage.setItem("jc_push", "1");
+    toast("🔔 Notifications activées ! Tu recevras un essai d'ici quelques minutes.");
+  } catch (e) { toast("Activation impossible : " + e.message); }
+  etatCloche();
+}
+cloche.onclick = activerNotifications;
+try { etatCloche(); } catch (e) {}
 document.addEventListener("visibilitychange", () => { if (!document.hidden) charger(); });
 charger();
 </script>
