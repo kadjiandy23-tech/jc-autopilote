@@ -477,7 +477,7 @@
  {
   "id": "JC-AUTO-0008",
   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
   "commentaire": "Est-ce que l'argent et le travail suffisent à vous rendre heureux ? Répondez en commentaire. Suivez Jeune Chrétien pour plus d'encouragements.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -490,8 +490,8 @@
    "format_visuel": "cadre rouge"
   },
   "debut_passage": 142.1,
-  "v": 2,
-  "statut_le": "2026-12-15T12:12:24+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T12:12:28+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0008_compresse.mp4",
   "duree": 35.4,
@@ -608,7 +608,9 @@
     }
    ],
    "le": "2026-12-15T12:12:24+00:00"
-  }
+  },
+  "prevision": 0.0,
+  "creneau": "2026-12-15T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0009",

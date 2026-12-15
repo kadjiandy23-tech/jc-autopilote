@@ -1268,5 +1268,10 @@
   "t": "2026-12-15T12:12:24+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » monté (35 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T12:12:28+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 15h00 JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » (note +0.00)"
  }
 ]
