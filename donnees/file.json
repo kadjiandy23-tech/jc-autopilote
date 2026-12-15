@@ -926,16 +926,16 @@
    "accroche": "question directe",
    "duree": "moyenne (45-60 s)",
    "legende": "affirmation forte",
-   "format_visuel": "cadre rouge"
+   "format_visuel": "plein écran"
   },
   "debut_passage": 217.6,
   "v": 2,
   "statut_le": "2026-12-15T12:45:26+00:00",
-  "images_ambigues": 0,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0012_compresse.mp4",
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0012_v2_compresse.mp4",
   "duree": 23.2,
   "algorithme": {
-   "score": 94,
+   "score": 97,
    "criteres": [
     {
      "groupe": "Qualité",
@@ -946,8 +946,8 @@
     {
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
-     "etat": "moyen",
-     "detail": "2.1 Mbit/s"
+     "etat": "ok",
+     "detail": "3.3 Mbit/s"
     },
     {
      "groupe": "Qualité",
@@ -971,7 +971,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 88/255"
+     "detail": "luminosité 89/255"
     },
     {
      "groupe": "Rétention",
@@ -1046,9 +1046,10 @@
      "detail": "contrôle nudité passé"
     }
    ],
-   "le": "2026-12-15T12:45:26+00:00"
+   "le": "2026-12-15T18:49:53+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0b8870c05a5701b5cef8d57a84fc35baa990ae98/JC-AUTO-0012_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0013",
@@ -1184,7 +1185,8 @@
    ],
    "le": "2026-12-15T14:52:54+00:00"
   },
-  "prevision": 0.898
+  "prevision": 0.898,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0014",
@@ -1321,7 +1323,8 @@
    ],
    "le": "2026-12-15T15:56:03+00:00"
   },
-  "prevision": 0.976
+  "prevision": 0.976,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0015",
@@ -1456,7 +1459,8 @@
    ],
    "le": "2026-12-15T15:57:56+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0016",
@@ -1475,13 +1479,12 @@
   },
   "debut_passage": -0.0,
   "v": 2,
-  "statut_le": "2026-12-15T18:36:26+00:00",
-  "images_ambigues": 2,
+  "statut_le": "2026-12-15T17:44:33+00:00",
+  "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0016_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@82c6dba166b641efd51d5038adc50c1e8c339755/JC-AUTO-0016_apercu.mp4",
   "duree": 24.7,
   "algorithme": {
-   "score": 89,
+   "score": 92,
    "criteres": [
     {
      "groupe": "Qualité",
@@ -1517,7 +1520,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 73/255"
+     "detail": "luminosité 70/255"
     },
     {
      "groupe": "Rétention",
@@ -1588,13 +1591,14 @@
     {
      "groupe": "Pénalités évitées",
      "critere": "Aucune image pouvant être signalée",
-     "etat": "moyen",
-     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
+     "etat": "ok",
+     "detail": "contrôle nudité passé"
     }
    ],
-   "le": "2026-12-15T18:36:26+00:00"
+   "le": "2026-12-15T17:44:33+00:00"
   },
-  "prevision": 0.898
+  "prevision": 0.898,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0017",
@@ -1612,31 +1616,27 @@
   },
   "debut_passage": 242.0,
   "v": 2,
-  "statut_le": "2026-12-15T18:37:52+00:00",
-  "erreur_montage": "contrôle algorithme : image trop compressée (1.0 Mbit/s) ; image figée 17 s sur 30 s"
+  "statut_le": "2026-12-15T17:45:26+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s"
  },
  {
   "id": "JC-AUTO-0018",
-  "titre": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?",
+  "titre": "Pourquoi la paix de Christ compte-t-elle?",
   "statut": "montee",
-  "legende": "Quand le découragement s'installe, tournera les yeux vers Jésus.",
-  "commentaire": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton appui sûr. Suis Jeune Chrétien pour grandir dans la foi.",
-  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
-  "source_id": "fb_1692183065691244",
+  "legende": "La paix de Christ unit les cœurs. ✝️",
+  "commentaire": "Vous sentez la tension dans votre famille? Jésus offre la réconciliation. Suivez notre page pour plus de guidance spirituelle.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "lf_Dk-un7MM",
   "etiquettes": {
-   "theme": "découragement",
-   "accroche": "promesse (écoute jusqu'au bout)",
    "duree": "courte (30-45 s)",
-   "legende": "affirmation forte",
-   "format_visuel": "plein écran"
+   "format_visuel": "cadre rouge"
   },
-  "debut_passage": 242.4,
+  "debut_passage": 28.4,
   "v": 2,
-  "statut_le": "2026-12-15T18:40:14+00:00",
-  "images_ambigues": 1,
+  "statut_le": "2026-12-15T17:46:56+00:00",
+  "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@49a4b833843b741fe2bced601edff59cd5b0a9f4/JC-AUTO-0018_apercu.mp4",
-  "duree": 29.7,
+  "duree": 29.5,
   "algorithme": {
    "score": 97,
    "criteres": [
@@ -1649,20 +1649,20 @@
     {
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
-     "etat": "ok",
-     "detail": "3.0 Mbit/s"
+     "etat": "moyen",
+     "detail": "2.1 Mbit/s"
     },
     {
      "groupe": "Qualité",
      "critere": "Son clair et assez fort",
      "etat": "ok",
-     "detail": "volume moyen -14 dB"
+     "detail": "volume moyen -15 dB"
     },
     {
      "groupe": "Qualité",
      "critere": "Pas de bandes noires",
      "etat": "ok",
-     "detail": "hauteur utile 1774 px"
+     "detail": "hauteur utile 1920 px"
     },
     {
      "groupe": "Rétention",
@@ -1674,7 +1674,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 79/255"
+     "detail": "luminosité 84/255"
     },
     {
      "groupe": "Rétention",
@@ -1686,13 +1686,13 @@
      "groupe": "Rétention",
      "critere": "Accroche écrite dès la 1re image",
      "etat": "ok",
-     "detail": "« La *douleur* qui paralyse ta foi »"
+     "detail": "« Paix *familiale* »"
     },
     {
      "groupe": "Rétention",
      "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
      "etat": "ok",
-     "detail": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?"
+     "detail": "Pourquoi la paix de Christ compte-t-elle?"
     },
     {
      "groupe": "Rétention",
@@ -1734,7 +1734,7 @@
      "groupe": "Partages & commentaires",
      "critere": "1er commentaire = vraie question",
      "etat": "ok",
-     "detail": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton app"
+     "detail": "Vous sentez la tension dans votre famille? Jésus offre la réconciliation. Suivez notre pag"
     },
     {
      "groupe": "Partages & commentaires",
@@ -1745,13 +1745,14 @@
     {
      "groupe": "Pénalités évitées",
      "critere": "Aucune image pouvant être signalée",
-     "etat": "moyen",
-     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
+     "etat": "ok",
+     "detail": "contrôle nudité passé"
     }
    ],
-   "le": "2026-12-15T18:40:14+00:00"
+   "le": "2026-12-15T17:46:56+00:00"
   },
-  "prevision": 0.923
+  "prevision": 0.0,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0019",
