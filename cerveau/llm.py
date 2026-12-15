@@ -53,6 +53,7 @@ MODELE_LOCAL = os.environ.get("OLLAMA_MODELE", "qwen2.5:7b")
 
 
 _DISPO = {}
+_BLOQUES = set()
 EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus")
 
 
@@ -81,6 +82,8 @@ def _ouvert(messages, base, cle, modele, json_attendu=False):
                             **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=180)
     if r.status_code == 400 and json_attendu:  # certains modèles refusent le mode JSON : on redemande sans
         return _ouvert(messages, base, cle, modele, False)
+    if r.status_code in (401, 402, 403):  # clé refusée ou abonnement requis : tout le fournisseur est sauté
+        _BLOQUES.add(base)
     if r.status_code >= 400:
         raise RuntimeError(f"{modele} → {r.status_code} {r.text[:200]}")
     return r.json()["choices"][0]["message"]["content"]
@@ -169,7 +172,7 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
         for nom_cle, base, modeles in OUVERTS:
             cle = os.environ.get(nom_cle, "").strip()
             for modele in modeles_disponibles(base, cle, modeles) if cle else []:
-                if time.time() > fin or modele in sauter:
+                if time.time() > fin or modele in sauter or base in _BLOQUES:
                     continue
                 try:
                     rep = _ouvert(messages, base, cle, modele, json_attendu)
