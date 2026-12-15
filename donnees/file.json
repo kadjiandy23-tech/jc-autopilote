@@ -1220,7 +1220,7 @@
    ],
    "le": "2026-12-15T18:51:51+00:00"
   },
-  "prevision": 0.899,
+  "prevision": 0.898,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4"
  },
  {
@@ -1358,7 +1358,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": 0.979,
+  "prevision": 0.976,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
  },
  {
@@ -1632,7 +1632,7 @@
    ],
    "le": "2026-12-15T18:58:44+00:00"
   },
-  "prevision": 0.899,
+  "prevision": 0.898,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4"
  },
  {
@@ -2126,8 +2126,7 @@
     }
    ],
    "le": "2026-12-15T20:11:44+00:00"
-  },
-  "prevision": 0.939
+  }
  },
  {
   "id": "JC-AUTO-0022",
@@ -2290,7 +2289,7 @@
  {
   "id": "JC-AUTO-0023",
   "titre": "Pourquoi la source n'est pas en vous ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus est votre vraie source 🌟",
   "commentaire": "Vous pensez que votre réussite vient de vous ? Réfléchissez à la source qui guide votre vie. Suivez notre page pour découvrir comment Jésus peut transformer votre quotidien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
@@ -2300,8 +2299,9 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 204.2,
-  "v": 1,
-  "statut_le": "2026-12-15T20:08:17+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T20:15:20+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (1.4 Mbit/s) ; image figée 20 s sur 26 s"
  },
  {
   "id": "JC-AUTO-0024",
