@@ -138,6 +138,11 @@ def main(maximum=4):
             item["images_ambigues"] = controle_nudite(comp, sortie)
             item["video_url"] = mettre_en_ligne(comp)
             item["duree"] = round(total, 1)
+            try:
+                import bilan
+                item["algorithme"] = bilan.bilan(item, comp)  # détail critère par critère, visible dans l'appli
+            except Exception as e:
+                etat.journal(f"{item['id']} : bilan algorithme impossible ({str(e)[:120]})", "alerte")
             etat.changer_statut(item, "montee")
             faits += 1
             etat.journal(f"{item['id']} « {item['titre']} » monté ({total:.0f} s) et mis en ligne")

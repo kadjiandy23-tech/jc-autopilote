@@ -126,7 +126,7 @@ def _priorite(i):
 
 def fusionner_file(locale, distante):
     # Clés ajoutées par d'autres tâches sans changer l'état (TikTok / stories par la tâche cloud) : toujours gardées.
-    ajouts = ("tiktok", "tiktok_url", "stories")
+    ajouts = ("tiktok", "tiktok_url", "stories", "algorithme")
     par_id = {i["id"]: dict(i) for i in distante}
     ordre = [i["id"] for i in distante]
     for i in locale:

@@ -36,6 +36,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: cd cerveau && python montage.py --max 4
+      - name: Bilan algorithme (vidéos sans bilan)
+        continue-on-error: true
+        timeout-minutes: 20
+        run: cd cerveau && python bilan.py 12
       - name: Signaler un échec
         if: failure() || cancelled()
         env:
