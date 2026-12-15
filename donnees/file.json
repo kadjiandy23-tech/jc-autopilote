@@ -1754,7 +1754,7 @@
    ],
    "le": "2026-12-15T19:03:07+00:00"
   },
-  "prevision": 0.923,
+  "prevision": 0.0,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4"
  },
@@ -1777,8 +1777,8 @@
   "v": 2,
   "statut_le": "2026-12-15T18:41:54+00:00",
   "images_ambigues": 1,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0019_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@13702a7a3a78bccef10cea66320c3c145e2a5fe5/JC-AUTO-0019_apercu.mp4",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0019_v2_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@20e6e91864a426d889616336f912ce47141d5da7/JC-AUTO-0019_v2_apercu.mp4",
   "duree": 20.8,
   "algorithme": {
    "score": 86,
@@ -1835,7 +1835,7 @@
      "groupe": "Rétention",
      "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
      "etat": "ok",
-     "detail": "COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ?"
+     "detail": "COMMENT SURMONTER LE TRAVAIL ET LA FATIGUE ?"
     },
     {
      "groupe": "Rétention",
@@ -1892,10 +1892,9 @@
      "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
     }
    ],
-   "le": "2026-12-15T18:41:54+00:00"
+   "le": "2026-12-15T19:04:50+00:00"
   },
-  "prevision": 0.83,
-  "remonter": true
+  "prevision": 0.83
  },
  {
   "id": "JC-AUTO-0020",
