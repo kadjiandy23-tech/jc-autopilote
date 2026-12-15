@@ -1,43 +1,8 @@
 [
  {
-  "t": "2026-12-14T22:22:36+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : POURQUOI DIEU NE DESCEND PAS COMME ROI DANS NOS CULTES"
- },
- {
-  "t": "2026-12-14T22:25:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GUÉRIR D'UN CŒUR BRISÉ ? » écarté (durée 51 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-14T22:26:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DIEU REFUSE TES LARMES ? » écarté : phrase 1 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:26:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVAILLER POUR DIEU SANS SE TROMPER ? » écarté : phrase 4 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:26:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU COMPTES SUR LES HOMMES ? » écarté : phrase 1 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:26:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA SOURCE DE TA FOI ? » écarté : phrase 1 commence par un mot de liaison"
- },
- {
   "t": "2026-12-14T22:28:31+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE LOUER SANS TON CŒUR ! » écarté : phrase 6 commence par un mot de liaison"
- },
- {
-  "t": "2026-12-14T22:28:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE TE SUFFIT PAS ? » écarté : phrase 5 commence par un mot de liaison"
  },
  {
   "t": "2026-12-14T22:28:47+00:00",
@@ -1498,5 +1463,40 @@
   "t": "2026-12-15T14:41:43+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » (25 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T14:51:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER SELON LES VOIES DE DIEU ? » écarté par la relecture : Le texte ne forme pas un message complet, il comporte de nombreuses répétitions et des phrases fragmentées. De plus, il inclut la formule « Au nom de Jésus », interdite par la charte (déclarations de délivrance)."
+ },
+ {
+  "t": "2026-12-15T14:51:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU TRAVAILLES SANS MONTÉ ? » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T14:51:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PRIER POUR LE GAIN ! » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T14:51:42+00:00",
+  "niveau": "alerte",
+  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 1/4 fiche(s). IA utilisées : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
+ },
+ {
+  "t": "2026-12-15T14:51:42+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T14:51:42+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 53 min · IA : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
+ },
+ {
+  "t": "2026-12-15T14:52:54+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » monté (25 s) et mis en ligne"
  }
 ]
