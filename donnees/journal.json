@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:57:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER LA PAROLE DE DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T11:59:56+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu tournes en rond dans ta vie ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T18:43:38+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0020 : montage refusé (contrôle algorithme : image trop compressée (1.5 Mbit/s) ; image figée 16 s sur 33 s)"
+ },
+ {
+  "t": "2026-12-15T18:47:46+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0011 « COMMENT PRIER POUR SES FINANCES ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
  }
 ]
