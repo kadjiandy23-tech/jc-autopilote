@@ -1,4 +1,4 @@
-"""Agent publication — tourne toutes les heures.
+"""Agent publication — veille continue (tour chaque minute).
 
 1. Attribue chaque vidéo montée (statut « montee ») au prochain créneau libre (config : 08/10/12/14 h, heure d'Abidjan).
 2. Lancé 25 et 10 min avant chaque heure : si un créneau tombe dans les 40 prochaines minutes, le script ATTEND
@@ -56,7 +56,7 @@ def attribuer_creneaux(file, cfg):
     plan = []
     for item, c in zip(pretes, libres):
         item["creneau"] = c.isoformat()
-        item["statut"] = "programmee"
+        etat.changer_statut(item, "programmee")
         plan.append(f"{c:%Hh%M} {item['id']} « {item['titre']} » (note {item['prevision']:+.2f})")
     if plan:
         etat.journal("Plan du jour : " + " · ".join(sorted(plan)))
@@ -74,25 +74,8 @@ def envoyer_a_make(item, cfg):
 
 
 def synchroniser(message=None):
-    """Sur GitHub : enregistre l'état tout de suite (notification et appli à jour sans attendre la fin) et récupère
-    les changements des autres tâches (production…) pour ne jamais écraser leurs vidéos avec une copie ancienne."""
-    if not os.environ.get("CI"):
-        return
-    import subprocess
-    racine = Path(__file__).resolve().parent.parent  # le script tourne depuis cerveau/ : Git doit partir de la racine
-    run = lambda *c: subprocess.run(c, capture_output=True, text=True, cwd=racine)
-    if not run("git", "config", "user.email").stdout.strip():
-        run("git", "config", "user.name", "jc-autopilote")
-        run("git", "config", "user.email", "jc-autopilote@users.noreply.github.com")
-    run("git", "add", "donnees", "contenus")
-    if message:
-        run("git", "commit", "-m", message)
-    for _ in range(3):
-        run("git", "pull", "--rebase", "-X", "theirs")
-        r = run("git", "push")
-        if r.returncode == 0 or not message:
-            break
-        print("Enregistrement GitHub refusé :", r.stderr[-300:], flush=True)
+    """Enregistre l'état sur GitHub en FUSIONNANT avec les autres tâches (voir etat.enregistrer)."""
+    return etat.enregistrer(message)
 
 
 AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "13:30")]  # heures UTC = Abidjan
@@ -139,6 +122,30 @@ def publier_dus(cfg):
     if json.dumps(file, sort_keys=True) != avant:
         etat.ecrire("file.json", file)
         synchroniser("Plan du jour")
+    # Plan B des envois : une vidéo dont l'envoi a échoué est renvoyée jusqu'à 3 fois (toutes les 5 min), puis
+    # reprogrammée au prochain créneau libre, avec notification.
+    for item in file:
+        if item["statut"] != "echec_publication":
+            continue
+        essais = item.get("essais_envoi", 1)
+        dernier = datetime.fromisoformat(item.get("statut_le") or item.get("creneau") or etat.maintenant().isoformat())
+        if (etat.maintenant() - dernier).total_seconds() < 300:
+            continue
+        if essais >= 3:
+            etat.changer_statut(item, "montee"); item.pop("creneau", None)
+            etat.journal(f"{item['id']} : 3 envois à Make échoués, vidéo reprogrammée au prochain créneau. Vérifie Make (connexion Facebook ?)", "erreur")
+        else:
+            try:
+                envoyer_a_make(item, cfg)
+                etat.changer_statut(item, "publiee")
+                item["envoye_le"] = etat.maintenant().isoformat(timespec="seconds")
+                etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make au {essais + 1}e essai")
+            except Exception as e:
+                item["essais_envoi"] = essais + 1
+                etat.changer_statut(item, "echec_publication")
+                etat.journal(f"{item['id']} : nouvel échec d'envoi à Make ({str(e)[:150]})", "alerte")
+        etat.ecrire("file.json", file)
+        synchroniser(f"Renvoi {item['id']}")
     for item in sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
                        key=lambda i: i["creneau"]):
         now = etat.maintenant()
@@ -146,17 +153,17 @@ def publier_dus(cfg):
             break
         retard = (now - datetime.fromisoformat(item["creneau"])).total_seconds()
         if retard > 90 * 60:
-            item["statut"] = "montee"  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
+            etat.changer_statut(item, "montee")  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
             item.pop("creneau", None)
             etat.journal(f"{item['id']} : créneau manqué, reprogrammé", "alerte")
         else:
             try:
                 envoyer_a_make(item, cfg)
-                item["statut"] = "publiee"
+                etat.changer_statut(item, "publiee")
                 item["envoye_le"] = now.isoformat(timespec="seconds")
                 etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook + Instagram")
             except Exception as e:
-                item["statut"] = "echec_publication"
+                etat.changer_statut(item, "echec_publication")
                 item["erreur_publication"] = str(e)[:300]
                 etat.journal(f"{item['id']} : envoi à Make impossible ({e})", "erreur")
         etat.ecrire("file.json", file)
@@ -176,45 +183,57 @@ def prochain_creneau():
 
 
 def main():
-    """Veille active : toutes les ~5 min (et pile à l'heure de chaque créneau), publie ce qui est dû et lance
-    l'analyse / la production à leur heure. Dure RESTER_MIN minutes ; avec RELANCER=1, relance un passage identique
-    à la fin → le système tourne en continu, même si le planificateur de GitHub ne déclenche rien."""
+    """Veille active : CHAQUE MINUTE, surveille tout (surveillance.py : travaux en cours, stock, pannes → réparation)
+    et met à jour la page d'accueil de l'appli ; publie pile à l'heure de chaque créneau ; lance l'analyse et la
+    production à leur heure. Dure RESTER_MIN minutes puis se relance (RELANCER=1). Une erreur dans un tour ne
+    l'arrête jamais : elle est notée, et le tour suivant reprend."""
+    import surveillance
     budget = float(os.environ.get("RESTER_MIN") or 40) * 60
     debut = time.time()
-    if os.environ.get("RELANCER"):
-        # Signal de vie : la tâche cloud du matin relance la veille si « fin_prevue » est dépassée.
-        from datetime import timedelta
-        maintenant = etat.maintenant()
-        etat.ecrire("veille.json", {"debut": maintenant.isoformat(timespec="seconds"),
-                                    "fin_prevue": (maintenant + timedelta(seconds=budget)).isoformat(timespec="seconds")})
-        synchroniser("Veille démarrée")
-    while True:
-        synchroniser()
-        orchestrer()
-        if os.environ.get("VAPID_PRIVATE"):
+    try:
+        if os.environ.get("RELANCER"):
+            from datetime import timedelta
+            maintenant = etat.maintenant()
+            etat.ecrire("veille.json", {"debut": maintenant.isoformat(timespec="seconds"),
+                                        "fin_prevue": (maintenant + timedelta(seconds=budget)).isoformat(timespec="seconds")})
+            synchroniser("Veille démarrée")
+        n = 0
+        while True:
             try:
-                import push
-                push.recuperer_abonnes()
-                synchroniser("Abonnés aux notifications")
+                synchroniser()
+                orchestrer()
+                if os.environ.get("VAPID_PRIVATE") and n % 5 == 0:
+                    try:
+                        import push
+                        if push.recuperer_abonnes():
+                            synchroniser("Abonnés aux notifications")
+                    except Exception as e:
+                        print("Abonnés aux notifications :", e)
+                cfg = etat.config()
+                if not cfg.get("pause"):
+                    publier_dus(cfg)
+                surveillance.tour(debut_veille=debut, budget=budget)
             except Exception as e:
-                print("Abonnés aux notifications :", e)
-        cfg = etat.config()
-        if not cfg.get("pause"):
-            publier_dus(cfg)
-        reste = budget - (time.time() - debut)
-        if reste < 60:
-            break
-        pause = 300
-        p = prochain_creneau()
-        if p is not None and not cfg.get("pause"):
-            pause = min(pause, max(5, (p - etat.maintenant()).total_seconds() + 3))
-        time.sleep(min(pause, reste - 30))
-    if os.environ.get("RELANCER") and os.environ.get("GITHUB_TOKEN"):
-        try:
-            lancer_workflow("publication.yml")
-        except Exception as e:
-            etat.journal(f"Relance de la veille impossible ({e})", "erreur")
-            synchroniser("Relance impossible")
+                etat.journal(f"Veille : erreur pendant un tour, reprise dans 1 min ({str(e)[:200]})", "alerte")
+            n += 1
+            reste = budget - (time.time() - debut)
+            if reste < 60:
+                break
+            pause = 60
+            p = prochain_creneau()
+            if p is not None and not etat.config().get("pause"):
+                pause = min(pause, max(3, (p - etat.maintenant()).total_seconds() + 2))
+            time.sleep(min(pause, reste - 30))
+    finally:
+        if os.environ.get("RELANCER") and os.environ.get("GITHUB_TOKEN"):
+            for essai in range(3):
+                try:
+                    lancer_workflow("publication.yml")
+                    break
+                except Exception as e:
+                    etat.journal(f"Relance de la veille impossible ({e})", "erreur")
+                    time.sleep(20)
+            synchroniser("Fin de veille")
 
 
 if __name__ == "__main__":

@@ -75,6 +75,15 @@ def secret_facultatif(nom):
     return os.environ.get(nom, "").strip()
 
 
+def notifier_court(titre, corps, url="https://kadjiandy23-tech.github.io/jc-autopilote/"):
+    """Notification sur le téléphone seulement (sans ticket GitHub)."""
+    try:
+        import push
+        push.notifier(titre, corps[:240], url)
+    except Exception as e:
+        print("Notification impossible :", e)
+
+
 def notifier(titre, corps):
     """Prévient l'utilisateur : crée un ticket GitHub qui le mentionne (= e-mail + notification de l'appli GitHub
     sur son téléphone) et envoie la notification de l'appli. Renvoie le lien du ticket, ou None si impossible."""
@@ -93,3 +102,87 @@ def notifier(titre, corps):
                       headers={"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"},
                       json={"title": titre, "body": (f"@{qui} " if qui else "") + corps})
     return r.json().get("html_url") if r.status_code < 300 else None
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Enregistrement sûr sur GitHub (15/12). Plusieurs tâches (veille, production, analyse, tâche cloud) écrivent en
+# même temps : sans fusion, la dernière qui enregistre pouvait écraser l'avancement des autres (ex. une vidéo déjà
+# publiée revenue à « programmée » → publiée deux fois). Ici, file.json et journal.json sont FUSIONNÉS avec la
+# version en ligne avant chaque enregistrement : pour chaque vidéo, l'état le plus avancé gagne toujours.
+RANG = {"fiche": 1, "montee": 2, "programmee": 3, "echec_publication": 3, "publiee": 5, "echec": 6, "rejetee": 6}
+
+
+def changer_statut(item, statut):
+    """Tout changement d'état passe par ici : le numéro de version « v » permet à la fusion de savoir quelle copie
+    est la plus récente (ex. une vidéo reprogrammée après un créneau manqué)."""
+    item["statut"] = statut
+    item["v"] = item.get("v", 0) + 1
+    item["statut_le"] = maintenant().isoformat(timespec="seconds")
+
+
+def _priorite(i):
+    return (i.get("v", 0), RANG.get(i.get("statut"), 0))
+
+
+def fusionner_file(locale, distante):
+    # Clés ajoutées par d'autres tâches sans changer l'état (TikTok / stories par la tâche cloud) : toujours gardées.
+    ajouts = ("tiktok", "tiktok_url", "stories")
+    par_id = {i["id"]: dict(i) for i in distante}
+    ordre = [i["id"] for i in distante]
+    for i in locale:
+        d = par_id.get(i["id"])
+        if d is None:
+            par_id[i["id"]] = dict(i); ordre.append(i["id"]); continue
+        if d.get("statut") == "publiee" and i.get("statut") != "publiee":
+            gagnant, perdant = d, i  # une vidéo publiée le reste, quoi qu'il arrive (jamais deux envois)
+        elif _priorite(i) >= _priorite(d):
+            gagnant, perdant = i, d
+        else:
+            gagnant, perdant = d, i
+        g = dict(gagnant)
+        for k in ajouts:
+            if k in perdant and k not in g:
+                g[k] = perdant[k]
+        par_id[i["id"]] = g
+    return [par_id[k] for k in ordre]
+
+
+def fusionner_journal(locale, distante):
+    vus, out = set(), []
+    for x in sorted(locale + distante, key=lambda x: x.get("t", "")):
+        cle = (x.get("t"), x.get("message"))
+        if cle not in vus:
+            vus.add(cle); out.append(x)
+    return out[-300:]
+
+
+def enregistrer(message=None):
+    """Fusionne avec la version en ligne puis enregistre (3 essais). Sans effet hors de GitHub Actions."""
+    if not os.environ.get("CI"):
+        return True
+    import subprocess
+    run = lambda *c: subprocess.run(c, capture_output=True, text=True, cwd=RACINE)
+    if not run("git", "config", "user.email").stdout.strip():
+        run("git", "config", "user.name", "jc-autopilote")
+        run("git", "config", "user.email", "jc-autopilote@users.noreply.github.com")
+    for essai in range(4):
+        run("git", "fetch", "-q", "origin", "main")
+        for nom, fusion in (("file.json", fusionner_file), ("journal.json", fusionner_journal)):
+            r = run("git", "show", f"origin/main:donnees/{nom}")
+            if r.returncode == 0:
+                try:
+                    ecrire(nom, fusion(lire(nom, []), json.loads(r.stdout)))
+                except Exception as e:
+                    print("Fusion impossible pour", nom, e)
+        run("git", "add", "donnees", "contenus")
+        if run("git", "diff", "--cached", "--quiet").returncode != 0:
+            run("git", "commit", "-q", "-m", message or "Mise à jour de l'état")  # jamais de copie « sale » qui bloque la mise à jour
+        if run("git", "pull", "-q", "--rebase", "-X", "theirs", "origin", "main").returncode != 0:
+            run("git", "rebase", "--abort")  # conflit imprévu : on annule proprement et on refait un tour
+        r = run("git", "push", "-q", "origin", "HEAD:main")
+        if r.returncode == 0:
+            return True
+        print("Enregistrement GitHub refusé, nouvel essai :", r.stderr[-200:], flush=True)
+        import time
+        time.sleep(5 + 5 * essai)
+    return False

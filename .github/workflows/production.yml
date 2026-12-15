@@ -7,7 +7,7 @@ on:
     inputs:
       besoin: {description: "Nombre de vidéos à préparer", default: "4"}
 concurrency: {group: etat, cancel-in-progress: false}
-permissions: {contents: write, models: read}
+permissions: {contents: write, models: read, actions: write}
 jobs:
   produire:
     runs-on: ubuntu-latest
@@ -19,6 +19,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
       - name: Nouvelles prédications
+        continue-on-error: true  # si la recherche échoue, on fabrique quand même avec les prédications déjà en stock
         env:
           GH_TOKEN: ${{ github.token }}
         run: cd cerveau && python sources.py --max 2
@@ -43,7 +44,9 @@ jobs:
         run: cd cerveau && python -c "import etat; etat.journal('Production interrompue avant la fin (le passage suivant rattrapera le stock)', 'erreur')" || true
       - name: Enregistrer
         if: always()
-        run: |
-          git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
-          git add donnees contenus && git commit -m "Production $(date -u +%F)" || exit 0
-          git pull --rebase -X theirs && git push
+        run: cd cerveau && python -c "import etat; etat.enregistrer('Production $(date -u +%FT%H:%MZ)')"
+      - name: Gardien (la veille tourne-t-elle ?)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: cd cerveau && python gardien.py

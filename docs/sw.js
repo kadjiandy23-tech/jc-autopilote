@@ -1,5 +1,5 @@
 // Garde l'application installable et utilisable hors connexion (dernières données vues).
-const CACHE = "jc-pilote-v2";
+const CACHE = "jc-pilote-v3";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
 
 self.addEventListener("install", e => {

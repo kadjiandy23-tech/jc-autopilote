@@ -4,7 +4,7 @@ on:
   push: {paths: ["declencheur/analyse"]}
   workflow_dispatch:
 concurrency: {group: etat, cancel-in-progress: false}
-permissions: {contents: write, models: read, issues: write}
+permissions: {contents: write, models: read, issues: write, actions: write}
 jobs:
   analyser:
     runs-on: ubuntu-latest
@@ -20,8 +20,11 @@ jobs:
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: cd cerveau && python analyse.py
-      - if: always()
-        run: |
-          git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
-          git add donnees && git commit -m "Analyse $(date -u +%F)" || exit 0
-          git pull --rebase -X theirs && git push
+      - name: Enregistrer
+        if: always()
+        run: cd cerveau && python -c "import etat; etat.enregistrer('Analyse $(date -u +%F)')"
+      - name: Gardien (la veille tourne-t-elle ?)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: cd cerveau && python gardien.py

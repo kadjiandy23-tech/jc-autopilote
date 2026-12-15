@@ -138,14 +138,15 @@ def main(maximum=4):
             item["images_ambigues"] = controle_nudite(comp, sortie)
             item["video_url"] = mettre_en_ligne(comp)
             item["duree"] = round(total, 1)
-            item["statut"] = "montee"
+            etat.changer_statut(item, "montee")
             faits += 1
             etat.journal(f"{item['id']} « {item['titre']} » monté ({total:.0f} s) et mis en ligne")
         except Exception as err:
-            item["statut"] = "echec"
+            etat.changer_statut(item, "echec")
             item["erreur_montage"] = str(err)[:400]
             etat.journal(f"{item['id']} : montage refusé ({err})", "erreur")
         etat.ecrire("file.json", file)
+        etat.enregistrer(f"Montage {item['id']}")  # chaque vidéo finie est enregistrée tout de suite (suivi en direct)
 
 
 if __name__ == "__main__":

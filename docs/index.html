@@ -54,6 +54,19 @@
            padding: 10px 16px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; }
   #toast.vu { opacity: 1; }
   #installer { display: none; }
+  .sante { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+  .sante .point { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+  .vert { background: #1f9d55; } .orange { background: #d98a00; } .rougeb { background: var(--rouge); }
+  .etapes { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; }
+  .etapes span { font-size: 11.5px; padding: 3px 7px; border-radius: 10px; background: #eeeef1; color: var(--gris); }
+  .etapes span.ok { background: #e3f4ea; color: #17733f; } .etapes span.encours { background: #fff1d6; color: #8a5a00; font-weight: 700; }
+  .etapes span.ko { background: #fde4e6; color: var(--rouge); font-weight: 700; }
+  .ligne-video { border-top: 1px solid var(--ligne); padding: 10px 0; }
+  .ligne-video:first-of-type { border-top: 0; }
+  .ligne-video .t { font-weight: 600; font-size: 14.5px; }
+  .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-top: 8px; }
+  .chiffres b { display: block; font-size: 22px; color: var(--rouge); }
+  .chiffres div { font-size: 12px; color: var(--gris); background: #f8f8fa; border-radius: 10px; padding: 8px 4px; }
 </style>
 </head>
 <body>
@@ -69,7 +82,8 @@
   <section id="vue"></section>
 </main>
 <nav>
-  <button data-onglet="partager" class="actif"><b>📢</b>À partager</button>
+  <button data-onglet="accueil" class="actif"><b>🏠</b>Accueil</button>
+  <button data-onglet="partager"><b>📢</b>Partager</button>
   <button data-onglet="programme"><b>🗓️</b>Programme</button>
   <button data-onglet="resultats"><b>📈</b>Résultats</button>
   <button data-onglet="alertes"><b>⚠️</b>Alertes</button>
@@ -77,7 +91,7 @@
 <div id="toast"></div>
 <script>
 const SOURCE = "https://raw.githubusercontent.com/kadjiandy23-tech/jc-autopilote/main/donnees/";
-let donnees = {}, onglet = "partager";
+let donnees = {}, onglet = (location.hash || "#accueil").slice(1);
 const faits = JSON.parse(localStorage.getItem("faits") || "{}");
 
 const echap = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -91,9 +105,10 @@ async function lire(nom, defaut) {
 
 async function charger() {
   document.getElementById("etat").textContent = "Mise à jour…";
-  const [kits, file, stats, journal] = await Promise.all([
-    lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", [])]);
-  donnees = {kits, file, stats, journal};
+  const [kits, file, stats, journal, direct] = await Promise.all([
+    lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
+    lire("en_direct.json", {})]);
+  donnees = {kits, file, stats, journal, direct};
   document.getElementById("etat").textContent = "Mis à jour à " + new Date().toLocaleTimeString("fr-FR", {hour:"2-digit", minute:"2-digit"});
   afficher();
 }
@@ -101,7 +116,67 @@ async function charger() {
 function afficher() {
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("actif", b.dataset.onglet === onglet));
   const v = document.getElementById("vue");
-  v.innerHTML = ({partager, programme, resultats, alertes})[onglet]();
+  v.innerHTML = (({accueil, partager, programme, resultats, alertes})[onglet] || accueil)();
+}
+
+// ---------------------------------------------------------------- 🏠 Accueil : où en est-on, en un coup d'œil.
+const minutes = iso => Math.round((Date.now() - new Date(iso)) / 60000);
+const ilya = iso => { const m = minutes(iso); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : `il y a ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; };
+const dans = iso => { const m = -minutes(iso); return m <= 0 ? "maintenant" : m < 60 ? `dans ${m} min` : `dans ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; };
+const hh = iso => new Date(iso).toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit", timeZone: "Africa/Abidjan"});
+const jourDe = iso => new Date(iso).toLocaleDateString("fr-FR", {timeZone: "Africa/Abidjan"});
+
+function problemesOuverts() {
+  const j = [...(donnees.journal || [])].reverse();
+  const depuis = new Date(Date.now() - 12 * 3600e3).toISOString();
+  const reussite = x => j.some(y => y.t > x.t && y.niveau === "info" &&
+      (/Make|publi|envoi/i.test(x.message) ? /envoyé à Make|publiée/i.test(y.message) : /Nouvelle fiche|monté|Fabrication terminée/.test(y.message)));
+  return j.filter(x => x.niveau === "erreur" && x.t > depuis && !reussite(x));
+}
+
+function etapesVideo(i) {
+  const st = i.statut, rang = {fiche: 1, montee: 2, programmee: 3, echec_publication: 3, publiee: 4}[st] || 0;
+  const c = (n, txt) => `<span class="${rang > n ? "ok" : rang === n ? "encours" : ""}">${rang > n ? "✓ " : ""}${txt}</span>`;
+  let h = c(0, "Passage choisi") + c(1, "Montage") + c(2, "Programmée");
+  h += st === "echec_publication" ? `<span class="ko">⚠️ Envoi échoué (nouvel essai auto)</span>`
+     : `<span class="${rang >= 4 ? "ok" : rang === 3 ? "encours" : ""}">${rang >= 4 ? "✓ " : ""}Facebook + Instagram</span>`;
+  if (i.tiktok === "programme") h += `<span class="${rang >= 4 ? "ok" : "encours"}">${rang >= 4 ? "✓ " : ""}TikTok${i.stories ? " + stories" : ""}</span>`;
+  return `<div class="etapes">${h}</div>`;
+}
+
+function accueil() {
+  const d = donnees.direct || {}, file = donnees.file || [], kits = donnees.kits || {};
+  const maj = d.maj ? minutes(d.maj) : 999, finVeille = d.veille?.fin_prevue;
+  const veilleOk = maj <= 15 && finVeille && minutes(finVeille) < 20;
+  const pbs = problemesOuverts();
+  const couleur = !veilleOk ? "rougeb" : pbs.length ? "orange" : "vert";
+  const phrase = !veilleOk ? (d.maj ? `Surveillance silencieuse depuis ${ilya(d.maj)} — relance automatique en cours` : "Surveillance en démarrage…")
+    : pbs.length ? `Ça tourne, ${pbs.length} problème(s) en cours de réparation` : "Tout tourne normalement";
+  const travaux = d.travaux || [];
+  const enCours = travaux.map(t => `<div class="ligne-video"><div class="t">⚙️ ${echap(t.nom)} — ${echap(t.etape)}</div>
+      <div class="progression"><div style="width:${Math.round(100 * t.n / t.total)}%"></div></div>
+      <div class="meta" style="margin:0">Étape ${Math.min(t.n + 1, t.total)}/${t.total} · commencé ${ilya(t.depuis)}</div></div>`).join("");
+  const now = new Date().toISOString();
+  const aVenir = file.filter(i => ["fiche", "montee", "programmee", "echec_publication"].includes(i.statut))
+    .sort((a, b) => (a.creneau || "9") < (b.creneau || "9") ? -1 : 1).slice(0, 8);
+  const proche = aVenir.find(i => i.statut === "programmee" && i.creneau && i.creneau > now);
+  const histo = file.filter(i => i.statut === "publiee").sort((a, b) => (b.envoye_le || b.creneau || "") < (a.envoye_le || a.creneau || "") ? -1 : 1).slice(0, 8);
+  const st = d.stock || {};
+  return `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
+      <div class="meta" style="margin:6px 0 0">Dernier contrôle ${d.maj ? ilya(d.maj) : "—"} · la surveillance vérifie tout chaque minute</div>
+      ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
+      <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => ["fiche", "montee"].includes(i.statut)).length}</b>en préparation</div>
+        <div><b>${file.filter(i => i.statut === "publiee" && (i.envoye_le || "").slice(0, 10) === now.slice(0, 10)).length}</b>publiées aujourd'hui</div></div></div>
+    <div class="carte"><h2>⏭️ Prochaine publication</h2>${proche ? `<div class="t" style="font-weight:600">${echap(proche.titre)}</div>
+      <div class="meta" style="margin:2px 0 0">${hh(proche.creneau)} (${dans(proche.creneau)}) · Facebook + Instagram${proche.tiktok ? " + TikTok" + (proche.stories ? " + stories" : "") : ""}</div>`
+      : `<div class="meta">Aucune vidéo programmée pour l'instant — la fabrication est relancée automatiquement.</div>`}</div>
+    <div class="carte"><h2>⚙️ En cours maintenant</h2>${enCours || `<div class="meta" style="margin:0">Aucune fabrication en cours. La veille publie aux heures prévues.</div>`}</div>
+    <div class="carte"><h2>🗓️ Programmées et en préparation</h2>${aVenir.length ? aVenir.map(i => `<div class="ligne-video">
+      <div class="t">${echap(i.titre)}</div><div class="meta" style="margin:0">${i.creneau ? (jourDe(i.creneau) === jourDe(now) ? "Aujourd'hui " : heure(i.creneau).split(" ").slice(0, 3).join(" ") + " ") + hh(i.creneau) : "Heure attribuée dès qu'elle est prête"}</div>
+      ${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Rien en préparation.</div>`}</div>
+    <div class="carte"><h2>📜 Historique</h2>${histo.length ? histo.map(i => `<div class="ligne-video">
+      <div class="t">${kits[i.id]?.lien ? `<a href="${echap(kits[i.id].lien)}" target="_blank" rel="noopener">${echap(i.titre)}</a>` : echap(i.titre)}</div>
+      <div class="meta" style="margin:0">Publiée ${heure(i.envoye_le || i.creneau)}</div>${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Aucune publication encore.</div>`}</div>`;
 }
 
 function partager() {
@@ -185,7 +260,8 @@ function alertes() {
       `<tr><td style="white-space:nowrap">${heure(x.t)}</td><td>${echap(x.message)}</td></tr>`).join("")}</table></div>`;
 }
 
-document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; afficher(); scrollTo(0, 0); });
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; history.replaceState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); });
+setInterval(() => { if (!document.hidden) charger(); }, 60000);  // mise à jour automatique chaque minute
 
 // Installation sur l'écran d'accueil (Android/Chrome). Sur iPhone : Partager > « Sur l'écran d'accueil ».
 let invite;

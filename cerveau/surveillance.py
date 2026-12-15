@@ -1,0 +1,155 @@
+"""Surveillance — appelée CHAQUE MINUTE par la veille (publication.py).
+
+1. Regarde ce qui tourne sur GitHub (production, analyse) et à quelle étape → donnees/en_direct.json, que la page
+   d'accueil de l'appli affiche (« où en est-on ? »).
+2. Détecte les travaux qui viennent de finir : réussite → notification « vidéos prêtes » ; échec ou arrêt →
+   notification + réparation.
+3. Réparation automatique du stock : s'il manque des vidéos pour les créneaux d'aujourd'hui et de demain et que
+   rien n'est en train d'en fabriquer, relance la production (au plus une fois toutes les 40 min, 10 fois par jour).
+   Une production qui échoue est donc relancée toute seule, sans attendre le passage suivant.
+"""
+import json
+import os
+from datetime import datetime, timedelta
+
+import requests
+
+import etat
+
+DEPOT = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
+SITE = "https://kadjiandy23-tech.github.io/jc-autopilote/"
+NOMS = {"production.yml": "Fabrication des vidéos", "analyse.yml": "Analyse des résultats", "essai.yml": "Essai"}
+ETAPES = {"Nouvelles prédications": "Recherche de nouvelles prédications",
+          "Cerveau éditorial": "Choix des meilleurs passages (IA)",
+          "Montage et mise en ligne": "Montage des vidéos",
+          "Enregistrer": "Enregistrement", "Signaler un échec": "Signalement d'un problème"}
+
+
+def _api(chemin):
+    r = requests.get(f"https://api.github.com/repos/{DEPOT}/{chemin}", timeout=20,
+                     headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                              "Accept": "application/vnd.github+json"})
+    r.raise_for_status()
+    return r.json()
+
+
+def travaux_github():
+    """(en cours, terminés récemment) pour les workflows de fabrication/analyse."""
+    runs = _api("actions/runs?per_page=20").get("workflow_runs", [])
+    en_cours, finis = [], []
+    for r in runs:
+        fichier = r.get("path", "").split("/")[-1]
+        if fichier not in NOMS:
+            continue
+        if r["status"] in ("queued", "in_progress", "waiting", "pending", "requested"):
+            info = {"id": r["id"], "nom": NOMS[fichier], "fichier": fichier, "depuis": r.get("run_started_at") or r["created_at"],
+                    "url": r["html_url"], "etape": "En attente de démarrage", "n": 0, "total": 1}
+            if r["status"] == "in_progress":
+                try:
+                    etapes = [s for j in _api(f"actions/runs/{r['id']}/jobs").get("jobs", []) for s in j.get("steps", [])]
+                    utiles = [s for s in etapes if not s["name"].startswith(("Set up", "Post ", "Complete"))]
+                    actuelle = next((s for s in utiles if s["status"] == "in_progress"), None)
+                    faites = sum(1 for s in utiles if s["status"] == "completed")
+                    info.update(n=faites, total=max(1, len(utiles)),
+                                etape=ETAPES.get(actuelle["name"], "Préparation") if actuelle else "Préparation",
+                                etape_depuis=actuelle.get("started_at") if actuelle else None)
+                except Exception as e:
+                    info["etape"] = f"en cours ({str(e)[:60]})"
+            en_cours.append(info)
+        else:
+            finis.append({"id": r["id"], "fichier": fichier, "nom": NOMS[fichier], "conclusion": r.get("conclusion"),
+                          "fin": r.get("updated_at"), "url": r["html_url"]})
+    return en_cours, finis
+
+
+def stock():
+    file = etat.lire("file.json", [])
+    now = etat.maintenant()
+    aujourd_hui = [c for c in etat.prochains_creneaux(0) if c.date() == now.date()]
+    prog = [i for i in file if i.get("statut") == "programmee" and i.get("creneau")
+            and datetime.fromisoformat(i["creneau"]) > now]
+    pretes = [i for i in file if i.get("statut") == "montee" and not i.get("creneau")]
+    fiches = [i for i in file if i.get("statut") == "fiche"]
+    return {"creneaux_restants": len(aujourd_hui), "programmees": len(prog), "pretes": len(pretes),
+            "en_montage": len(fiches), "besoin": len(aujourd_hui) + len(etat.config()["creneaux"])}
+
+
+def reparer(en_cours, st, memo):
+    """Relance la production s'il manque des vidéos et que rien n'en fabrique."""
+    import publication
+    if etat.config().get("pause") or any(t["fichier"] == "production.yml" for t in en_cours):
+        return None
+    dispo = st["programmees"] + st["pretes"] + st["en_montage"]
+    if dispo >= st["besoin"]:
+        return None
+    now = etat.maintenant()
+    jour = now.date().isoformat()
+    rep = memo.setdefault("reparations", {})
+    if rep.get("jour") != jour:
+        rep.clear(); rep["jour"] = jour; rep["nombre"] = 0
+    derniere = rep.get("derniere")
+    if derniere and now - datetime.fromisoformat(derniere) < timedelta(minutes=40):
+        return None
+    if rep["nombre"] >= 10:
+        return None
+    publication.lancer_workflow("production.yml")
+    rep["nombre"] += 1
+    rep["derniere"] = now.isoformat(timespec="seconds")
+    msg = (f"Réparation automatique : {dispo} vidéo(s) disponible(s) pour {st['besoin']} créneaux "
+           f"(aujourd'hui + demain) → fabrication relancée")
+    etat.journal(msg, "alerte" if st["programmees"] < st["creneaux_restants"] else "info")
+    return msg
+
+
+def tour(debut_veille=None, budget=None):
+    if not (os.environ.get("CI") and os.environ.get("GITHUB_TOKEN")):
+        return
+    memo = etat.lire("orchestre.json", {})
+    vus = set(memo.get("runs_vus", []))
+    try:
+        en_cours, finis = travaux_github()
+    except Exception as e:
+        en_cours, finis = [], []
+        print("API GitHub indisponible :", e)
+    premier = not vus
+    for f in finis:
+        if f["id"] in vus:
+            continue
+        vus.add(f["id"])
+        if premier:
+            continue  # premier passage : on mémorise sans renotifier l'historique
+        if f["conclusion"] == "success":
+            if f["fichier"] == "production.yml":
+                st = stock()
+                etat.notifier_court("🎬 Vidéos prêtes", f"Fabrication terminée : {st['programmees'] + st['pretes']} vidéo(s) "
+                                    f"en stock pour les prochains créneaux.")
+                etat.journal(f"Fabrication terminée avec succès ({st['programmees'] + st['pretes']} vidéo(s) en stock)")
+        elif f["conclusion"] in ("failure", "cancelled", "timed_out"):
+            etat.journal(f"{f['nom']} : arrêt anormal ({f['conclusion']}). Réparation automatique en cours.", "erreur")
+    memo["runs_vus"] = sorted(vus)[-60:]
+    st = stock()
+    reparation = None
+    try:
+        reparation = reparer(en_cours, st, memo)
+    except Exception as e:
+        etat.journal(f"Réparation automatique impossible ({str(e)[:150]})", "erreur")
+    etat.ecrire("orchestre.json", memo)
+
+    now = etat.maintenant()
+    file = etat.lire("file.json", [])
+    prochaine = min((i for i in file if i.get("statut") == "programmee" and i.get("creneau")),
+                    key=lambda i: i["creneau"], default=None)
+    direct = {
+        "veille": etat.lire("veille.json", {}),
+        "travaux": en_cours,
+        "stock": st,
+        "prochaine": {k: prochaine.get(k) for k in ("id", "titre", "creneau")} if prochaine else None,
+        "derniere_reparation": memo.get("reparations", {}).get("derniere"),
+    }
+    ancien = etat.lire("en_direct.json", {})
+    change = {k: v for k, v in ancien.items() if k != "maj"} != json.loads(json.dumps(direct))
+    vieux = not ancien.get("maj") or now - datetime.fromisoformat(ancien["maj"]) > timedelta(minutes=10)
+    if change or vieux or reparation:  # écrit seulement quand quelque chose bouge (+ signe de vie toutes les 10 min)
+        direct["maj"] = now.isoformat(timespec="seconds")
+        etat.ecrire("en_direct.json", direct)
+        etat.enregistrer("Suivi en direct")

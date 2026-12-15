@@ -1,7 +1,7 @@
 """Le cerveau IA, en version gratuite.
 
 1er choix : Google Gemini (offre gratuite, clé GEMINI_API_KEY dans les secrets GitHub).
-Secours : GitHub Models, s'il redevient disponible.
+Secours : GitHub Models (plusieurs familles de modèles), puis un second tour après une minute.
 """
 import json
 import os
@@ -45,19 +45,26 @@ def _gemini(messages, modele=None):
 
 
 def demander(systeme, utilisateur):
+    """Plusieurs méthodes en cascade : si l'une échoue, on passe à la suivante, sans jamais bloquer.
+    1) les modèles Gemini gratuits (chacun a son propre quota) ;
+    2) GitHub Models : plusieurs familles de modèles (OpenAI, Meta, Mistral…), chacune avec son quota ;
+    3) si tout est saturé, on attend un peu et on refait UN tour complet (les quotas « par minute » se libèrent).
+    Durée maximale : ~10 min par demande, pour ne jamais bloquer toute la production."""
     ia = etat.config().get("ia", {})
     messages = [{"role": "system", "content": systeme}, {"role": "user", "content": utilisateur}]
     erreurs = []
-    fin = time.time() + 480  # jamais plus de 8 min pour une seule demande (sinon la production entière se bloque)
-    if os.environ.get("GEMINI_API_KEY"):
-        # Chaque modèle Gemini gratuit a son propre quota : quand l'un est épuisé (429), on passe au suivant.
-        modeles = ia.get("gemini_modeles", ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash",
-                                             "gemini-2.5-flash-lite"])
-        for modele in modeles:
-            if time.time() > fin:
-                break
-            for essai in range(2):
-                global _dernier
+    fin = time.time() + 600
+    geminis = ia.get("gemini_modeles", ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash",
+                                         "gemini-2.5-flash-lite", "gemini-2.0-flash"])
+    githubs = ia.get("modeles_secours_liste", [ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini"),
+                      "openai/gpt-4o-mini", "openai/gpt-4o", "meta/Llama-3.3-70B-Instruct",
+                      "mistral-ai/mistral-small-2503", "microsoft/Phi-4"])
+    global _dernier
+    for tour in range(2):
+        if os.environ.get("GEMINI_API_KEY"):
+            for modele in geminis:
+                if time.time() > fin:
+                    break
                 attente = _INTERVALLE - (time.time() - _dernier)
                 if attente > 0:
                     time.sleep(attente)  # offre gratuite : quelques demandes par minute seulement
@@ -65,24 +72,20 @@ def demander(systeme, utilisateur):
                     _dernier = time.time()
                     return _gemini(messages, modele)
                 except Exception as e:
-                    erreurs.append(f"{modele}: {e}")
-                    if "429" in str(e) or "404" in str(e):
-                        break  # quota de ce modèle épuisé → modèle suivant tout de suite
-                    time.sleep(20 * (essai + 1))
-    for modele in (ia.get("modele", "openai/gpt-4.1"), ia.get("modele_secours", "openai/gpt-4.1-mini")):
-        for essai in range(3):
-            if time.time() > fin + 240:
-                break
-            try:
-                return _github(messages, modele)
-            except RuntimeError:
-                erreurs.append(f"{modele}: quota atteint")
-                break  # quota atteint pour ce modèle → modèle suivant
-            except (requests.RequestException, ValueError, KeyError) as e:
-                erreurs.append(f"{modele}: {e}")
-                time.sleep(10 * (essai + 1))
-    erreurs = list(dict.fromkeys(erreurs))  # garder aussi la vraie erreur de Gemini, pas seulement les secours
-    raise RuntimeError(" | ".join(erreurs[:3] + erreurs[-2:]) or "aucune IA disponible (clé GEMINI_API_KEY manquante)")
+                    erreurs.append(f"{modele}: {str(e)[:120]}")
+        if os.environ.get("GITHUB_TOKEN"):
+            for modele in githubs:
+                if time.time() > fin:
+                    break
+                try:
+                    return _github(messages, modele)
+                except Exception as e:
+                    erreurs.append(f"{modele}: {str(e)[:120]}")
+        if time.time() + 75 > fin:
+            break
+        time.sleep(60)  # tout est saturé : on laisse passer la minute de quota, puis dernier tour
+    erreurs = list(dict.fromkeys(erreurs))
+    raise RuntimeError(" | ".join(erreurs[:2] + erreurs[-2:]) or "aucune IA disponible (clés manquantes)")
 
 
 def demander_json(systeme, utilisateur):

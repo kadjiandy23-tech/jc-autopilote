@@ -13,7 +13,7 @@ permissions: {contents: write, models: read, issues: write, actions: write}
 jobs:
   publier:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +33,9 @@ jobs:
           python partage.py
       - name: Enregistrer
         if: always()
-        run: |
-          git config user.name "jc-autopilote"; git config user.email "jc-autopilote@users.noreply.github.com"
-          git add donnees contenus && git commit -m "Publication $(date -u +%FT%H:%MZ)" || exit 0
-          git pull --rebase -X theirs && git push
+        run: cd cerveau && python -c "import etat; etat.enregistrer('Publication $(date -u +%FT%H:%MZ)')"
+      - name: Relance de secours si la veille a planté
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publication.yml --repo ${{ github.repository }} || true

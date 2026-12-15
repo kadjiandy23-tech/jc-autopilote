@@ -349,6 +349,8 @@ def main(besoin=4):
             info["utilise"] += clips
             crees += 1
             etat.journal(f"Nouvelle fiche {ident} « {p['titre']} » ({duree:.0f} s, {len(rejetees)} corrections écartées)")
+            etat.ecrire("sources.json", reg); etat.ecrire("file.json", file)
+            etat.enregistrer(f"Fiche {ident}")  # enregistrée tout de suite : rien n'est perdu si la suite plante
           except Exception as err:
             etat.journal(f"Extrait « {p.get('titre')} » abandonné : {str(err)[:200]}", "alerte")
     etat.ecrire("sources.json", reg)
