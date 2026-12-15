@@ -1,18 +1,13 @@
 [
  {
   "t": "2026-12-15T14:51:42+00:00",
-  "niveau": "alerte",
-  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 1/4 fiche(s). IA utilisées : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
- },
- {
-  "t": "2026-12-15T14:51:42+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T14:51:42+00:00",
   "niveau": "info",
   "message": "Cerveau : 1 fiche(s) en 53 min · IA : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
+ },
+ {
+  "t": "2026-12-15T14:51:42+00:00",
+  "niveau": "alerte",
+  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 1/4 fiche(s). IA utilisées : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
  },
  {
   "t": "2026-12-15T14:52:54+00:00",
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T23:18:34+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 70 min · IA : qwen/qwen3.8-27b ×19 (1 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×1 (2 s)"
+ },
+ {
+  "t": "2026-12-15T23:19:45+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (5 vidéo(s) en stock)"
  }
 ]
