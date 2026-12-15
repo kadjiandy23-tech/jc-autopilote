@@ -433,5 +433,10 @@
   "t": "2026-12-14T23:05:07+00:00",
   "niveau": "info",
   "message": "Metricool : 0 Reels Facebook, 0 Reels Instagram, 25 vidéos de Sanogo nouvelles (dont 21 clips)"
+ },
+ {
+  "t": "2026-12-15T06:33:01+00:00",
+  "niveau": "info",
+  "message": "TikTok : aucune vidéo aujourd'hui"
  }
 ]
