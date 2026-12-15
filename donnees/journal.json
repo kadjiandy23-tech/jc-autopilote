@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-14T18:07:21+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour UUw9kE8TySQ : openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T20:46:40+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : LA LOUANGE QUE TOUS LES PRISONNIERS ONT ENTENDUE"
- },
- {
   "t": "2026-12-14T20:49:54+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0003 « Quand la famille te blesse » (32 s, 0 corrections écartées)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-15T13:48:57+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T13:54:09+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : 3 ATTAQUES DE L’ENNEMI QUI DÉTRUISENT TA VIE"
+ },
+ {
+  "t": "2026-12-15T13:54:41+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
