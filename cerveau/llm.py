@@ -118,7 +118,11 @@ def modeles_disponibles(base, cle, preferes):
         else:
             gardes = [m for m in preferes if m in ids]
             autres = [m for m in ids if m not in gardes and not any(x in m.lower() for x in EXCLUS)]
-            autres.sort(key=lambda m: -max([int(n) for n in re.findall(r"(\d+)b", m.lower())] or [0]))
+            def milliards(m):
+                return max([float(n) for n in re.findall(r"(\d+(?:\.\d+)?)b", m.lower())] or [0])
+            # Qualité : jamais de petit modèle (< 20 milliards de paramètres) pour choisir nos passages.
+            autres = [m for m in autres if milliards(m) == 0 or milliards(m) >= 20]
+            autres.sort(key=lambda m: -milliards(m))
             _DISPO[base] = gardes + autres[:4]
     return _DISPO[base]
 
