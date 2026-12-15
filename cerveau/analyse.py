@@ -142,6 +142,10 @@ def main():
                  f"{len(gagnants)} gagnant(s)")
     if now.weekday() == 6:
         rapport_hebdo(hist, lecons, file)
+    try:  # la tâche cloud l'a déjà lancée à 23 h ; on la refait ici au cas où (aucune donnée inventée)
+        __import__("concurrence").main()
+    except Exception as err:
+        etat.journal(f"Veille concurrentielle indisponible : {str(err)[:200]}", "alerte")
     quotas_du_mois(file)
     alertes_du_jour(file)
 

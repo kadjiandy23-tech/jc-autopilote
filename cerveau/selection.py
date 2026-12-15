@@ -538,6 +538,14 @@ def main(besoin=4):
     erreurs = erreurs_recentes()
     if erreurs:
         lecons = {"erreurs_a_eviter (nos rejets récents, ne les refais pas)": erreurs, **lecons}
+    # Veille concurrentielle (Mission 2) : ce qui marche chez des pages comparables, en SUJETS et ANGLES seulement
+    # (jamais copier leur texte ni leur vidéo). Faits mesurés + hypothèses avec niveau de confiance.
+    veille = etat.lire("veille_concurrence.json", {})
+    if veille.get("opportunites"):
+        lecons["veille_concurrence (pages comparables ; inspire-toi du SUJET, ne copie jamais)"] = {
+            "opportunites": [{k: o.get(k) for k in ("theme", "pourquoi", "confiance")} for o in veille["opportunites"][:3]],
+            "faits": veille.get("faits", [])[:4],
+            "hypotheses": veille.get("hypotheses", [])[:3]}
     # Numéro : on regarde AUSSI les fiches déjà écrites dans contenus/ (15/12 : deux fabrications ont créé chacune
     # une JC-AUTO-0018 ; la 2e a écrasé la vidéo de la 1re → légende et vidéo ne correspondaient plus).
     deja = [int(p.stem.split("-")[-1]) for p in (etat.RACINE / "contenus").glob("JC-AUTO-*.json")
@@ -550,6 +558,13 @@ def main(besoin=4):
     for i, g in enumerate(lecons.get("gagnants", [])[:max(1, besoin // 2)]):
         if g.get("theme") in experiences.VARIABLES["theme"] and i < len(lot):
             lot[i]["theme"] = g["theme"]
+    # Une place par lot pour la meilleure opportunité observée chez les concurrents (confiance moyenne ou élevée),
+    # en dernière position pour ne pas écraser les gagnants ni les tests du moteur d'expériences.
+    opp = [o for o in veille.get("opportunites", []) if o.get("confiance") in ("moyenne", "élevée")
+           and o.get("theme") in experiences.VARIABLES["theme"]]
+    if opp and len(lot) >= 3:
+        lot[-1]["theme"] = opp[0]["theme"]
+        lot[-1]["origine"] = "veille concurrentielle"
     for vid, info in sorted(reg.items(), key=lambda kv: -sources.score_succes(kv[0])):  # les plus populaires d'abord
         if crees >= besoin or info.get("epuise"):
             continue
@@ -609,6 +624,16 @@ def main(besoin=4):
             if not conforme:
                 etat.journal(f"Extrait « {p.get('titre')} » écarté par la relecture : {raison}")
                 continue
+            # Notation avant production (Mission 2) : 9 notes justifiées, faiblesses et corrections, jamais une
+            # promesse de viralité. On n'écarte que l'évidemment faible (accroche nulle, Jésus absent, moyenne < 4,5).
+            import notation
+            note = notation.noter(texte, duree, p.get("titre", ""), p.get("legende", ""),
+                                  p.get("texte_ouverture", ""), etiq.get("theme", ""),
+                                  [i.get("titre", "") for i in file[-20:]], veille)
+            if note["bloquant"]:
+                etat.journal(f"Extrait « {p.get('titre')} » écarté par la notation : {note['bloquant']} "
+                             f"({'; '.join(note['faiblesses'][:2])})")
+                continue
             etiq["format_visuel"] = lot[min(crees, len(lot) - 1)].get("format_visuel", "cadre rouge")
             subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"], cwd=etat.RACINE, capture_output=True)
             while (etat.RACINE / "contenus" / f"JC-AUTO-{numero:04d}.json").exists():
@@ -624,13 +649,16 @@ def main(besoin=4):
                      "mots": f"donnees/transcriptions/{vid}.json", "ambiance": p.get("ambiance", "solennel"),
                      "legende": p["legende"], "commentaire": p.get("commentaire", ""), "hashtags": f"{etat.config()['legende']['hashtags_base']} #{p['theme']}",
                      "corrections": gardees2, "texte_final": texte, "etiquettes": etiq,
-                     "format_visuel": etiq["format_visuel"]}
+                     "format_visuel": etiq["format_visuel"], "notation": note}
             (etat.RACINE / "contenus" / f"{ident}.json").write_text(json.dumps(fiche, ensure_ascii=False, indent=1),
                                                                     encoding="utf-8")
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
                          "commentaire": p.get("commentaire", ""),
                          "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq,
                          "debut_passage": round(min(c[0] for c in clips), 1), "v": 1,
+                         "notation": {"moyenne": note["moyenne"],
+                                      "notes": {k: v["note"] for k, v in note["notes"].items()},
+                                      "faiblesses": note["faiblesses"][:3]},
                          "statut_le": etat.maintenant().isoformat(timespec="seconds")})
             info["utilise"] += clips
             crees += 1
