@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-14T20:49:54+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0003 « Quand la famille te blesse » (32 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-14T20:52:41+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0003 « Quand la famille te blesse » monté (41 s) et mis en ligne"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T13:54:41+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
+ },
+ {
+  "t": "2026-12-15T13:55:15+00:00",
+  "niveau": "erreur",
+  "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
  }
 ]
