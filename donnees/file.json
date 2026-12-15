@@ -1592,8 +1592,7 @@
     }
    ],
    "le": "2026-12-15T18:36:26+00:00"
-  },
-  "prevision": 0.898
+  }
  },
  {
   "id": "JC-AUTO-0017",
@@ -1749,8 +1748,7 @@
     }
    ],
    "le": "2026-12-15T18:40:14+00:00"
-  },
-  "prevision": 0.923
+  }
  },
  {
   "id": "JC-AUTO-0019",
@@ -1893,7 +1891,7 @@
  {
   "id": "JC-AUTO-0020",
   "titre": "ARRÊTE DE TE SENTIR LIMITÉ !",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus est le chemin de ta faveur. 🙏",
   "commentaire": "Et toi, attends-tu une introduction pour avancer ? Rejoins la communauté Jeune Chrétien pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #carrière",
@@ -1902,7 +1900,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 201.5,
-  "v": 1,
-  "statut_le": "2026-12-15T18:14:06+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T18:43:38+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (1.5 Mbit/s) ; image figée 16 s sur 33 s"
  }
 ]
