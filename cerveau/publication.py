@@ -7,6 +7,7 @@
    Instagram, et poste le premier commentaire de la Page sous chaque vidéo avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
 Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le journal.
 """
+import json
 import os
 import time
 from datetime import datetime
@@ -87,39 +88,55 @@ def synchroniser(message=None):
             break
 
 
-def main():
-    cfg = etat.config()
-    if cfg.get("pause"):
-        print("Pause activée : aucune publication.")
+AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "13:30")]  # heures UTC = Abidjan
+
+
+def lancer_workflow(fichier):
+    """Lance un workflow du dépôt. Avec le jeton GitHub de la tâche, seul ce type de lancement (« dispatch ») est
+    autorisé à démarrer un autre workflow : c'est ce qui rend le système autonome sans le planificateur de GitHub."""
+    depot = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
+    r = requests.post(f"https://api.github.com/repos/{depot}/actions/workflows/{fichier}/dispatches", timeout=30,
+                      headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                               "Accept": "application/vnd.github+json"}, json={"ref": "main"})
+    if r.status_code >= 300:
+        raise RuntimeError(f"{r.status_code} {r.text[:200]}")
+
+
+def orchestrer():
+    """Chef d'orchestre : lance l'analyse (23 h 30) et la production (00 h 05, 13 h 30) une fois par jour."""
+    if not (os.environ.get("CI") and os.environ.get("GITHUB_TOKEN")):
         return
-    # Durée pendant laquelle ce passage peut rester à attendre les créneaux suivants (un déclencheur du matin
-    # couvre 08 h, 10 h et 12 h ; celui de midi couvre 14 h). Par défaut 40 min.
-    budget = float(os.environ.get("RESTER_MIN") or 40) * 60
-    debut = time.time()
-    synchroniser()
+    from datetime import timedelta
+    now = etat.maintenant()
+    fait = etat.lire("orchestre.json", {})
+    for fichier, heure in AGENDA:
+        h, m = map(int, heure.split(":"))
+        moment = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        cle = f"{fichier} {heure}"
+        if moment <= now < moment + timedelta(hours=3) and fait.get(cle) != now.date().isoformat():
+            try:
+                lancer_workflow(fichier)
+                fait[cle] = now.date().isoformat()
+                etat.ecrire("orchestre.json", fait)
+                etat.journal(f"Chef d'orchestre : {fichier} lancé ({heure})")
+                synchroniser(f"Orchestre {cle}")
+            except Exception as e:
+                etat.journal(f"Chef d'orchestre : impossible de lancer {fichier} ({e})", "erreur")
+
+
+def publier_dus(cfg):
+    """Attribue les créneaux du jour aux vidéos prêtes, puis envoie à Make celles dont l'heure est arrivée."""
     file = etat.lire("file.json", [])
+    avant = json.dumps(file, sort_keys=True)
     attribuer_creneaux(file, cfg)
-    etat.ecrire("file.json", file)  # créneaux attribués enregistrés avant l'attente
-    synchroniser("Plan du jour")
-    while True:
-        file = etat.lire("file.json", [])
-        a_venir = sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
-                         key=lambda i: i["creneau"])
-        if not a_venir:
-            break
-        item = a_venir[0]
-        attente = (datetime.fromisoformat(item["creneau"]) - etat.maintenant()).total_seconds()
-        if attente > 40 * 60 and time.time() - debut + attente > budget:
-            break  # créneau trop lointain pour ce passage : un prochain s'en chargera
-        if attente > 0:
-            print(f"{item['id']} : attente de {attente / 60:.1f} min jusqu'à {item['creneau']}", flush=True)
-            time.sleep(attente + 5)
-        synchroniser()  # relire l'état le plus récent avant d'agir
-        file = etat.lire("file.json", [])
-        item = next((i for i in file if i["id"] == item["id"]), None)
-        if not item or item["statut"] != "programmee":
-            continue
+    if json.dumps(file, sort_keys=True) != avant:
+        etat.ecrire("file.json", file)
+        synchroniser("Plan du jour")
+    for item in sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
+                       key=lambda i: i["creneau"]):
         now = etat.maintenant()
+        if datetime.fromisoformat(item["creneau"]) > now:
+            break
         retard = (now - datetime.fromisoformat(item["creneau"])).total_seconds()
         if retard > 90 * 60:
             item["statut"] = "montee"  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
@@ -142,6 +159,41 @@ def main():
         except Exception as e:
             etat.journal(f"Notification de partage impossible ({e})", "alerte")
         synchroniser(f"Publication {item['id']}")
+        file = etat.lire("file.json", [])
+
+
+def prochain_creneau():
+    file = etat.lire("file.json", [])
+    heures = [datetime.fromisoformat(i["creneau"]) for i in file if i["statut"] == "programmee" and i.get("creneau")]
+    return min(heures) if heures else None
+
+
+def main():
+    """Veille active : toutes les ~5 min (et pile à l'heure de chaque créneau), publie ce qui est dû et lance
+    l'analyse / la production à leur heure. Dure RESTER_MIN minutes ; avec RELANCER=1, relance un passage identique
+    à la fin → le système tourne en continu, même si le planificateur de GitHub ne déclenche rien."""
+    budget = float(os.environ.get("RESTER_MIN") or 40) * 60
+    debut = time.time()
+    while True:
+        synchroniser()
+        orchestrer()
+        cfg = etat.config()
+        if not cfg.get("pause"):
+            publier_dus(cfg)
+        reste = budget - (time.time() - debut)
+        if reste < 60:
+            break
+        pause = 300
+        p = prochain_creneau()
+        if p is not None and not cfg.get("pause"):
+            pause = min(pause, max(5, (p - etat.maintenant()).total_seconds() + 3))
+        time.sleep(min(pause, reste - 30))
+    if os.environ.get("RELANCER") and os.environ.get("GITHUB_TOKEN"):
+        try:
+            lancer_workflow("publication.yml")
+        except Exception as e:
+            etat.journal(f"Relance de la veille impossible ({e})", "erreur")
+            synchroniser("Relance impossible")
 
 
 if __name__ == "__main__":

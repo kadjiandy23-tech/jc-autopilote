@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 # File d'attente à part : la production de nuit (jusqu'à 5 h 40) ne bloque plus jamais une publication.
 concurrency: {group: publication, cancel-in-progress: false}
-permissions: {contents: write, models: read, issues: write}
+permissions: {contents: write, models: read, issues: write, actions: write}
 jobs:
   publier:
     runs-on: ubuntu-latest
@@ -23,6 +23,7 @@ jobs:
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           RESTER_MIN: ${{ github.event_name == 'schedule' && '40' || '330' }}
+          RELANCER: ${{ github.event_name != 'schedule' && '1' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
