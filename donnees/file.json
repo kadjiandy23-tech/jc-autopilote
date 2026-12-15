@@ -43,7 +43,7 @@
  {
   "id": "JC-AUTO-0004",
   "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
-  "statut": "montee",
+  "statut": "publiee",
   "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
   "commentaire": "Avoir honte du regard des hommes mais ignorer le regard de Dieu : comment changes-tu cette habitude aujourd'hui ? Rejoins la communauté Jeune Chrétien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #purete",
@@ -56,12 +56,15 @@
   },
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0004_compresse.mp4",
-  "duree": 51.0
+  "duree": 51.0,
+  "prevision": 0.0,
+  "creneau": "2026-12-15T08:00:00+00:00",
+  "envoye_le": "2026-12-15T08:00:05+00:00"
  },
  {
   "id": "JC-AUTO-0005",
   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
   "commentaire": "Jésus a le pouvoir royal d'annuler toutes les condamnations sur ta vie. Reçois Sa grâce aujourd'hui. Abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pardon",
@@ -75,7 +78,9 @@
   },
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0005_compresse.mp4",
-  "duree": 45.8
+  "duree": 45.8,
+  "prevision": 0.0,
+  "creneau": "2026-12-15T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0006",

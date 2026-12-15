@@ -440,8 +440,13 @@
   "message": "TikTok : aucune vidéo aujourd'hui"
  },
  {
-  "t": "2026-12-15T07:43:22+00:00",
+  "t": "2026-12-15T07:42:02+00:00",
   "niveau": "info",
-  "message": "Analyse du jour : 0 Reels mesurés, médiane 0, 0 gagnant(s)"
+  "message": "Plan du jour : 08h00 JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » (note +0.00) · 12h00 JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » (note +0.00)"
+ },
+ {
+  "t": "2026-12-15T08:00:05+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]

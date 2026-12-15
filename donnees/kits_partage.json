@@ -65,5 +65,91 @@
     "fait": false
    }
   ]
+ },
+ "JC-AUTO-0004": {
+  "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+  "lien": "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab",
+  "date": "2026-12-15",
+  "partages": [
+   {
+    "groupe": "Groupe chrétiens",
+    "url_groupe": "",
+    "message": "Tu penses être seul quand tu fermes ta porte, mais Jésus est déjà là avec un regard plein d'amour. Et si Sa présence devenait ta plus grande force aujourd'hui ?",
+    "fait": false
+   },
+   {
+    "groupe": "Actualité Gospel",
+    "url_groupe": "",
+    "message": "On se cache souvent pour nos faiblesses, oubliant que le regard de Jésus ne condamne pas mais relève. As-tu déjà ressenti cet amour qui purifie le cœur ?",
+    "fait": false
+   },
+   {
+    "groupe": "LES AMOUREUX DE JÉSUS-CHRIST",
+    "url_groupe": "",
+    "message": "Même dans le secret, Dieu te voit et Il ne te tourne jamais le dos. Comment renouer avec cette paix qui change tout ?",
+    "fait": false
+   },
+   {
+    "groupe": "Les amis qui aiment pasteur mohamed sanogo",
+    "url_groupe": "",
+    "message": "Fermer les volets ne cache rien à Celui qui sonde les cœurs avec douceur. Veux-tu découvrir comment Sa grâce nous donne la force de vaincre ?",
+    "fait": false
+   },
+   {
+    "groupe": "Jesus christ",
+    "url_groupe": "",
+    "message": "Il n'y a pas de secret trop lourd pour l'amour de Jésus. Es-tu prêt à laisser Sa lumière éclairer tes zones d'ombre ?",
+    "fait": false
+   },
+   {
+    "groupe": "CHRÉTIENS DE TOUTES LES NATIONS",
+    "url_groupe": "",
+    "message": "On essaie souvent de lutter seul dans notre coin, mais c'est dans Sa présence qu'on trouve la vraie victoire. As-tu pris ce temps avec Lui aujourd'hui ?",
+    "fait": false
+   },
+   {
+    "groupe": "L'Évangile de Dieu",
+    "url_groupe": "",
+    "message": "Jésus te connaît par cœur et Il t'aime exactement là où tu es. Qu'est-ce qui t'empêche de Lui ouvrir toutes les pièces de ta vie ?",
+    "fait": false
+   },
+   {
+    "groupe": "Prêcher l'Évangile du Royaume",
+    "url_groupe": "",
+    "message": "Le péché perd de sa force quand on réalise à quel point nous sommes regardés avec un amour infini. Et si tu faisais l'expérience de Sa grâce cette semaine ?",
+    "fait": false
+   },
+   {
+    "groupe": "Pasteur Marcello Tunasi",
+    "url_groupe": "",
+    "message": "Dans le silence de ta chambre, Jésus t'offre un chemin de liberté. Savais-tu que Sa présence est le plus beau des refuges ?",
+    "fait": false
+   },
+   {
+    "groupe": "JÉSUS-CHRIST notre Seigneur et Sauveur personnel",
+    "url_groupe": "",
+    "message": "Se cacher fatigue le cœur, mais se confier à Jésus le libère. Comment invites-tu Sa paix dans tes moments de faiblesse ?",
+    "fait": false
+   },
+   {
+    "groupe": "Trace Gospel praise worship",
+    "url_groupe": "",
+    "message": "Dieu ne cherche pas à te juger dans ton secret, Il désire te prendre la main. As-tu écouté ce qu'Il veut te dire en ce moment ?",
+    "fait": false
+   },
+   {
+    "groupe": "TOP CHRÉTIEN",
+    "url_groupe": "",
+    "message": "La vraie pureté ne vient pas de nos efforts cachés, mais de la beauté de Sa présence en nous. Veux-tu goûter à cette liberté nouvelle ?",
+    "fait": false
+   },
+   {
+    "groupe": "Ami du pasteur marcello tunasi en cote d'ivoire",
+    "url_groupe": "",
+    "message": "Même quand personne d'autre ne sait, Il est là pour panser et fortifier ton âme. Es-tu prêt à lâcher prise entre Ses mains ?",
+    "fait": false
+   }
+  ],
+  "notification": "https://github.com/kadjiandy23-tech/jc-autopilote/issues/3"
  }
 }
