@@ -130,7 +130,46 @@ def main():
                  f"{len(gagnants)} gagnant(s)")
     if now.weekday() == 6:
         rapport_hebdo(hist, lecons, file)
+    quotas_du_mois(file)
     alertes_du_jour(file)
+
+
+def quotas_du_mois(file):
+    """Chaque soir : vérifie que les quotas gratuits tiennent JUSQU'AU RENOUVELLEMENT (rien ne doit s'arrêter
+    en cours de mois). Make : 1 000 crédits/mois (cycle du 14), ~5 crédits par Reel FB+IG, ~3 pour FB seul.
+    Metricool : 20 posts/mois (géré par la tâche du matin, au prorata des jours). Si la projection dépasse,
+    la cadence est réduite AUTOMATIQUEMENT (moins de créneaux) et l'utilisateur est prévenu."""
+    import calendar
+    cfg = etat.config()
+    q = cfg.get("quotas", {})
+    now = etat.maintenant()
+    jour_cycle = q.get("make_jour_renouvellement", 14)
+    debut = now.replace(day=jour_cycle, hour=0, minute=0, second=0, microsecond=0)
+    if now.day < jour_cycle:
+        mois_prec = (now.replace(day=1) - timedelta(days=1))
+        debut = debut.replace(year=mois_prec.year, month=mois_prec.month)
+    fin = (debut + timedelta(days=32)).replace(day=jour_cycle)
+    envoyes = [i for i in file if i.get("envoye_le") and i["envoye_le"] >= debut.isoformat()]
+    utilises = sum(q.get("make_credits_fb_ig", 5) if i.get("instagram", "envoye") == "envoye"
+                   else q.get("make_credits_fb", 3) for i in envoyes)
+    jours_restants = max(1, (fin - now).days)
+    par_jour = (q.get("make_credits_fb_ig", 5) * min(len(cfg["creneaux"]), cfg.get("instagram_par_jour") or 99)
+                + q.get("make_credits_fb", 3) * max(0, len(cfg["creneaux"]) - (cfg.get("instagram_par_jour") or 99)))
+    projection = utilises + par_jour * jours_restants
+    limite = q.get("make_credits_mois", 1000) * 0.92  # marge de sécurité de 8 %
+    msg = (f"Quotas du mois : Make ≈ {utilises} crédits utilisés, projection {projection}/"
+           f"{q.get('make_credits_mois', 1000)} au {fin:%d/%m} ({len(cfg['creneaux'])} Reels/jour)")
+    if projection > limite and len(cfg["creneaux"]) > 2:
+        # On ralentit plutôt que de tomber en panne : on retire le créneau le moins bon.
+        ordre = cfg.get("ordre_creneaux", cfg["creneaux"])
+        pire = ordre[-1] if ordre[-1] in cfg["creneaux"] else cfg["creneaux"][-1]
+        cfg["creneaux"] = [c for c in cfg["creneaux"] if c != pire]
+        etat.ecrire("config.json", cfg)
+        etat.journal(msg + f" → dépassement prévu : créneau {pire} retiré pour tenir jusqu'au {fin:%d/%m}", "alerte")
+        etat.notifier_court("⚖️ Quota Make", f"Pour ne pas tomber en panne avant le {fin:%d/%m}, je passe à "
+                            f"{len(cfg['creneaux'])} Reels par jour.")
+    else:
+        etat.journal(msg + " : OK")
 
 
 def alertes_du_jour(file):
