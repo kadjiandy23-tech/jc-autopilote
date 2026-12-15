@@ -13,103 +13,6 @@
    "etape": "En attente de démarrage",
    "n": 0,
    "total": 1
-  },
-  {
-   "id": 49589682754,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-15T16:28:36Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49589682754",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 6,
-   "total": 12,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:28:42Z",
-     "fin": "2026-12-15T16:28:44Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:28:44Z",
-     "fin": "2026-12-15T16:28:46Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:28:46Z",
-     "fin": "2026-12-15T16:29:04Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:29:04Z",
-     "fin": "2026-12-15T16:29:14Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:29:14Z",
-     "fin": "2026-12-15T16:29:49Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T16:29:49Z",
-     "fin": "2026-12-15T16:54:12Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-15T16:54:12Z",
-     "fin": null
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-15T16:54:12Z"
   }
  ],
  "stock": {
@@ -124,6 +27,6 @@
   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
   "creneau": "2026-12-15T18:00:00+00:00"
  },
- "derniere_reparation": "2026-12-15T16:04:08+00:00",
- "maj": "2026-12-15T17:37:58+00:00"
+ "derniere_reparation": "2026-12-15T17:39:02+00:00",
+ "maj": "2026-12-15T17:39:03+00:00"
 }

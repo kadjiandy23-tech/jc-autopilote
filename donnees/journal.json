@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T10:55:54+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour 1C6s_T3Jsw4, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
   "t": "2026-12-15T10:56:11+00:00",
   "niveau": "info",
   "message": "Extrait « Où sont tes aides de destinée ? » écarté : phrase 1 commence par un mot faible"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T17:32:24+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0017 « ARRÊTE DE DÉPENDRE DES RELATIONS ! » (30 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T17:39:03+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 9 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
