@@ -3,7 +3,19 @@
   "debut": "2026-12-15T10:10:59+00:00",
   "fin_prevue": "2026-12-15T15:40:59+00:00"
  },
- "travaux": [],
+ "travaux": [
+  {
+   "id": 49519291107,
+   "nom": "Fabrication des vidéos",
+   "fichier": "production.yml",
+   "depuis": "2026-12-15T10:30:45Z",
+   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49519291107",
+   "etape": "Recherche de nouvelles prédications",
+   "n": 4,
+   "total": 11,
+   "etape_depuis": "2026-12-15T10:31:22Z"
+  }
+ ],
  "stock": {
   "creneaux_restants": 3,
   "programmees": 1,
@@ -17,5 +29,5 @@
   "creneau": "2026-12-15T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-15T10:30:44+00:00",
- "maj": "2026-12-15T10:30:46+00:00"
+ "maj": "2026-12-15T10:31:50+00:00"
 }
