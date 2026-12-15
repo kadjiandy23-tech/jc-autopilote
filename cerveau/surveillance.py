@@ -78,6 +78,9 @@ def stock():
     fiches = [i for i in file if i.get("statut") == "fiche"]
     return {"creneaux_restants": len(aujourd_hui), "programmees": len(prog), "pretes": len(pretes),
             "en_montage": len(fiches),
+            # Règle du 15/12 : seules les vidéos qui s'ouvrent sur une question du pasteur comptent pour décider de
+            # relancer la fabrication (les anciennes restent en réserve, publiées seulement s'il n'y a rien d'autre).
+            "conformes": sum(1 for i in prog + pretes + fiches if i.get("ouvre_question")),
             # Réserve (15/12) : toujours aujourd'hui + 2 JOURS d'avance. Si le cerveau ralentit un jour, les
             # publications continuent sur la réserve pendant qu'il rattrape.
             "besoin": len(aujourd_hui) + 2 * len(etat.config()["creneaux"])}
@@ -88,7 +91,7 @@ def reparer(en_cours, st, memo):
     import publication
     if etat.config().get("pause") or any(t["fichier"] == "production.yml" for t in en_cours):
         return None
-    dispo = st["programmees"] + st["pretes"] + st["en_montage"]
+    dispo = st.get("conformes", st["programmees"] + st["pretes"] + st["en_montage"])
     if dispo >= st["besoin"]:
         return None
     now = etat.maintenant()
@@ -104,7 +107,7 @@ def reparer(en_cours, st, memo):
     publication.lancer_workflow("production.yml")
     rep["nombre"] += 1
     rep["derniere"] = now.isoformat(timespec="seconds")
-    msg = (f"Réparation automatique : {dispo} vidéo(s) disponible(s) pour {st['besoin']} créneaux "
+    msg = (f"Réparation automatique : {dispo} vidéo(s) conforme(s) (ouverture en question) pour {st['besoin']} créneaux "
            f"(aujourd'hui + demain) → fabrication relancée")
     etat.journal(msg, "alerte" if st["programmees"] < st["creneaux_restants"] else "info")
     return msg
