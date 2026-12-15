@@ -10,60 +10,50 @@
    "fichier": "production.yml",
    "depuis": "2026-12-15T10:35:15Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49520108716",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
-  },
-  {
-   "id": 49519291107,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-15T10:30:45Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49519291107",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 5,
+   "etape": "Recherche de nouvelles prédications",
+   "n": 4,
    "total": 11,
    "etapes": [
     {
      "nom": "Préparation de la machine",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-15T10:30:51Z",
-     "fin": "2026-12-15T10:30:52Z"
+     "debut": "2026-12-15T10:44:45Z",
+     "fin": "2026-12-15T10:44:46Z"
     },
     {
      "nom": "Installation des outils",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-15T10:30:52Z",
-     "fin": "2026-12-15T10:30:53Z"
+     "debut": "2026-12-15T10:44:46Z",
+     "fin": "2026-12-15T10:44:49Z"
     },
     {
      "nom": "Installation du montage vidéo",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-15T10:30:53Z",
-     "fin": "2026-12-15T10:31:07Z"
+     "debut": "2026-12-15T10:44:49Z",
+     "fin": "2026-12-15T10:45:03Z"
     },
     {
      "nom": "Installation de l'IA",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-15T10:31:07Z",
-     "fin": "2026-12-15T10:31:22Z"
+     "debut": "2026-12-15T10:45:03Z",
+     "fin": "2026-12-15T10:45:17Z"
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T10:31:22Z",
-     "fin": "2026-12-15T10:32:48Z"
+     "etat": "in_progress",
+     "resultat": null,
+     "debut": "2026-12-15T10:45:17Z",
+     "fin": null
     },
     {
      "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
+     "etat": "pending",
      "resultat": null,
-     "debut": "2026-12-15T10:32:48Z",
+     "debut": null,
      "fin": null
     },
     {
@@ -102,7 +92,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-15T10:32:48Z"
+   "etape_depuis": "2026-12-15T10:45:17Z"
   }
  ],
  "stock": {
@@ -118,5 +108,5 @@
   "creneau": "2026-12-15T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-15T10:30:44+00:00",
- "maj": "2026-12-15T10:36:07+00:00"
+ "maj": "2026-12-15T10:45:22+00:00"
 }
