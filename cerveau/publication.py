@@ -90,12 +90,36 @@ def attribuer_creneaux(file, cfg):
         etat.journal("Plan du jour : " + " · ".join(sorted(plan)))
 
 
+def pour_instagram(item, cfg):
+    """Test du 15/12 (Instagram ne diffuse presque pas nos Reels) : Instagram ne reçoit que N Reels par jour
+    (config « instagram_par_jour »), les MIEUX NOTÉS du jour. Le dernier créneau du jour rattrape si aucun
+    n'est encore parti. Facebook reçoit toujours tout."""
+    if not cfg["plateformes"].get("instagram"):
+        return False
+    quota = cfg.get("instagram_par_jour")
+    if not quota:
+        return True
+    jour = (item.get("creneau") or etat.maintenant().isoformat())[:10]
+    file = etat.lire("file.json", [])
+    deja = sum(1 for i in file if i.get("instagram") == "envoye" and (i.get("creneau") or "")[:10] == jour)
+    if deja >= quota:
+        return False
+    restants = [i for i in file if i["statut"] == "programmee" and (i.get("creneau") or "")[:10] == jour
+                and i.get("creneau", "") > item.get("creneau", "") and i["id"] != item["id"]]
+    if len(restants) < quota - deja:
+        return True  # il ne reste pas assez de créneaux après celui-ci : on l'envoie
+    meilleure_apres = max((i.get("prevision", 0) for i in restants), default=-99)
+    return item.get("prevision", 0) >= meilleure_apres
+
+
 def envoyer_a_make(item, cfg):
+    ig = pour_instagram(item, cfg)
+    item["instagram"] = "envoye" if ig else "non (test 1/jour)"
     r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
         "id": item["id"], "titre": item["titre"], "video_url": item["video_url"],
         "legende": legende(item, cfg),
         "commentaire": item.get("commentaire") or f"Quelle phrase t'a le plus touché ? 🙏 {cfg['legende']['appel']}",
-        "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": bool(cfg["plateformes"].get("instagram")),
+        "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": ig,
     })
     if r.status_code >= 300:
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
@@ -189,7 +213,7 @@ def publier_dus(cfg):
                 envoyer_a_make(item, cfg)
                 etat.changer_statut(item, "publiee")
                 item["envoye_le"] = now.isoformat(timespec="seconds")
-                etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook + Instagram")
+                etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook" + (" + Instagram" if item.get("instagram") == "envoye" else " (Instagram : test 1 Reel/jour)"))
             except Exception as e:
                 etat.changer_statut(item, "echec_publication")
                 item["erreur_publication"] = str(e)[:300]
