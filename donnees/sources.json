@@ -332,7 +332,8 @@
  "fb_1694242098818674": {
   "titre": "LE SECRET D'UN COUPLE HEUREUX",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1694242098818674/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1694242098818674/",
+  "epuise": true
  },
  "fb_1716498353259715": {
   "titre": "ARRÊTE DE MÉPRISER LA BIBLE !",
@@ -376,7 +377,36 @@
  },
  "fb_1692183065691244": {
   "titre": "3 ATTAQUES DE L’ENNEMI QUI DÉTRUISENT TA VIE",
-  "utilise": [],
+  "utilise": [
+   [
+    242.38,
+    248.69
+   ],
+   [
+    248.77,
+    252.68
+   ],
+   [
+    339.44,
+    342.35
+   ],
+   [
+    342.61,
+    347.94
+   ],
+   [
+    383.36,
+    386.4
+   ],
+   [
+    464.86,
+    468.06
+   ],
+   [
+    553.88,
+    558.94
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1692183065691244/"
  },
  "fb_1708587957384088": {
@@ -423,5 +453,10 @@
   "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/videos/1463360635369374/"
+ },
+ "fb_1701655471410670": {
+  "titre": "N'OUBLIE PAS QUI EST À TES CÔTÉS !",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/"
  }
 }

@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:19:45+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : LE SECRET D'UN COUPLE HEUREUX"
- },
- {
-  "t": "2026-12-15T11:23:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS TOURNENT EN ROND ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:23:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAITER AVEC TON PASSE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:23:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES FINANCES SONT BLOQUÉES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:23:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON MARI NE TE VALORISE PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:23:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PARLER AUX ÉMOTIONS DE TON CONJOINT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:23:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES ARGUMENTS NE CONVAINCENT PAS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu tournes en rond dans ta vie ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment honorer Dieu quand tout va mal ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:24:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « Dieu peut-il changer ta situation financière ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:37:54+00:00",
-  "niveau": "info",
-  "message": "Notifications : 2 téléphone(s) abonné(s)"
- },
- {
   "t": "2026-12-15T11:44:35+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi l'argent te fait-il souffrir ? » écarté par la relecture : Le segment fait référence à une révélation ésotérique ou mystique ('21 lois de l'honneur', intercession spécifique) sans relier clairement et simplement le message à l'œuvre de Jésus-Christ pour la vie quotidienne, et le sens global reste confus et inachevé."
@@ -1498,5 +1443,60 @@
   "t": "2026-12-15T17:46:56+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0018 « Pourquoi la paix de Christ compte-t-elle? » monté (30 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T17:48:40+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T17:48:49+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : N'OUBLIE PAS QUI EST À TES CÔTÉS ! (3 min)"
+ },
+ {
+  "t": "2026-12-15T17:50:18+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : N'OUBLIE PAS QUI EST À TES CÔTÉS !"
+ },
+ {
+  "t": "2026-12-15T17:50:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton mariage et tes projets sont bloqués ? » écarté par la relecture : Le texte présente des redondances importantes ('Tous ceux qui tournent en rond, tous ceux qui avaient passé l'âge du mariage...'), des sauts de coq-à-l'âne non résolus (du mariage aux autels ancestraux puis aux échecs entrepreneuriaux) et un glissement vers des thématiques de type 'autel de Baal' et 'traiter avec ça' qui flirtent avec le lexique de la délivrance/généalogie spirituelle restreint par nos règles de ciblage quotidien."
+ },
+ {
+  "t": "2026-12-15T17:50:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LIBÉRER TON HISTOIRE DE LA MALÉDICTION ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:50:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE SUBIR LES BLOCAGES DE TA FAMILLE ! » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:54:36+00:00",
+  "niveau": "alerte",
+  "message": "Extrait « ARRÊTE DE LAISSER LA FAMILLE DANS L'OMBRE ! » abandonné : 'NoneType' object has no attribute 'split'"
+ },
+ {
+  "t": "2026-12-15T17:54:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DEMANDES-TU L'ARGENT AU LIEU DE DIEU ? » écarté (durée 36 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:54:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LA FOI LIMITE TA PEUR DE MANQUER » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:54:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté par la relecture : Le texte présente des incohérences et des erreurs de transcription majeures malgré les corrections (notamment des tournures de phrases fragmentées et un sens global altéré par la transcription automatique), ce qui ne garantit pas un message clair et de haute qualité exigé par la charte."
+ },
+ {
+  "t": "2026-12-15T17:55:03+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (30 s, 3 corrections écartées)"
  }
 ]
