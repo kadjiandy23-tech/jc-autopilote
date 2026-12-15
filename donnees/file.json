@@ -2269,7 +2269,24 @@
   },
   "debut_passage": 90.9,
   "v": 1,
-  "statut_le": "2026-12-15T19:24:27+00:00"
+  "statut_le": "2026-12-15T19:24:27+00:00",
+  "notation": {
+   "moyenne": 6.9,
+   "notes": {
+    "accroche": 9,
+    "clarté": 10,
+    "utilité concrète": 9,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 9,
+    "rythme": 8,
+    "originalité": 7,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Débit très rapide (4.8 mots/s) : sous-titres difficiles à lire."
+   ]
+  }
  },
  {
   "id": "JC-AUTO-0022",
