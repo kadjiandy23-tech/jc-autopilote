@@ -25,7 +25,8 @@ import etat
 THEMES = {
     "argent": ("argent", "richesse", "pauvre", "dette", "financ", "prospér", "salaire", "business"),
     "travail": ("travail", "emploi", "boulot", "patron", "carrière", "métier", "entrepr", "diligen"),
-    "famille": ("famille", "parent", "enfant", "père", "mère", "fils", "fille", "maison"),
+    "famille": ("famille", "parents", "enfants", "papa", "maman", "ma mère", "ta mère", "mon père", "ton père",
+                "frères et sœurs", "foyer"),
     "couple et pureté": ("mari", "femme", "épouse", "époux", "mariage", "couple", "célibat", "fiancé", "pureté",
                          "sexe", "fornication"),
     "découragement": ("découragé", "décourag", "fatigu", "abandonn", "échec", "tomber", "relève", "épreuve",
@@ -33,8 +34,9 @@ THEMES = {
     "peur": ("peur", "crainte", "angoisse", "inquiét", "anxi"),
     "prière": ("prière", "prier", "prie ", "jeûne", "intercess"),
     "identité en Christ": ("identité", "qui tu es", "enfant de dieu", "valeur", "appel", "destin", "destinée"),
-    "discipline": ("discipline", "habitude", "constance", "effort", "paresse", "temps", "priorit"),
-    "pardon": ("pardon", "pardonn", "rancune", "offense", "blessure"),
+    "discipline": ("discipline", "habitude", "constance", "effort", "paresse", "perdre ton temps", "priorit",
+                   "persévér"),
+    "pardon": ("pardonne", "pardonn", "rancune", "offense", "blessure", "le pardon"),
 }
 # Hors charte Jeune Chrétien : on les mesure (c'est un fait), mais ce ne sont jamais des opportunités.
 HORS_CHARTE = ("délivr", "démon", "sorcier", "sorcell", "prophét", "miracle", "offrande", "dîme", "envoût")
@@ -65,7 +67,7 @@ def _forme(texte):
     premiere = t.split("\n", 1)[0].strip()
     lettres = [c for c in premiere if c.isalpha()]
     return {
-        "accroche": premiere[:140],
+        "accroche": premiere[:140] or "(vidéo sans texte)",
         "question": "?" in premiere,
         "majuscules": bool(lettres) and sum(c.isupper() for c in lettres) / len(lettres) > 0.7,
         "jesus": bool(re.search(r"j[ée]sus|christ", t.lower())),

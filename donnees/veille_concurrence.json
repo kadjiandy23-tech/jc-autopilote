@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T19:40",
+ "date": "2026-12-15T19:43",
  "limites": [
   "Vues et rétention des concurrents : indisponibles (non publiques via Metricool).",
   "TikTok concurrents : indisponible (aucun connecteur). YouTube : indisponible sans clé API.",
@@ -142,8 +142,7 @@
    "partages": 143,
    "perf_relative": 114.93,
    "themes": [
-    "discipline",
-    "pardon"
+    "autre"
    ],
    "lien": "https://www.facebook.com/210638134298596/posts/1179252111295036",
    "hors_charte": false
@@ -185,7 +184,7 @@
    "partages": 5,
    "perf_relative": 24.43,
    "themes": [
-    "autre"
+    "famille"
    ],
    "lien": "https://www.facebook.com/210638134298596/posts/1178244488062465",
    "hors_charte": false
@@ -193,7 +192,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261204080644",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 43266,
    "commentaires": 1412,
    "partages": 2733,
@@ -207,7 +206,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261209111532",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 42671,
    "commentaires": 4032,
    "partages": 388,
@@ -221,7 +220,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261124171328",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 38886,
    "commentaires": 1596,
    "partages": 999,
@@ -249,7 +248,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261124171419",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 33912,
    "commentaires": 665,
    "partages": 585,
@@ -263,7 +262,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261124171333",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 28443,
    "commentaires": 2053,
    "partages": 1213,
@@ -339,7 +338,7 @@
    "partages": 325,
    "perf_relative": 8.71,
    "themes": [
-    "famille"
+    "autre"
    ],
    "lien": "https://www.facebook.com/665152753528669/posts/1740990284062120",
    "hors_charte": false
@@ -367,8 +366,7 @@
    "partages": 177,
    "perf_relative": 8.59,
    "themes": [
-    "prière",
-    "discipline"
+    "prière"
    ],
    "lien": "https://www.facebook.com/97435171885/posts/1684098936419077",
    "hors_charte": false
@@ -405,7 +403,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261116185215",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 19277,
    "commentaires": 545,
    "partages": 1233,
@@ -419,7 +417,7 @@
   {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261204080714",
-   "accroche": "",
+   "accroche": "(vidéo sans texte)",
    "reactions": 19343,
    "commentaires": 528,
    "partages": 1226,
@@ -485,19 +483,19 @@
    "perf_mediane": 2.16
   },
   {
-   "theme": "pardon",
-   "publications": 6,
-   "perf_mediane": 1.94
-  },
-  {
    "theme": "discipline",
-   "publications": 10,
-   "perf_mediane": 1.45
+   "publications": 5,
+   "perf_mediane": 1.95
   },
   {
-   "theme": "famille",
-   "publications": 41,
-   "perf_mediane": 1.34
+   "theme": "pardon",
+   "publications": 5,
+   "perf_mediane": 1.8
+  },
+  {
+   "theme": "autre",
+   "publications": 225,
+   "perf_mediane": 1.3
   },
   {
    "theme": "découragement",
@@ -505,14 +503,14 @@
    "perf_mediane": 1.29
   },
   {
-   "theme": "autre",
-   "publications": 209,
-   "perf_mediane": 1.28
-  },
-  {
    "theme": "couple et pureté",
    "publications": 11,
    "perf_mediane": 1.09
+  },
+  {
+   "theme": "famille",
+   "publications": 26,
+   "perf_mediane": 0.84
   },
   {
    "theme": "prière",
@@ -523,9 +521,9 @@
  "faits": [
   "Thème « identité en Christ » : 5 publications, performance médiane ×2.18 par rapport à l'habitude de chaque page.",
   "Thème « argent » : 3 publications, performance médiane ×2.16 par rapport à l'habitude de chaque page.",
-  "Thème « pardon » : 6 publications, performance médiane ×1.94 par rapport à l'habitude de chaque page.",
-  "Thème « discipline » : 10 publications, performance médiane ×1.45 par rapport à l'habitude de chaque page.",
-  "Thème « famille » : 41 publications, performance médiane ×1.34 par rapport à l'habitude de chaque page.",
+  "Thème « discipline » : 5 publications, performance médiane ×1.95 par rapport à l'habitude de chaque page.",
+  "Thème « pardon » : 5 publications, performance médiane ×1.8 par rapport à l'habitude de chaque page.",
+  "Thème « autre » : 225 publications, performance médiane ×1.3 par rapport à l'habitude de chaque page.",
   "Accroche en question : ×2.1 (n=47) contre ×1.1 sans (n=256).",
   "Titre en MAJUSCULES : ×1.21 (n=13) contre ×1.29 sans (n=290).",
   "Jésus/Christ nommé : ×1.39 (n=48) contre ×1.21 sans (n=255).",
@@ -541,28 +539,6 @@
  ],
  "opportunites": [
   {
-   "theme": "famille",
-   "perf_mediane_chez_les_autres": 1.34,
-   "notre_part_14j": "0 %",
-   "pourquoi": "sur-performe chez des pages comparables (×1.34, n=41) et nous l'avons peu traité",
-   "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [
-    {
-     "page": "Pasteur Marcello tunasi",
-     "accroche": "Jésus-Christ est le Fils de Dieu : pleinement Dieu, distinct du Père et du Saint-Esprit.🚨",
-     "perf": 8.71,
-     "lien": "https://www.facebook.com/665152753528669/posts/1740990284062120"
-    },
-    {
-     "page": "Influenceur Chrétien",
-     "accroche": "Encore un Bishop qui se marie, mes félicitations famille 🎊❤️👑",
-     "perf": 8.39,
-     "lien": "https://www.facebook.com/210638134298596/posts/1178651974688383"
-    }
-   ],
-   "confiance": "moyenne"
-  },
-  {
    "theme": "identité en Christ",
    "perf_mediane_chez_les_autres": 2.18,
    "notre_part_14j": "10 %",
@@ -572,42 +548,22 @@
    "confiance": "faible"
   },
   {
-   "theme": "pardon",
-   "perf_mediane_chez_les_autres": 1.94,
-   "notre_part_14j": "10 %",
-   "pourquoi": "sur-performe chez des pages comparables (×1.94, n=6)",
+   "theme": "discipline",
+   "perf_mediane_chez_les_autres": 1.95,
+   "notre_part_14j": "20 %",
+   "pourquoi": "sur-performe chez des pages comparables (×1.95, n=5)",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [
-    {
-     "page": "Influenceur Chrétien",
-     "accroche": "Pardon accepte JESUS pendant qu’il est temps 🙏🏽 #influence_chretienne",
-     "perf": 114.93,
-     "lien": "https://www.facebook.com/210638134298596/posts/1179252111295036"
-    }
-   ],
-   "confiance": "moyenne"
+   "exemples_observes": [],
+   "confiance": "faible"
   },
   {
-   "theme": "discipline",
-   "perf_mediane_chez_les_autres": 1.45,
-   "notre_part_14j": "20 %",
-   "pourquoi": "sur-performe chez des pages comparables (×1.45, n=10)",
+   "theme": "pardon",
+   "perf_mediane_chez_les_autres": 1.8,
+   "notre_part_14j": "10 %",
+   "pourquoi": "sur-performe chez des pages comparables (×1.8, n=5)",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [
-    {
-     "page": "Influenceur Chrétien",
-     "accroche": "Pardon accepte JESUS pendant qu’il est temps 🙏🏽 #influence_chretienne",
-     "perf": 114.93,
-     "lien": "https://www.facebook.com/210638134298596/posts/1179252111295036"
-    },
-    {
-     "page": "Yvan Castanou",
-     "accroche": "FINI LA STÉRILITÉ ⛓️‍💥🔥 Du mercredi 2 au vendredi 4 décembre, retrouvons-nous pour 3 jours spéciaux de prières à Commande au Matin ! Il est ",
-     "perf": 8.59,
-     "lien": "https://www.facebook.com/97435171885/posts/1684098936419077"
-    }
-   ],
-   "confiance": "moyenne"
+   "exemples_observes": [],
+   "confiance": "faible"
   },
   {
    "theme": "découragement",
