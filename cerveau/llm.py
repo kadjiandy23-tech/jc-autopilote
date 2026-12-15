@@ -76,7 +76,10 @@ def _en_pause(modele):
 def _echec(modele, e):
     t = str(e)
     if any(k in t for k in ("429", "quota", "503", "502", "504", "Timeout", "timed out", "overloaded")):
-        _PAUSE[modele] = time.time() + (3 * 3600 if ("PerDay" in t or "per day" in t.lower()) else 600)
+        # Quota PAR MINUTE (cas le plus fréquent, Groq/OpenRouter) : il se libère en ~1 min → courte pause.
+        # Une pause de 10 min (version du matin) mettait Groq hors jeu toute la fabrication : c'était l'erreur.
+        jour = "PerDay" in t or "per day" in t.lower() or "per-day" in t.lower() or "free-models-per-day" in t
+        _PAUSE[modele] = time.time() + (3 * 3600 if jour else 70)
 
 
 def _succes(modele, debut):
