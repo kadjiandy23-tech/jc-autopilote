@@ -196,5 +196,57 @@ def main(maximum=4):
         etat.enregistrer(f"Montage {item['id']}")  # chaque vidéo finie est enregistrée tout de suite (suivi en direct)
 
 
+def remonter():
+    """15/12 (demande de l'utilisateur) : refaire au nouveau format les vidéos DÉJÀ prêtes (marquées
+    « remonter »), en gardant leur place dans le programme. Sans risque : si le nouveau rendu échoue ou fait
+    moins de 80 % au bilan algorithme, l'ancienne vidéo reste en place, rien n'est perdu.
+    Une vidéo dont l'heure de publication est dans moins d'une heure n'est pas touchée."""
+    from datetime import datetime, timedelta
+    file = etat.lire("file.json", [])
+    for item in file:
+        if not item.get("remonter") or item["statut"] not in ("montee", "programmee"):
+            continue
+        if item.get("creneau") and datetime.fromisoformat(item["creneau"]) - etat.maintenant() < timedelta(hours=1):
+            item.pop("remonter"); continue
+        fiche = etat.RACINE / "contenus" / f"{item['id']}.json"
+        try:
+            sources.chemin_local(item["source_id"])
+            subprocess.run([sys.executable, str(MOTEUR), str(fiche)], check=True, timeout=3600)
+            sortie = etat.RACINE / "sorties" / item["id"]
+            d = durees(sortie / "tmp" / "main.mp4")
+            comp = sortie / f"{item['id']}_compresse.mp4"
+            if abs(d.get("video", 0) - d.get("audio", 0)) > 0.15:
+                raise RuntimeError(f"image {d.get('video')} s ≠ son {d.get('audio')} s")
+            problemes = controle_algorithme(comp)
+            if problemes:
+                raise RuntimeError("contrôle algorithme : " + " ; ".join(problemes))
+            import bilan
+            essai = dict(item); essai.pop("algorithme", None)
+            alg = bilan.bilan(essai, comp)
+            if alg.get("score", 0) < etat.config().get("score_minimum", 80):
+                raise RuntimeError(f"bilan algorithme {alg.get('score')} %")
+            nouveau = comp.with_name(f"{item['id']}_v2_compresse.mp4")  # nouveau nom : l'ancienne reste intacte
+            comp.rename(nouveau)
+            item["images_ambigues"] = controle_nudite(nouveau, sortie)
+            item["video_url"] = mettre_en_ligne(nouveau)
+            try:
+                item["apercu_url"] = apercu_telephone(nouveau)
+            except Exception as e:
+                print("Aperçu téléphone non créé :", e)
+            item["algorithme"] = alg
+            item["duree"] = round(durees(nouveau).get("video", 0), 1)
+            item.setdefault("etiquettes", {})["format_visuel"] = json.loads(fiche.read_text(encoding="utf-8")).get("format_visuel")
+            etat.journal(f"{item['id']} « {item['titre']} » refaite au nouveau format (plein écran + logo + avatar), "
+                         f"même place dans le programme, bilan {alg.get('score')} %")
+        except Exception as err:
+            etat.journal(f"{item['id']} : nouveau format impossible ({str(err)[:200]}) → l'ancienne version est gardée",
+                         "alerte")
+        item.pop("remonter", None)
+        etat.ecrire("file.json", file)
+        etat.enregistrer(f"Remontage {item['id']}")
+
+
+if __name__ == "__main__" and "--remonter" in sys.argv:
+    remonter(); sys.exit()
 if __name__ == "__main__":
     main(int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 4)

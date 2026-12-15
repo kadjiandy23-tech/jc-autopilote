@@ -910,7 +910,8 @@
    ],
    "le": "2026-12-15T12:43:37+00:00"
   },
-  "prevision": 0.939
+  "prevision": 0.939,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0012",
@@ -1047,7 +1048,8 @@
    ],
    "le": "2026-12-15T12:45:26+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0013",
@@ -1183,7 +1185,8 @@
    ],
    "le": "2026-12-15T14:52:54+00:00"
   },
-  "prevision": 0.898
+  "prevision": 0.898,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0014",
@@ -1320,7 +1323,8 @@
    ],
    "le": "2026-12-15T15:56:03+00:00"
   },
-  "prevision": 0.976
+  "prevision": 0.976,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0015",
@@ -1455,7 +1459,8 @@
    ],
    "le": "2026-12-15T15:57:56+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0016",
@@ -1592,7 +1597,8 @@
    ],
    "le": "2026-12-15T17:44:33+00:00"
   },
-  "prevision": 0.898
+  "prevision": 0.898,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0017",
@@ -1745,7 +1751,8 @@
    ],
    "le": "2026-12-15T17:46:56+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0019",

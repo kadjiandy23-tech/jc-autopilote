@@ -366,10 +366,11 @@ def build(cfg_path):
                 paste_center(frame, pill, W / 2, FRAME[1] + 10, 0.6 + 0.4 * kk, 1.0)
             # Invitation à s'abonner PENDANT les 3 dernières secondes de parole (pas d'écran de fin : il fait
             # partir les gens avant la fin et casse la boucle).
+            draw_subs(frame, groups, t)
+            # « Abonne-toi » dessiné APRÈS les sous-titres et au-dessus d'eux : il n'est plus jamais caché (15/12).
             if abo is not None and t > dur - 3.0:
                 kk = ease_out_back(clamp((t - dur + 3.0) / 0.35))
-                paste_center(frame, abo, 420 if plein else W / 2, 1150 if plein else 1300, 0.6 + 0.4 * kk, 1.0)
-            draw_subs(frame, groups, t)
+                paste_center(frame, abo, 420 if plein else W / 2, 1150 if plein else 1200, 0.6 + 0.4 * kk, 1.0)
             d = ImageDraw.Draw(frame)
             d.rectangle((0, 0, int(W * t / dur), 8), fill=RED)
             fl = (1 - abs(t - h0) / 0.15) if h0 and abs(t - h0) < 0.15 else 0  # flash seulement à la coupe accroche → extrait
