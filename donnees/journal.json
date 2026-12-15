@@ -462,6 +462,16 @@
  {
   "t": "2026-12-15T10:23:15+00:00",
   "niveau": "info",
+  "message": "Notifications : 1 téléphone(s) abonné(s)"
+ },
+ {
+  "t": "2026-12-15T10:20:16+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : Dois-je honorer les sorciers de ma famille ? | MIEUX QUE 1000 AILLEURS"
+ },
+ {
+  "t": "2026-12-15T10:23:15+00:00",
+  "niveau": "info",
   "message": "Prédication transcrite : 99 % DES BLOCAGES S’EXPLIQUENT PAR CE VERSET"
  },
  {
