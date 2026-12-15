@@ -838,5 +838,10 @@
   "t": "2026-12-15T11:15:28+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T11:16:16+00:00",
+  "niveau": "alerte",
+  "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
