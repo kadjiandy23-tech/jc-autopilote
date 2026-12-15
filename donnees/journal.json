@@ -678,5 +678,165 @@
   "t": "2026-12-15T10:45:22+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (1 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-15T10:46:58+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER"
+ },
+ {
+  "t": "2026-12-15T10:49:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PROJETS SONT BLOQUÉS ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:49:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI COMMANDE DANS TON HISTOIRE ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:49:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT BÂTIR SUR UN HÉRITAGE SAIN ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:52:24+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour fb_1103843232675465, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T10:52:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR D'UNE PRISON INVISIBLE ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:52:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU SI BRISÉ ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:52:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SURMONTER LA PAUVRETÉ ET LE STRESS ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-15T10:55:54+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour 1C6s_T3Jsw4, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T10:56:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où sont tes aides de destinée ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:56:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où places-tu ta confiance ? » écarté (durée 32 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:56:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « Arrête de mépriser la source ! » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:58:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LE VRAI TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:58:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI SONT CEUX QUE DIEU FAIT BRILLER ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:58:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE COMPTER SUR TES EFFORTS ! » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:01:15+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour CWRBBe0wJoA, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T11:06:18+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour UUw9kE8TySQ, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T11:06:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCANTER VOS BLOCAGES ? » écarté : 1 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T11:06:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI ES-TU DANS L'INTIMITÉ DE DIEU ? » écarté : phrase 1 de 1.8 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:06:33+00:00",
+  "niveau": "info",
+  "message": "Extrait «  QUEL EST L' ÉTAT DE TON CŒUR ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:08:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PASSER LES LIMITES PAR LA FOI EN JÉSUS ? » écarté : phrase 1 de 1.0 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:08:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST TON VRAI PÈRE DANS LES ÉPREUVES ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:08:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT ARRÊTER LE PÉCHÉ PAR L'HONNEUR ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:11:38+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour pyVQiyKvuQk, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T11:11:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS SA VIE ? » écarté : phrase 4 de 1.6 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:11:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE VALEUR DONNES-TU À DIEU ? » écarté : phrase 1 de 1.8 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:11:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE LIMITER LA GRÂCE DE DIEU ! » écarté : phrase 2 de 2.0 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:15:08+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour ooUTkou2O0E, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
+ },
+ {
+  "t": "2026-12-15T11:15:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton travail est bloqué depuis si longtemps ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T11:15:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qui es-tu aux yeux de Dieu ? » écarté : phrase 1 de 1.4 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T11:15:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Arrête de mépriser ce que Dieu te donne ! » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T11:15:28+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
  }
 ]
