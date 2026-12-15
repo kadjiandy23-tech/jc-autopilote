@@ -126,10 +126,10 @@ async function lire(nom, defaut) {
 async function charger() {
   document.getElementById("etat").textContent = "Mise à jour…";
   await derniereVersion();
-  const [kits, file, stats, journal, direct, config] = await Promise.all([
+  const [kits, file, stats, journal, direct, config, sources] = await Promise.all([
     lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
-    lire("en_direct.json", {}), lire("config.json", {})]);
-  donnees = {kits, file, stats, journal, direct, config};
+    lire("en_direct.json", {}), lire("config.json", {}), lire("sources.json", {})]);
+  donnees = {kits, file, stats, journal, direct, config, sources};
   document.getElementById("etat").textContent = "Mis à jour à " + new Date().toLocaleTimeString("fr-FR", {hour:"2-digit", minute:"2-digit"});
   afficher();
 }
@@ -137,6 +137,7 @@ async function charger() {
 function afficher() {
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("actif", b.dataset.onglet === onglet));
   const v = document.getElementById("vue");
+  if (onglet.startsWith("travail/")) { v.innerHTML = travail(onglet.slice(8)); return; }
   if (onglet.startsWith("video/")) { v.innerHTML = detail(decodeURIComponent(onglet.slice(6))); completerDetail(decodeURIComponent(onglet.slice(6))); return; }
   v.innerHTML = (({accueil, partager, programme, resultats, alertes})[onglet] || accueil)();
 }
@@ -176,9 +177,9 @@ function accueil() {
   const phrase = !veilleOk ? (d.maj ? `Surveillance silencieuse depuis ${ilya(d.maj)} — relance automatique en cours` : "Surveillance en démarrage…")
     : pbs.length ? `Ça tourne, ${pbs.length} problème(s) en cours de réparation` : "Tout tourne normalement";
   const travaux = d.travaux || [];
-  const enCours = travaux.map(t => `<div class="ligne-video"><div class="t">⚙️ ${echap(t.nom)} — ${echap(t.etape)}</div>
+  const enCours = travaux.map(t => `<div class="ligne-video cliquable" onclick="ouvrirTravail(${t.id})"><div class="t">⚙️ ${echap(t.nom)} — ${echap(t.etape)}</div>
       <div class="progression"><div style="width:${Math.round(100 * t.n / t.total)}%"></div></div>
-      <div class="meta" style="margin:0">Étape ${Math.min(t.n + 1, t.total)}/${t.total} · commencé ${ilya(t.depuis)}</div></div>`).join("");
+      <div class="meta" style="margin:0">Étape ${Math.min(t.n + 1, t.total)}/${t.total} · commencé ${ilya(t.depuis)} · <b style="color:var(--rouge)">toucher pour voir le détail</b></div></div>`).join("");
   const now = new Date().toISOString();
   const aVenir = file.filter(i => ["fiche", "montee", "programmee", "echec_publication"].includes(i.statut))
     .sort((a, b) => (a.creneau || "9") < (b.creneau || "9") ? -1 : 1).slice(0, 8);
@@ -237,7 +238,7 @@ function detail(id) {
     <div class="carte">${i.video_url ? `<video controls playsinline preload="metadata" src="${echap(i.video_url)}"></video>
       <div class="actions"><a class="btn btn-clair petit" href="${echap(i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
       ${kit?.lien ? `<a class="btn btn-rouge petit" href="${echap(kit.lien)}" target="_blank" rel="noopener">▶ Voir sur Facebook</a>` : ""}</div>`
-      : `<div class="meta" style="margin:0">La vidéo est en cours de montage : elle apparaîtra ici dès qu'elle sera prête.</div>`}</div>
+      : apercuSource(i)}</div>
     <div class="carte"><h2>🎯 Critères de l'algorithme</h2>${a ? `
       <div class="score"><b style="color:${coul}">${score}%</b><div class="barre"><div style="width:${score}%;background:${coul}"></div></div></div>
       <div class="meta" style="margin:4px 0 0">${crit.filter(c => c.etat === "ok").length} critères remplis sur ${crit.length} · mesuré sur le fichier vidéo réel</div>
@@ -255,6 +256,41 @@ async function completerDetail(id) {
   const o = document.getElementById("d-ouverture"), t = document.getElementById("d-texte");
   if (o) o.textContent = (f.texte_ouverture || f.titre || "—").replace(/\*/g, "");
   if (t) t.textContent = f.texte_final || "—";
+}
+
+// ---------------------------------------------------------------- ⚙️ Fabrication en cours : étapes, journal, vidéos préparées.
+function ouvrirTravail(id) { onglet = "travail/" + id; history.pushState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); }
+function travail(id) {
+  const t = (donnees.direct?.travaux || []).find(x => String(x.id) === String(id));
+  const retour = `<button class="retour" onclick="history.length > 1 ? history.back() : (onglet='accueil', afficher())">‹ Retour</button>`;
+  if (!t) return retour + `<div class="carte"><h2>✅ Ce travail est terminé</h2><div class="meta" style="margin:0">Les vidéos fabriquées sont dans « Programmées et en préparation » sur l'accueil.</div></div>`;
+  const etapes = (t.etapes || []).map(e => {
+    const ic = e.etat === "completed" ? (e.resultat === "success" ? "✅" : e.resultat === "skipped" ? "⏭️" : "⚠️") : e.etat === "in_progress" ? "⏳" : "▫️";
+    const duree = e.debut ? (e.fin ? Math.max(1, Math.round((new Date(e.fin) - new Date(e.debut)) / 60000)) + " min" : "depuis " + ilya(e.debut).replace("il y a ", "")) : "";
+    return `<div class="crit"><span>${ic}</span><div>${echap(e.nom)}<small>${e.etat === "in_progress" ? "en cours · " : ""}${duree}</small></div></div>`;
+  }).join("");
+  const depuis = t.depuis || "";
+  const videos = (donnees.file || []).filter(i => (i.statut_le || "") >= depuis || ((i.statut === "fiche") && t.fichier === "production.yml"));
+  const lignes = (donnees.journal || []).filter(x => x.t >= depuis.slice(0, 19)).slice(-25).reverse();
+  return retour + `<div class="carte"><h2>⚙️ ${echap(t.nom)}</h2>
+      <div class="progression"><div style="width:${Math.round(100 * t.n / t.total)}%"></div></div>
+      <div class="meta" style="margin:4px 0 6px">Étape ${Math.min(t.n + 1, t.total)}/${t.total} : <b>${echap(t.etape)}</b> · commencé ${ilya(t.depuis)}</div>
+      ${etapes || `<div class="meta">${echap(t.etape)}</div>`}
+      <div class="actions"><a class="btn btn-clair petit" href="${echap(t.url)}" target="_blank" rel="noopener">Voir sur GitHub</a></div></div>
+    <div class="carte"><h2>🎬 Vidéos en préparation dans ce travail</h2>${videos.length ? videos.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
+      <div class="t">${echap(i.titre)}</div>${etapesVideo(i)}</div>`).join("")
+      : `<div class="meta" style="margin:0">${t.etape.includes("passages") ? "L'IA écoute les prédications et choisit les meilleurs passages : chaque vidéo choisie apparaîtra ici (avec le passage à regarder) dès qu'elle est validée." : "Aucune vidéo encore choisie dans ce travail."}</div>`}</div>
+    <div class="carte"><h2>📋 Ce qui s'est passé</h2>${lignes.length ? lignes.map(x => `<div class="crit"><span>${x.niveau === "erreur" ? "❌" : x.niveau === "alerte" ? "⚠️" : "•"}</span><div>${echap(x.message)}<small>${hh(x.t)}</small></div></div>`).join("")
+      : `<div class="meta" style="margin:0">Le détail apparaît ici au fur et à mesure (mise à jour chaque minute).</div>`}</div>`;
+}
+// Vidéo pas encore montée : on montre le passage choisi de la prédication (YouTube), là où il commence.
+function apercuSource(i) {
+  const src = (donnees.sources || {})[i.source_id] || {};
+  const yt = /^[\w-]{11}$/.test(i.source_id || "") ? i.source_id : null;
+  const debut = Math.floor(i.debut_passage || 0);
+  return `<div class="meta" style="margin:0 0 8px">🛠️ Vidéo en cours de montage : elle s'affichera ici dès qu'elle sera prête. En attendant, voici le passage choisi dans la prédication${src.titre ? ` « ${echap(src.titre)} »` : ""} :</div>
+    ${yt ? `<iframe style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px" src="https://www.youtube-nocookie.com/embed/${yt}?start=${debut}&playsinline=1" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`
+         : `<div class="meta">Source : ${echap(i.source_id || "—")}</div>`}`;
 }
 
 function partager() {
@@ -339,7 +375,7 @@ function alertes() {
 }
 
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; history.replaceState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); });
-setInterval(() => { if (!document.hidden && !onglet.startsWith("video/")) charger(); }, 75000);  // (pas pendant qu'on regarde une vidéo)  // mise à jour automatique chaque minute
+setInterval(() => { if (!document.hidden && !onglet.startsWith("video/")) charger(); }, 75000);  // la fiche d'un travail en cours se met aussi à jour  // (pas pendant qu'on regarde une vidéo)  // mise à jour automatique chaque minute
 
 // Installation sur l'écran d'accueil (Android/Chrome). Sur iPhone : Partager > « Sur l'écran d'accueil ».
 let invite;

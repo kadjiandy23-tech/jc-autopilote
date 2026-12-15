@@ -123,7 +123,8 @@
     }
    ],
    "le": "2026-12-15T10:18:15+00:00"
-  }
+  },
+  "debut_passage": 526.3
  },
  {
   "id": "JC-AUTO-0002",
@@ -132,7 +133,8 @@
   "legende": "Comment honores-tu Jésus au travail et dans ton quotidien ? Tout commence par l'état de ton cœur 🙏",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
   "source_id": "1C6s_T3Jsw4",
-  "raison": "accroche = début de l'extrait répété (ancien cerveau)"
+  "raison": "accroche = début de l'extrait répété (ancien cerveau)",
+  "debut_passage": 279.1
  },
  {
   "id": "JC-AUTO-0003",
@@ -152,7 +154,8 @@
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0003_compresse.mp4",
   "duree": 41.1,
-  "raison": "ancien format (récit, image trop compressée) — remplacé par « paroles fortes »"
+  "raison": "ancien format (récit, image trop compressée) — remplacé par « paroles fortes »",
+  "debut_passage": 474.0
  },
  {
   "id": "JC-AUTO-0004",
@@ -287,7 +290,8 @@
     }
    ],
    "le": "2026-12-15T10:18:40+00:00"
-  }
+  },
+  "debut_passage": 934.1
  },
  {
   "id": "JC-AUTO-0005",
@@ -425,7 +429,8 @@
     }
    ],
    "le": "2026-12-15T10:18:57+00:00"
-  }
+  },
+  "debut_passage": 704.8
  },
  {
   "id": "JC-AUTO-0006",
@@ -442,7 +447,8 @@
    "legende": "mini-histoire",
    "format_visuel": "plein écran"
   },
-  "erreur_montage": "nudité détectée vers 20 s (FEMALE_BREAST_EXPOSED 0.66) : vidéo écartée"
+  "erreur_montage": "nudité détectée vers 20 s (FEMALE_BREAST_EXPOSED 0.66) : vidéo écartée",
+  "debut_passage": 532.8
  },
  {
   "id": "JC-AUTO-0007",
@@ -462,6 +468,7 @@
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0007_compresse.mp4",
   "duree": 34.3,
-  "raison": "diapositive fixe pendant 19 s sur 34 (mauvais pour la rétention) + coquille dans le texte d'ouverture"
+  "raison": "diapositive fixe pendant 19 s sur 34 (mauvais pour la rétention) + coquille dans le texte d'ouverture",
+  "debut_passage": 260.1
  }
 ]

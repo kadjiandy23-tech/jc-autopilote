@@ -19,7 +19,11 @@ import etat
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
 SITE = "https://kadjiandy23-tech.github.io/jc-autopilote/"
 NOMS = {"production.yml": "Fabrication des vidéos", "analyse.yml": "Analyse des résultats", "essai.yml": "Essai"}
-ETAPES = {"Nouvelles prédications": "Recherche de nouvelles prédications",
+PREPARATION = {"Run actions/checkout@v4": "Préparation de la machine", "Run actions/setup-python@v5": "Installation des outils",
+               "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg": "Installation du montage vidéo",
+               "Run pip install -r requirements.txt": "Installation de l'IA"}
+ETAPES = {**PREPARATION, "Nouvelles prédications": "Recherche de nouvelles prédications",
+          "Bilan algorithme (vidéos sans bilan)": "Bilan algorithme des vidéos", "Gardien (la veille tourne-t-elle ?)": "Vérification finale",
           "Cerveau éditorial": "Choix des meilleurs passages (IA)",
           "Montage et mise en ligne": "Montage des vidéos",
           "Enregistrer": "Enregistrement", "Signaler un échec": "Signalement d'un problème"}
@@ -50,6 +54,8 @@ def travaux_github():
                     utiles = [s for s in etapes if not s["name"].startswith(("Set up", "Post ", "Complete"))]
                     actuelle = next((s for s in utiles if s["status"] == "in_progress"), None)
                     faites = sum(1 for s in utiles if s["status"] == "completed")
+                    info["etapes"] = [{"nom": ETAPES.get(x["name"], x["name"]), "etat": x["status"], "resultat": x.get("conclusion"),
+                                       "debut": x.get("started_at"), "fin": x.get("completed_at")} for x in utiles]
                     info.update(n=faites, total=max(1, len(utiles)),
                                 etape=ETAPES.get(actuelle["name"], "Préparation") if actuelle else "Préparation",
                                 etape_depuis=actuelle.get("started_at") if actuelle else None)

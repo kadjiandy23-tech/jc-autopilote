@@ -306,7 +306,9 @@ def main(besoin=4):
             propositions = proposer(vid, mots, info["utilise"], lecons, lot[crees:crees + min(3, besoin - crees)],
                                     inten)
         except Exception as err:
-            etat.journal(f"Cerveau indisponible pour {vid} : {err}", "erreur")
+            # Déjà 4 IA essayées sans réponse lisible : on passe à la prédication suivante (pas d'arrêt) ;
+            # s'il manque des vidéos à la fin, la surveillance relance la fabrication automatiquement.
+            etat.journal(f"Cerveau : pas de réponse lisible pour {vid}, prédication suivante ({str(err)[:150]})", "info")
             continue
         if not propositions:
             info["epuise"] = True
@@ -345,7 +347,9 @@ def main(besoin=4):
                                                                     encoding="utf-8")
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
                          "commentaire": p.get("commentaire", ""),
-                         "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq})
+                         "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq,
+                         "debut_passage": round(min(c[0] for c in clips), 1), "v": 1,
+                         "statut_le": etat.maintenant().isoformat(timespec="seconds")})
             info["utilise"] += clips
             crees += 1
             etat.journal(f"Nouvelle fiche {ident} « {p['titre']} » ({duree:.0f} s, {len(rejetees)} corrections écartées)")
