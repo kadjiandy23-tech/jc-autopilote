@@ -66,6 +66,17 @@
   .ligne-video .t { font-weight: 600; font-size: 14.5px; }
   .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-top: 8px; }
   .chiffres b { display: block; font-size: 22px; color: var(--rouge); }
+  .cliquable { cursor: pointer; } .cliquable:active { background: #f8f8fa; }
+  .cliquable .t::after { content: " ›"; color: var(--gris); font-weight: 400; }
+  video { width: 100%; max-height: 70vh; background: #000; border-radius: 12px; display: block; margin-bottom: 10px; }
+  .score { display: flex; align-items: center; gap: 14px; }
+  .score b { font-size: 34px; } .score .barre { flex: 1; height: 10px; border-radius: 5px; background: var(--ligne); overflow: hidden; }
+  .score .barre div { height: 100%; }
+  .crit { display: grid; grid-template-columns: 24px 1fr; gap: 6px; padding: 7px 0; border-top: 1px solid var(--ligne); font-size: 14px; }
+  .crit small { display: block; color: var(--gris); font-size: 12.5px; margin-top: 1px; }
+  .groupe-crit { font-size: 12px; font-weight: 700; color: var(--gris); text-transform: uppercase; margin: 12px 0 2px; letter-spacing: .03em; }
+  .bloc-texte { white-space: pre-wrap; font-size: 14px; line-height: 1.45; background: #f8f8fa; border-radius: 10px; padding: 10px; margin: 4px 0 10px; }
+  .retour { background: none; border: 0; color: var(--rouge); font-weight: 700; font-size: 15px; padding: 4px 0 12px; cursor: pointer; }
   .chiffres div { font-size: 12px; color: var(--gris); background: #f8f8fa; border-radius: 10px; padding: 8px 4px; }
 </style>
 </head>
@@ -90,7 +101,16 @@
 </nav>
 <div id="toast"></div>
 <script>
-const SOURCE = "https://raw.githubusercontent.com/kadjiandy23-tech/jc-autopilote/main/donnees/";
+const DEPOT = "kadjiandy23-tech/jc-autopilote";
+let SOURCE = `https://raw.githubusercontent.com/${DEPOT}/main/donnees/`;
+// La branche « main » est gardée en cache jusqu'à 5 min par GitHub : on lit donc la toute dernière version
+// enregistrée (son numéro), qui elle n'est jamais en cache → l'appli est à jour à la minute près.
+async function derniereVersion() {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${DEPOT}/commits/main`, {headers: {Accept: "application/vnd.github.sha"}, cache: "no-store"});
+    if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) SOURCE = `https://raw.githubusercontent.com/${DEPOT}/${sha}/donnees/`; }
+  } catch {}
+}
 let donnees = {}, onglet = (location.hash || "#accueil").slice(1);
 const faits = JSON.parse(localStorage.getItem("faits") || "{}");
 
@@ -105,10 +125,11 @@ async function lire(nom, defaut) {
 
 async function charger() {
   document.getElementById("etat").textContent = "Mise à jour…";
-  const [kits, file, stats, journal, direct] = await Promise.all([
+  await derniereVersion();
+  const [kits, file, stats, journal, direct, config] = await Promise.all([
     lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
-    lire("en_direct.json", {})]);
-  donnees = {kits, file, stats, journal, direct};
+    lire("en_direct.json", {}), lire("config.json", {})]);
+  donnees = {kits, file, stats, journal, direct, config};
   document.getElementById("etat").textContent = "Mis à jour à " + new Date().toLocaleTimeString("fr-FR", {hour:"2-digit", minute:"2-digit"});
   afficher();
 }
@@ -116,6 +137,7 @@ async function charger() {
 function afficher() {
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("actif", b.dataset.onglet === onglet));
   const v = document.getElementById("vue");
+  if (onglet.startsWith("video/")) { v.innerHTML = detail(decodeURIComponent(onglet.slice(6))); completerDetail(decodeURIComponent(onglet.slice(6))); return; }
   v.innerHTML = (({accueil, partager, programme, resultats, alertes})[onglet] || accueil)();
 }
 
@@ -167,16 +189,71 @@ function accueil() {
       ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
       <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => ["fiche", "montee"].includes(i.statut)).length}</b>en préparation</div>
         <div><b>${file.filter(i => i.statut === "publiee" && (i.envoye_le || "").slice(0, 10) === now.slice(0, 10)).length}</b>publiées aujourd'hui</div></div></div>
-    <div class="carte"><h2>⏭️ Prochaine publication</h2>${proche ? `<div class="t" style="font-weight:600">${echap(proche.titre)}</div>
+    <div class="carte"><h2>⏭️ Prochaine publication</h2>${proche ? `<div class="cliquable" onclick="ouvrir('${proche.id}')"><div class="t" style="font-weight:600">${echap(proche.titre)}</div></div>
       <div class="meta" style="margin:2px 0 0">${hh(proche.creneau)} (${dans(proche.creneau)}) · Facebook + Instagram${proche.tiktok ? " + TikTok" + (proche.stories ? " + stories" : "") : ""}</div>`
       : `<div class="meta">Aucune vidéo programmée pour l'instant — la fabrication est relancée automatiquement.</div>`}</div>
     <div class="carte"><h2>⚙️ En cours maintenant</h2>${enCours || `<div class="meta" style="margin:0">Aucune fabrication en cours. La veille publie aux heures prévues.</div>`}</div>
-    <div class="carte"><h2>🗓️ Programmées et en préparation</h2>${aVenir.length ? aVenir.map(i => `<div class="ligne-video">
+    <div class="carte"><h2>🗓️ Programmées et en préparation</h2>${aVenir.length ? aVenir.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
       <div class="t">${echap(i.titre)}</div><div class="meta" style="margin:0">${i.creneau ? (jourDe(i.creneau) === jourDe(now) ? "Aujourd'hui " : heure(i.creneau).split(" ").slice(0, 3).join(" ") + " ") + hh(i.creneau) : "Heure attribuée dès qu'elle est prête"}</div>
       ${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Rien en préparation.</div>`}</div>
-    <div class="carte"><h2>📜 Historique</h2>${histo.length ? histo.map(i => `<div class="ligne-video">
-      <div class="t">${kits[i.id]?.lien ? `<a href="${echap(kits[i.id].lien)}" target="_blank" rel="noopener">${echap(i.titre)}</a>` : echap(i.titre)}</div>
+    <div class="carte"><h2>📜 Historique</h2>${histo.length ? histo.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
+      <div class="t">${echap(i.titre)}</div>
       <div class="meta" style="margin:0">Publiée ${heure(i.envoye_le || i.creneau)}</div>${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Aucune publication encore.</div>`}</div>`;
+}
+
+// ---------------------------------------------------------------- 🎬 Fiche d'une vidéo : lecture, textes, bilan algorithme.
+function ouvrir(id) { onglet = "video/" + encodeURIComponent(id); history.pushState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); }
+addEventListener("popstate", () => { onglet = (location.hash || "#accueil").slice(1); afficher(); });
+const ICONE = {ok: "✅", moyen: "🟡", ko: "❌"};
+function critereHeure(i) {
+  if (!i.creneau) return {groupe: "Diffusion", critere: "Publiée à une heure de forte audience", etat: "moyen", detail: "heure pas encore attribuée"};
+  const h = +hh(i.creneau).slice(0, 2), bonnes = (donnees.config?.creneaux || []).map(c => +c.slice(0, 2));
+  return {groupe: "Diffusion", critere: "Publiée à une heure de forte audience", etat: bonnes.includes(h) || [9, 10, 11, 12].includes(h) ? "ok" : "moyen",
+          detail: `${hh(i.creneau)} (pics d'audience : 10-12 h et 15-18 h)`};
+}
+function critereDiffusion(i) {
+  const l = [critereHeure(i)];
+  l.push({groupe: "Diffusion", critere: "Facebook + Instagram", etat: i.statut === "publiee" ? "ok" : "moyen",
+          detail: i.statut === "publiee" ? "envoyée le " + heure(i.envoye_le || i.creneau) : "pas encore publiée"});
+  l.push({groupe: "Diffusion", critere: "TikTok + stories Facebook/Instagram", etat: i.tiktok === "programme" ? "ok" : "moyen",
+          detail: i.tiktok === "programme" ? (i.stories ? "TikTok + stories programmés" : "TikTok programmé") : "pas ce jour-là (quota gratuit : 20 par mois)"});
+  return l;
+}
+function detail(id) {
+  const i = (donnees.file || []).find(x => x.id === id);
+  if (!i) return `<button class="retour" onclick="history.back()">‹ Retour</button><div class="carte vide">Vidéo introuvable.</div>`;
+  const a = i.algorithme, cfg = donnees.config || {}, kit = (donnees.kits || {})[id];
+  const crit = [...(a?.criteres || []), ...critereDiffusion(i)];
+  const pts = crit.reduce((s, c) => s + (c.etat === "ok" ? 1 : c.etat === "moyen" ? .5 : 0), 0);
+  const score = a ? Math.round(100 * pts / crit.length) : null;
+  const coul = score >= 85 ? "#1f9d55" : score >= 65 ? "#d98a00" : "var(--rouge)";
+  const groupes = [...new Set(crit.map(c => c.groupe))];
+  const legende = [i.legende, cfg.legende?.appel, i.hashtags].filter(Boolean).join(" ");
+  const quand = [i.statut_le && `Dernier changement : ${heure(i.statut_le)}`, i.creneau && `Créneau : ${heure(i.creneau)}`,
+                 i.envoye_le && `Envoyée : ${heure(i.envoye_le)}`, i.duree && `Durée : ${Math.round(i.duree)} s`].filter(Boolean).join(" · ");
+  return `<button class="retour" onclick="history.length > 1 ? history.back() : (onglet='accueil', afficher())">‹ Retour</button>
+    <div class="carte"><h2>${echap(i.titre)}</h2><div class="meta" style="margin:2px 0 6px">${echap(id)} · ${quand}</div>${etapesVideo(i)}</div>
+    <div class="carte">${i.video_url ? `<video controls playsinline preload="metadata" src="${echap(i.video_url)}"></video>
+      <div class="actions"><a class="btn btn-clair petit" href="${echap(i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
+      ${kit?.lien ? `<a class="btn btn-rouge petit" href="${echap(kit.lien)}" target="_blank" rel="noopener">▶ Voir sur Facebook</a>` : ""}</div>`
+      : `<div class="meta" style="margin:0">La vidéo est en cours de montage : elle apparaîtra ici dès qu'elle sera prête.</div>`}</div>
+    <div class="carte"><h2>🎯 Critères de l'algorithme</h2>${a ? `
+      <div class="score"><b style="color:${coul}">${score}%</b><div class="barre"><div style="width:${score}%;background:${coul}"></div></div></div>
+      <div class="meta" style="margin:4px 0 0">${crit.filter(c => c.etat === "ok").length} critères remplis sur ${crit.length} · mesuré sur le fichier vidéo réel</div>
+      ${groupes.map(g => `<div class="groupe-crit">${echap(g)}</div>` + crit.filter(c => c.groupe === g).map(c =>
+        `<div class="crit"><span>${ICONE[c.etat]}</span><div>${echap(c.critere)}<small>${echap(c.detail)}</small></div></div>`).join("")).join("")}`
+      : `<div class="meta" style="margin:0">Bilan calculé automatiquement après le montage (format, netteté, son, accroche, durée, Jésus au centre, pénalités…).</div>`}</div>
+    <div class="carte"><h2>📝 Textes</h2>
+      <div class="groupe-crit">Accroche à l'écran (1re image)</div><div class="bloc-texte" id="d-ouverture">…</div>
+      <div class="groupe-crit">Ce que dit le pasteur (sous-titres)</div><div class="bloc-texte" id="d-texte">…</div>
+      <div class="groupe-crit">Légende publiée</div><div class="bloc-texte">${echap(legende)}</div>
+      <div class="groupe-crit">1er commentaire de la Page</div><div class="bloc-texte">${echap(i.commentaire || "—")}</div></div>`;
+}
+async function completerDetail(id) {
+  const f = await (async () => { try { const r = await fetch(SOURCE.replace("/donnees/", "/contenus/") + id + ".json?t=" + Date.now(), {cache: "no-store"}); return r.ok ? r.json() : {}; } catch { return {}; } })();
+  const o = document.getElementById("d-ouverture"), t = document.getElementById("d-texte");
+  if (o) o.textContent = (f.texte_ouverture || f.titre || "—").replace(/\*/g, "");
+  if (t) t.textContent = f.texte_final || "—";
 }
 
 function partager() {
@@ -221,7 +298,7 @@ function programme() {
     .sort((a, b) => (b.creneau || "9") < (a.creneau || "9") ? -1 : 1).slice(0, 30);
   if (!items.length) return `<div class="carte vide">Aucune vidéo en préparation.</div>`;
   return `<div class="carte"><table><tr><th>Quand</th><th>Vidéo</th><th>État</th></tr>${items.map(i => `
-    <tr><td>${i.creneau ? heure(i.creneau) : "—"}</td><td>${echap(i.titre)}${i.tiktok === "programme" ? " · TikTok ✓" : ""}</td>
+    <tr class="cliquable" onclick="ouvrir('${i.id}')"><td>${i.creneau ? heure(i.creneau) : "—"}</td><td><u>${echap(i.titre)}</u>${i.tiktok === "programme" ? " · TikTok ✓" : ""}</td>
     <td>${libelle[i.statut] || echap(i.statut)}</td></tr>`).join("")}</table></div>`;
 }
 
@@ -261,7 +338,7 @@ function alertes() {
 }
 
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; history.replaceState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); });
-setInterval(() => { if (!document.hidden) charger(); }, 60000);  // mise à jour automatique chaque minute
+setInterval(() => { if (!document.hidden && !onglet.startsWith("video/")) charger(); }, 75000);  // (pas pendant qu'on regarde une vidéo)  // mise à jour automatique chaque minute
 
 // Installation sur l'écran d'accueil (Android/Chrome). Sur iPhone : Partager > « Sur l'écran d'accueil ».
 let invite;
