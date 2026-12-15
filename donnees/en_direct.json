@@ -1,7 +1,7 @@
 {
  "veille": {
-  "debut": "2026-12-15T16:04:04+00:00",
-  "fin_prevue": "2026-12-15T21:34:04+00:00"
+  "debut": "2026-12-15T21:33:55+00:00",
+  "fin_prevue": "2026-12-16T03:03:55+00:00"
  },
  "travaux": [
   {
@@ -107,9 +107,10 @@
   "programmees": 0,
   "pretes": 5,
   "en_montage": 0,
+  "conformes": 1,
   "besoin": 8
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-15T20:20:06+00:00",
- "maj": "2026-12-15T21:29:36+00:00"
+ "maj": "2026-12-15T21:34:00+00:00"
 }
