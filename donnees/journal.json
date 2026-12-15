@@ -1,170 +1,5 @@
 [
  {
-  "t": "2026-12-15T13:10:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON MARIAGE EST BLOQUÉ ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:10:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE LA GALÈRE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:27:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PARLER À TON MARI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:30:03+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (13:30)"
- },
- {
-  "t": "2026-12-15T13:31:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU RESTES DANS LA PAUVRETÉ ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:31:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « UN CHRÉTIEN SANS LA BIBLE EST EN DANGER » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:32:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE LAISSER LA FAMILIARITÉ VOLE TA VIE » écarté par la relecture : Le texte contient des fragments incohérents (« Amen. parole. ») et des phrases mal ponctuées qui nuisent à la compréhension complète du message. Malgré le lien à Jésus, le manque de clarté et de ponctuation empêche le Reel d'avoir un sens complet et fluide, ce qui contrevient à la charte éditoriale."
- },
- {
-  "t": "2026-12-15T13:32:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT À DIEU ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T13:48:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T13:48:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI VOLE LA JOIE DE TON *MARIAGE* ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T13:48:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VAINCRE LA PEUR DE L'AVENIR ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T13:48:04+00:00",
-  "niveau": "alerte",
-  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 0/4 fiche(s)"
- },
- {
-  "t": "2026-12-15T13:48:04+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T13:48:57+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T13:54:09+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : 3 ATTAQUES DE L’ENNEMI QUI DÉTRUISENT TA VIE"
- },
- {
-  "t": "2026-12-15T13:54:41+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
-  "t": "2026-12-15T13:55:15+00:00",
-  "niveau": "erreur",
-  "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
- },
- {
-  "t": "2026-12-15T13:56:36+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-15T13:56:45+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ? (5 min)"
- },
- {
-  "t": "2026-12-15T13:58:56+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?"
- },
- {
-  "t": "2026-12-15T14:05:21+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour fb_1695244722051745, prédication suivante (aucune IA n'a pu lire la prédication, même en morceaux)"
- },
- {
-  "t": "2026-12-15T14:19:05+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour fb_1694242098818674, prédication suivante (aucune IA n'a pu lire la prédication, même en morceaux)"
- },
- {
-  "t": "2026-12-15T14:24:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VA-T-IL CHANGER TA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T14:24:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU DÉORIENTÉ ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T14:24:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRIOMPHER DU COMBAT ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T14:29:56+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T14:36:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT À DIEU ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T14:36:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT APPRENDRE À PRIER SANS LIMITER DIEU » écarté : phrase 3 de 23.6 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T14:41:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « SOIS PLUS COURAGEUX AUJOURD'HUI ! » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-15T14:41:43+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » (25 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-15T14:51:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRIER SELON LES VOIES DE DIEU ? » écarté par la relecture : Le texte ne forme pas un message complet, il comporte de nombreuses répétitions et des phrases fragmentées. De plus, il inclut la formule « Au nom de Jésus », interdite par la charte (déclarations de délivrance)."
- },
- {
-  "t": "2026-12-15T14:51:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU TRAVAILLES SANS MONTÉ ? » écarté : phrase 4 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T14:51:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE PRIER POUR LE GAIN ! » écarté : phrase 1 commence par un mot faible"
- },
- {
   "t": "2026-12-15T14:51:42+00:00",
   "niveau": "alerte",
   "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 1/4 fiche(s). IA utilisées : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
@@ -1490,6 +1325,121 @@
   "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
  },
  {
+  "t": "2026-12-15T22:08:46+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : QUELLE VALEUR ACCORDES-TU À DIEU ?"
+ },
+ {
+  "t": "2026-12-15T22:10:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton travail te bloque-t-il ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T22:12:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT sortir de la pauvreté ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T22:14:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-15T22:26:35+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1692183065691244 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T22:40:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T22:42:33+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1717555723153978 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T22:51:38+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1719082949667922 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:01:19+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:01:20+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709047427338141 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:01:21+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708557240720493 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:01:23+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709684770607740 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:01:24+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1702334078009476 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:02:13+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:02:53+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:02:57+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 4T9_c-EDgek (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:06:17+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:06:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE METTRE SON CŒUR LOIN DE DIEU ! » écarté par la relecture : Le texte contient des erreurs de transcription majeures qui rendent le sens incohérent ('monore d'élève', 'procéner'). De plus, la phrase d'ouverture 'C'est pourquoi l'océan dit ceci...' est inintelligible sans contexte et ne respecte pas la règle du sens complet et clair dès la première seconde. Le sujet (la louange) est pertinent, mais l'extrait tel quel est inutilisable sans une clarification du sens par le pasteur ou un autre segment plus clair."
+ },
+ {
+  "t": "2026-12-15T23:06:27+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:06:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE DONNER POUVOIR À TES PROBLÈMES ! » écarté par la relecture : Le texte souffre d'une incohérence théologique majeure et d'une confusion de registre (Dieu parle à la 1re personne 'mon bras' puis s'adresse aux fidèles en utilisant 'tu' et 'Jésus' comme tiers). La phrase 'Malgré que tu as donné ta vie à Jésus tu l'as dans le bras' est grammaticalement incorrecte et théologiquement floue (confusion entre le bras de Dieu et Jésus). De plus, la structure 'se plaindre dans la source' est incorrecte (on se plaint *à* une source ou *de* la source, mais le sens voulu est probablement 'se tourner vers la source'). Le message final est confus et ne forme pas un sens complet et clair tel que requis par la charte ('chaque phrase se comprend seule et l'ensemble forme un message clair')."
+ },
+ {
+  "t": "2026-12-15T23:09:35+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:09:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE VOIR » écarté par la relecture : Le texte ne respecte pas la règle de 'sens complet' et de 'fin forte'. La dernière phrase ('Donc le principe 1, le cœur.') est une chute incohérente et abrupte qui ne forme pas une conclusion satisfaisante pour un Reel autonome. De plus, la phrase 'pas là' dans le début est une transcription hésitante qui, même corrigée, rend l'entrée dans le sujet confuse et peu engageante pour un format court. Le message global est trop théorique et fragmenté pour tenir seul sans le contexte de la prédication complète."
+ },
+ {
+  "t": "2026-12-15T23:09:47+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
   "t": "2026-12-15T23:11:18+00:00",
   "niveau": "info",
   "message": "Metricool : 1 Reels Facebook, 2 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 360 publications de 4 pages concurrentes (textes tronqués à ~150 caractères), notre page : 21170 abonnés"
@@ -1498,5 +1448,55 @@
   "t": "2026-12-15T23:11:18+00:00",
   "niveau": "info",
   "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-15T23:12:52+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:17:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CRIER TROP ! » écarté par la notation : Jésus absent (Jésus n'est nommé ni dans l'extrait ni dans la légende.)"
+ },
+ {
+  "t": "2026-12-15T23:17:58+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour XpYFvpAFLBo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:04+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour Yl_6b4twsuo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:15+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour lf_Dk-un7MM (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:19+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour ooUTkou2O0E (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:18:33+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/7 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T23:18:34+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 70 min · IA : qwen/qwen3.8-27b ×19 (1 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×1 (2 s)"
  }
 ]
