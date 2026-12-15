@@ -1980,24 +1980,7 @@
   },
   "debut_passage": 90.9,
   "v": 1,
-  "statut_le": "2026-12-15T19:24:27+00:00",
-  "notation": {
-   "moyenne": 6.9,
-   "notes": {
-    "accroche": 9,
-    "clarté": 10,
-    "utilité concrète": 9,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 9,
-    "rythme": 8,
-    "originalité": 7,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Débit très rapide (4.8 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "statut_le": "2026-12-15T19:24:27+00:00"
  },
  {
   "id": "JC-AUTO-0022",
@@ -2030,5 +2013,20 @@
   "debut_passage": 204.2,
   "v": 1,
   "statut_le": "2026-12-15T20:08:17+00:00"
+ },
+ {
+  "id": "JC-AUTO-0024",
+  "titre": "Pourquoi Jésus ne fait pas de miracles ici?",
+  "statut": "fiche",
+  "legende": "Quand tu honore Jésus, les miracles apparaissent ✨",
+  "commentaire": "As-tu déjà senti que tes prières restent sans réponse? Réfléchis à la façon dont tu vois Dieu et partage ton expérience. Suis la Page pour plus de réflexions spirituelles.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie quotidienne",
+  "source_id": "UUw9kE8TySQ",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 270.9,
+  "v": 1,
+  "statut_le": "2026-12-15T20:09:25+00:00"
  }
 ]
