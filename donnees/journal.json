@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:19:01+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : LE SECRET D'UN COUPLE HEUREUX (2 min)"
- },
- {
   "t": "2026-12-15T11:19:45+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : LE SECRET D'UN COUPLE HEUREUX"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T17:45:26+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0017 : montage refusé (contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s)"
+ },
+ {
+  "t": "2026-12-15T17:46:56+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0018 « Pourquoi la paix de Christ compte-t-elle? » monté (30 s) et mis en ligne"
  }
 ]
