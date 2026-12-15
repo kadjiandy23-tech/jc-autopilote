@@ -910,8 +910,7 @@
    ],
    "le": "2026-12-15T12:43:37+00:00"
   },
-  "prevision": 0.939,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8f486f0bc79a8f2b1bbe0d011c806a5d7934ea00/JC-AUTO-0011_apercu.mp4"
+  "prevision": 0.939
  },
  {
   "id": "JC-AUTO-0012",
@@ -1048,8 +1047,7 @@
    ],
    "le": "2026-12-15T12:45:26+00:00"
   },
-  "prevision": 0.0,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@720e941217c6c0d515dbca677cb99cf0fb0c86a1/JC-AUTO-0012_apercu.mp4"
+  "prevision": 0.0
  },
  {
   "id": "JC-AUTO-0013",
@@ -1185,8 +1183,7 @@
    ],
    "le": "2026-12-15T14:52:54+00:00"
   },
-  "prevision": 0.898,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@e44a3acf9d753dcd5046799a9ef78f58e0074db2/JC-AUTO-0013_apercu.mp4"
+  "prevision": 0.898
  },
  {
   "id": "JC-AUTO-0014",
@@ -1323,8 +1320,7 @@
    ],
    "le": "2026-12-15T15:56:03+00:00"
   },
-  "prevision": 0.976,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@7e514da6c7773e5fbff6c8593250818615b935d7/JC-AUTO-0014_apercu.mp4"
+  "prevision": 0.976
  },
  {
   "id": "JC-AUTO-0015",
@@ -1459,8 +1455,7 @@
    ],
    "le": "2026-12-15T15:57:56+00:00"
   },
-  "prevision": 0.0,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@ad045ea090f25c8d63deacfb0ead4a0c5cebb026/JC-AUTO-0015_apercu.mp4"
+  "prevision": 0.0
  },
  {
   "id": "JC-AUTO-0016",
@@ -1751,5 +1746,24 @@
    "le": "2026-12-15T17:46:56+00:00"
   },
   "prevision": 0.0
+ },
+ {
+  "id": "JC-AUTO-0019",
+  "titre": "COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ?",
+  "statut": "fiche",
+  "legende": "Quand la fatigue et le découragement pèsent sur ton *travail*, où trouves-tu…",
+  "commentaire": "Es-tu fatigué de lutter au quotidien dans ton travail sans voir de changement ? Jésus connaît ta fatigue et veut te redonner des forces. Abonne-toi à Jeune Chrétien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+  "source_id": "fb_1463360635369374",
+  "etiquettes": {
+   "theme": "travail",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 744.7,
+  "v": 1,
+  "statut_le": "2026-12-15T18:02:16+00:00"
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "id": "JC-AUTO-0019",
+ "format": "extrait_avatar",
+ "titre": "COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   744.66,
+   752.67
+  ],
+  [
+   756.54,
+   764.61
+  ],
+  [
+   789.42,
+   791.94
+  ],
+  [
+   795.8,
+   798.0
+  ]
+ ],
+ "texte_ouverture": "Fatigué au *travail* ?",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Quand la fatigue et le découragement pèsent sur ton *travail*, où trouves-tu…",
+ "commentaire": "Es-tu fatigué de lutter au quotidien dans ton travail sans voir de changement ? Jésus connaît ta fatigue et veut te redonner des forces. Abonne-toi à Jeune Chrétien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+ "corrections": [
+  [
+   "A ceux qui sont fatigués, qui sont découragés.",
+   "À ceux qui sont fatigués, qui sont découragés."
+  ],
+  [
+   "A ceux qui se sentent faits, qui ont cessé de rire.",
+   "À ceux qui se sentent fatigués, qui ont cessé de rire."
+  ],
+  [
+   "De se souvenir de ses biais faits.",
+   "De se souvenir de ses bienfaits."
+  ]
+ ],
+ "texte_final": "À ceux qui sont fatigués, qui sont découragés. À ceux qui se sentent fatigués, qui ont cessé de rire. De se souvenir de ses bienfaits. Il y a le Dieu qui t'a fait du bien.",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}

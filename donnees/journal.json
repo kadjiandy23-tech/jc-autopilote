@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:44:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « Qui s'oppose à ta prospérité ? » écarté par la relecture : Le texte extrait est confus, présente de nombreuses erreurs de transcription non corrigibles de manière fluide pour donner un sens complet, et fait allusion à des concepts un peu obscurs (« 21 lois d'honneur », « intercession ») sans rattacher clairement le message à Jésus-Christ de façon directe et percutante pour un jeune adulte de la page."
- },
- {
-  "t": "2026-12-15T11:45:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter les limitations ? » écarté par la relecture : Le texte contient des allusions à un enseignement spécifique sur '21 lois de l'honneur' qui manque de clarté pour un Reel court, et la formulation brute comporte encore des ambiguïtés doctrinales potentielles. De plus, il ne relie pas de manière explicite et centrale le message à Jésus-Christ, ce qui est une règle absolue de la page."
- },
- {
-  "t": "2026-12-15T11:47:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:47:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI TOUCHE LE CŒUR DE DIEU ? » écarté : phrase 2 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T11:47:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PROSPÈRE PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T11:47:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu cherches le secours des hommes au lieu de Dieu ? » écarté : phrase 3 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T11:47:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « Arrête de mépriser la source de tes bénédictions ! » écarté par la relecture : Le segment contient des erreurs de transcription ('plein de moïse' au lieu de 'murmures') et l'argumentation théologique manque de clarté pour un public large des réseaux sociaux sans le contexte complet de la prédication sur la source et les moyens."
- },
- {
-  "t": "2026-12-15T11:47:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu comptes sur l'argent et non sur le Créateur ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:48:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-15T11:48:07+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT EFFACER SON PASSE AVEC JÉSUS ? » écarté (durée 17 s ou passage déjà utilisé)"
@@ -1495,8 +1450,53 @@
   "message": "Nouvelle fiche JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (30 s, 3 corrections écartées)"
  },
  {
+  "t": "2026-12-15T17:55:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LE MARIAGE Tarde-T-IL ? » écarté (durée 31 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:57:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES AMIS TE TRAHISSENT ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-15T18:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-15T18:00:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CHERCHER L'ARGENT ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T18:01:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où sont tes aides de destinée ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T18:01:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton couple traverse des tempêtes ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T18:01:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T18:01:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU ENCORE BLOQUÉ DANS TA VIE ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T18:01:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE LIBÉRER DES BLESSURES DE *FAMILLE* ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T18:02:16+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0019 « COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ? » (21 s, 1 corrections écartées)"
  }
 ]
