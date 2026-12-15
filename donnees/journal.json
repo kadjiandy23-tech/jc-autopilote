@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:00:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu cherches des relations partout ? » écarté : phrase 4 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T12:00:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « Arrête de donner la gloire aux hommes ! » écarté par la relecture : Le texte contient des erreurs de transcription importantes qui altèrent le sens (ex: 'au canaux' au lieu de la compagnie d'électricité, 'le coureur' au lieu de 'le courant'). De plus, la fin de l'extrait mentionne 'Amen' ce qui contrevient aux règles de la page, et la transition sur les relations est confuse."
- },
- {
-  "t": "2026-12-15T12:00:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « Si Dieu est avec toi, qui sera contre toi ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:01:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LA GRÂCE N'EFFACE PAS LES ÉPREUVES ? » écarté : deux phrases se chevauchent"
- },
- {
-  "t": "2026-12-15T12:01:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI AS-TU PEUR QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:01:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BRISER LES LIMITES DE TON PASSÉ ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:01:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUAND LA PEUR TE FAIT OUBLIER DIEU » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T12:01:51+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI DIEU BLOQUE-T-IL TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1463,40 @@
   "t": "2026-12-15T19:04:59+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0019 « COMMENT SURMONTER LE TRAVAIL ET LA FATIGUE ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 86 %"
+ },
+ {
+  "t": "2026-12-15T19:16:07+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T19:16:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ? (5 min)"
+ },
+ {
+  "t": "2026-12-15T19:17:51+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?"
+ },
+ {
+  "t": "2026-12-15T19:20:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE tourner en rond ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T19:22:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE t'enfermer dans la familiarité ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T19:24:25+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T19:24:27+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » (31 s, 1 corrections écartées)"
  }
 ]
