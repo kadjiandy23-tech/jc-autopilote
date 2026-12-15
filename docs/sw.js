@@ -1,5 +1,5 @@
 // Garde l'application installable et utilisable hors connexion (dernières données vues).
-const CACHE = "jc-pilote-v7";
+const CACHE = "jc-pilote-v8";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
 
 self.addEventListener("install", e => {
@@ -15,6 +15,10 @@ self.addEventListener("activate", e => {
 // Réseau d'abord (données toujours fraîches), copie en cache en secours.
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
+  // Vidéos et demandes « par morceaux » (Range) : on laisse le navigateur faire seul. Les intercepter empêchait
+  // la lecture sur téléphone (15/12). On ne garde en secours que les pages de l'appli elle-même.
+  const url = new URL(e.request.url);
+  if (e.request.headers.has("range") || /\.(mp4|mov|webm)$/i.test(url.pathname) || e.request.destination === "video") return;
   e.respondWith(
     fetch(e.request).then(r => {
       const copie = r.clone();

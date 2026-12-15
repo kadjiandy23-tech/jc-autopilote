@@ -36,6 +36,32 @@ def mettre_en_ligne(chemin):
     return f"https://github.com/{depot}/releases/download/videos/{chemin.name}"
 
 
+def apercu_telephone(chemin, depot=None):
+    """15/12 : les vidéos de la release GitHub sont envoyées comme « fichier à télécharger »
+    (application/octet-stream) : l'ordinateur les lit quand même, le téléphone refuse. On crée donc un aperçu
+    léger (540 px, ~3 Mo, lecture immédiate) publié dans sa propre petite branche « apercus » et servi par le
+    CDN jsDelivr comme une VRAIE vidéo (video/mp4). Chaque aperçu est un commit isolé : l'historique du dépôt
+    ne grossit pas. Ne sert QU'À regarder dans l'appli ; Facebook/Instagram reçoivent toujours la vidéo HD."""
+    import requests
+    depot = depot or os.environ["GITHUB_REPOSITORY"]
+    sortie = chemin.with_name(chemin.stem.replace("_compresse", "") + "_apercu.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(chemin), "-vf", "scale=540:-2", "-c:v", "libx264",
+                    "-profile:v", "main", "-pix_fmt", "yuv420p", "-crf", "30", "-preset", "veryfast",
+                    "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(sortie)], check=True)
+    git = lambda *a, **k: subprocess.run(["git", *a], cwd=etat.RACINE, capture_output=True, text=True,
+                                         check=True, **k).stdout.strip()
+    blob = git("hash-object", "-w", str(sortie))
+    arbre = git("mktree", input=f"100644 blob {blob}\t{sortie.name}\n")
+    commit = git("commit-tree", arbre, "-m", f"Aperçu {sortie.name}")
+    git("push", "-q", "-f", "origin", f"{commit}:refs/heads/apercus")
+    url = f"https://cdn.jsdelivr.net/gh/{depot}@{commit}/{sortie.name}"
+    try:
+        requests.get(url, timeout=180)  # le CDN la garde en mémoire dès maintenant (pour toujours)
+    except requests.RequestException:
+        pass
+    return url
+
+
 # Calibrage (14/12/2026) sur nos vidéos : la vidéo supprimée JC-051 donne 6 images « poitrine couverte »
 # (homme en chemise, gestes sur le torse) mais JC-052, jamais supprimée, en donne 7. Ce signal faible ne suffit
 # donc pas à décider : on bloque seulement une vraie nudité, et on note le niveau d'ambiguïté pour l'analyse.
@@ -137,6 +163,10 @@ def main(maximum=4):
                 raise RuntimeError("contrôle algorithme : " + " ; ".join(problemes))
             item["images_ambigues"] = controle_nudite(comp, sortie)
             item["video_url"] = mettre_en_ligne(comp)
+            try:
+                item["apercu_url"] = apercu_telephone(comp)
+            except Exception as e:
+                print("Aperçu téléphone non créé :", e)
             item["duree"] = round(total, 1)
             try:
                 import bilan

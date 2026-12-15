@@ -770,7 +770,8 @@
    "le": "2026-12-15T12:15:49+00:00"
   },
   "prevision": 0.0,
-  "creneau": "2026-12-15T18:00:00+00:00"
+  "creneau": "2026-12-15T18:00:00+00:00",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@aed8e618739f5fa3707eb865b349eb5dc19b97e3/JC-AUTO-0010_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0011",
@@ -907,7 +908,8 @@
    ],
    "le": "2026-12-15T12:43:37+00:00"
   },
-  "prevision": 0.939
+  "prevision": 0.939,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@a3eeaca027dd8908c7646e64ff5c464d8c7028fb/JC-AUTO-0011_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0012",
@@ -1044,7 +1046,8 @@
    ],
    "le": "2026-12-15T12:45:26+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@d227e075d53e1f6717c9c0ff4a7fb6e70af14cd6/JC-AUTO-0012_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0013",
@@ -1180,7 +1183,8 @@
    ],
    "le": "2026-12-15T14:52:54+00:00"
   },
-  "prevision": 0.898
+  "prevision": 0.898,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@4c38d6143373de463bd01cbd5769145d0c554358/JC-AUTO-0013_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0014",
@@ -1317,7 +1321,8 @@
    ],
    "le": "2026-12-15T15:56:03+00:00"
   },
-  "prevision": 0.976
+  "prevision": 0.976,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@09091d6747b6b813a96668c970b5f10a101cecd5/JC-AUTO-0014_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0015",
@@ -1452,7 +1457,8 @@
    ],
    "le": "2026-12-15T15:57:56+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@1d2f61349023b9aeb1d421284f54691f963d4aca/JC-AUTO-0015_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0016",
