@@ -336,7 +336,32 @@
  },
  "fb_1708587957384088": {
   "titre": "COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?",
-  "utilise": [],
+  "utilise": [
+   [
+    -0.03,
+    6.29
+   ],
+   [
+    47.02,
+    50.7
+   ],
+   [
+    139.7,
+    141.81
+   ],
+   [
+    141.91,
+    144.56
+   ],
+   [
+    166.72,
+    170.15
+   ],
+   [
+    170.15,
+    176.7
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708587957384088/"
  },
  "fb_1717555723153978": {
@@ -348,5 +373,10 @@
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/"
+ },
+ "fb_1463360635369374": {
+  "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/videos/1463360635369374/"
  }
 }

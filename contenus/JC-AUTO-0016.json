@@ -1,0 +1,83 @@
+{
+ "id": "JC-AUTO-0016",
+ "format": "extrait_avatar",
+ "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
+ "source": "sources_externes/auto/fb_1708587957384088.mp4",
+ "source_id": "fb_1708587957384088",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   -0.03,
+   6.29
+  ],
+  [
+   47.02,
+   50.7
+  ],
+  [
+   139.7,
+   141.81
+  ],
+  [
+   141.91,
+   144.56
+  ],
+  [
+   166.72,
+   170.15
+  ],
+  [
+   170.15,
+   176.7
+  ]
+ ],
+ "texte_ouverture": "*postes* élevés, prépare-toi",
+ "mots": "donnees/transcriptions/fb_1708587957384088.json",
+ "ambiance": "espoir",
+ "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
+ "commentaire": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+ "corrections": [
+  [
+   "Se préparer à la gloire, c'est se préparer à avoir des postes élevés et c'est se préparer à avoir beaucoup d'ennemis.",
+   "Se préparer à la gloire, c’est se préparer à avoir des postes élevés et à avoir beaucoup d’ennemis."
+  ],
+  [
+   "Quand la gloire va descendre, les persécutions ne vont pas s'arrêter. Il y aura même beaucoup de persécution.",
+   "Quand la gloire descend, les persécutions ne s’arrêtent pas ; il y aura même beaucoup de persécution."
+  ],
+  [
+   "persécution",
+   "persécutions"
+  ],
+  [
+   "croix.",
+   "la croix."
+  ],
+  [
+   "hey chrétien",
+   "Hey chrétien"
+  ],
+  [
+   "tu vas me mener des batailles",
+   "tu vas mener des batailles"
+  ],
+  [
+   "les gens même vont souhaiter te laisser",
+   "les gens même ne voudront pas te laisser"
+  ],
+  [
+   "ils me seront trop pris",
+   "ils seront trop pris"
+  ]
+ ],
+ "texte_final": "Se préparer à la gloire, c’est se préparer à avoir des postes élevés et à avoir beaucoup d’ennemis. Quand la gloire descend, les persécutions ne s’arrêtent pas ; il y aura même beaucoup de persécutions la croix. Donc, porter sa la croix. c'est être prêt à être trahi. Dans ta vie, un gars proche, un gars de confiance, va te faire du mal. Hey chrétien il y a un moment donné, tu vas mener des batailles tu vas te sentir seul. C'est pas que les gens même ne voudront pas te laisser mais ils seront trop pris et tu vas te retrouver seul face aux défis. Mais tu n'es pas seul. Tu es avec toi.",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}
