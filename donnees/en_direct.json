@@ -3,110 +3,12 @@
   "debut": "2026-12-15T12:10:18+00:00",
   "fin_prevue": "2026-12-15T17:40:18+00:00"
  },
- "travaux": [
-  {
-   "id": 49533430945,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-15T11:51:02Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49533430945",
-   "etape": "Montage des vidéos",
-   "n": 7,
-   "total": 12,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:51:08Z",
-     "fin": "2026-12-15T11:51:09Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:51:09Z",
-     "fin": "2026-12-15T11:51:11Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:51:11Z",
-     "fin": "2026-12-15T11:51:24Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:51:24Z",
-     "fin": "2026-12-15T11:51:38Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:51:38Z",
-     "fin": "2026-12-15T11:52:32Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:52:32Z",
-     "fin": "2026-12-15T11:55:03Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-15T11:55:03Z",
-     "fin": "2026-12-15T12:09:49Z"
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-15T12:09:49Z",
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-15T12:09:49Z"
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 2,
   "programmees": 1,
   "pretes": 0,
-  "en_montage": 2,
+  "en_montage": 1,
   "besoin": 6
  },
  "prochaine": {
@@ -114,6 +16,6 @@
   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
   "creneau": "2026-12-15T15:00:00+00:00"
  },
- "derniere_reparation": "2026-12-15T11:16:15+00:00",
- "maj": "2026-12-15T12:13:33+00:00"
+ "derniere_reparation": "2026-12-15T12:14:36+00:00",
+ "maj": "2026-12-15T12:14:39+00:00"
 }
