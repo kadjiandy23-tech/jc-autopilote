@@ -234,13 +234,25 @@ def proposer(vid, mots, utilises, lecons, consignes, inten=None):
     return out
 
 
+# 15/12 (diagnostic) : la demande complète (charte entière + leçons + modèles) faisait plus de 8 000 jetons,
+# même pour 2 minutes de prédication : TOUTES les IA gratuites la refusaient (limite 8 000) → 0 vidéo. Pour le
+# choix des passages, on envoie l'essentiel de la charte ; la relecture finale vérifie toujours la charte entière.
+CHARTE_ESSENTIEL = """Charte (essentiel) :
+- seule source : Pasteur Mohammed Sanogo ; Jésus-Christ nommé et au centre de chaque vidéo ;
+- interdits : délivrance, miracles promis, sorcellerie, démons, prophéties, offrandes/dîmes, promesses de
+  richesse, politique, attaques contre d'autres Églises ou personnes, appâts (« tape amen », « partage sinon ») ;
+- sujets : problèmes concrets de la vie active (argent, travail, famille, couple, discipline, découragement,
+  pardon, identité en Christ), avec une vérité claire et une réponse en Jésus ;
+- jamais de verset inventé ; sens complet, aucune phrase coupée."""
+
+
 def _proposer(vid, mots, utilises, lecons, consignes, inten=None, court=False):
     demande = f"""Transcription horodatée (secondes). [FORT] / [TRÈS FORT] = mesure réelle de la voix : le pasteur
 monte en puissance, c'est là que se trouvent les moments qui accrochent :
 {lignes(mots, inten)}
 
 Passages déjà utilisés (à ne pas reprendre) : {utilises}
-Leçons tirées des résultats passés : {json.dumps(lecons, ensure_ascii=False)[:3000]}
+Leçons tirées des résultats passés : {json.dumps(lecons, ensure_ascii=False)[:1200]}
 
 Nous testons plusieurs stratégies pour devenir viraux. Voici les consignes de test (une par extrait) :
 {json.dumps(consignes, ensure_ascii=False, indent=1)}
@@ -287,7 +299,10 @@ Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []
                     f"{moment['theme']}. Si la prédication contient des phrases fortes sur ce sujet, fais-en au moins "
                     f"une vidéo et ajoute {moment.get('hashtags', '')} aux hashtags.\n")
     demande = demande.replace("{MODELES}", "" if court else modeles)
-    return llm.demander_json(SYSTEME_COURT if court else SYSTEME, demande).get("extraits", [])
+    systeme = SYSTEME_COURT + "\n" + CHARTE_ESSENTIEL
+    if not court and (len(systeme) + len(demande)) / 3.2 > 7600:  # trop long même allégé : on passe aux morceaux
+        raise RuntimeError(f"demande trop longue ({(len(systeme) + len(demande)) / 3.2:.0f} jetons estimés)")
+    return llm.demander_json(systeme, demande).get("extraits", [])
 
 
 MOTS_CLES = ("jésus", "christ", "dieu", "seigneur", "foi", "prière", "prie", "argent", "travail", "famille",
