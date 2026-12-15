@@ -470,5 +470,24 @@
   "duree": 34.3,
   "raison": "diapositive fixe pendant 19 s sur 34 (mauvais pour la rétention) + coquille dans le texte d'ouverture",
   "debut_passage": 260.1
+ },
+ {
+  "id": "JC-AUTO-0008",
+  "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+  "statut": "fiche",
+  "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
+  "commentaire": "Est-ce que l'argent et le travail suffisent à vous rendre heureux ? Répondez en commentaire. Suivez Jeune Chrétien pour plus d'encouragements.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+  "source_id": "7T0Lb_9oR6s",
+  "etiquettes": {
+   "theme": "argent",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "cadre rouge"
+  },
+  "debut_passage": 142.1,
+  "v": 1,
+  "statut_le": "2026-12-15T11:48:21+00:00"
  }
 ]

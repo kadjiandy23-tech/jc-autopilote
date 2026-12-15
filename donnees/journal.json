@@ -845,8 +845,123 @@
   "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
  },
  {
+  "t": "2026-12-15T11:19:01+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : LE SECRET D'UN COUPLE HEUREUX (2 min)"
+ },
+ {
+  "t": "2026-12-15T11:19:45+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : LE SECRET D'UN COUPLE HEUREUX"
+ },
+ {
+  "t": "2026-12-15T11:23:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PROJETS TOURNENT EN ROND ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:23:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAITER AVEC TON PASSE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:23:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES FINANCES SONT BLOQUÉES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:23:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON MARI NE TE VALORISE PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:23:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PARLER AUX ÉMOTIONS DE TON CONJOINT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:23:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES ARGUMENTS NE CONVAINCENT PAS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu tournes en rond dans ta vie ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment honorer Dieu quand tout va mal ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:24:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « Dieu peut-il changer ta situation financière ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-15T11:37:54+00:00",
   "niveau": "info",
   "message": "Notifications : 2 téléphone(s) abonné(s)"
+ },
+ {
+  "t": "2026-12-15T11:44:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'argent te fait-il souffrir ? » écarté par la relecture : Le segment fait référence à une révélation ésotérique ou mystique ('21 lois de l'honneur', intercession spécifique) sans relier clairement et simplement le message à l'œuvre de Jésus-Christ pour la vie quotidienne, et le sens global reste confus et inachevé."
+ },
+ {
+  "t": "2026-12-15T11:44:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qui s'oppose à ta prospérité ? » écarté par la relecture : Le texte extrait est confus, présente de nombreuses erreurs de transcription non corrigibles de manière fluide pour donner un sens complet, et fait allusion à des concepts un peu obscurs (« 21 lois d'honneur », « intercession ») sans rattacher clairement le message à Jésus-Christ de façon directe et percutante pour un jeune adulte de la page."
+ },
+ {
+  "t": "2026-12-15T11:45:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment surmonter les limitations ? » écarté par la relecture : Le texte contient des allusions à un enseignement spécifique sur '21 lois de l'honneur' qui manque de clarté pour un Reel court, et la formulation brute comporte encore des ambiguïtés doctrinales potentielles. De plus, il ne relie pas de manière explicite et centrale le message à Jésus-Christ, ce qui est une règle absolue de la page."
+ },
+ {
+  "t": "2026-12-15T11:47:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 11 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:47:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI TOUCHE LE CŒUR DE DIEU ? » écarté : phrase 2 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T11:47:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PROSPÈRE PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T11:47:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu cherches le secours des hommes au lieu de Dieu ? » écarté : phrase 3 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T11:47:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « Arrête de mépriser la source de tes bénédictions ! » écarté par la relecture : Le segment contient des erreurs de transcription ('plein de moïse' au lieu de 'murmures') et l'argumentation théologique manque de clarté pour un public large des réseaux sociaux sans le contexte complet de la prédication sur la source et les moyens."
+ },
+ {
+  "t": "2026-12-15T11:47:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu comptes sur l'argent et non sur le Créateur ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:48:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:48:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT EFFACER SON PASSE AVEC JÉSUS ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T11:48:21+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » (35 s, 0 corrections écartées)"
  }
 ]

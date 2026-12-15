@@ -1,0 +1,63 @@
+{
+ "id": "JC-AUTO-0008",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+ "source": "sources_externes/auto/7T0Lb_9oR6s.mp4",
+ "source_id": "7T0Lb_9oR6s",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   152.97,
+   163.43
+  ],
+  [
+   172.95,
+   182.71
+  ],
+  [
+   183.65,
+   195.99
+  ],
+  [
+   142.11,
+   144.99
+  ]
+ ],
+ "texte_ouverture": "Pourquoi tu cherches le *travail*",
+ "mots": "donnees/transcriptions/7T0Lb_9oR6s.json",
+ "ambiance": "solennel",
+ "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
+ "commentaire": "Est-ce que l'argent et le travail suffisent à vous rendre heureux ? Répondez en commentaire. Suivez Jeune Chrétien pour plus d'encouragements.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "Tous les sujets qui sont relatifs à la profession sont des conséquences de la disparition de la gloire",
+   "Tous les sujets qui sont relatifs au travail sont des conséquences de la disparition de la gloire"
+  ],
+  [
+   "Donc, quel que soit le travail que tu vas avoir, tu vas autoriser, tu trouveras constamment une forme d'insatisfaction, même dans le travail,",
+   "Donc, quel que soit le travail que tu vas avoir, tu trouveras constamment une forme d'insatisfaction, même dans le travail,"
+  ],
+  [
+   "Et puis, continuez à être triste, parce que tu as pensé que ton besoin absolu c'était celui du travail avec une bonne rémunération. La gloire, l'absence de la gloire crée des absences émotionnelles.",
+   "Et tu continues à être triste, parce que tu as pensé que ton besoin absolu c'était celui du travail avec une bonne rémunération. L'absence de la gloire crée des vides émotionnels."
+  ],
+  [
+   "ce que vous voulez, c'est la gloire de Dieu.",
+   "ce que vous voulez, c'est la présence de Dieu."
+  ],
+  [
+   "à la sueur de ton enfant, tu gagneras ton bar",
+   "à la sueur de ton visage tu mangeras du pain"
+  ]
+ ],
+ "texte_final": "Tous les sujets qui sont relatifs au travail sont des conséquences de la disparition de la gloire au moment où Dieu dit à Adam, c'est à la sueur de ton visage tu mangeras du pain Donc, quel que soit le travail que tu vas avoir, tu trouveras constamment une forme d'insatisfaction, même dans le travail, ou dans d'autres domaines de ta vie. Et tu continues à être triste, parce que tu as pensé que ton besoin absolu c'était celui du travail avec une bonne rémunération. L'absence de la gloire crée des vides émotionnels. ce que vous voulez, c'est la présence de Dieu.",
+ "etiquettes": {
+  "theme": "argent",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge"
+}
