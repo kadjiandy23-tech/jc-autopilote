@@ -947,7 +947,7 @@
  {
   "id": "JC-AUTO-0011",
   "titre": "COMMENT PRIER POUR SES FINANCES ?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Pourquoi tu demandes de l'*argent* à Dieu au lieu de lui demander ce dont tu…",
   "commentaire": "Est-ce que tu arrives à confier tes besoins à Jésus sans t'inquiéter pour ton argent ? Dis-le-nous en commentaire, et abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -960,8 +960,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 11.0,
-  "v": 2,
-  "statut_le": "2026-12-15T12:43:37+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T19:57:05+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0011_v2_compresse.mp4",
   "duree": 35.2,
@@ -1098,12 +1098,13 @@
     "Jésus n'est nommé ni dans l'extrait ni dans la légende.",
     "Débit très rapide (4.3 mots/s) : sous-titres difficiles à lire."
    ]
-  }
+  },
+  "raison": "Retirée par les nouvelles règles du 15/12 (notation avant production) : Jésus absent de l'extrait et de la légende ; débit trop rapide"
  },
  {
   "id": "JC-AUTO-0012",
   "titre": "Pourquoi tu limites Dieu dans ta vie ?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Jésus brise tes limites, ton *argent* ne définit pas sa *foi*. ✝️",
   "commentaire": "Jésus n'est pas limité par tes comptes en bancaires. As-tu tendance à douter de sa puissance quand les ressources manquent ? Abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -1116,8 +1117,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 217.6,
-  "v": 2,
-  "statut_le": "2026-12-15T12:45:26+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T19:57:05+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0012_v2_compresse.mp4",
   "duree": 23.2,
@@ -1251,7 +1252,8 @@
     "pertinence niche": 5
    },
    "faiblesses": []
-  }
+  },
+  "raison": "Retirée par les nouvelles règles du 15/12 (notation avant production) : note 5,9/10 : en dessous du nouveau niveau"
  },
  {
   "id": "JC-AUTO-0013",
@@ -2069,7 +2071,7 @@
  {
   "id": "JC-AUTO-0019",
   "titre": "COMMENT SURMONTER LE TRAVAIL ET LA FATIGUE ?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Quand la fatigue et le découragement pèsent sur ton *travail*, où trouves-tu…",
   "commentaire": "Es-tu fatigué de lutter au quotidien dans ton travail sans voir de changement ? Jésus connaît ta fatigue et veut te redonner des forces. Abonne-toi à Jeune Chrétien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -2082,8 +2084,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 744.7,
-  "v": 2,
-  "statut_le": "2026-12-15T18:41:54+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T19:57:05+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0019_v2_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@20e6e91864a426d889616336f912ce47141d5da7/JC-AUTO-0019_v2_apercu.mp4",
@@ -2221,7 +2223,8 @@
     "Jésus n'est nommé ni dans l'extrait ni dans la légende.",
     "Débit lent (1.7 mots/s) : risque de décrochage."
    ]
-  }
+  },
+  "raison": "Retirée par les nouvelles règles du 15/12 (notation avant production) : Jésus absent ; aucune situation concrète ; rythme faible (note 5,2/10)"
  },
  {
   "id": "JC-AUTO-0020",
@@ -2291,7 +2294,7 @@
  {
   "id": "JC-AUTO-0022",
   "titre": "COMMENT HONORER PARENTS ?",
-  "statut": "fiche",
+  "statut": "rejetee",
   "legende": "Honore tes parents comme Jésus l'enseigne 🙏",
   "commentaire": "Quel impact cela aurait‑il sur ta vie quotidienne ? Réfléchis et rejoins-nous pour grandir ensemble dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -2300,7 +2303,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1327.7,
-  "v": 1,
-  "statut_le": "2026-12-15T19:39:29+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T19:57:05+00:00",
+  "raison": "Retirée par les nouvelles règles du 15/12 (notation avant production) : note 6,0/10 : aucune situation concrète de la vie active"
  }
 ]

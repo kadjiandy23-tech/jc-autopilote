@@ -1493,5 +1493,10 @@
   "t": "2026-12-15T19:40:21+00:00",
   "niveau": "info",
   "message": "Metricool : 1 Reels Facebook, 2 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 360 publications de 4 pages concurrentes (textes longs tronqués à ~200-300 caractères)"
+ },
+ {
+  "t": "2026-12-15T19:57:05+00:00",
+  "niveau": "info",
+  "message": "Nouvelles règles du 15/12 : 4 vidéos prêtes retirées (0011, 0012, 0019, 0022), 6 gardées (notes 6,3 à 7,7/10). Fabrication de remplaçantes lancée."
  }
 ]
