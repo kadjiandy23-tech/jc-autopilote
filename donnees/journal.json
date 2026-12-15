@@ -2,17 +2,12 @@
  {
   "t": "2026-12-15T12:20:26+00:00",
   "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS BLOQUENT-ILS ? » écarté : phrase 2 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T12:20:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LIBÉRER TON *FOYER* ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:20:26+00:00",
-  "niveau": "info",
   "message": "Extrait « ARRÊTE DE SUBIR TON *HISTOIRE* ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:20:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PROJETS BLOQUENT-ILS ? » écarté : phrase 2 commence par un mot faible"
  },
  {
   "t": "2026-12-15T12:20:42+00:00",
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T20:17:48+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0024 « Pourquoi Jésus ne fait pas de miracles ici? » monté (32 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T20:20:07+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 7 vidéo(s) disponible(s) pour 8 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
