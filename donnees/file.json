@@ -1103,9 +1103,9 @@
   "debut_passage": 66.4,
   "v": 2,
   "statut_le": "2026-12-15T14:52:54+00:00",
-  "images_ambigues": 2,
+  "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0013_v2_compresse.mp4",
-  "duree": 24.8,
+  "duree": 24.7,
   "algorithme": {
    "score": 89,
    "criteres": [
@@ -1119,13 +1119,13 @@
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
      "etat": "moyen",
-     "detail": "3.0 Mbit/s"
+     "detail": "2.8 Mbit/s"
     },
     {
      "groupe": "Qualité",
      "critere": "Son clair et assez fort",
      "etat": "ok",
-     "detail": "volume moyen -17 dB"
+     "detail": "volume moyen -16 dB"
     },
     {
      "groupe": "Qualité",
@@ -1143,7 +1143,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 57/255"
+     "detail": "luminosité 75/255"
     },
     {
      "groupe": "Rétention",
@@ -1215,42 +1215,14 @@
      "groupe": "Pénalités évitées",
      "critere": "Aucune image pouvant être signalée",
      "etat": "moyen",
-     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
-    },
-    {
-     "groupe": "Mesures objectives",
-     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
-     "etat": "moyen",
-     "detail": "25.2 caractères par seconde de parole",
-     "info": true
-    },
-    {
-     "groupe": "Mesures objectives",
-     "critere": "Rythme visuel (changements de plan)",
-     "etat": "ok",
-     "detail": "5 changement(s) de plan, soit 12.1/min (prédication filmée : souvent peu)",
-     "info": true
-    },
-    {
-     "groupe": "Mesures objectives",
-     "critere": "Début et fin cohérents (phrase entière)",
-     "etat": "ok",
-     "detail": "début « Jésus a dit,… » · fin « …faire du mal. »",
-     "info": true
-    },
-    {
-     "groupe": "Mesures objectives",
-     "critere": "Pas de lassitude (thème et prédication variés)",
-     "etat": "ok",
-     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
-     "info": true
+     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
     }
    ],
-   "le": "2026-12-15T20:53:14+00:00"
+   "le": "2026-12-15T18:51:51+00:00"
   },
   "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@47bc339150995da6478d9f44bc9fd2a42367de14/JC-AUTO-0013_v2_apercu.mp4",
-  "ouvre_question": true
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4",
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0014",
@@ -2504,7 +2476,7 @@
  {
   "id": "JC-AUTO-0025",
   "titre": "ARRÊTE DE CHERCHER DES RELATIONS !",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus ouvre les portes que les hommes ferment. ✝️",
   "commentaire": "Qui est ta vraie source de puissance ? Rejoins-nous pour une foi ancrée dans la réalité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #confiance",
@@ -2513,7 +2485,7 @@
    "format_visuel": "cadre rouge"
   },
   "debut_passage": 148.1,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.1,
@@ -2533,6 +2505,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-15T21:58:02+00:00"
+  "statut_le": "2026-12-15T22:03:08+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (1.2 Mbit/s)"
  }
 ]

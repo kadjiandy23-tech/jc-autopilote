@@ -15,24 +15,24 @@
  },
  "gemini-2.5-flash": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362272.3063517
+  "ko_suite": 3,
+  "dernier_ko": 1797368293.0531387
  },
  "gemini-2.5-flash-lite": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362280.3422573
+  "ko_suite": 3,
+  "dernier_ko": 1797368301.0292876
  },
  "gemini-2.0-flash": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362288.2771049
+  "ko_suite": 3,
+  "dernier_ko": 1797368309.0294805
  },
  "mistral-small-latest": {
   "ok": 0.0,
@@ -43,24 +43,24 @@
  },
  "nvidia/nemotron-3-ultra-550b-a55b:free": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362293.0792615
+  "ko_suite": 3,
+  "dernier_ko": 1797368310.4244452
  },
  "google/gemma-4-31b-it:free": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362293.188174
+  "ko_suite": 3,
+  "dernier_ko": 1797368310.491444
  },
  "google/gemma-4-26b-a4b-it:free": {
   "ok": 0.0,
-  "ko": 1.9,
+  "ko": 2.71,
   "temps": 30,
-  "ko_suite": 2,
-  "dernier_ko": 1797362293.274644
+  "ko_suite": 3,
+  "dernier_ko": 1797368310.563874
  },
  "meta/muse-ember-1.1:free": {
   "ok": 0.7290000000000001,
@@ -70,25 +70,25 @@
   "dernier_ko": 1797357866.2855394
  },
  "openai/gpt-oss-120b": {
-  "ok": 5.82039088204816,
-  "ko": 2.3265889291000006,
-  "temps": 1.8,
+  "ok": 5.614516614459009,
+  "ko": 2.884537032571001,
+  "temps": 2.1,
   "ko_suite": 1,
-  "dernier_ko": 1797363833.313412
+  "dernier_ko": 1797368798.8371902
  },
  "qwen/qwen3.8-27b": {
-  "ok": 7.173263081094335,
-  "ko": 2.6239813230012135,
-  "temps": 1.1,
+  "ok": 7.8916490791539955,
+  "ko": 2.100615380744551,
+  "temps": 1.2,
   "ko_suite": 0,
-  "dernier_ko": 1797365236.467152
+  "dernier_ko": 1797371913.987247
  },
  "openai/gpt-oss-20b": {
-  "ok": 7.859131369124757,
-  "ko": 2.1228985278761012,
-  "temps": 0.9,
+  "ok": 7.439306768091948,
+  "ko": 2.547593026821678,
+  "temps": 0.8,
   "ko_suite": 1,
-  "dernier_ko": 1797365303.9926715
+  "dernier_ko": 1797368673.9926987
  },
  "mistral-medium-latest": {
   "ok": 0.0,
@@ -103,5 +103,12 @@
   "temps": 30,
   "ko_suite": 3,
   "dernier_ko": 1797362417.8565283
+ },
+ "codestral-2508": {
+  "ok": 0.0,
+  "ko": 1.0,
+  "temps": 30,
+  "ko_suite": 1,
+  "dernier_ko": 1797368309.847974
  }
 }
