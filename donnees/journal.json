@@ -1,58 +1,8 @@
 [
  {
-  "t": "2026-12-14T22:31:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SON TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-14T22:31:10+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-14T22:35:21+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » monté (51 s) et mis en ligne"
- },
- {
-  "t": "2026-12-14T22:41:11+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : CE QUE LES ANGES NE PEUVENT PAS FAIRE QUE TOI TU PEUX FAIRE"
- },
- {
-  "t": "2026-12-14T22:44:49+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : CE VILLAGE N'A PAS LE RÈGNE SUR TA VIE"
- },
- {
-  "t": "2026-12-14T22:45:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR D'UNE PRISON INVISIBLE ? » écarté : phrase 4 de 2.0 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-14T22:45:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES SACRIFICES NE MARCHENT PAS ? » écarté : phrase 3 commence par un mot faible"
- },
- {
-  "t": "2026-12-14T22:45:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CROIRE QUE PLEURER SUFFIT ! » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-14T22:45:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LE VRAI HONNEUR ? » écarté : phrase 1 commence par un mot faible"
- },
- {
   "t": "2026-12-14T22:45:55+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU COMPTES SUR LES HOMMES ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-14T22:45:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté (durée 22 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-14T22:47:40+00:00",
@@ -1498,5 +1448,55 @@
   "t": "2026-12-15T15:04:22+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
+ },
+ {
+  "t": "2026-12-15T15:07:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T15:07:31+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? (2 min)"
+ },
+ {
+  "t": "2026-12-15T15:08:27+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?"
+ },
+ {
+  "t": "2026-12-15T15:12:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TOURNER EN ROND ! » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T15:14:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PARLER À TON MARI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:14:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI L'ÉMOTION PRIME SUR LA RAISON ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T15:14:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TOUCHER LE CŒUR DE TON CONJOINT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:16:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA PAUVRETÉ ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:16:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « APPRENDS-MOI À HONORER TA PAROLE » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:16:03+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (25 s, 2 corrections écartées)"
  }
 ]

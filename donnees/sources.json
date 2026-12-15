@@ -275,7 +275,20 @@
  },
  "fb_1716498353259715": {
   "titre": "ARRÊTE DE MÉPRISER LA BIBLE !",
-  "utilise": [],
+  "utilise": [
+   [
+    179.21,
+    185.17
+   ],
+   [
+    190.31,
+    193.55
+   ],
+   [
+    210.03,
+    225.99
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1716498353259715/"
  },
  "fb_1699935218249362": {
@@ -309,5 +322,10 @@
   "titre": "COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708587957384088/"
+ },
+ "fb_1717555723153978": {
+  "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1717555723153978/"
  }
 }
