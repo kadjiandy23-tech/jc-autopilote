@@ -57,7 +57,7 @@ def _envoyer(abo, donnees):
     from pywebpush import webpush
     webpush(subscription_info=abo, data=json.dumps(donnees, ensure_ascii=False),
             vapid_private_key=os.environ["VAPID_PRIVATE"],
-            vapid_claims={"sub": "https://kadjiandy23-tech.github.io/jc-autopilote/"}, ttl=86400)
+            vapid_claims={"sub": "https://kadjiandy23-tech.github.io"}, ttl=86400)
 
 
 def notifier(titre, corps="", url="https://kadjiandy23-tech.github.io/jc-autopilote/", tag=None):
