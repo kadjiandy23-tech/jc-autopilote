@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:44:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'argent te fait-il souffrir ? » écarté par la relecture : Le segment fait référence à une révélation ésotérique ou mystique ('21 lois de l'honneur', intercession spécifique) sans relier clairement et simplement le message à l'œuvre de Jésus-Christ pour la vie quotidienne, et le sens global reste confus et inachevé."
- },
- {
   "t": "2026-12-15T11:44:50+00:00",
   "niveau": "info",
   "message": "Extrait « Qui s'oppose à ta prospérité ? » écarté par la relecture : Le texte extrait est confus, présente de nombreuses erreurs de transcription non corrigibles de manière fluide pour donner un sens complet, et fait allusion à des concepts un peu obscurs (« 21 lois d'honneur », « intercession ») sans rattacher clairement le message à Jésus-Christ de façon directe et percutante pour un jeune adulte de la page."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T17:55:03+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (30 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T18:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]

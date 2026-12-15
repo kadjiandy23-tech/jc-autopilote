@@ -637,7 +637,7 @@
  {
   "id": "JC-AUTO-0010",
   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
   "commentaire": "À qui donnes-tu le contrôle de ta joie aujourd'hui ? Dis-le-nous en commentaire, et abonne-toi à Jeune Chrétien pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -650,8 +650,8 @@
    "format_visuel": "cadre rouge"
   },
   "debut_passage": 129.3,
-  "v": 3,
-  "statut_le": "2026-12-15T12:16:44+00:00",
+  "v": 4,
+  "statut_le": "2026-12-15T18:00:03+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0010_compresse.mp4",
   "duree": 31.0,
@@ -771,7 +771,9 @@
   },
   "prevision": 0.0,
   "creneau": "2026-12-15T18:00:00+00:00",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@c90b32850cd628fc3257a043da80465cdc8f479f/JC-AUTO-0010_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@c90b32850cd628fc3257a043da80465cdc8f479f/JC-AUTO-0010_apercu.mp4",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-15T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0011",
