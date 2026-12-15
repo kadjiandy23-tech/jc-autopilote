@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:43:37+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0011 « COMMENT PRIER POUR SES FINANCES ? » monté (35 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T12:45:26+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0012 « Pourquoi tu limites Dieu dans ta vie ? » monté (23 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T12:55:23+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
   "t": "2026-12-15T12:57:35+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-15T22:03:08+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0025 : montage refusé (contrôle algorithme : image trop compressée (1.2 Mbit/s))"
+ },
+ {
+  "t": "2026-12-15T22:04:47+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T22:05:02+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : QUELLE VALEUR ACCORDES-TU À DIEU ? (4 min)"
+ },
+ {
+  "t": "2026-12-15T22:05:13+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
