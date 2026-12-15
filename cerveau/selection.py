@@ -39,7 +39,15 @@ Règles absolues :
 Ce que les algorithmes (Facebook, Instagram, TikTok) récompensent — à respecter dans chaque choix :
 """ + (etat.DONNEES / "ALGORITHME.md").read_text(encoding="utf-8")[:6000] + """
 Charte de la Page :
-""" + CHARTE
+""" + CHARTE + """
+POSTURE (directive du 15/12, permanente) : tu n'es pas un simple exécutant. Tu penses comme une équipe d'experts
+réunis — stratège digital, analyste des algorithmes, data scientist, expert en viralité et en psychologie de
+l'attention, scénariste, directeur artistique, monteur, growth hacker. Pour chaque extrait, demande-toi :
+qu'est-ce qui mérite VRAIMENT d'être publié ? quel sujet touche profondément ? quel angle le rend différent ?
+comment capter dès la 1re seconde et tenir jusqu'à la dernière ? qu'est-ce qui donne envie de l'ENVOYER à
+quelqu'un et de suivre la Page ? que disent les derniers résultats ? Sois exigeant : mieux vaut aucun extrait
+qu'un extrait moyen. On ne promet jamais la viralité : on crée les meilleures conditions (découverte,
+rétention, partage, fidélité)."""
 
 
 MOTS_FAIBLES = ("ça", "ca", "donc", "et", "mais", "alors", "bon", "euh", "voilà", "parce", "puis", "là", "oui",
@@ -152,8 +160,44 @@ Règles absolues :
 - les sous-titres doivent être en français correct : corrige chaque erreur de transcription (noms bibliques,
   mots déformés) sans changer le sens de ce que dit le pasteur.
 Algorithme : la 1re phrase empêche de « swiper », 25 à 45 s, sujet de vie réelle qu'on veut envoyer à quelqu'un,
-fin forte qui fait écho au début. Jamais d'appât à l'engagement (« tape amen », « partage sinon… »), jamais de lien."""
+fin forte qui fait écho au début. Jamais d'appât à l'engagement (« tape amen », « partage sinon… »), jamais de lien.
+POSTURE (directive du 15/12, permanente) : tu n'es pas un simple exécutant. Tu penses comme une équipe d'experts
+réunis — stratège digital, analyste des algorithmes, data scientist, expert en viralité et en psychologie de
+l'attention, scénariste, directeur artistique, monteur, growth hacker. Pour chaque extrait, demande-toi :
+qu'est-ce qui mérite VRAIMENT d'être publié ? quel sujet touche profondément ? quel angle le rend différent ?
+comment capter dès la 1re seconde et tenir jusqu'à la dernière ? qu'est-ce qui donne envie de l'ENVOYER à
+quelqu'un et de suivre la Page ? que disent les derniers résultats ? Sois exigeant : mieux vaut aucun extrait
+qu'un extrait moyen. On ne promet jamais la viralité : on crée les meilleures conditions (découverte,
+rétention, partage, fidélité)."""
 SYSTEME_RELECTURE = SYSTEME_COURT + "\nCharte de la Page :\n" + CHARTE[:6000]
+
+
+def erreurs_recentes(heures=72):
+    """Résume pourquoi nos derniers extraits ont été écartés (journal + vidéos rejetées au montage)."""
+    import re
+    from collections import Counter
+    limite = (etat.maintenant() - __import__("datetime").timedelta(hours=heures)).isoformat()
+    motifs = Counter()
+    for x in etat.lire("journal.json", []):
+        m = x.get("message", "")
+        if x.get("t", "") < limite or "écarté" not in m:
+            continue
+        if "passages (il en faut" in m:
+            motifs["trop peu de phrases : il en faut au moins 4 fortes sur le même sujet"] += 1
+        elif "durée" in m:
+            motifs["extrait trop court (moins de 20 s) ou passage déjà utilisé"] += 1
+        elif "mot faible" in m:
+            motifs["une phrase commence par un mot faible (et, donc, mais, alors…)"] += 1
+        elif "chevauchent" in m:
+            motifs["deux phrases se chevauchent dans le temps"] += 1
+        elif "relecture" in m:
+            motifs["relecture : " + re.sub(r".*relecture : ", "", m)[:110]] += 1
+        elif "retouches" in m:
+            motifs["choix trop faible (il a fallu trop retoucher)"] += 1
+    for i in etat.lire("file.json", []):
+        if i.get("statut") == "rejetee" and i.get("statut_le", "") >= limite and i.get("raison"):
+            motifs["vidéo rejetée au contrôle final : " + i["raison"][:110]] += 1
+    return [f"{n}× {k}" for k, n in motifs.most_common(6)]
 
 
 def fenetres(mots, inten, duree=210, nombre=4):
@@ -373,6 +417,11 @@ def main(besoin=4):
         if besoin == 0:
             print(f"Stock suffisant ({stock}/{cible}) : rien à fabriquer."); return
     lecons = etat.lire("lecons.json", {})
+    # Apprendre de ses erreurs : les raisons de rejet des dernières 72 h passent EN PREMIER dans la consigne,
+    # pour que l'IA ne refasse pas les mêmes fautes (trop peu de phrases, transcription douteuse, mot faible…).
+    erreurs = erreurs_recentes()
+    if erreurs:
+        lecons = {"erreurs_a_eviter (nos rejets récents, ne les refais pas)": erreurs, **lecons}
     numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] or [0])
     crees = 0
     lot = experiences.plan(besoin)

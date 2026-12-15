@@ -45,7 +45,8 @@ def collecter(publies):
     # [{"plateforme": "facebook"|"instagram", "date": "...", "texte": "légende publiée", "vues": n,
     #   "temps_moyen": secondes, "partages": n, "commentaires": n, "reactions": n}]
     def cle(t):
-        return " ".join((t or "").lower().split())[:50]
+        # Les 35 premiers caractères suffisent : la légende publiée = légende (+ appel) + hashtags.
+        return " ".join((t or "").lower().replace("…", "").split())[:35]
     lignes = etat.lire("stats_metricool.json", [])
     for item in publies:
         k = cle(item["legende"])
@@ -110,9 +111,17 @@ def main():
     if classes:
         try:
             lecons["conseils"] = llm.demander_json(
-                "Tu es l'analyste de données d'une Page Facebook chrétienne qui veut devenir virale. Tu es concret.",
-                f"Données : {json.dumps(lecons, ensure_ascii=False)[:6000]}\nDonne 5 conseils précis pour les "
-                "prochains extraits (thèmes, accroches, durées, légendes) sous la forme {\"conseils\": [\"...\"]}."
+                "Tu es l'équipe stratégique de la Page Facebook chrétienne « Jeune Chrétien » : directeur de stratégie "
+                "digitale, data scientist des réseaux sociaux, analyste des algorithmes de recommandation, expert en "
+                "viralité, en psychologie de l'attention et en storytelling, growth hacker. Tu es concret, chiffré, "
+                "exigeant, et tu ne promets jamais la viralité.",
+                f"Données réelles : {json.dumps(lecons, ensure_ascii=False)[:6000]}\n"
+                f"Erreurs récentes de fabrication : {json.dumps(__import__('selection').erreurs_recentes(), ensure_ascii=False)}\n"
+                "Réponds à : que nous apprennent les dernières performances ? quels sujets touchent le plus ? quels angles "
+                "et quelles accroches retiennent dès la 1re seconde ? qu'est-ce qui fait partager et s'abonner ? que "
+                "faut-il améliorer pour la prochaine publication ? Donne 5 conseils précis et applicables pour les "
+                "prochains extraits (thèmes, angles, accroches, durées, légendes), chacun appuyé sur un chiffre ou un "
+                "constat, sous la forme {\"conseils\": [\"...\"]}."
             ).get("conseils", [])
         except Exception as err:
             etat.journal(f"Analyse IA indisponible : {err}", "alerte")
