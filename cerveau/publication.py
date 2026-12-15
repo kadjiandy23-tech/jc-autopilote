@@ -79,13 +79,18 @@ def synchroniser(message=None):
         return
     import subprocess
     run = lambda *c: subprocess.run(c, capture_output=True, text=True)
+    if not run("git", "config", "user.email").stdout.strip():
+        run("git", "config", "user.name", "jc-autopilote")
+        run("git", "config", "user.email", "jc-autopilote@users.noreply.github.com")
     run("git", "add", "donnees", "contenus")
     if message:
         run("git", "commit", "-m", message)
     for _ in range(3):
         run("git", "pull", "--rebase", "-X", "theirs")
-        if run("git", "push").returncode == 0 or not message:
+        r = run("git", "push")
+        if r.returncode == 0 or not message:
             break
+        print("Enregistrement GitHub refusé :", r.stderr[-300:], flush=True)
 
 
 AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "13:30")]  # heures UTC = Abidjan
