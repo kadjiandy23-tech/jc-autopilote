@@ -10,6 +10,7 @@ Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le jo
 import json
 import os
 import time
+from pathlib import Path
 from datetime import datetime
 
 import requests
@@ -78,7 +79,8 @@ def synchroniser(message=None):
     if not os.environ.get("CI"):
         return
     import subprocess
-    run = lambda *c: subprocess.run(c, capture_output=True, text=True)
+    racine = Path(__file__).resolve().parent.parent  # le script tourne depuis cerveau/ : Git doit partir de la racine
+    run = lambda *c: subprocess.run(c, capture_output=True, text=True, cwd=racine)
     if not run("git", "config", "user.email").stdout.strip():
         run("git", "config", "user.name", "jc-autopilote")
         run("git", "config", "user.email", "jc-autopilote@users.noreply.github.com")
