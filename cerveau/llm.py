@@ -36,6 +36,7 @@ def _github(messages, modele):
     try:
         return r.json()["choices"][0]["message"]["content"]
     except ValueError:
+        _BLOQUES.add("github")  # service hors d'usage (répond « OK » depuis déc. 2026) : on ne le réessaie plus
         raise RuntimeError(f"GitHub Models {modele} : réponse non JSON ({r.status_code} {r.headers.get('content-type')} "
                            f"{r.text[:120]!r})")
 
@@ -175,9 +176,9 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
                     return rep
                 except Exception as e:
                     erreurs.append(f"{modele}: {str(e)[:120]}")
-        if os.environ.get("GITHUB_TOKEN"):
+        if os.environ.get("GITHUB_TOKEN") and "github" not in _BLOQUES:
             for modele in githubs:
-                if time.time() > fin:
+                if time.time() > fin or "github" in _BLOQUES:
                     break
                 try:
                     rep = _github(messages, modele)
