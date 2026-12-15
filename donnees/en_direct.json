@@ -1,0 +1,33 @@
+{
+ "veille": {
+  "debut": "2026-12-15T09:35:40+00:00",
+  "fin_prevue": "2026-12-15T15:05:40+00:00"
+ },
+ "travaux": [
+  {
+   "id": 49513443949,
+   "nom": "Fabrication des vidéos",
+   "fichier": "production.yml",
+   "depuis": "2026-12-15T09:58:39Z",
+   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49513443949",
+   "etape": "Recherche de nouvelles prédications",
+   "n": 4,
+   "total": 9,
+   "etape_depuis": "2026-12-15T09:59:17Z"
+  }
+ ],
+ "stock": {
+  "creneaux_restants": 3,
+  "programmees": 1,
+  "pretes": 0,
+  "en_montage": 0,
+  "besoin": 7
+ },
+ "prochaine": {
+  "id": "JC-AUTO-0005",
+  "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
+  "creneau": "2026-12-15T12:00:00+00:00"
+ },
+ "derniere_reparation": null,
+ "maj": "2026-12-15T10:09:43+00:00"
+}
