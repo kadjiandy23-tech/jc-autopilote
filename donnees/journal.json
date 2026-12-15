@@ -1273,5 +1273,10 @@
   "t": "2026-12-15T12:12:28+00:00",
   "niveau": "info",
   "message": "Plan du jour : 15h00 JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » (note +0.00)"
+ },
+ {
+  "t": "2026-12-15T12:13:37+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0009 : montage refusé (contrôle algorithme : image trop compressée (0.8 Mbit/s) ; image figée 20 s sur 27 s)"
  }
 ]
