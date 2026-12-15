@@ -400,7 +400,9 @@ def build(cfg_path):
     comp = out_dir / f"{ident}_compresse.mp4"
     # Qualité d'abord (14/12) : Make transmet un lien, Facebook/Instagram récupèrent le fichier eux-mêmes — plus de
     # limite de 10 Mo. Haute qualité (CRF 19, jusqu'à 8 Mbit/s), comme les Reels qui marchent.
-    ff("-i", str(final), "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-maxrate", "8000k", "-bufsize", "16000k",
+    # 15/12 : en CRF, une source qui bouge peu donnait 1,2 Mbit/s → montage refusé au contrôle (« image trop
+    # compressée »). Débit moyen visé de 4 Mbit/s (jamais sous ~2), plafond 8 Mbit/s : qualité constante.
+    ff("-i", str(final), "-c:v", "libx264", "-preset", "slow", "-b:v", "4000k", "-minrate", "2500k", "-maxrate", "8000k", "-bufsize", "16000k",
        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{tot:.3f}", "-movflags", "+faststart", str(comp))
     planche(str(comp), str(out_dir / "planche.jpg"))
     print(f"OK {ident} : {tot:.1f} s, {comp.stat().st_size / 1e6:.1f} Mo")

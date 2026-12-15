@@ -1101,8 +1101,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 66.4,
-  "v": 2,
-  "statut_le": "2026-12-15T14:52:54+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T22:04:14+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0013_v2_compresse.mp4",
   "duree": 24.7,
@@ -1222,7 +1222,8 @@
   },
   "prevision": 0.899,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4",
-  "remonter": true
+  "remonter": true,
+  "ouvre_question": true
  },
  {
   "id": "JC-AUTO-0014",

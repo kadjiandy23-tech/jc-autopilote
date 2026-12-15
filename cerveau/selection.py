@@ -253,10 +253,11 @@ une vidéo = un ENCHAÎNEMENT de 4 à 8 phrases fortes du pasteur sur UN même s
 rien entre elles. Chaque phrase est vivante, puissante, se comprend seule et donne envie d'écouter la suivante.
 {{MODELES}}
 Règles :
-- la 1re phrase EST l'accroche et c'est OBLIGATOIREMENT UNE QUESTION PRONONCÉE PAR LE PASTEUR (une phrase de la
-  transcription qui se termine par « ? »), qui touche une douleur réelle ou un problème concret, et que le reste de
-  la vidéo répond — jamais « amen ? », « vous comprenez ? », « n'est-ce pas ? » ; écrire la question dans le titre ne
-  suffit pas : sans question dite par le pasteur au début, l'extrait est refusé (décision du 15/12) ;
+- la 1re phrase EST l'accroche : de préférence UNE QUESTION QUE LE PASTEUR POSE LUI-MÊME (pourquoi…, comment…,
+  est-ce que…, combien…, qu'est-ce que… — la transcription oublie souvent le « ? », fie-toi aux mots), qui touche
+  une douleur réelle, et à laquelle la suite répond ; jamais « amen ? », « vous comprenez ? ». Si tu ne trouves pas
+  de question, propose quand même tes meilleurs passages : le système ira chercher lui-même une question du pasteur
+  sur le même sujet et la placera au début (règle du 15/12 : chaque vidéo s'ouvre sur une question prononcée) ;
 - chaque phrase : 2,5 à 12 s, complète (début et fin de phrase), de préférence [FORT] ou [TRÈS FORT] ;
 - ON N'INCLUT JAMAIS : les phrases d'installation (« je voudrais vous parler de… »), les anecdotes et récits
   (« quand j'étais plus jeune… »), les explications longues, les répétitions, les « amen ? », les blagues ;
