@@ -154,8 +154,10 @@ def tour(debut_veille=None, budget=None):
     }
     ancien = etat.lire("en_direct.json", {})
     change = {k: v for k, v in ancien.items() if k != "maj"} != json.loads(json.dumps(direct))
-    # Signe de vie CHAQUE MINUTE (demande du 15/12 : l'appli doit être à jour en permanence).
-    vieux = not ancien.get("maj") or now - datetime.fromisoformat(ancien["maj"]) > timedelta(seconds=50)
+    # Tout changement est écrit tout de suite (l'appli le voit en 15 s). Sans changement, un signe de vie toutes
+    # les 5 min : chaque enregistrement relance une publication GitHub Pages (limite ~10/heure), une écriture par
+    # minute les saturait. Les horloges de l'appli, elles, défilent à la seconde côté téléphone.
+    vieux = not ancien.get("maj") or now - datetime.fromisoformat(ancien["maj"]) > timedelta(minutes=5)
     if change or vieux or reparation:
         direct["maj"] = now.isoformat(timespec="seconds")
         etat.ecrire("en_direct.json", direct)

@@ -130,7 +130,7 @@ def synchroniser(message=None):
     return etat.enregistrer(message)
 
 
-AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "13:30")]  # heures UTC = Abidjan
+AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "07:00"), ("production.yml", "13:30")]  # heures UTC = Abidjan
 
 
 def lancer_workflow(fichier):
