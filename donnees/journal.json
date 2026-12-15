@@ -1243,5 +1243,30 @@
   "t": "2026-12-15T12:09:23+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » (31 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T12:09:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT BRISER LES LIMITES DE TON HISTOIRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:09:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ta vie chrétienne est bloquée ? ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:09:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment honorer Dieu dans ton quotidien ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:09:49+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 2/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T12:12:24+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » monté (35 s) et mis en ligne"
  }
 ]
