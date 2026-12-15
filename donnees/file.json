@@ -773,7 +773,7 @@
  {
   "id": "JC-AUTO-0011",
   "titre": "COMMENT PRIER POUR SES FINANCES ?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Pourquoi tu demandes de l'*argent* à Dieu au lieu de lui demander ce dont tu…",
   "commentaire": "Est-ce que tu arrives à confier tes besoins à Jésus sans t'inquiéter pour ton argent ? Dis-le-nous en commentaire, et abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -786,8 +786,125 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 11.0,
-  "v": 1,
-  "statut_le": "2026-12-15T12:21:27+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T12:43:37+00:00",
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0011_compresse.mp4",
+  "duree": 35.2,
+  "algorithme": {
+   "score": 92,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "ok",
+     "detail": "4.1 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -15 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 35 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 106/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "ok",
+     "detail": "35 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Dieu n'est pas ton *banquier* »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "COMMENT PRIER POUR SES FINANCES ?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ko",
+     "detail": "Jésus n'est pas nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Est-ce que tu arrives à confier tes besoins à Jésus sans t'inquiéter pour ton argent ? Dis"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
+    }
+   ],
+   "le": "2026-12-15T12:43:37+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0012",
