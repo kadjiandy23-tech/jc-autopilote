@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:16:16+00:00",
-  "niveau": "alerte",
-  "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
   "t": "2026-12-15T11:19:01+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : LE SECRET D'UN COUPLE HEUREUX (2 min)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T17:44:33+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » monté (25 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T17:45:26+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0017 : montage refusé (contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s)"
  }
 ]

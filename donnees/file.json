@@ -1594,7 +1594,7 @@
  {
   "id": "JC-AUTO-0017",
   "titre": "ARRÊTE DE DÉPENDRE DES RELATIONS !",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Tes relations contrôlent ta vie ? Jésus te libère ✝️ #relations",
   "commentaire": "Réfléchis : tes amitiés te rapprochent‑elles de Jésus ? Suis-nous pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #relations",
@@ -1606,8 +1606,9 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 242.0,
-  "v": 1,
-  "statut_le": "2026-12-15T17:32:24+00:00"
+  "v": 2,
+  "statut_le": "2026-12-15T17:45:26+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s"
  },
  {
   "id": "JC-AUTO-0018",
