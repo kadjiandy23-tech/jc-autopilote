@@ -2,17 +2,12 @@
  {
   "t": "2026-12-15T12:20:42+00:00",
   "niveau": "info",
-  "message": "Extrait « COMMENT COMPRENDRE LE CŒUR DE TON CONJOINT ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T12:20:42+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LA PEUR BLOQUE-T-ELLE TES PROJETS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:20:42+00:00",
-  "niveau": "info",
   "message": "Extrait « COMMENT GÉRER L'ARGENT ET LA PRESSION DANS LE FOYER ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:20:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT COMPRENDRE LE CŒUR DE TON CONJOINT ? » écarté : phrase 1 commence par un mot faible"
  },
  {
   "t": "2026-12-15T12:20:58+00:00",
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T20:44:30+00:00",
   "niveau": "info",
   "message": "Règle du 15/12 : chaque vidéo doit s'ouvrir sur une question prononcée par le pasteur. 0013 remontée avec sa question ; 0014, 0015, 0016, 0018 en réserve (publiées seulement si aucune vidéo conforme n'est prête)."
+ },
+ {
+  "t": "2026-12-15T20:44:55+00:00",
+  "niveau": "erreur",
+  "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
  }
 ]
