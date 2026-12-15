@@ -262,7 +262,7 @@ function detail(id) {
   return `<button class="retour" onclick="history.length > 1 ? history.back() : (onglet='accueil', afficher())">‹ Retour</button>
     <div class="carte"><h2>${echap(i.titre)}</h2><div class="meta" style="margin:2px 0 6px">${echap(id)} · ${quand}</div>${etapesVideo(i)}</div>
     <div class="carte">${i.video_url ? `<video controls playsinline preload="metadata" src="${echap(i.apercu_url || i.video_url)}"></video>
-      <div class="actions"><a class="btn btn-clair petit" href="${echap(i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
+      <div class="actions"><a class="btn btn-clair petit" href="${echap(i.apercu_url || i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
       ${kit?.lien ? `<a class="btn btn-rouge petit" href="${echap(kit.lien)}" target="_blank" rel="noopener">▶ Voir sur Facebook</a>` : ""}</div>`
       : apercuSource(i)}</div>
     <div class="carte"><h2>🎯 Critères de l'algorithme</h2>${a ? `
