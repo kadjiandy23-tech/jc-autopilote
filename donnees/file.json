@@ -1206,8 +1206,8 @@
   "debut_passage": 179.2,
   "v": 2,
   "statut_le": "2026-12-15T15:56:03+00:00",
-  "images_ambigues": 2,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_compresse.mp4",
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_v2_compresse.mp4",
   "duree": 25.1,
   "algorithme": {
    "score": 92,
@@ -1246,7 +1246,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 64/255"
+     "detail": "luminosité 66/255"
     },
     {
      "groupe": "Rétention",
@@ -1321,10 +1321,10 @@
      "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
     }
    ],
-   "le": "2026-12-15T15:56:03+00:00"
+   "le": "2026-12-15T18:53:58+00:00"
   },
   "prevision": 0.976,
-  "remonter": true
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0015",
