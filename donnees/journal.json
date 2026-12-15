@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-14T14:21:13+00:00",
-  "niveau": "alerte",
-  "message": "Aucune nouvelle prédication déposée par le PC (allume-le de temps en temps)."
- },
- {
-  "t": "2026-12-14T14:21:13+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-14T14:23:34+00:00",
-  "niveau": "erreur",
-  "message": "Transcription 4T9_c-EDgek : échec (open() got an unexpected keyword argument 'metadata_errors')"
- },
- {
-  "t": "2026-12-14T14:23:34+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-14T14:27:18+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : LA MÉTHODE DE PAUL ET SILAS POUR SORTIR DE PRISON"
- },
- {
-  "t": "2026-12-14T14:29:20+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour 4T9_c-EDgek : pas de clé Gemini"
- },
- {
-  "t": "2026-12-14T14:29:20+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-14T14:55:52+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : TES LARMES NE TOUCHENT PAS DIEU, VOICI CE QUI LE TOUCHE"
- },
- {
   "t": "2026-12-14T14:59:47+00:00",
   "niveau": "info",
   "message": "Extrait « Quand l'épreuve devient une louange » écarté par la relecture : L'extrait ne forme pas un sens complet : il coupe net au milieu d'une phrase à la fin (« Jésus »). De plus, il présente une répétition involontaire au début (« On l'a frappé... » doublé) et s'oriente vers un registre de délivrance spirituelle/condamnation inachevé."
@@ -1498,5 +1458,45 @@
   "t": "2026-12-15T12:32:19+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0012 « Pourquoi tu limites Dieu dans ta vie ? » (23 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T12:32:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « Quelle valeur donnes-tu à Dieu ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:32:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment surmonter le découragement ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:37:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU TRISTE ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T12:37:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « D'OÙ VIENT TA VRAIE SOURCE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:37:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes finances sont bloquées depuis des années ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T12:38:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment honorer Dieu dans ton travail au quotidien » écarté par la relecture : Le texte ne mentionne pas explicitement Jésus, ce qui contrevient à la charte qui exige un lien explicite à Jésus dans l'extrait ou la légende."
+ },
+ {
+  "t": "2026-12-15T12:38:31+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 2/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T12:40:41+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » monté (31 s) et mis en ligne"
  }
 ]
