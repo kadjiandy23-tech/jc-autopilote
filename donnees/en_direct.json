@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-15T22:05:28Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49659072194",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 6,
+   "etape": "Enregistrement",
+   "n": 10,
    "total": 12,
    "etapes": [
     {
@@ -58,37 +58,37 @@
     },
     {
      "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-15T22:08:46Z",
-     "fin": null
+     "fin": "2026-12-15T23:18:34Z"
     },
     {
      "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-15T23:18:34Z",
+     "fin": "2026-12-15T23:18:34Z"
     },
     {
      "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-15T23:18:34Z",
+     "fin": "2026-12-15T23:18:34Z"
     },
     {
      "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "skipped",
+     "debut": "2026-12-15T23:18:34Z",
+     "fin": "2026-12-15T23:18:34Z"
     },
     {
      "nom": "Enregistrement",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-15T23:18:34Z",
      "fin": null
     },
     {
@@ -99,7 +99,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-15T22:08:46Z"
+   "etape_depuis": "2026-12-15T23:18:34Z"
   }
  ],
  "stock": {
@@ -112,5 +112,5 @@
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-15T21:59:53+00:00",
- "maj": "2026-12-15T23:16:30+00:00"
+ "maj": "2026-12-15T23:18:35+00:00"
 }
