@@ -7,6 +7,7 @@
    Instagram, et poste le premier commentaire de la Page sous chaque vidéo avec les comptes connectés dans Make. Aucune clé Meta n'est nécessaire ici.
 Une vidéo n'est envoyée qu'une seule fois ; toute erreur est notée dans le journal.
 """
+import os
 import time
 from datetime import datetime
 
@@ -70,39 +71,77 @@ def envoyer_a_make(item, cfg):
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 
 
+def synchroniser(message=None):
+    """Sur GitHub : enregistre l'état tout de suite (notification et appli à jour sans attendre la fin) et récupère
+    les changements des autres tâches (production…) pour ne jamais écraser leurs vidéos avec une copie ancienne."""
+    if not os.environ.get("CI"):
+        return
+    import subprocess
+    run = lambda *c: subprocess.run(c, capture_output=True, text=True)
+    run("git", "add", "donnees", "contenus")
+    if message:
+        run("git", "commit", "-m", message)
+    for _ in range(3):
+        run("git", "pull", "--rebase", "-X", "theirs")
+        if run("git", "push").returncode == 0 or not message:
+            break
+
+
 def main():
     cfg = etat.config()
     if cfg.get("pause"):
         print("Pause activée : aucune publication.")
         return
+    # Durée pendant laquelle ce passage peut rester à attendre les créneaux suivants (un déclencheur du matin
+    # couvre 08 h, 10 h et 12 h ; celui de midi couvre 14 h). Par défaut 40 min.
+    budget = float(os.environ.get("RESTER_MIN") or 40) * 60
+    debut = time.time()
+    synchroniser()
     file = etat.lire("file.json", [])
     attribuer_creneaux(file, cfg)
     etat.ecrire("file.json", file)  # créneaux attribués enregistrés avant l'attente
-    a_venir = sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
-                     key=lambda i: i["creneau"])
-    for item in a_venir:
+    synchroniser("Plan du jour")
+    while True:
+        file = etat.lire("file.json", [])
+        a_venir = sorted((i for i in file if i["statut"] == "programmee" and i.get("creneau")),
+                         key=lambda i: i["creneau"])
+        if not a_venir:
+            break
+        item = a_venir[0]
         attente = (datetime.fromisoformat(item["creneau"]) - etat.maintenant()).total_seconds()
-        if attente > 40 * 60:
-            break  # créneau trop lointain : un prochain passage s'en chargera
+        if attente > 40 * 60 and time.time() - debut + attente > budget:
+            break  # créneau trop lointain pour ce passage : un prochain s'en chargera
         if attente > 0:
-            print(f"{item['id']} : attente de {attente / 60:.1f} min jusqu'à {item['creneau']}")
+            print(f"{item['id']} : attente de {attente / 60:.1f} min jusqu'à {item['creneau']}", flush=True)
             time.sleep(attente + 5)
+        synchroniser()  # relire l'état le plus récent avant d'agir
+        file = etat.lire("file.json", [])
+        item = next((i for i in file if i["id"] == item["id"]), None)
+        if not item or item["statut"] != "programmee":
+            continue
         now = etat.maintenant()
         retard = (now - datetime.fromisoformat(item["creneau"])).total_seconds()
         if retard > 90 * 60:
             item["statut"] = "montee"  # créneau manqué : la vidéo est reprogrammée au prochain créneau libre
             item.pop("creneau", None)
             etat.journal(f"{item['id']} : créneau manqué, reprogrammé", "alerte")
-            continue
+        else:
+            try:
+                envoyer_a_make(item, cfg)
+                item["statut"] = "publiee"
+                item["envoye_le"] = now.isoformat(timespec="seconds")
+                etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook + Instagram")
+            except Exception as e:
+                item["statut"] = "echec_publication"
+                item["erreur_publication"] = str(e)[:300]
+                etat.journal(f"{item['id']} : envoi à Make impossible ({e})", "erreur")
+        etat.ecrire("file.json", file)
         try:
-            envoyer_a_make(item, cfg)
-            item["statut"] = "publiee"
-            item["envoye_le"] = now.isoformat(timespec="seconds")
-            etat.journal(f"{item['id']} « {item['titre']} » envoyé à Make pour publication Facebook + Instagram")
+            import partage
+            partage.main()  # kit de partage + notification tout de suite
         except Exception as e:
-            item["erreur_publication"] = str(e)[:300]
-            etat.journal(f"{item['id']} : envoi à Make impossible ({e})", "erreur")
-    etat.ecrire("file.json", file)
+            etat.journal(f"Notification de partage impossible ({e})", "alerte")
+        synchroniser(f"Publication {item['id']}")
 
 
 if __name__ == "__main__":

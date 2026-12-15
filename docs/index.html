@@ -140,8 +140,8 @@ async function envoyer(id, i) {
 function cocher(id, i, oui) { faits[id + ":" + i] = oui; localStorage.setItem("faits", JSON.stringify(faits)); afficher(); }
 
 function programme() {
-  const libelle = {fiche: "En montage", montee: "Prête", programmee: "Programmée", publiee: "Publiée", rejetee: "Écartée"};
-  const items = [...(donnees.file || [])].filter(i => i.statut !== "rejetee")
+  const libelle = {fiche: "En montage", montee: "Prête", programmee: "Programmée", publiee: "Publiée", rejetee: "Écartée", echec_publication: "⚠️ Envoi échoué"};
+  const items = [...(donnees.file || [])].filter(i => !["rejetee", "echec"].includes(i.statut))
     .sort((a, b) => (b.creneau || "9") < (a.creneau || "9") ? -1 : 1).slice(0, 30);
   if (!items.length) return `<div class="carte vide">Aucune vidéo en préparation.</div>`;
   return `<div class="carte"><table><tr><th>Quand</th><th>Vidéo</th><th>État</th></tr>${items.map(i => `

@@ -2,6 +2,8 @@ name: Production (sources, cerveau, montage)
 on:
   # 00 h 05 : juste après l'analyse de 23 h 30, avec les leçons de la veille. 2 passages par jour : si l'IA ou une source a échoué la nuit, le passage de l'après-midi rattrape le stock.
   schedule: [{cron: "5 0 * * *"}, {cron: "30 13 * * *"}]
+  push: {paths: ["declencheur/production"]}
+  workflow_run: {workflows: ["Analyse (chaque soir)"], types: [completed]}
   workflow_dispatch:
     inputs:
       besoin: {description: "Nombre de vidéos à préparer", default: "4"}

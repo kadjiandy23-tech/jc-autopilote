@@ -3,6 +3,9 @@ on:
   # Lancée 25 et 10 min avant chaque heure : le script attend lui-même l'heure exacte du créneau, ce qui absorbe
   # les retards de démarrage de GitHub (souvent 5 à 30 min). Plus un passage à :05 en secours.
   schedule: [{cron: "35 * * * *"}, {cron: "50 * * * *"}, {cron: "5 * * * *"}]
+  # Déclencheur de secours (15/12) : le planificateur de GitHub ne lançait rien sur ce dépôt. Une tâche cloud
+  # modifie declencheur/publication à 06 h 40 et 12 h 40 → ce passage reste et publie tous les créneaux suivants.
+  push: {paths: ["declencheur/publication"]}
   workflow_dispatch:
 # File d'attente à part : la production de nuit (jusqu'à 5 h 40) ne bloque plus jamais une publication.
 concurrency: {group: publication, cancel-in-progress: false}
@@ -10,7 +13,7 @@ permissions: {contents: write, models: read, issues: write}
 jobs:
   publier:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,6 +22,7 @@ jobs:
       - name: Publier aux créneaux
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          RESTER_MIN: ${{ github.event_name == 'schedule' && '40' || '330' }}
           GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |

@@ -1,6 +1,7 @@
 name: Analyse (chaque soir)
 on:
   schedule: [{cron: "30 23 * * *"}]
+  push: {paths: ["declencheur/analyse"]}
   workflow_dispatch:
 concurrency: {group: etat, cancel-in-progress: false}
 permissions: {contents: write, models: read, issues: write}
