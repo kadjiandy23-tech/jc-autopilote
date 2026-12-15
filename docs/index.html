@@ -163,6 +163,7 @@ function etapesVideo(i) {
   h += st === "echec_publication" ? `<span class="ko">⚠️ Envoi échoué (nouvel essai auto)</span>`
      : `<span class="${rang >= 4 ? "ok" : rang === 3 ? "encours" : ""}">${rang >= 4 ? "✓ " : ""}Facebook + Instagram</span>`;
   if (i.tiktok === "programme") h += `<span class="${rang >= 4 ? "ok" : "encours"}">${rang >= 4 ? "✓ " : ""}TikTok${i.stories ? " + stories" : ""}</span>`;
+  if (i.algorithme) h += `<span class="${i.algorithme.score >= 85 ? "ok" : i.algorithme.score >= 65 ? "encours" : "ko"}">🎯 Algorithme ${i.algorithme.score}%</span>`;
   return `<div class="etapes">${h}</div>`;
 }
 
