@@ -238,6 +238,7 @@ def remonter():
             if json.loads(fiche.read_text(encoding="utf-8")).get("ouvre_question"):
                 item["ouvre_question"] = True  # remontée pour s'ouvrir sur une question du pasteur (règle du 15/12)
                 item.pop("reserve", None)
+                etat.changer_statut(item, item["statut"])  # nouvelle version : la fusion garde ce changement
             item.setdefault("etiquettes", {})["format_visuel"] = json.loads(fiche.read_text(encoding="utf-8")).get("format_visuel")
             etat.journal(f"{item['id']} « {item['titre']} » refaite au nouveau format (plein écran + logo + avatar), "
                          f"même place dans le programme, bilan {alg.get('score')} %")
