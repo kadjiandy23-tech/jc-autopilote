@@ -32,6 +32,10 @@ def _mots(t):
     return set(re.findall(r"[a-zàâçéèêëîïôûùüÿœ']{4,}", (t or "").lower()))
 
 
+# Sujets que la charte exclut quand ils sont mis en avant (titre, légende, texte d'ouverture).
+HORS_CHARTE_VITRINE = ("miracle", "délivrance", "delivrance", "sorcel", "sorcier", "prophétie", "envoût", "malédiction")
+
+
 def noter(texte, duree, titre="", legende="", ouverture="", theme="", recents=(), veille=None):
     t = (texte or "").strip()
     tl = t.lower()
@@ -57,6 +61,11 @@ def noter(texte, duree, titre="", legende="", ouverture="", theme="", recents=()
         faiblesses.append(f"Première phrase longue ({len(pmots)} mots) : l'idée arrive tard.")
     if "?" in premiere:
         n += 1
+    tout_debut = re.split(r"[.!?…]", t, maxsplit=1)[0].split()
+    if 0 < len(tout_debut) <= 2 and len(t.split()) > 10:
+        n -= 4
+        faiblesses.append(f"Le passage commence au milieu d'une phrase (« {premiere[:40]} ») : coupe mal placée.")
+        corrections.append("Démarrer au début d'une phrase complète.")
     notes["accroche"] = (_note(n), f"1re phrase : « {premiere[:90]} » ({len(pmots)} mots)")
 
     # 2. Clarté du message : phrases complètes, fin propre.
@@ -133,7 +142,11 @@ def noter(texte, duree, titre="", legende="", ouverture="", theme="", recents=()
     valeurs = [v for v, _ in notes.values()]
     moyenne = round(sum(valeurs) / len(valeurs), 1)
     bloquant = None
-    if notes["accroche"][0] <= 2:
+    vitrine = f"{titre} {legende} {ouverture}".lower()
+    hors = [m for m in HORS_CHARTE_VITRINE if m in vitrine]
+    if hors:
+        bloquant = f"hors charte (promesse de {hors[0]} dans le titre ou la légende)"
+    elif notes["accroche"][0] <= 2:
         bloquant = "accroche trop faible"
     elif notes["Jésus au centre"][0] == 0:
         bloquant = "Jésus absent"

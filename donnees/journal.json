@@ -2,11 +2,6 @@
  {
   "t": "2026-12-15T12:20:26+00:00",
   "niveau": "info",
-  "message": "Extrait « ARRÊTE DE SUBIR TON *HISTOIRE* ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:20:26+00:00",
-  "niveau": "info",
   "message": "Extrait « POURQUOI TES PROJETS BLOQUENT-ILS ? » écarté : phrase 2 commence par un mot faible"
  },
  {
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T20:20:07+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 7 vidéo(s) disponible(s) pour 8 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T20:39:07+00:00",
+  "niveau": "info",
+  "message": "Contrôle : 0021 (début coupé) et 0024 (promesse de miracles, hors charte) retirées. Notation renforcée : bloque désormais miracle/délivrance/sorcellerie dans titre ou légende, et pénalise un début coupé."
  }
 ]

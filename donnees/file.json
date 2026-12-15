@@ -1970,7 +1970,7 @@
  {
   "id": "JC-AUTO-0021",
   "titre": "ARRÊTE DE PRIER POUR L'ARGENT!",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Demande à Jésus la vraie provision, pas seulement l'argent ✨",
   "commentaire": "Comment formules‑tu tes prières? Réfléchis à demander ce dont tu as besoin, pas ce qui te coûte. Suis notre page pour d’autres enseignements bibliques.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -1979,8 +1979,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
-  "v": 2,
-  "statut_le": "2026-12-15T20:11:44+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T20:39:07+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0021_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@d332c723c143679460c0f56054503a89d868e82d/JC-AUTO-0021_apercu.mp4",
@@ -2127,7 +2127,8 @@
    ],
    "le": "2026-12-15T20:11:44+00:00"
   },
-  "prevision": 0.939
+  "prevision": 0.939,
+  "raison": "Retirée au contrôle du 15/12 : commence au milieu d'une phrase (« Pas. ») et passage confus"
  },
  {
   "id": "JC-AUTO-0022",
@@ -2307,7 +2308,7 @@
  {
   "id": "JC-AUTO-0024",
   "titre": "Pourquoi Jésus ne fait pas de miracles ici?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Quand tu honore Jésus, les miracles apparaissent ✨",
   "commentaire": "As-tu déjà senti que tes prières restent sans réponse? Réfléchis à la façon dont tu vois Dieu et partage ton expérience. Suis la Page pour plus de réflexions spirituelles.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie quotidienne",
@@ -2316,8 +2317,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 270.9,
-  "v": 2,
-  "statut_le": "2026-12-15T20:17:48+00:00",
+  "v": 3,
+  "statut_le": "2026-12-15T20:39:07+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0024_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@bce044fb877f9421f3c28f23c128d2d8b2aa8a88/JC-AUTO-0024_apercu.mp4",
@@ -2464,6 +2465,7 @@
    ],
    "le": "2026-12-15T20:17:48+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "raison": "Retirée au contrôle du 15/12 : hors charte : la légende promet des miracles"
  }
 ]
