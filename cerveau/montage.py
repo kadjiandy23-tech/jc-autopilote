@@ -51,7 +51,7 @@ def apercu_telephone(chemin, depot=None):
     git = lambda *a, **k: subprocess.run(["git", *a], cwd=etat.RACINE, capture_output=True, text=True,
                                          check=True, **k).stdout.strip()
     blob = git("hash-object", "-w", str(sortie))
-    arbre = git("mktree", input=f"100644 blob {blob}\t{sortie.name}\n")
+    arbre = git("mktree", "-z", input=f"100644 blob {blob}\t{sortie.name}\0")  # -z : sans \r sous Windows
     commit = git("commit-tree", arbre, "-m", f"Aperçu {sortie.name}")
     git("push", "-q", "-f", "origin", f"{commit}:refs/heads/apercus")
     url = f"https://cdn.jsdelivr.net/gh/{depot}@{commit}/{sortie.name}"
