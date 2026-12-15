@@ -11,7 +11,7 @@ import json
 import os
 import time
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import requests
 
@@ -80,7 +80,23 @@ def attribuer_creneaux(file, cfg):
     pretes = [i for i in file if i["statut"] == "montee" and not i.get("creneau")]
     for i in pretes:
         i["prevision"] = prevision(i)
-    pretes.sort(key=lambda i: (-i["prevision"], i["id"]))
+    # Règle du 15/12 : une vidéo qui s'ouvre sur une question PRONONCÉE par le pasteur passe toujours avant une
+    # vidéo de réserve (ancienne, sans question). Une réserve déjà programmée cède sa place (plus de 30 min avant
+    # l'heure) dès qu'une vidéo conforme est prête : on ne publie une réserve que s'il n'y a rien d'autre.
+    conformes = [i for i in pretes if i.get("ouvre_question")]
+    bientot = (etat.maintenant() + timedelta(minutes=30)).isoformat()
+    for r in sorted((i for i in file if i["statut"] == "programmee" and not i.get("ouvre_question")
+                     and (i.get("creneau") or "") > bientot), key=lambda i: i["creneau"]):
+        if not conformes:
+            break
+        c = conformes.pop(0)
+        c["creneau"] = r.pop("creneau")
+        etat.changer_statut(c, "programmee")
+        etat.changer_statut(r, "montee")
+        pretes.remove(c)
+        pretes.append(r)
+        etat.journal(f"{c['id']} (ouvre sur une question du pasteur) remplace la réserve {r['id']} à {c['creneau'][11:16]}")
+    pretes.sort(key=lambda i: (not i.get("ouvre_question"), -i["prevision"], i["id"]))
     plan = []
     for item, c in zip(pretes, libres):
         item["creneau"] = c.isoformat()

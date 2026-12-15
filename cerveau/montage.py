@@ -235,6 +235,9 @@ def remonter():
                 print("Aperçu téléphone non créé :", e)
             item["algorithme"] = alg
             item["duree"] = round(durees(nouveau).get("video", 0), 1)
+            if json.loads(fiche.read_text(encoding="utf-8")).get("ouvre_question"):
+                item["ouvre_question"] = True  # remontée pour s'ouvrir sur une question du pasteur (règle du 15/12)
+                item.pop("reserve", None)
             item.setdefault("etiquettes", {})["format_visuel"] = json.loads(fiche.read_text(encoding="utf-8")).get("format_visuel")
             etat.journal(f"{item['id']} « {item['titre']} » refaite au nouveau format (plein écran + logo + avatar), "
                          f"même place dans le programme, bilan {alg.get('score')} %")

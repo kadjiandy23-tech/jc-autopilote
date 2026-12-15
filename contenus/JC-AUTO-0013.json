@@ -7,6 +7,10 @@
  "structure": "paroles fortes",
  "segments": [
   [
+   127.18,
+   130.1
+  ],
+  [
    86.38,
    93.5
   ],
@@ -15,7 +19,7 @@
    73.08
   ],
   [
-   127.28,
+   130.1,
    133.36
   ],
   [
@@ -55,12 +59,13 @@
    "Qu'il prenne sa croix. La croix, c'est quoi ? La croix."
   ]
  ],
- "texte_final": "Se préparer à la gloire, c'est se préparer à avoir des postes élevés et c'est se préparer à avoir beaucoup d'ennemis. Pour être à l'aise avec ça. En fait, tout simplement parce que celui qui brille, il attire plus la colère. Les gens sont plus méchants avec ceux qui brillent, c'est tout. Donc vous voulez monter sans qu'on vous lapide. Jésus a dit : « Si quelqu'un veut me suivre... » On lui dit que tu n'as pas vu le verset là. Qu'il prenne sa croix. La croix, c'est quoi ? La croix. Donc Porter sa croix, c'est être prêt à être trahi. Dans ta vie, un gars proche, un gars de confiance, va te faire du mal.",
+ "texte_final": "Jésus a dit, si quelqu'un veut me suivre, tu suis jésus ou pas? Se préparer à la gloire, c'est se préparer à avoir des postes élevés et c'est se préparer à avoir beaucoup d'ennemis. Pour être à l'aise avec ça. En fait, tout simplement parce que celui qui brille, il attire plus la colère. Les gens sont plus méchants avec ceux qui brillent, c'est tout. Donc vous voulez monter sans qu'on vous lapide. On lui dit que tu n'as pas lu le verset là. Qu'il s'échange de sa croix. La croix, c'est quoi? croix. Donc, porter sa croix, c'est être prêt à être trahi. Dans ta vie, un gars proche, un gars de confiance, va te faire du mal.",
  "etiquettes": {
   "accroche": "promesse (écoute jusqu'au bout)",
   "duree": "courte (30-45 s)",
   "legende": "question sur une situation vécue",
   "format_visuel": "plein écran"
  },
- "format_visuel": "plein écran"
+ "format_visuel": "plein écran",
+ "ouvre_question": true
 }

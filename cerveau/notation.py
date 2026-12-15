@@ -59,8 +59,12 @@ def noter(texte, duree, titre="", legende="", ouverture="", theme="", recents=()
     else:
         n -= 2
         faiblesses.append(f"Première phrase longue ({len(pmots)} mots) : l'idée arrive tard.")
-    if "?" in premiere:
-        n += 1
+    if premiere.rstrip().endswith("?"):
+        n += 2
+    else:
+        n -= 2
+        faiblesses.append("La vidéo ne commence pas par une question prononcée par le pasteur (règle du 15/12).")
+        corrections.append("Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.")
     tout_debut = re.split(r"[.!?…]", t, maxsplit=1)[0].split()
     if 0 < len(tout_debut) <= 2 and len(t.split()) > 10:
         n -= 4

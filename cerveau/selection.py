@@ -253,8 +253,10 @@ une vidéo = un ENCHAÎNEMENT de 4 à 8 phrases fortes du pasteur sur UN même s
 rien entre elles. Chaque phrase est vivante, puissante, se comprend seule et donne envie d'écouter la suivante.
 {{MODELES}}
 Règles :
-- la 1re phrase EST l'accroche : la plus forte de toutes ([TRÈS FORT] de préférence), une interpellation, une
-  question qui touche une douleur réelle, ou une vérité qui choque — jamais une phrase d'introduction ;
+- la 1re phrase EST l'accroche et c'est OBLIGATOIREMENT UNE QUESTION PRONONCÉE PAR LE PASTEUR (une phrase de la
+  transcription qui se termine par « ? »), qui touche une douleur réelle ou un problème concret, et que le reste de
+  la vidéo répond — jamais « amen ? », « vous comprenez ? », « n'est-ce pas ? » ; écrire la question dans le titre ne
+  suffit pas : sans question dite par le pasteur au début, l'extrait est refusé (décision du 15/12) ;
 - chaque phrase : 2,5 à 12 s, complète (début et fin de phrase), de préférence [FORT] ou [TRÈS FORT] ;
 - ON N'INCLUT JAMAIS : les phrases d'installation (« je voudrais vous parler de… »), les anecdotes et récits
   (« quand j'étais plus jeune… »), les explications longues, les répétitions, les « amen ? », les blagues ;
@@ -424,9 +426,118 @@ def verifier_paroles_fortes(mots, clips, inten):
             return f"phrase {i + 1} commence par un mot faible"
     if inten:
         forces = [inten.moyenne(a, b) for a, b in clips]
-        if forces[0] < float(np.median(forces)) - 1.0:
+        if forces[0] < float(np.median(forces)) - 1.0 and not commence_par_question(mots, clips):
             return "l'accroche (1re phrase) est plus faible que le reste"
+    if not commence_par_question(mots, clips):
+        return "la vidéo ne commence pas par une question prononcée par le pasteur"
     return ""
+
+
+# Décision de l'utilisateur (15/12) : la vidéo commence par une QUESTION PRONONCÉE par le pasteur, pas seulement
+# écrite à l'écran. Chez les pages comparables, une accroche en question fait ×2,1 contre ×1,1 (veille du 15/12,
+# mesurée sur leurs textes : pour une question dite, c'est une hypothèse que nos chiffres confirmeront ou non).
+QUESTIONS_VIDES = ("amen", "vous comprenez", "n'est-ce pas", "n’est-ce pas", "vous m'entendez", "vous m’entendez",
+                   "c'est clair", "c’est clair", "vous voyez", "tu vois", "d'accord", "d’accord", "oui ou non")
+_VIDES_CLES = set("pour avec dans plus mais donc quand comme tout tous toute cette cela celui être avoir fait faire "
+                  "vous nous elle elles ils leur leurs votre notre même aussi alors parce très bien".split())
+
+
+def _cles(t):
+    import re
+    return {m for m in re.findall(r"[a-zàâçéèêëîïôûùüÿœ]+", (t or "").lower()) if len(m) > 3 and m not in _VIDES_CLES}
+
+
+def _texte(mots, a, b):
+    return " ".join(x["w"] for x in mots_plats(mots, [[a, b]])).strip()
+
+
+INTERROGATIFS = ("pourquoi", "comment", "combien", "qu'est-ce", "qu’est-ce", "est-ce", "sais-tu", "savez-vous",
+                 "veux-tu", "voulez-vous", "peux-tu", "pouvez-vous", "as-tu", "avez-vous", "es-tu", "êtes-vous",
+                 "crois-tu", "croyez-vous", "vois-tu")
+QUEL = ("quel", "quelle", "quels", "quelles")
+
+
+def _norm(w):
+    return w.strip(" ,.;:!?«»\"").lower().replace("’", "'")
+
+
+def _depart_interrogatif(ws, finit_q):
+    """Indice du mot où commence la question, ou None. « quel… » ne compte que si la phrase finit par « ? »
+    (sinon c'est une exclamation : « quel Dieu puissant ! »)."""
+    for k, w in enumerate(ws):
+        m = _norm(w["w"])
+        suivant = _norm(ws[k + 1]["w"]) if k + 1 < len(ws) else ""
+        if m in INTERROGATIFS or m.startswith(("qu'est", "pourquoi")):
+            return k
+        if m in ("qu'est", "est") and suivant.startswith("-ce"):
+            return k
+        if m in QUEL and finit_q:
+            return k
+        if m in ("jusqu'à", "à", "de") and suivant in ("quand", "quoi") and finit_q:
+            return k
+    return None
+
+
+def questions_dites(mots):
+    """Questions prononcées par le pasteur : (début, fin, texte), 2 à 12 s, au moins 4 mots. Une phrase compte si
+    elle contient un vrai mot interrogatif (Whisper oublie souvent le « ? » à l'oral) ou finit par « ? » en
+    commençant par une majuscule ; la coupe démarre pile sur le mot interrogatif (jamais au milieu d'une phrase)."""
+    out, cur = [], []
+    for w in [w for s in mots for w in s["words"]]:
+        cur.append(w)
+        if not w["w"].rstrip().endswith((".", "!", "?", "…")):
+            continue
+        phrase, cur = cur, []
+        finit_q = phrase[-1]["w"].rstrip().endswith("?")
+        k = _depart_interrogatif(phrase, finit_q)
+        if k is not None:
+            phrase = phrase[k:]
+        elif not (finit_q and phrase[0]["w"].strip()[:1].isupper()):
+            continue
+        t = " ".join(x["w"] for x in phrase).strip()
+        if (len(phrase) >= 4 and 2.0 <= phrase[-1]["e"] - phrase[0]["s"] <= 12
+                and not any(v in t.lower() for v in QUESTIONS_VIDES)
+                and _norm(phrase[0]["w"]) not in MOTS_FAIBLES):
+            out.append((phrase[0]["s"], phrase[-1]["e"], t))
+    return out
+
+
+def commence_par_question(mots, clips):
+    """Vrai si la vidéo s'ouvre exactement sur une question prononcée par le pasteur."""
+    return bool(clips) and any(abs(s - clips[0][0]) < 0.6 and e <= clips[0][1] + 0.3
+                               for s, e, _ in questions_dites(mots))
+
+
+def ouvrir_par_question(mots, clips, utilises=()):
+    """La vidéo doit s'ouvrir sur une question dite par le pasteur (règle du 15/12). On prend de préférence une
+    question qui est DÉJÀ dans l'extrait (elle passe en premier, coupée net), sinon la question de la même
+    prédication qui partage le plus de mots-clés avec l'extrait. Aucune : None (extrait écarté)."""
+    if commence_par_question(mots, clips):
+        return clips
+    cles = _cles(" ".join(_texte(mots, a, b) for a, b in clips))
+    debut = min(a for a, _ in clips)
+    candidats = []
+    for s, e, t in questions_dites(mots):
+        if any(s < d and c < e for c, d in utilises):
+            continue
+        dedans = any(a - 0.3 <= s and e <= b + 0.3 for a, b in clips)
+        commun = len(_cles(t) & cles)
+        if dedans or commun:
+            candidats.append(((100 if dedans else 0) + commun - abs(s - debut) / 600, s, e))
+    if not candidats:
+        return None
+    _, s, e = max(candidats)
+    q = [round(s - 0.03, 2), round(e + 0.05, 2)]
+    reste = []
+    for a, b in clips:  # on retire la question de sa place d'origine, sans laisser de bout de moins de 2 s
+        if b <= q[0] or a >= q[1]:
+            reste.append([a, b])
+            continue
+        if q[0] - a >= 2.0:
+            reste.append([a, q[0]])
+        if b - q[1] >= 2.0:
+            reste.append([q[1], b])
+    return [q] + reste
 
 
 def reparer_extrait(mots, clips, inten):
@@ -604,6 +715,12 @@ def main(besoin=4):
             if sum(b - a for a, b in clips) < 0.75 * avant:
                 etat.journal(f"Extrait « {p.get('titre')} » écarté : trop de retouches nécessaires (choix faible)")
                 continue
+            ouvert = ouvrir_par_question(mots, clips, info["utilise"])
+            if not ouvert:
+                etat.journal(f"Extrait « {p.get('titre')} » écarté : aucune question prononcée par le pasteur pour "
+                             f"ouvrir la vidéo (règle du 15/12)")
+                continue
+            clips = ouvert
             hook = None  # format « paroles fortes » : la 1re phrase est l'accroche, rien n'est rejoué
             duree = sum(b - a for a, b in clips)
             probleme = verifier_paroles_fortes(mots, clips, inten)
@@ -655,7 +772,7 @@ def main(besoin=4):
             file.append({"id": ident, "titre": p["titre"], "statut": "fiche", "legende": p["legende"],
                          "commentaire": p.get("commentaire", ""),
                          "hashtags": fiche["hashtags"], "source_id": vid, "etiquettes": etiq,
-                         "debut_passage": round(min(c[0] for c in clips), 1), "v": 1,
+                         "debut_passage": round(min(c[0] for c in clips), 1), "v": 1, "ouvre_question": True,
                          "notation": {"moyenne": note["moyenne"],
                                       "notes": {k: v["note"] for k, v in note["notes"].items()},
                                       "faiblesses": note["faiblesses"][:3]},

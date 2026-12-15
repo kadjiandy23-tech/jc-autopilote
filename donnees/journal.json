@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:20:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS BLOQUENT-ILS ? » écarté : phrase 2 commence par un mot faible"
- },
- {
   "t": "2026-12-15T12:20:42+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT COMPRENDRE LE CŒUR DE TON CONJOINT ? » écarté : phrase 1 commence par un mot faible"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T20:39:07+00:00",
   "niveau": "info",
   "message": "Contrôle : 0021 (début coupé) et 0024 (promesse de miracles, hors charte) retirées. Notation renforcée : bloque désormais miracle/délivrance/sorcellerie dans titre ou légende, et pénalise un début coupé."
+ },
+ {
+  "t": "2026-12-15T20:44:30+00:00",
+  "niveau": "info",
+  "message": "Règle du 15/12 : chaque vidéo doit s'ouvrir sur une question prononcée par le pasteur. 0013 remontée avec sa question ; 0014, 0015, 0016, 0018 en réserve (publiées seulement si aucune vidéo conforme n'est prête)."
  }
 ]

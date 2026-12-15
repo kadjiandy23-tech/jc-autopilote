@@ -1221,7 +1221,8 @@
    "le": "2026-12-15T18:51:51+00:00"
   },
   "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4",
+  "remonter": true
  },
  {
   "id": "JC-AUTO-0014",
@@ -1359,7 +1360,8 @@
    "le": "2026-12-15T18:53:58+00:00"
   },
   "prevision": 0.979,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
+  "reserve": "ne commence pas par une question prononcée par le pasteur : publiée seulement s'il n'y a rien d autre"
  },
  {
   "id": "JC-AUTO-0015",
@@ -1495,7 +1497,8 @@
    "le": "2026-12-15T18:56:42+00:00"
   },
   "prevision": 0.0,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4",
+  "reserve": "ne commence pas par une question prononcée par le pasteur : publiée seulement s'il n'y a rien d autre"
  },
  {
   "id": "JC-AUTO-0016",
@@ -1633,7 +1636,8 @@
    "le": "2026-12-15T18:58:44+00:00"
   },
   "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4",
+  "reserve": "ne commence pas par une question prononcée par le pasteur : publiée seulement s'il n'y a rien d autre"
  },
  {
   "id": "JC-AUTO-0017",
@@ -1791,7 +1795,8 @@
   },
   "prevision": 0.923,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4"
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
+  "reserve": "ne commence pas par une question prononcée par le pasteur : publiée seulement s'il n'y a rien d autre"
  },
  {
   "id": "JC-AUTO-0019",
