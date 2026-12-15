@@ -206,8 +206,56 @@ def nos_themes(jours=14):
     return dict(compte)
 
 
+def traiter_demandes(cfg):
+    """Ajout/retrait d'une page par l'admin depuis l'appli (ticket GitHub « Ajouter concurrent : X »).
+    Seules les demandes du propriétaire du dépôt sont prises en compte."""
+    import os
+    import requests
+    jeton, depot = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not jeton or not depot:
+        return False
+    h = {"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"}
+    try:
+        tickets = requests.get(f"https://api.github.com/repos/{depot}/issues?state=open&per_page=50", headers=h,
+                               timeout=30).json()
+    except Exception:
+        return False
+    change = False
+    for t in tickets if isinstance(tickets, list) else []:
+        m = re.match(r"\s*(Ajouter|Retirer) concurrent\s*:\s*(.+)", t.get("title", ""), re.I)
+        if not m or t.get("author_association") != "OWNER":
+            continue
+        action, nom = m.group(1).lower(), m.group(2).strip()
+        suivis = cfg.setdefault("suivis", [])
+        existant = next((x for x in suivis if x["nom"].lower() == nom.lower()), None)
+        if action == "ajouter":
+            if existant:
+                existant["statut"] = "suivi"
+            else:
+                suivis.append({"nom": nom, "plateforme": "facebook", "lien": (t.get("body") or "").strip(),
+                               "statut": "suivi", "ajoute_le": etat.maintenant().date().isoformat(),
+                               "pourquoi": "ajoutée par l'admin", "metricool": "à ajouter"})
+            reponse = (f"✅ « {nom} » ajoutée à la liste suivie. Ses chiffres arriveront une fois la page ajoutée dans "
+                       f"Metricool (places libres : {cfg.get('place_libre_metricool', 0)} sur le plan gratuit).")
+            etat.journal(f"Veille : « {nom} » à ajouter dans Metricool (demande de l'admin)", "alerte")
+        else:
+            if existant:
+                existant["statut"] = "retire"
+            reponse = (f"✅ « {nom} » n'est plus analysée. (Sur le plan gratuit Metricool, la page reste dans Metricool "
+                       f"mais elle est ignorée par l'analyse.)")
+        change = True
+        try:
+            requests.post(t["comments_url"], headers=h, json={"body": reponse}, timeout=30)
+            requests.patch(t["url"], headers=h, json={"state": "closed"}, timeout=30)
+        except Exception:
+            pass
+    return change
+
+
 def main():
     cfg = etat.lire("concurrents.json", {"suivis": [], "instantanes": []})
+    if traiter_demandes(cfg):
+        etat.ecrire("concurrents.json", cfg)
     pubs = etat.lire("concurrents_publications.json", [])
     actifs = {s["nom"] for s in cfg.get("suivis", []) if s.get("statut", "suivi") == "suivi"}
     pubs = [p for p in pubs if not actifs or p.get("concurrent") in actifs]

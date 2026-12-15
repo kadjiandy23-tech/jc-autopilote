@@ -47,7 +47,7 @@
   .vide { text-align: center; color: var(--gris); padding: 30px 10px; }
   nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--ligne);
         display: flex; padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
-  nav button { flex: 1; border: 0; background: none; padding: 10px 0 12px; font-size: 12px; color: var(--gris); }
+  nav button { flex: 1; border: 0; background: none; padding: 10px 0 12px; font-size: 11px; color: var(--gris); }
   nav button b { display: block; font-size: 20px; margin-bottom: 2px; }
   nav button.actif { color: var(--rouge); font-weight: 700; }
   #toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: #1b1b1f; color: #fff;
@@ -97,6 +97,7 @@
   <button data-onglet="partager"><b>📢</b>Partager</button>
   <button data-onglet="programme"><b>🗓️</b>Programme</button>
   <button data-onglet="resultats"><b>📈</b>Résultats</button>
+  <button data-onglet="concurrence"><b>🔭</b>Veille</button>
   <button data-onglet="alertes"><b>⚠️</b>Alertes</button>
 </nav>
 <div id="toast"></div>
@@ -136,7 +137,8 @@ async function charger(force = true) {
   const [kits, file, stats, journal, direct, config, sources] = await Promise.all([
     lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
     lire("en_direct.json", {}), lire("config.json", {}), lire("sources.json", {})]);
-  donnees = {kits, file, stats, journal, direct, config, sources};
+  const [veille, concurrents] = await Promise.all([lire("veille_concurrence.json", {}), lire("concurrents.json", {})]);
+  donnees = {kits, file, stats, journal, direct, config, sources, veille, concurrents};
   document.getElementById("etat").innerHTML = "En direct";
   if (onglet.startsWith("video/")) return;  // ne pas couper une vidéo en cours de lecture
   afficher();
@@ -147,7 +149,7 @@ function afficher() {
   const v = document.getElementById("vue");
   if (onglet.startsWith("travail/")) { v.innerHTML = travail(onglet.slice(8)); return; }
   if (onglet.startsWith("video/")) { v.innerHTML = detail(decodeURIComponent(onglet.slice(6))); completerDetail(decodeURIComponent(onglet.slice(6))); return; }
-  v.innerHTML = (({accueil, partager, programme, resultats, alertes})[onglet] || accueil)();
+  v.innerHTML = (({accueil, partager, programme, resultats, concurrence, alertes})[onglet] || accueil)();
 }
 
 // ---------------------------------------------------------------- 🏠 Accueil : où en est-on, en un coup d'œil.
@@ -250,8 +252,9 @@ function detail(id) {
   if (!i) return `<button class="retour" onclick="history.back()">‹ Retour</button><div class="carte vide">Vidéo introuvable.</div>`;
   const a = i.algorithme, cfg = donnees.config || {}, kit = (donnees.kits || {})[id];
   const crit = [...(a?.criteres || []), ...critereDiffusion(i)];
-  const pts = crit.reduce((s, c) => s + (c.etat === "ok" ? 1 : c.etat === "moyen" ? .5 : 0), 0);
-  const score = a ? Math.round(100 * pts / crit.length) : null;
+  const comptes = crit.filter(c => !c.info);  // les « mesures objectives » s'affichent mais ne comptent pas
+  const pts = comptes.reduce((s, c) => s + (c.etat === "ok" ? 1 : c.etat === "moyen" ? .5 : 0), 0);
+  const score = a ? Math.round(100 * pts / comptes.length) : null;
   const coul = score >= 85 ? "#1f9d55" : score >= 65 ? "#d98a00" : "var(--rouge)";
   const groupes = [...new Set(crit.map(c => c.groupe))];
   const appel = cfg.legende?.appel_court || cfg.legende?.appel || "";
@@ -267,10 +270,11 @@ function detail(id) {
       : apercuSource(i)}</div>
     <div class="carte"><h2>🎯 Critères de l'algorithme</h2>${a ? `
       <div class="score"><b style="color:${coul}">${score}%</b><div class="barre"><div style="width:${score}%;background:${coul}"></div></div></div>
-      <div class="meta" style="margin:4px 0 0">${crit.filter(c => c.etat === "ok").length} critères remplis sur ${crit.length} · mesuré sur le fichier vidéo réel</div>
+      <div class="meta" style="margin:4px 0 0">${comptes.filter(c => c.etat === "ok").length} critères remplis sur ${comptes.length} · mesuré sur le fichier vidéo réel</div>
       ${groupes.map(g => `<div class="groupe-crit">${echap(g)}</div>` + crit.filter(c => c.groupe === g).map(c =>
         `<div class="crit"><span>${ICONE[c.etat]}</span><div>${echap(c.critere)}<small>${echap(c.detail)}</small></div></div>`).join("")).join("")}`
       : `<div class="meta" style="margin:0">Bilan calculé automatiquement après le montage (format, netteté, son, accroche, durée, Jésus au centre, pénalités…).</div>`}</div>
+    ${notationVideo(i)}
     <div class="carte"><h2>📝 Textes</h2>
       <div class="groupe-crit">Accroche à l'écran (1re image)</div><div class="bloc-texte" id="d-ouverture">…</div>
       <div class="groupe-crit">Ce que dit le pasteur (sous-titres)</div><div class="bloc-texte" id="d-texte">…</div>
@@ -378,6 +382,47 @@ function resultats() {
     ${top.map(x => `<tr><td>${x.plateforme === "instagram" ? "📷 " : ""}${echap((x.texte || "").slice(0, 60))}</td>
       <td class="num">${(x.vues || 0).toLocaleString("fr-FR")}</td><td class="num">${Math.round(x.temps_moyen || 0)} s</td></tr>`).join("")}
     </table></div>`;
+}
+
+function notationVideo(i) {
+  const n = i.notation;
+  if (!n) return "";
+  const c = v => v >= 7 ? "#1f9d55" : v >= 4 ? "#d98a00" : "var(--rouge)";
+  return `<div class="carte"><h2>🧮 Notation avant production · ${n.moyenne}/10</h2>
+    <div class="meta" style="margin:0 0 6px">9 notes sur des critères observables (texte prononcé, durée, légende, nos vidéos récentes, veille). Ce n'est pas une promesse de viralité.</div>
+    ${Object.entries(n.notes || {}).map(([k, v]) => `<div class="crit"><span style="color:${c(v)};font-weight:700">${v}</span><div>${echap(k)}</div></div>`).join("")}
+    ${(n.faiblesses || []).length ? `<div class="groupe-crit">Points faibles repérés</div>` + n.faiblesses.map(f => `<div class="crit"><span>⚠️</span><div>${echap(f)}</div></div>`).join("") : ""}</div>`;
+}
+
+// ---------------------------------------------------------------- 🔭 Veille concurrentielle (Mission 2).
+const nombre = x => x == null || x === "" ? "—" : typeof x === "number" ? x.toLocaleString("fr-FR") : echap(x);
+function demandeConcurrent(action) {
+  const nom = prompt(action === "ajouter" ? "Nom exact de la page Facebook à suivre :" : "Nom exact de la page à ne plus suivre :");
+  if (!nom) return;
+  const lien = action === "ajouter" ? (prompt("Lien de la page (facultatif) :") || "") : "";
+  const titre = `${action === "ajouter" ? "Ajouter" : "Retirer"} concurrent : ${nom.trim()}`;
+  open(`https://github.com/${DEPOT}/issues/new?title=${encodeURIComponent(titre)}&body=${encodeURIComponent(lien)}`, "_blank");
+  toast("Valide la demande sur GitHub : elle sera prise en compte au prochain passage (23 h 30).");
+}
+function concurrence() {
+  const v = donnees.veille || {}, cfg = donnees.concurrents || {};
+  const suivis = (cfg.suivis || []).filter(s => (s.statut || "suivi") === "suivi");
+  if (!v.date) return `<div class="carte"><h2>🔭 Veille concurrentielle</h2><div class="meta">Première analyse ce soir (23 h). Pages suivies : ${suivis.map(s => echap(s.nom)).join(", ") || "—"}.</div></div>`;
+  const comptes = v.comptes || [];
+  return `<div class="carte"><h2>🔭 Pages suivies</h2><div class="meta" style="margin:0 0 6px">Analyse du ${heure(v.date)} · 30 derniers jours · données publiques (Metricool)</div>
+      <table><tr><th>Page</th><th>Abonnés</th><th>Posts/j</th><th>Réact.</th><th>Partages</th></tr>
+      ${comptes.map(c => `<tr><td>${echap(c.nom)}<small style="display:block;color:var(--gris)">${echap(c.evolution_abonnes || "")}</small></td><td class="num">${nombre(c.abonnes)}</td><td class="num">${nombre(c.rythme_par_jour)}</td><td class="num">${nombre(c.reactions_medianes)}</td><td class="num">${nombre(c.partages_medians)}</td></tr>`).join("")}</table>
+      <div class="meta" style="margin-top:6px">Réactions et partages : valeur médiane par publication. Vues : indisponibles (non publiques).</div>
+      <div class="actions"><button class="btn btn-clair petit" onclick="demandeConcurrent('ajouter')">➕ Ajouter une page</button><button class="btn btn-clair petit" onclick="demandeConcurrent('retirer')">➖ Retirer une page</button></div></div>
+    <div class="carte"><h2>💡 Opportunités pour Jeune Chrétien</h2>${(v.opportunites || []).length ? v.opportunites.map(o => `
+      <div class="crit"><span>🎯</span><div><b>${echap(o.theme)}</b> · confiance ${echap(o.confiance)}<small>${echap(o.pourquoi)} · notre part sur 14 j : ${echap(o.notre_part_14j)}</small>
+      <small>${echap(o.angle_a_explorer)}</small>${(o.exemples_observes || []).map(e => `<small>↳ ${echap(e.page)} (×${e.perf}) : « ${echap((e.accroche || "").slice(0, 80))} » ${e.lien ? `<a href="${echap(e.lien)}" target="_blank" rel="noopener">voir</a>` : ""}</small>`).join("")}</div></div>`).join("")
+      : `<div class="meta">Aucune opportunité assez solide pour l'instant (il faut au moins 5 publications comparables).</div>`}</div>
+    <div class="carte"><h2>📊 Faits mesurés</h2>${(v.faits || []).map(f => `<div class="crit"><span>📌</span><div>${echap(f)}</div></div>`).join("") || `<div class="meta">—</div>`}</div>
+    <div class="carte"><h2>🤔 Hypothèses (à vérifier)</h2>${(v.hypotheses || []).map(h => `<div class="crit"><span>${h.confiance === "élevée" ? "🟢" : h.confiance === "moyenne" ? "🟡" : "⚪"}</span><div>${echap(h.hypothese)}<small>confiance ${echap(h.confiance)} · ${echap(h.base)}</small></div></div>`).join("") || `<div class="meta">Pas encore d'hypothèse assez étayée.</div>`}</div>
+    <div class="carte"><h2>🏆 Publications au-dessus de leur habitude</h2><div class="meta" style="margin:0 0 6px">×N = combien de fois mieux que la publication habituelle de la même page (pas une comparaison entre pages).</div>
+      ${(v.top || []).slice(0, 12).map(t => `<div class="crit"><span>×${t.perf_relative}</span><div>${echap((t.accroche || "").slice(0, 110))}${t.hors_charte ? " <small>(hors charte : non retenu)</small>" : ""}<small>${echap(t.concurrent)} · ${nombre(t.reactions)} réactions · ${nombre(t.partages)} partages ${t.lien ? `· <a href="${echap(t.lien)}" target="_blank" rel="noopener">voir</a>` : ""}</small></div></div>`).join("")}</div>
+    <div class="carte"><h2>ℹ️ Limites</h2>${(v.limites || []).map(l => `<div class="meta" style="margin:2px 0">• ${echap(l)}</div>`).join("")}</div>`;
 }
 
 function alertes() {

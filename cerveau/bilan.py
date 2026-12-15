@@ -113,13 +113,61 @@ def creneau(item):
     return [_c("Diffusion", "Publiée à une heure de forte audience", "ok" if bon else "moyen", f"{h} h")]
 
 
+MOTS_VIDES = ("et", "donc", "alors", "mais", "parce", "euh", "bon", "voilà", "ça", "là", "ou")
+
+
+def objectives(item, fiche, video):
+    """Mesures objectives (Mission 2) : affichées dans l'appli, NON comptées dans le score (« info »), pour ne pas
+    changer le seuil de publication. Uniquement « ok » ou « moyen » : elles signalent, elles ne bloquent pas."""
+    out = []
+    texte = (fiche.get("texte_final") or "").strip()
+    parole = sum(b - a for a, b in fiche.get("segments", [])) or 1
+    cps = len(texte) / parole
+    out.append(_c("Mesures objectives", "Sous-titres lisibles (≤ 17 caractères/s)", "ok" if cps <= 17 else "moyen",
+                  f"{cps:.1f} caractères par seconde de parole"))
+    r = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "select='gt(scene,0.25)',metadata=print", "-an",
+                        "-f", "null", "-"], capture_output=True, text=True).stderr
+    coupes = len(re.findall(r"lavfi\.scene_score", r))
+    duree = 0
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r)
+    if m:
+        duree = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+    par_min = coupes / (duree / 60) if duree else 0
+    out.append(_c("Mesures objectives", "Rythme visuel (changements de plan)", "ok" if par_min >= 3 else "moyen",
+                  f"{coupes} changement(s) de plan, soit {par_min:.1f}/min (prédication filmée : souvent peu)"))
+    mots = texte.split()
+    debut_ok = bool(mots) and mots[0].lower().strip(",.") not in MOTS_VIDES
+    fin_ok = bool(re.search(r"[.!?…»]$", texte))
+    out.append(_c("Mesures objectives", "Début et fin cohérents (phrase entière)", "ok" if debut_ok and fin_ok else "moyen",
+                  f"début « {' '.join(mots[:3])}… » · fin « …{' '.join(mots[-3:])} »"))
+    file = etat.lire("file.json", [])
+    avant = sorted((i for i in file if i.get("creneau") and item.get("creneau") and i["creneau"] < item["creneau"]
+                    and i["id"] != item["id"] and i.get("statut") in ("programmee", "publiee")),
+                   key=lambda i: i["creneau"])[-4:]
+    th = (item.get("etiquettes") or {}).get("theme")
+    memes = sum(1 for i in avant if (i.get("etiquettes") or {}).get("theme") == th)
+    meme_source = bool(avant) and avant[-1].get("source_id") == item.get("source_id")
+    out.append(_c("Mesures objectives", "Pas de lassitude (thème et prédication variés)",
+                  "ok" if memes <= 1 and not meme_source else "moyen",
+                  f"thème « {th} » {memes} fois dans les 4 vidéos précédentes"
+                  + (" ; même prédication que la précédente" if meme_source else "")))
+    for c in out:
+        c["info"] = True
+    return out
+
+
 def bilan(item, video):
     fiche_p = etat.RACINE / "contenus" / f"{item['id']}.json"
     fiche = json.loads(fiche_p.read_text(encoding="utf-8")) if fiche_p.exists() else {}
     tech, _ = technique(video)
     crit = tech + editorial(item, fiche)  # l'heure de diffusion est jugée en direct par l'appli
     points = sum(1 if c["etat"] == "ok" else 0.5 if c["etat"] == "moyen" else 0 for c in crit)
-    return {"score": round(100 * points / len(crit)), "criteres": crit,
+    score = round(100 * points / len(crit))
+    try:
+        crit += objectives(item, fiche, video)
+    except Exception as e:
+        crit.append(_c("Mesures objectives", "Mesures objectives", "moyen", f"indisponibles ({str(e)[:80]})") | {"info": True})
+    return {"score": score, "criteres": crit,
             "le": etat.maintenant().isoformat(timespec="seconds")}
 
 
