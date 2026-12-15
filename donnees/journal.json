@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-14T15:55:15+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0001 « Mets Dieu au centre » (70 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-14T16:03:30+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0002 « Honorer Dieu dans son quotidien » (55 s, 0 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T12:55:23+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T13:30:03+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (13:30)"
  }
 ]
