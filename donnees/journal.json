@@ -465,11 +465,6 @@
   "message": "Notifications : 1 téléphone(s) abonné(s)"
  },
  {
-  "t": "2026-12-15T10:20:16+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : Dois-je honorer les sorciers de ma famille ? | MIEUX QUE 1000 AILLEURS"
- },
- {
   "t": "2026-12-15T10:23:15+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : 99 % DES BLOCAGES S’EXPLIQUENT PAR CE VERSET"
@@ -503,5 +498,10 @@
   "t": "2026-12-15T10:30:19+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
+ },
+ {
+  "t": "2026-12-15T10:30:46+00:00",
+  "niveau": "alerte",
+  "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
