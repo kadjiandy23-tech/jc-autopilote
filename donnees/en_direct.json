@@ -106,10 +106,10 @@
   "creneaux_restants": 0,
   "programmees": 0,
   "pretes": 8,
-  "en_montage": 0,
+  "en_montage": 1,
   "besoin": 8
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-15T17:39:02+00:00",
- "maj": "2026-12-15T19:23:37+00:00"
+ "maj": "2026-12-15T19:24:41+00:00"
 }
