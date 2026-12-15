@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-14T21:13:06+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : LA QUESTION QUI A OUVERT LA PORTE À AMALEK"
- },
- {
-  "t": "2026-12-14T21:15:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GUÉRIR D'UN CŒUR BRISÉ ? » écarté : deux phrases se chevauchent"
- },
- {
-  "t": "2026-12-14T21:15:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE LA PAUVRETÉ ? » écarté : deux phrases se chevauchent"
- },
- {
-  "t": "2026-12-14T21:21:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TOUCHER VRAIMENT LE CŒUR DE DIEU ? » écarté par la relecture : Le segment manque d'unité et de sens complet : il juxtapose de manière décousue la notion d'honneur qui fait basculer une vie, une phrase tronquée ('c'est un état de cœur' sans lien direct avec ce qui précède) et une conclusion abrupte sur la définition du ministère. L'ensemble ne forme pas un message fluide avec une progression claire du début à la chute."
- },
- {
-  "t": "2026-12-14T21:25:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES OFFRANDES NE MARCHENT PAS ? » écarté par la relecture : La première phrase (« Ce n'est pas la quantité des offrandes ») est tronquée et commence au milieu d'une idée sans proposition principale achevée, ce qui enfreint la règle absolue d'avoir un sens complet et de ne jamais couper une phrase."
- },
- {
-  "t": "2026-12-14T21:33:10+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour -YjNaOI9yuc : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T21:40:44+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour 7T0Lb_9oR6s : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T21:48:21+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour CWRBBe0wJoA : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T21:55:51+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour UUw9kE8TySQ : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T22:03:22+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour XpYFvpAFLBo : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T22:10:52+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour Yl_6b4twsuo : Gemini: Gemini 429 : trop de demandes, il faut patienter | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1: Expecting value: line 1 column 1 (char 0) | openai/gpt-4.1-mini: Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-14T22:10:52+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
   "t": "2026-12-14T22:22:36+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : POURQUOI DIEU NE DESCEND PAS COMME ROI DANS NOS CULTES"
@@ -1495,8 +1435,68 @@
   "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
  },
  {
+  "t": "2026-12-15T13:56:36+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T13:56:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ? (5 min)"
+ },
+ {
+  "t": "2026-12-15T13:58:56+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?"
+ },
+ {
+  "t": "2026-12-15T14:05:21+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour fb_1695244722051745, prédication suivante (aucune IA n'a pu lire la prédication, même en morceaux)"
+ },
+ {
+  "t": "2026-12-15T14:19:05+00:00",
+  "niveau": "info",
+  "message": "Cerveau : pas de réponse lisible pour fb_1694242098818674, prédication suivante (aucune IA n'a pu lire la prédication, même en morceaux)"
+ },
+ {
+  "t": "2026-12-15T14:24:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VA-T-IL CHANGER TA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:24:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU DÉORIENTÉ ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T14:24:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRIOMPHER DU COMBAT ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
   "t": "2026-12-15T14:29:56+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 4 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T14:36:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT À DIEU ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T14:36:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT APPRENDRE À PRIER SANS LIMITER DIEU » écarté : phrase 3 de 23.6 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T14:41:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « SOIS PLUS COURAGEUX AUJOURD'HUI ! » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T14:41:43+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » (25 s, 0 corrections écartées)"
  }
 ]
