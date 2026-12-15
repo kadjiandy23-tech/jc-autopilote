@@ -2,10 +2,10 @@
  "pause": false,
  "fuseau": "Africa/Abidjan",
  "creneaux": [
-  "08:00",
-  "10:00",
+  "09:00",
   "12:00",
-  "14:00"
+  "15:00",
+  "18:00"
  ],
  "stock_cible_jours": 3,
  "plateformes": {
@@ -108,10 +108,10 @@
  ],
  "notification_github": "kadjiandy23-tech",
  "ordre_creneaux": [
-  "08:00",
   "12:00",
-  "10:00",
-  "14:00"
+  "09:00",
+  "15:00",
+  "18:00"
  ],
  "temps_forts": [
   {
@@ -144,5 +144,6 @@
    "theme": "Rentrée : études, travail, recommencer avec Dieu",
    "hashtags": "#rentrée #foi"
   }
- ]
+ ],
+ "creneaux_source": "15/12 : audience Facebook réelle de la Page (Metricool, meilleurs moments) : pic 10-12 h, plateau 15-18 h ; 3 h d'écart pour ne pas faire concurrence à nos propres Reels"
 }
