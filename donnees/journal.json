@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-15T14:58:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT ÉVITER LE PIÈGE DE LA FAMILIARITÉ AVEC DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T14:58:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LA BIBLE EST TON SEUL BOUCLIER FACE AU MENSONGE » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-15T15:03:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « TRANSFORME TON CŒUR MAINTENANT ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T15:04:22+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-15T23:30:14+00:00",
   "niveau": "erreur",
   "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
+ },
+ {
+  "t": "2026-12-15T23:31:44+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T23:31:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : TU COMPTES SUR QUI DANS LA VIE ? (4 min)"
+ },
+ {
+  "t": "2026-12-15T23:33:44+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : TU COMPTES SUR QUI DANS LA VIE ?"
+ },
+ {
+  "t": "2026-12-15T23:35:51+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » (23 s, 1 corrections écartées)"
  }
 ]

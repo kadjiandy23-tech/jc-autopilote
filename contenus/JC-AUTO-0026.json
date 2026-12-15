@@ -1,0 +1,103 @@
+{
+ "id": "JC-AUTO-0026",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+ "source": "sources_externes/auto/fb_1716498353259715.mp4",
+ "source_id": "fb_1716498353259715",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   90.23,
+   95.19
+  ],
+  [
+   226.23,
+   233.92
+  ],
+  [
+   108.27,
+   115.37
+  ],
+  [
+   234.04,
+   236.93
+  ]
+ ],
+ "texte_ouverture": "Ta *Bible* est ton bouclier",
+ "mots": "donnees/transcriptions/fb_1716498353259715.json",
+ "ambiance": "solennel",
+ "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+ "commentaire": "« L'écrit doit être honoré. » (Prédication P. Sanogo). La Parole de Dieu est notre force. Suivez-nous pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #discipline",
+ "corrections": [
+  [
+   "comment est-ce que tu espères sortir de cette pauvreté, de ces blocages, de cette tristesse chronique?",
+   "Comment est-ce que tu espères sortir de cette pauvreté, de ces blocages, de cette tristesse chronique ?"
+  ],
+  [
+   "Ils attendent à ce qu'un jour quelque chose apparaissent sans qu'ils aient honoré la parole de leur créateur qui a ou un quelqu'un pour le dire.",
+   "Ils attendent qu'un jour quelque chose apparaisse sans avoir honoré la Parole de leur Créateur, qui a envoyé quelqu'un pour la dire."
+  ],
+  [
+   "Un Chrétien qui ne lit pas la Bible et qui ne connaît pas l'écrit, sera en danger.",
+   "Un chrétien qui ne lit pas la Bible et qui ne connaît pas l'écrit sera en danger."
+  ]
+ ],
+ "texte_final": "Comment est-ce que tu espères sortir de cette pauvreté, de ces blocages, de cette tristesse chronique ? Un chrétien qui ne lit pas la Bible et qui ne connaît pas l'écrit sera en danger. L'écrit doit être honoré. L'écrit doit être valorisé. Ils attendent qu'un jour quelque chose apparaisse sans avoir honoré la Parole de leur Créateur, qui a envoyé quelqu'un pour la dire. Quand tu commences à lire la Bible, avec respect.",
+ "etiquettes": {
+  "theme": "discipline",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Comment est-ce que tu espères sortir de cette pauvreté, de ces blocages, de cette tristess » (17 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "23 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 14 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.9,
+  "faiblesses": [
+   "Première phrase longue (17 mots) : l'idée arrive tard.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

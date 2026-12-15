@@ -392,7 +392,8 @@
  "fb_1695244722051745": {
   "titre": "COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1695244722051745/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1695244722051745/",
+  "epuise": true
  },
  "fb_1694242098818674": {
   "titre": "LE SECRET D'UN COUPLE HEUREUX",
@@ -414,6 +415,22 @@
    [
     210.03,
     225.99
+   ],
+   [
+    90.23,
+    95.19
+   ],
+   [
+    226.23,
+    233.92
+   ],
+   [
+    108.27,
+    115.37
+   ],
+   [
+    234.04,
+    236.93
    ]
   ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1716498353259715/"
@@ -613,5 +630,10 @@
   "titre": "MÊME L'ARGENT NE PEUT PAS ACHETER ÇA !",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1693931162183101/"
+ },
+ "fb_1693225865586964": {
+  "titre": "TU COMPTES SUR QUI DANS LA VIE ?",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1693225865586964/"
  }
 }
