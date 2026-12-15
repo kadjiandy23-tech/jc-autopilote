@@ -161,7 +161,7 @@ def enregistrer(message=None):
     if not os.environ.get("CI"):
         return True
     import subprocess
-    run = lambda *c: subprocess.run(c, capture_output=True, text=True, cwd=RACINE)
+    run = lambda *c: subprocess.run(c, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=RACINE)
     if not run("git", "config", "user.email").stdout.strip():
         run("git", "config", "user.name", "jc-autopilote")
         run("git", "config", "user.email", "jc-autopilote@users.noreply.github.com")
