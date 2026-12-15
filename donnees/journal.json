@@ -1,33 +1,8 @@
 [
  {
-  "t": "2026-12-15T14:51:42+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 53 min · IA : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
- },
- {
-  "t": "2026-12-15T14:51:42+00:00",
-  "niveau": "alerte",
-  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 1/4 fiche(s). IA utilisées : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free ×6 (285 s), openai/gpt-oss-120b ×4 (10 s), qwen/qwen3.8-27b ×4 (1 s), gemini-flash-lite-latest ×3 (4 s), nvidia/nemotron-3-ultra-550b-a55b:free ×1 (43 s)"
- },
- {
-  "t": "2026-12-15T14:52:54+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » monté (25 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T14:57:32+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT TRANSFORMER UNE TRAHISON EN BÉNÉDICTION ?"
- },
- {
   "t": "2026-12-15T14:57:45+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU TOURNES EN ROND DANS TA VIE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T14:57:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONSTRUIRE SA FAMILLE AVEC DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
   "t": "2026-12-15T14:57:56+00:00",
@@ -1498,5 +1473,30 @@
   "t": "2026-12-15T23:19:45+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (5 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-15T23:25:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-15T23:25:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : MÊME L'ARGENT NE PEUT PAS ACHETER ÇA ! (4 min)"
+ },
+ {
+  "t": "2026-12-15T23:27:04+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : MÊME L'ARGENT NE PEUT PAS ACHETER ÇA !"
+ },
+ {
+  "t": "2026-12-15T23:29:10+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1716498353259715 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T23:29:31+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
