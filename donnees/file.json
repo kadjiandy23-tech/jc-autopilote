@@ -124,26 +124,7 @@
    ],
    "le": "2026-12-15T10:18:15+00:00"
   },
-  "debut_passage": 526.3,
-  "notation": {
-   "moyenne": 4.7,
-   "notes": {
-    "accroche": 1,
-    "clarté": 3,
-    "utilité concrète": 3,
-    "émotion": 6,
-    "Jésus au centre": 2,
-    "partageabilité": 5,
-    "rythme": 7,
-    "originalité": 10,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "La vidéo commence par « ça » (mot de liaison) : démarrage mou.",
-    "Première phrase longue (215 mots) : l'idée arrive tard.",
-    "La dernière phrase ne semble pas terminée."
-   ]
-  }
+  "debut_passage": 526.3
  },
  {
   "id": "JC-AUTO-0002",
@@ -153,22 +134,7 @@
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
   "source_id": "1C6s_T3Jsw4",
   "raison": "accroche = début de l'extrait répété (ancien cerveau)",
-  "debut_passage": 279.1,
-  "notation": {
-   "moyenne": 6.7,
-   "notes": {
-    "accroche": 7,
-    "clarté": 10,
-    "utilité concrète": 4,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 10,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": []
-  }
+  "debut_passage": 279.1
  },
  {
   "id": "JC-AUTO-0003",
@@ -189,24 +155,7 @@
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0003_compresse.mp4",
   "duree": 41.1,
   "raison": "ancien format (récit, image trop compressée) — remplacé par « paroles fortes »",
-  "debut_passage": 474.0,
-  "notation": {
-   "moyenne": 7.6,
-   "notes": {
-    "accroche": 9,
-    "clarté": 7,
-    "utilité concrète": 7,
-    "émotion": 4,
-    "Jésus au centre": 10,
-    "partageabilité": 8,
-    "rythme": 8,
-    "originalité": 10,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Débit très rapide (4.1 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "debut_passage": 474.0
  },
  {
   "id": "JC-AUTO-0004",
@@ -342,26 +291,7 @@
    ],
    "le": "2026-12-15T10:18:40+00:00"
   },
-  "debut_passage": 934.1,
-  "notation": {
-   "moyenne": 5.6,
-   "notes": {
-    "accroche": 5,
-    "clarté": 5,
-    "utilité concrète": 5,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 6,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (24 mots) : l'idée arrive tard.",
-    "La dernière phrase ne semble pas terminée.",
-    "Aucune situation concrète de la vie active (argent, travail, famille…)."
-   ]
-  }
+  "debut_passage": 934.1
  },
  {
   "id": "JC-AUTO-0005",
@@ -503,22 +433,7 @@
   "debut_passage": 704.8,
   "v": 1,
   "statut_le": "2026-12-15T12:00:03+00:00",
-  "envoye_le": "2026-12-15T12:00:03+00:00",
-  "notation": {
-   "moyenne": 8.3,
-   "notes": {
-    "accroche": 8,
-    "clarté": 10,
-    "utilité concrète": 7,
-    "émotion": 6,
-    "Jésus au centre": 10,
-    "partageabilité": 9,
-    "rythme": 10,
-    "originalité": 10,
-    "pertinence niche": 5
-   },
-   "faiblesses": []
-  }
+  "envoye_le": "2026-12-15T12:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0006",
@@ -536,22 +451,7 @@
    "format_visuel": "plein écran"
   },
   "erreur_montage": "nudité détectée vers 20 s (FEMALE_BREAST_EXPOSED 0.66) : vidéo écartée",
-  "debut_passage": 532.8,
-  "notation": {
-   "moyenne": 6.6,
-   "notes": {
-    "accroche": 7,
-    "clarté": 9,
-    "utilité concrète": 8,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 7,
-    "rythme": 10,
-    "originalité": 8,
-    "pertinence niche": 5
-   },
-   "faiblesses": []
-  }
+  "debut_passage": 532.8
  },
  {
   "id": "JC-AUTO-0007",
@@ -572,24 +472,7 @@
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0007_compresse.mp4",
   "duree": 34.3,
   "raison": "diapositive fixe pendant 19 s sur 34 (mauvais pour la rétention) + coquille dans le texte d'ouverture",
-  "debut_passage": 260.1,
-  "notation": {
-   "moyenne": 7.1,
-   "notes": {
-    "accroche": 10,
-    "clarté": 9,
-    "utilité concrète": 3,
-    "émotion": 8,
-    "Jésus au centre": 2,
-    "partageabilité": 8,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Aucune situation concrète de la vie active (argent, travail, famille…)."
-   ]
-  }
+  "debut_passage": 260.1
  },
  {
   "id": "JC-AUTO-0008",
@@ -729,24 +612,7 @@
   "prevision": 0.0,
   "creneau": "2026-12-15T15:00:00+00:00",
   "instagram": "envoye",
-  "envoye_le": "2026-12-15T15:00:02+00:00",
-  "notation": {
-   "moyenne": 6.0,
-   "notes": {
-    "accroche": 4,
-    "clarté": 8,
-    "utilité concrète": 4,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 9,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (62 mots) : l'idée arrive tard."
-   ]
-  }
+  "envoye_le": "2026-12-15T15:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0009",
@@ -766,25 +632,7 @@
   "debut_passage": 644.4,
   "v": 2,
   "statut_le": "2026-12-15T12:13:37+00:00",
-  "erreur_montage": "contrôle algorithme : image trop compressée (0.8 Mbit/s) ; image figée 20 s sur 27 s",
-  "notation": {
-   "moyenne": 5.1,
-   "notes": {
-    "accroche": 4,
-    "clarté": 3,
-    "utilité concrète": 6,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 4,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (70 mots) : l'idée arrive tard.",
-    "La dernière phrase ne semble pas terminée."
-   ]
-  }
+  "erreur_montage": "contrôle algorithme : image trop compressée (0.8 Mbit/s) ; image figée 20 s sur 27 s"
  },
  {
   "id": "JC-AUTO-0010",
@@ -925,24 +773,7 @@
   "creneau": "2026-12-15T18:00:00+00:00",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@c90b32850cd628fc3257a043da80465cdc8f479f/JC-AUTO-0010_apercu.mp4",
   "instagram": "non (test 1/jour)",
-  "envoye_le": "2026-12-15T18:00:03+00:00",
-  "notation": {
-   "moyenne": 7.1,
-   "notes": {
-    "accroche": 8,
-    "clarté": 9,
-    "utilité concrète": 3,
-    "émotion": 8,
-    "Jésus au centre": 2,
-    "partageabilité": 10,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Aucune situation concrète de la vie active (argent, travail, famille…)."
-   ]
-  }
+  "envoye_le": "2026-12-15T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0011",
@@ -1389,27 +1220,8 @@
    ],
    "le": "2026-12-15T18:51:51+00:00"
   },
-  "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4",
-  "notation": {
-   "moyenne": 6.7,
-   "notes": {
-    "accroche": 4,
-    "clarté": 10,
-    "utilité concrète": 4,
-    "émotion": 4,
-    "Jésus au centre": 9,
-    "partageabilité": 9,
-    "rythme": 6,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (21 mots) : l'idée arrive tard.",
-    "Aucune situation concrète de la vie active (argent, travail, famille…).",
-    "Débit très rapide (4.8 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "prevision": 0.898,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0014",
@@ -1546,26 +1358,8 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": 0.979,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
-  "notation": {
-   "moyenne": 7.0,
-   "notes": {
-    "accroche": 7,
-    "clarté": 10,
-    "utilité concrète": 3,
-    "émotion": 3,
-    "Jésus au centre": 10,
-    "partageabilité": 8,
-    "rythme": 8,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Aucune situation concrète de la vie active (argent, travail, famille…).",
-    "Débit très rapide (4.9 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "prevision": 0.976,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0015",
@@ -1701,24 +1495,7 @@
    "le": "2026-12-15T18:56:42+00:00"
   },
   "prevision": 0.0,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4",
-  "notation": {
-   "moyenne": 5.8,
-   "notes": {
-    "accroche": 4,
-    "clarté": 8,
-    "utilité concrète": 6,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 6,
-    "rythme": 10,
-    "originalité": 8,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (39 mots) : l'idée arrive tard."
-   ]
-  }
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0016",
@@ -1855,27 +1632,8 @@
    ],
    "le": "2026-12-15T18:58:44+00:00"
   },
-  "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4",
-  "notation": {
-   "moyenne": 6.3,
-   "notes": {
-    "accroche": 4,
-    "clarté": 10,
-    "utilité concrète": 5,
-    "émotion": 6,
-    "Jésus au centre": 2,
-    "partageabilité": 9,
-    "rythme": 6,
-    "originalité": 10,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (18 mots) : l'idée arrive tard.",
-    "Aucune situation concrète de la vie active (argent, travail, famille…).",
-    "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "prevision": 0.898,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0017",
@@ -1894,22 +1652,7 @@
   "debut_passage": 242.0,
   "v": 2,
   "statut_le": "2026-12-15T17:45:26+00:00",
-  "erreur_montage": "contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s",
-  "notation": {
-   "moyenne": 6.6,
-   "notes": {
-    "accroche": 7,
-    "clarté": 10,
-    "utilité concrète": 6,
-    "émotion": 3,
-    "Jésus au centre": 2,
-    "partageabilité": 8,
-    "rythme": 10,
-    "originalité": 8,
-    "pertinence niche": 5
-   },
-   "faiblesses": []
-  }
+  "erreur_montage": "contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s"
  },
  {
   "id": "JC-AUTO-0018",
@@ -2048,25 +1791,7 @@
   },
   "prevision": 0.923,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
-  "notation": {
-   "moyenne": 7.3,
-   "notes": {
-    "accroche": 4,
-    "clarté": 10,
-    "utilité concrète": 8,
-    "émotion": 4,
-    "Jésus au centre": 9,
-    "partageabilité": 9,
-    "rythme": 8,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (19 mots) : l'idée arrive tard.",
-    "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
-   ]
-  }
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0019",
@@ -2240,24 +1965,7 @@
   "debut_passage": 201.5,
   "v": 2,
   "statut_le": "2026-12-15T18:43:38+00:00",
-  "erreur_montage": "contrôle algorithme : image trop compressée (1.5 Mbit/s) ; image figée 16 s sur 33 s",
-  "notation": {
-   "moyenne": 5.7,
-   "notes": {
-    "accroche": 4,
-    "clarté": 8,
-    "utilité concrète": 4,
-    "émotion": 4,
-    "Jésus au centre": 2,
-    "partageabilité": 5,
-    "rythme": 10,
-    "originalité": 9,
-    "pertinence niche": 5
-   },
-   "faiblesses": [
-    "Première phrase longue (18 mots) : l'idée arrive tard."
-   ]
-  }
+  "erreur_montage": "contrôle algorithme : image trop compressée (1.5 Mbit/s) ; image figée 16 s sur 33 s"
  },
  {
   "id": "JC-AUTO-0021",
@@ -2306,5 +2014,21 @@
   "v": 2,
   "statut_le": "2026-12-15T19:57:05+00:00",
   "raison": "Retirée par les nouvelles règles du 15/12 (notation avant production) : note 6,0/10 : aucune situation concrète de la vie active"
+ },
+ {
+  "id": "JC-AUTO-0023",
+  "titre": "Pourquoi la source n'est pas en vous ?",
+  "statut": "fiche",
+  "legende": "Jésus est votre vraie source 🌟",
+  "commentaire": "Vous pensez que votre réussite vient de vous ? Réfléchissez à la source qui guide votre vie. Suivez notre page pour découvrir comment Jésus peut transformer votre quotidien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
+  "source_id": "CWRBBe0wJoA",
+  "etiquettes": {
+   "duree": "courte (30-45 s)",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 204.2,
+  "v": 1,
+  "statut_le": "2026-12-15T20:08:17+00:00"
  }
 ]

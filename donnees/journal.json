@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:08:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRÉPARER TA RENCONTRE AVEC DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:08:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT REGNER AVEC JESUS AU QUOTIDIEN ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:08:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU DIEU DANS TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T12:08:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LA PEUR DE L'AVENIR ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:08:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUAND LA FAMILLE SE DÉCHIRE POUR L'ARGENT » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:09:23+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » (31 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-15T12:09:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BRISER LES LIMITES DE TON HISTOIRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:09:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ta vie chrétienne est bloquée ? ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:09:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment honorer Dieu dans ton quotidien ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T12:09:49+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 2/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T12:12:24+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » monté (35 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T12:12:28+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 15h00 JC-AUTO-0008 « POURQUOI LE TRAVAIL NE SUFFIT PAS ? » (note +0.00)"
- },
- {
-  "t": "2026-12-15T12:13:37+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0009 : montage refusé (contrôle algorithme : image trop compressée (0.8 Mbit/s) ; image figée 20 s sur 27 s)"
- },
- {
   "t": "2026-12-15T12:14:39+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 2 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1495,8 +1430,63 @@
   "message": "Metricool : 1 Reels Facebook, 2 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 360 publications de 4 pages concurrentes (textes longs tronqués à ~200-300 caractères)"
  },
  {
+  "t": "2026-12-15T19:41:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TE DÉCOUVRIR » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T19:43:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu es *au dessus* ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
   "t": "2026-12-15T19:57:05+00:00",
   "niveau": "info",
   "message": "Nouvelles règles du 15/12 : 4 vidéos prêtes retirées (0011, 0012, 0019, 0022), 6 gardées (notes 6,3 à 7,7/10). Fabrication de remplaçantes lancée."
+ },
+ {
+  "t": "2026-12-15T20:03:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CROYER QUE L'HONNEUR EST FACILE ! » écarté : 53 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T20:03:39+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T20:03:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu bloque tes portes? » écarté par la relecture : Le texte contient des phrases incomplètes, des erreurs de ponctuation et de syntaxe qui nuisent à la compréhension. Il ne respecte pas le principe de sens complet et présente des formulations ambiguës qui pourraient être interprétées comme des déclarations non autorisées ou des instructions non conformes à la charte."
+ },
+ {
+  "t": "2026-12-15T20:03:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes relations ne reflètent-elles pas ton amour pour Jésus? » écarté par la relecture : Le texte ne respecte pas la règle du sens complet et de la cohérence narrative. La première phrase est grammaticalement confuse et difficilement compréhensible seule sans le contexte oral manquant. De plus, la dernière phrase est une question rhétorique inachevée qui ne forme pas une chute forte ni un message clair en soi ; elle coupe l'idée en plein vol. Enfin, la mention explicite du nom du pasteur dans la citation (« merci d'être passé par le Pasteur Sanogo ») peut être perçue comme une promotion personnelle ou un lien de dépendance à la personne plutôt qu'à Dieu, ce qui s'écarte de l'objectif de centrage exclusif sur Jésus et de la vie réelle quotidienne sans appât."
+ },
+ {
+  "t": "2026-12-15T20:07:05+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T20:07:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la gloire dépend de l'honneur » écarté par la relecture : Le texte contient une référence explicite à l'enfer ('tu vas à l'enfer'), ce qui relève du ton de menace/terreur souvent associé aux passages de délivrance ou de jugements, et qui ne correspond pas à la posture d'encouragement, de vie réelle positive et de douceur envers Jésus prônée par la charte pour les Reels. De plus, la structure est un peu confuse (question rhétorique non résolue clairement dans l'extrait) et le lien explicite avec Jésus (le nom) est absent, ce qui viole la règle de relier explicitement le message à Jésus."
+ },
+ {
+  "t": "2026-12-15T20:07:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TROP PENSER ? » écarté par la relecture : Le texte est incohérent et ne forme pas un message clair. Il mélange une question rhétorique sur un 'frère' qui dit non, une allusion confuse à la résurrection de Lazare (en disant que Marie et Marthe sont les 'seuls de Lazare' au lieu de sœurs) et une affirmation théologique erronée et non biblique selon laquelle la résurrection de Jésus serait due à Marie. De plus, la phrase initiale est coupée et sans contexte, violant la règle du sens complet."
+ },
+ {
+  "t": "2026-12-15T20:08:16+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T20:08:17+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0023 « Pourquoi la source n'est pas en vous ? » (26 s, 0 corrections écartées)"
  }
 ]

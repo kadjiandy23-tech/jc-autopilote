@@ -1,0 +1,52 @@
+{
+ "id": "JC-AUTO-0023",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi la source n'est pas en vous ?",
+ "source": "sources_externes/auto/CWRBBe0wJoA.mp4",
+ "source_id": "CWRBBe0wJoA",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   204.25,
+   209.92
+  ],
+  [
+   212.14,
+   227.6
+  ],
+  [
+   229.48,
+   234.55
+  ]
+ ],
+ "texte_ouverture": "Conscience divine",
+ "mots": "donnees/transcriptions/CWRBBe0wJoA.json",
+ "ambiance": "espoir",
+ "legende": "Jésus est votre vraie source 🌟",
+ "commentaire": "Vous pensez que votre réussite vient de vous ? Réfléchissez à la source qui guide votre vie. Suivez notre page pour découvrir comment Jésus peut transformer votre quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
+ "corrections": [
+  [
+   "c'est moi. amen.",
+   "c'est moi, amen."
+  ],
+  [
+   "le premier honor",
+   "le premier honneur"
+  ],
+  [
+   "on le dit souvent du bout d'élève",
+   "on le dit souvent du bout de l'élève"
+  ],
+  [
+   "on le dit souvent du bout de l'élève",
+   "on le dit souvent du bout de l'élève."
+  ]
+ ],
+ "texte_final": "Ce que vous croyez être votre source, ce n'est pas vrai. c'est moi, amen. Donc le premier honneur que tu donnes à Dieu c'est être conscient. Amen. Alors on va toucher les différentes sources. on le dit souvent du bout de l'élève.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}
