@@ -31,11 +31,14 @@ if os.environ.get("TEST_LONG"):
     import selection
     vid = "4T9_c-EDgek"
     mots = json.loads((selection.etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
-    if os.environ["TEST_LONG"] != "groq":
+    mode = os.environ["TEST_LONG"]
+    if mode != "groq":
         llm.OUVERTS = []
-    else:
-        os.environ.pop("CI", None)  # pas d'IA locale : on mesure Groq seul
-    os.environ.pop("GEMINI_API_KEY", None); os.environ.pop("GITHUB_TOKEN", None)
+    if mode != "local":
+        os.environ.pop("CI", None)
+    if mode != "github":
+        os.environ.pop("GITHUB_TOKEN", None)
+    os.environ.pop("GEMINI_API_KEY", None)
     t = time.time()
     try:
         props = selection.proposer(vid, mots, [], {}, experiences.plan(2))

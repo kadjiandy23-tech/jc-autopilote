@@ -140,7 +140,57 @@ def temps_fort():
     return None
 
 
+# Versions allégées pour les IA à petite fenêtre (Groq gratuit) : mêmes règles, sans les longs documents.
+SYSTEME_COURT = """Tu es le responsable éditorial de la Page Facebook « Jeune Chrétien » (Côte d'Ivoire, jeunes adultes).
+Tu composes des Reels de 30 à 60 s à partir des phrases les plus fortes des prédications du Pasteur Mohammed Sanogo.
+Règles absolues :
+- sens complet : chaque phrase se comprend seule et l'ensemble forme un message clair ; on ne coupe jamais une phrase ;
+- relier explicitement le message à Jésus (dans l'extrait ou la légende) ;
+- vie réelle : argent, travail, famille, discipline, découragement, pureté, foi au quotidien ;
+- interdits : passages de délivrance, prophéties ou déclarations (« je déclare… », « au nom de Jésus, reçois… »),
+  attaques contre d'autres églises ou religions, politique, collectes d'argent ;
+- les sous-titres doivent être en français correct : corrige chaque erreur de transcription (noms bibliques,
+  mots déformés) sans changer le sens de ce que dit le pasteur.
+Algorithme : la 1re phrase empêche de « swiper », 25 à 45 s, sujet de vie réelle qu'on veut envoyer à quelqu'un,
+fin forte qui fait écho au début. Jamais d'appât à l'engagement (« tape amen », « partage sinon… »), jamais de lien."""
+SYSTEME_RELECTURE = SYSTEME_COURT + "\nCharte de la Page :\n" + CHARTE[:6000]
+
+
+def fenetres(mots, inten, duree=210, nombre=4):
+    """Découpe la prédication en morceaux d'environ 3,5 min et garde ceux où le pasteur monte le plus en puissance."""
+    morceaux, cur = [], []
+    for seg in mots:
+        if cur and seg["end"] - cur[0]["start"] > duree:
+            morceaux.append(cur); cur = cur[-3:]  # léger chevauchement : aucune phrase coupée entre deux morceaux
+        cur.append(seg)
+    if cur:
+        morceaux.append(cur)
+    def force(m):
+        return sum(inten.niveau(x["start"], x["end"]) for x in m) / len(m) if inten else 0
+    return sorted(morceaux, key=force, reverse=True)[:nombre]
+
+
 def proposer(vid, mots, utilises, lecons, consignes, inten=None):
+    """Méthode 1 : toute la prédication d'un coup. Méthode 2, si toutes les IA refusent (saturées ou texte trop
+    long) : la prédication en morceaux de 3,5 min, les plus forts d'abord, avec des consignes allégées."""
+    try:
+        return _proposer(vid, mots, utilises, lecons, consignes, inten)
+    except Exception as e:
+        print(f"Prédication entière refusée ({str(e)[:120]}) → morceaux", flush=True)
+    out = []
+    for i, m in enumerate(fenetres(mots, inten, nombre=len(consignes) + 1)):
+        if len(out) >= len(consignes):
+            break
+        try:
+            out += _proposer(vid, m, utilises, {}, [consignes[min(i, len(consignes) - 1)]], inten, court=True)
+        except Exception as e:
+            print(f"Morceau {i + 1} refusé : {str(e)[:120]}", flush=True)
+    if not out:
+        raise RuntimeError("aucune IA n'a pu lire la prédication, même en morceaux")
+    return out
+
+
+def _proposer(vid, mots, utilises, lecons, consignes, inten=None, court=False):
     demande = f"""Transcription horodatée (secondes). [FORT] / [TRÈS FORT] = mesure réelle de la voix : le pasteur
 monte en puissance, c'est là que se trouvent les moments qui accrochent :
 {lignes(mots, inten)}
@@ -189,12 +239,12 @@ Renvoie {{"extraits": [...]}}. Si rien n'est publiable, renvoie {{"extraits": []
         modeles += (f"\nTEMPS FORT DU MOMENT (les gens cherchent ce sujet en ce moment, l'algorithme le pousse) : "
                     f"{moment['theme']}. Si la prédication contient des phrases fortes sur ce sujet, fais-en au moins "
                     f"une vidéo et ajoute {moment.get('hashtags', '')} aux hashtags.\n")
-    demande = demande.replace("{MODELES}", modeles)
-    return llm.demander_json(SYSTEME, demande).get("extraits", [])
+    demande = demande.replace("{MODELES}", "" if court else modeles)
+    return llm.demander_json(SYSTEME_COURT if court else SYSTEME, demande).get("extraits", [])
 
 
 def relire(texte):
-    rep = llm.demander_json(SYSTEME, f"""Voici les sous-titres finaux d'un Reel :
+    rep = llm.demander_json(SYSTEME_RELECTURE, f"""Voici les sous-titres finaux d'un Reel :
 « {texte} »
 1. Reste-t-il des fautes de transcription ? Donne des corrections [["texte exact", "texte corrigé"], ...].
 2. Ce texte respecte-t-il la charte (sens complet, aucun interdit) ?

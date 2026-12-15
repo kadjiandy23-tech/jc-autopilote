@@ -23,6 +23,8 @@ dernier_modele = None  # le modèle qui a donné la dernière réponse (pour en 
 
 
 def _github(messages, modele):
+    if taille(messages) > 7500:  # offre gratuite GitHub Models : ~8 000 jetons maximum par demande
+        raise RuntimeError(f"demande trop longue pour GitHub Models ({taille(messages)} jetons)")
     r = requests.post("https://models.github.ai/inference/chat/completions",
                       headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
                                "Content-Type": "application/json"},
@@ -52,6 +54,8 @@ LOCAL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 MODELE_LOCAL = os.environ.get("OLLAMA_MODELE", "qwen2.5:7b")
 
 
+# Offres gratuites à petite fenêtre (jetons par minute) : on n'y envoie pas une demande trop grosse pour elles.
+LIMITES = {"https://api.groq.com/openai/v1": 7000}
 _DISPO = {}
 _BLOQUES = set()
 EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus")
@@ -76,9 +80,17 @@ def modeles_disponibles(base, cle, preferes):
     return _DISPO[base]
 
 
+def taille(messages):
+    return sum(len(m["content"]) for m in messages) // 3  # estimation prudente en jetons (français)
+
+
 def _ouvert(messages, base, cle, modele, json_attendu=False):
+    limite = LIMITES.get(base)
+    if limite and taille(messages) + 1500 > limite:
+        raise RuntimeError(f"demande trop longue pour {modele} ({taille(messages)} jetons)")
+    sortie = min(8192, limite - taille(messages)) if limite else 8192
     r = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {cle}", "Content-Type": "application/json"},
-                      json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": 8192,
+                      json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": sortie,
                             **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=180)
     if r.status_code == 400 and json_attendu:  # certains modèles refusent le mode JSON : on redemande sans
         return _ouvert(messages, base, cle, modele, False)
@@ -184,7 +196,8 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
             break
         time.sleep(60)  # tout est saturé : on laisse passer la minute de quota, puis dernier tour
     # Dernier recours, sans limite : l'IA open source installée sur la machine GitHub.
-    if "local" not in sauter and os.environ.get("CI"):
+    # (seulement pour une demande courte : sur une prédication entière, elle met 15 min sans résultat)
+    if "local" not in sauter and os.environ.get("CI") and taille(messages) < 6000:
         try:
             rep = _local(messages, json_attendu)
             dernier_modele = "local"
@@ -192,7 +205,10 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
         except Exception as e:
             erreurs.append(f"IA locale: {str(e)[:120]}")
     erreurs = list(dict.fromkeys(erreurs))
-    raise RuntimeError(" | ".join(erreurs[:2] + erreurs[-2:]) or "aucune IA disponible (clés manquantes)")
+    familles = {}
+    for e in erreurs:  # une erreur par fournisseur, pour que le journal dise vraiment ce qui bloque
+        familles.setdefault(e.split("/")[0].split("-")[0].split(":")[0], e)
+    raise RuntimeError(" | ".join(familles.values()) or "aucune IA disponible (clés manquantes)")
 
 
 def lire_json(rep):
