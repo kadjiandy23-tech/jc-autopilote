@@ -5,6 +5,12 @@ import time
 import llm
 
 msg = [{"role": "user", "content": 'Réponds en JSON : {"ok": true, "phrase": "<une phrase sur Jésus>"}'}]
+if os.environ.get("GITHUB_TOKEN"):
+    for m in ["openai/gpt-4.1", "openai/gpt-4o-mini", "meta/Llama-3.3-70B-Instruct"]:
+        try:
+            print("OK  GitHub", m, llm._github(msg, m)[:80])
+        except Exception as e:
+            print("NON GitHub", m, str(e)[:250])
 print("Gemini :", "clé présente" if os.environ.get("GEMINI_API_KEY") else "pas de clé")
 for nom_cle, base, modeles in llm.OUVERTS:
     cle = os.environ.get(nom_cle, "").strip()

@@ -33,7 +33,11 @@ def _github(messages, modele):
         raise RuntimeError("quota")
     if r.status_code >= 400:
         raise requests.RequestException(f"GitHub Models {modele} → {r.status_code} {r.text[:300]}")
-    return r.json()["choices"][0]["message"]["content"]
+    try:
+        return r.json()["choices"][0]["message"]["content"]
+    except ValueError:
+        raise RuntimeError(f"GitHub Models {modele} : réponse non JSON ({r.status_code} {r.headers.get('content-type')} "
+                           f"{r.text[:120]!r})")
 
 
 # Fournisseurs « compatibles OpenAI » d'IA open source (Llama, Qwen, DeepSeek, Mistral, GPT-OSS), offres gratuites.
