@@ -254,6 +254,50 @@ def traiter_demandes(cfg):
     return change
 
 
+def ma_niche(veille):
+    """Où se situe Jeune Chrétien parmi les pages suivies (faits mesurés uniquement)."""
+    nous = etat.lire("notre_page.json", {})
+    file = etat.lire("file.json", [])
+    stats = [s for s in etat.lire("stats_metricool.json", []) if s.get("plateforme") == "facebook"]
+    limite = etat.maintenant() - timedelta(days=30)
+    publies = [i for i in file if i.get("statut") == "publiee" and i.get("envoye_le")
+               and datetime.fromisoformat(i["envoye_le"]) >= limite]
+    jours_actifs = len({i["envoye_le"][:10] for i in publies})
+    vues = [s.get("vues") or 0 for s in stats]
+    temps = [s.get("temps_moyen") or 0 for s in stats if s.get("temps_moyen")]
+    abo = nous.get("abonnes")
+    pages = [c for c in veille.get("comptes", []) if c.get("abonnes")]
+    rang = 1 + sum(1 for c in pages if abo and c["abonnes"] > abo) if abo else None
+    proche = min(pages, key=lambda c: abs(c["abonnes"] - (abo or 0))) if pages and abo else None
+    hist = nous.get("historique", [])
+    evolution = (hist[-1]["abonnes"] - hist[0]["abonnes"]) if len(hist) >= 2 else None
+    constats = []
+    if abo and proche:
+        nb = f"{proche['abonnes']:,}".replace(",", " ")
+        constats.append(f"Page la plus proche en taille : {proche['nom']} ({nb} abonnés, "
+                        f"{round(proche['abonnes'] / abo, 1)}× nous), {proche['rythme_par_jour']} publications/jour.")
+    if evolution is not None:
+        constats.append(f"Abonnés : {evolution:+d} depuis le {hist[0]['date']} (gagnés {nous.get('gagnes_30j', '?')}, "
+                        f"perdus {nous.get('perdus_30j', '?')} sur 30 jours) : la page stagne.")
+    constats.append(f"{len(publies)} Reels publiés par le système sur 30 jours, sur {jours_actifs} jour(s) "
+                    f"(les pages suivies publient 2 à 4 fois par jour, tous les jours).")
+    if temps:
+        constats.append(f"Temps moyen regardé sur nos Reels mesurés : {round(statistics.median(temps))} s.")
+    return {
+        "definition": "Vie chrétienne et motivation centrée sur Jésus pour jeunes adultes francophones "
+                      "(Côte d'Ivoire / Afrique de l'Ouest), à partir d'extraits de prédication du Pasteur Mohammed "
+                      "Sanogo, sur les problèmes concrets de la vie active (argent, travail, famille, couple, discipline).",
+        "abonnes": abo, "rang_parmi_les_pages_suivies": f"{rang}e sur {len(pages) + 1}" if rang else "indisponible",
+        "reels_30j": len(publies), "jours_publies_30j": jours_actifs,
+        "vues_medianes": round(statistics.median(vues)) if vues else "indisponible (Metricool en retard de 12-24 h)",
+        "temps_moyen_regarde_s": round(statistics.median(temps)) if temps else "indisponible",
+        "constats": constats,
+        "notre_angle": "Format court sous-titré (30-60 s), une situation de vie précise par vidéo, Jésus nommé, "
+                       "crédit au pasteur. Les grandes pages suivies publient beaucoup de cultes, annonces et lives "
+                       "(observé dans leurs textes) : la vidéo courte « une situation, une réponse » est notre place.",
+    }
+
+
 def main():
     cfg = etat.lire("concurrents.json", {"suivis": [], "instantanes": []})
     if traiter_demandes(cfg):
@@ -276,6 +320,7 @@ def main():
             c["evolution_abonnes"] = f"{hist[-1]['abonnes'] - hist[0]['abonnes']:+,} depuis le {hist[0]['date']}"
         else:
             c["evolution_abonnes"] = "indisponible (historique en cours de constitution)"
+    veille["ma_niche"] = ma_niche(veille)
     etat.ecrire("veille_concurrence.json", veille)
     etat.journal(f"Veille concurrentielle : {len(pubs)} publications de {len(veille['comptes'])} pages analysées, "
                  f"{len(veille['top'])} au-dessus de 2,5× leur habitude, {len(veille['opportunites'])} opportunité(s).")

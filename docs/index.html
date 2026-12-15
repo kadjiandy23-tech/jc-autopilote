@@ -408,8 +408,13 @@ function concurrence() {
   const v = donnees.veille || {}, cfg = donnees.concurrents || {};
   const suivis = (cfg.suivis || []).filter(s => (s.statut || "suivi") === "suivi");
   if (!v.date) return `<div class="carte"><h2>🔭 Veille concurrentielle</h2><div class="meta">Première analyse ce soir (23 h). Pages suivies : ${suivis.map(s => echap(s.nom)).join(", ") || "—"}.</div></div>`;
-  const comptes = v.comptes || [];
-  return `<div class="carte"><h2>🔭 Pages suivies</h2><div class="meta" style="margin:0 0 6px">Analyse du ${heure(v.date)} · 30 derniers jours · données publiques (Metricool)</div>
+  const comptes = v.comptes || [], n = v.ma_niche;
+  const maNiche = n ? `<div class="carte"><h2>🎯 Ma niche</h2><div class="bloc-texte">${echap(n.definition)}</div>
+      <div class="chiffres"><div><b>${nombre(n.abonnes)}</b><small>abonnés</small></div><div><b>${echap(n.rang_parmi_les_pages_suivies)}</b><small>rang (taille)</small></div>
+      <div><b>${nombre(n.reels_30j)}</b><small>Reels / 30 j</small></div><div><b>${nombre(n.vues_medianes)}</b><small>vues médianes</small></div><div><b>${nombre(n.temps_moyen_regarde_s)} s</b><small>regardé en moyenne</small></div></div>
+      ${(n.constats || []).map(c => `<div class="crit"><span>📌</span><div>${echap(c)}</div></div>`).join("")}
+      <div class="groupe-crit">Notre place dans la niche</div><div class="meta" style="margin:0">${echap(n.notre_angle || "")}</div></div>` : "";
+  return maNiche + `<div class="carte"><h2>🔭 Pages suivies</h2><div class="meta" style="margin:0 0 6px">Analyse du ${heure(v.date)} · 30 derniers jours · données publiques (Metricool)</div>
       <table><tr><th>Page</th><th>Abonnés</th><th>Posts/j</th><th>Réact.</th><th>Partages</th></tr>
       ${comptes.map(c => `<tr><td>${echap(c.nom)}<small style="display:block;color:var(--gris)">${echap(c.evolution_abonnes || "")}</small></td><td class="num">${nombre(c.abonnes)}</td><td class="num">${nombre(c.rythme_par_jour)}</td><td class="num">${nombre(c.reactions_medianes)}</td><td class="num">${nombre(c.partages_medians)}</td></tr>`).join("")}</table>
       <div class="meta" style="margin-top:6px">Réactions et partages : valeur médiane par publication. Vues : indisponibles (non publiques).</div>
