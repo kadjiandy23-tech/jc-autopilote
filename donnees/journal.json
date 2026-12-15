@@ -5,11 +5,6 @@
   "message": "Extrait « DIEU REGARDE-T-IL À TES FINANCES ? » écarté par la relecture : Le sujet aborde les offrandes, ce qui entre en tension directe avec l'interdit de la charte concernant les collectes d'argent, même s'il s'agit ici de l'attitude du cœur. De plus, le texte comporte une coupure abrupte et manque de clarté pour un Reel de jeunes adultes sur la vie quotidienne."
  },
  {
-  "t": "2026-12-15T12:24:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA FORCE DANS LE TRAVAIL ? » écarté : phrase 4 commence par un mot faible"
- },
- {
   "t": "2026-12-15T12:31:30+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI LA CRAINTE BRISERA TES CHAÎNES ? » écarté : phrase 4 commence par un mot faible"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T21:58:02+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0025 « ARRÊTE DE CHERCHER DES RELATIONS ! » (32 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T21:59:54+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 2 vidéo(s) conforme(s) (ouverture en question) pour 8 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
