@@ -156,5 +156,10 @@
   "make_credits_fb": 3,
   "metricool_posts_mois": 20,
   "note": "Make : vérifié le 15/12 (16/1000 utilisés, renouvellement le 14). Metricool : 20 posts/mois répartis par la tâche du matin. IA : quotas par jour/minute, cascade Gemini → Groq → OpenRouter (gratuit) → IA locale. GitHub Actions : illimité (dépôt public)."
- }
+ },
+ "formats_visuels": {
+  "plein écran": 0.75,
+  "cadre rouge": 0.25
+ },
+ "formats_visuels_note": "15/12 : plein écran (logo + avatar, sans cadre rouge) par défaut ; 25 % cadre rouge en témoin. À revoir au bilan du 22/12."
 }

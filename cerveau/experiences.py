@@ -78,6 +78,12 @@ def plan(nombre):
                 break
             combi["theme"] = choisir(exp, "theme")
         themes.add(combi["theme"])
+        # Décision du 15/12 (observation de l'utilisateur + 1er test : le plein écran a fait bien plus de vues que
+        # le cadre rouge) : plein écran par défaut ; le cadre rouge reste en témoin minoritaire pour continuer à
+        # mesurer (config « formats_visuels », ex. {"plein écran": 0.75, "cadre rouge": 0.25}).
+        poids = etat.config().get("formats_visuels")
+        if poids:
+            combi["format_visuel"] = random.choices(list(poids), weights=list(poids.values()))[0]
         lot.append(combi)
     etat.ecrire("experiences.json", exp)
     return lot

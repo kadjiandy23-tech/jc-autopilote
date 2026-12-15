@@ -192,9 +192,9 @@ def crop_ratio(w, h, r):
 def build(cfg_path):
     global SUB_CX, SUB_Y, SUB_W
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
-    plein = cfg.get("format_visuel") == "plein écran"   # test : pasteur en grand, sans cadre ni avatar
+    plein = cfg.get("format_visuel") == "plein écran"   # pasteur en grand, sans cadre rouge, logo + avatar (15/12)
     if plein:
-        SUB_CX, SUB_Y, SUB_W = 540, 1180, 940
+        SUB_CX, SUB_Y, SUB_W = 400, 1290, 640  # à gauche de l'avatar (coin bas-droit), au-dessus de l'interface
     ident = cfg["id"]
     out_dir = ROOT / "sorties" / ident
     tmp = out_dir / "tmp"
@@ -315,6 +315,7 @@ def build(cfg_path):
     # 4) calques animés image par image par-dessus la base
     imgs = {p: load_pose(p) for _, p in slots}
     imgs = {p: im.resize((int(im.width * AV_SCALE), int(im.height * AV_SCALE)), Image.LANCZOS) for p, im in imgs.items()}
+    logo = Image.open(HAB / "overlay_rouge.png").convert("RGBA").crop((15, 115, 200, 300))  # pastille du logo
     ban = banner(hook["txt"]) if hook else (banner(cfg["texte_ouverture"]) if cfg.get("texte_ouverture") else None)
     # Algorithme : le texte d'accroche est visible DÈS la 1re image (sans animation d'entrée) et reste ~3 s.
     h_txt = h0 if hook else (3.0 if ban is not None else 0.0)
@@ -346,8 +347,9 @@ def build(cfg_path):
             k = clamp((t - t0) / 0.3) if t0 > 0 else clamp(t / 0.35)
             s = (0.88 + 0.12 * ease_out_back(k)) * (1 + 0.015 * float(env[i]))
             dy = 5 * math.sin(t * 2.1) + 40 * (1 - ease_out(k))
-            if not plein:
-                paste_center(frame, im, AV_CX, AV_BOTTOM - im.height / 2 + dy, s, 1.0)
+            paste_center(frame, im, AV_CX, AV_BOTTOM - im.height / 2 + dy, s, 1.0)
+            if plein:
+                frame.alpha_composite(logo, (24, 60))  # logo Jeune Chrétien en haut à gauche
             d = ImageDraw.Draw(frame)
             # crédit discret
             d.text((40, 1545) if plein else (FRAME[0] + 26, FRAME[3] - 52), "Pasteur Mohammed Sanogo · Jeune Chrétien",
@@ -366,7 +368,7 @@ def build(cfg_path):
             # partir les gens avant la fin et casse la boucle).
             if abo is not None and t > dur - 3.0:
                 kk = ease_out_back(clamp((t - dur + 3.0) / 0.35))
-                paste_center(frame, abo, W / 2, 1300, 0.6 + 0.4 * kk, 1.0)
+                paste_center(frame, abo, 420 if plein else W / 2, 1150 if plein else 1300, 0.6 + 0.4 * kk, 1.0)
             draw_subs(frame, groups, t)
             d = ImageDraw.Draw(frame)
             d.rectangle((0, 0, int(W * t / dur), 8), fill=RED)
