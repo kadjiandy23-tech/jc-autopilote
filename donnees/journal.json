@@ -503,5 +503,175 @@
   "t": "2026-12-15T10:30:46+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T10:31:30+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER (3 min)"
+ },
+ {
+  "t": "2026-12-15T10:32:48+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER"
+ },
+ {
+  "t": "2026-12-15T10:33:02+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour fb_1695244722051745 : Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-15T10:35:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU RESTES BLOQUÉ ? » écarté : phrase 1 de 1.3 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:35:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST TON VRAI PÈRE ? » écarté : phrase 1 de 0.9 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:35:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER POUR AVANCER ? » écarté : phrase 1 de 1.7 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:35:38+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour 4T9_c-EDgek : Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-15T10:38:47+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour 1C6s_T3Jsw4 : gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high | mistral-ai/mistral-small-2503: Expecting value: line 1 column 1 (char 0) | microsoft/Phi-4: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-15T10:39:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu donnes ta gloire aux hommes ? » écarté : phrase 4 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:39:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « Ta vie ne dépend pas de tes relations » écarté : phrase 3 de 1.4 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:39:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est ton espérance aujourd'hui ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:39:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 33 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:39:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST LA GLOIRE DE DIEU DANS TA FAMILLE ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:39:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU FATIGUÉ AU TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:39:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu paniques quand tes poches sont vides ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:39:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Tu viens du ciel ! » écarté : phrase 3 de 1.8 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:39:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Renverse les limitations ! » écarté : phrase 3 de 1.3 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:39:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DIEU BLOQUE-T-IL TES PROJETS ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:40:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:40:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT ATTIRER LA PUISSANCE DE DIEU ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
+ },
+ {
+  "t": "2026-12-15T10:40:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE LE MÉPRIS DANS TON CŒUR ? 🤔 » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:40:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST RÉELLEMENT TON PÉRE DANS LES CIEUX ? ✨ » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:40:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PRIÈRES RESTENT-ELLES SANS RÉPONSE ? ⏱️ » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:40:40+00:00",
+  "niveau": "erreur",
+  "message": "Cerveau indisponible pour pyVQiyKvuQk : Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-15T10:42:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU DANS TA VIE ? » écarté : phrase 2 de 2.0 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:42:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « DIEU N'A PAS BESOIN DE TON ARGENT POUR AGIR » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:42:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté : phrase 1 de 1.8 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:44:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU TRISTE À CAUSE DES AUTRES ? » écarté : phrase 5 de 2.0 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:44:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI CONTRÔLE VRAIMENT TA DESTINÉE ? » écarté : phrase 5 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:44:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT BRISER LES BLOCAGES DE TA FAMILLE ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T10:44:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TA VIE CHRÉTIENNE EST BLOQUÉE ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-15T10:44:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE VALEUR DONNES-TU À JÉSUS ? » écarté : phrase 1 de 1.4 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-15T10:44:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté : 2 passages (il en faut 3 à 8)"
+ },
+ {
+  "t": "2026-12-15T10:44:33+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
  }
 ]
