@@ -200,7 +200,7 @@ def erreurs_recentes(heures=72):
     return [f"{n}× {k}" for k, n in motifs.most_common(6)]
 
 
-def fenetres(mots, inten, duree=210, nombre=4):
+def fenetres(mots, inten, duree=300, nombre=4):  # 5 min : assez de matière pour 4 à 8 phrases fortes
     """Découpe la prédication en morceaux d'environ 3,5 min et garde ceux où le pasteur monte le plus en puissance."""
     morceaux, cur = [], []
     for seg in mots:
@@ -333,7 +333,11 @@ def verifier_paroles_fortes(mots, clips, inten):
     """Contrôle mécanique du format : 4-8 phrases complètes de 2-14 s, aucune qui se chevauche, aucune qui
     commence par un mot de liaison, et une 1re phrase (l'accroche) au moins aussi forte que la moyenne."""
     # Niveau des vidéos réussies du 15/12 (97 % et 89 % au bilan) : 5 à 8 phrases fortes de 3 à 11 s.
-    if not 4 <= len(clips) <= 9:
+    # 15/12 : 3 phrases acceptées si elles font au moins 25 s ensemble (l'IA en proposait souvent 3 très bonnes,
+    # toutes rejetées : 0 vidéo en 45 min). La relecture et le bilan algorithme (≥ 80 %) gardent le niveau.
+    if len(clips) == 3 and sum(b - a for a, b in clips) >= 25:
+        pass
+    elif not 4 <= len(clips) <= 9:
         return f"{len(clips)} passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
     for i, (a, b) in enumerate(clips):
         if not 2.0 <= b - a <= 20:
@@ -434,7 +438,8 @@ def main(besoin=4):
         if crees >= besoin or info.get("epuise"):
             continue
         if time.time() > limite:
-            etat.journal(f"Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec {crees}/{besoin} fiche(s)", "alerte")
+            etat.journal(f"Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec {crees}/{besoin} fiche(s). "
+                         f"IA utilisées : {llm.resume_stats()}", "alerte")
             break
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
         try:
@@ -514,6 +519,7 @@ def main(besoin=4):
     if crees < besoin:
         etat.journal(f"Stock insuffisant : {crees}/{besoin} fiches créées — il faut de nouvelles prédications.",
                      "alerte")
+    etat.journal(f"Cerveau : {crees} fiche(s) en {(time.time() - (limite - 45 * 60)) / 60:.0f} min · IA : {llm.resume_stats()}")
 
 
 if __name__ == "__main__":

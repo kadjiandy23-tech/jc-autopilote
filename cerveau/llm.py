@@ -63,6 +63,31 @@ MODELE_LOCAL = os.environ.get("OLLAMA_MODELE", "qwen2.5:7b")
 LIMITES = {"https://api.groq.com/openai/v1": 7000}
 _DISPO = {}
 _BLOQUES = set()
+# Disjoncteur (15/12) : un modèle saturé (429/503/délai dépassé) est mis en pause au lieu d'être réessayé à
+# chaque demande — c'est ce qui faisait durer le cerveau 45 min. Quota du jour épuisé → pause de 3 h.
+_PAUSE = {}
+STATS = {}
+
+
+def _en_pause(modele):
+    return _PAUSE.get(modele, 0) > time.time()
+
+
+def _echec(modele, e):
+    t = str(e)
+    if any(k in t for k in ("429", "quota", "503", "502", "504", "Timeout", "timed out", "overloaded")):
+        _PAUSE[modele] = time.time() + (3 * 3600 if ("PerDay" in t or "per day" in t.lower()) else 600)
+
+
+def _succes(modele, debut):
+    d = time.time() - debut
+    n, total = STATS.get(modele, (0, 0.0))
+    STATS[modele] = (n + 1, total + d)
+    print(f"IA : {modele} a répondu en {d:.0f} s")
+
+
+def resume_stats():
+    return ", ".join(f"{m} ×{n} ({t / n:.0f} s)" for m, (n, t) in sorted(STATS.items(), key=lambda x: -x[1][0])) or "aucune"
 EXCLUS = ("whisper", "tts", "guard", "embed", "moderation", "vision", "audio", "ocr", "playai", "compound", "orpheus")
 
 
@@ -99,7 +124,7 @@ def _ouvert(messages, base, cle, modele, json_attendu=False):
     sortie = min(8192, limite - taille(messages)) if limite else 8192
     r = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {cle}", "Content-Type": "application/json"},
                       json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": sortie,
-                            **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=180)
+                            **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=120)
     if r.status_code == 400 and json_attendu:  # certains modèles refusent le mode JSON : on redemande sans
         return _ouvert(messages, base, cle, modele, False)
     if r.status_code in (401, 402, 403):  # clé refusée ou abonnement requis : tout le fournisseur est sauté
@@ -169,15 +194,19 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
             for modele in geminis:
                 if time.time() > fin:
                     break
+                if _en_pause(modele):
+                    continue
                 attente = _INTERVALLE - (time.time() - _dernier)
                 if attente > 0:
                     time.sleep(attente)  # offre gratuite : quelques demandes par minute seulement
                 try:
-                    _dernier = time.time()
+                    _dernier = debut = time.time()
                     rep = _gemini(messages, modele, json_attendu)
                     dernier_modele = modele
+                    _succes(modele, debut)
                     return rep
                 except Exception as e:
+                    _echec(modele, e)
                     erreurs.append(f"{modele}: {str(e)[:120]}")
         if os.environ.get("GITHUB_TOKEN") and "github" not in _BLOQUES:
             for modele in githubs:
@@ -192,13 +221,16 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
         for nom_cle, base, modeles in OUVERTS:
             cle = os.environ.get(nom_cle, "").strip()
             for modele in modeles_disponibles(base, cle, modeles) if cle else []:
-                if time.time() > fin or modele in sauter or base in _BLOQUES:
+                if time.time() > fin or modele in sauter or base in _BLOQUES or _en_pause(modele):
                     continue
                 try:
+                    debut = time.time()
                     rep = _ouvert(messages, base, cle, modele, json_attendu)
                     dernier_modele = modele
+                    _succes(modele, debut)
                     return rep
                 except Exception as e:
+                    _echec(modele, e)
                     erreurs.append(f"{modele}: {str(e)[:120]}")
         if time.time() + 75 > fin:
             break
