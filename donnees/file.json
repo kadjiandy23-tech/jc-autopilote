@@ -1337,13 +1337,13 @@
   "etiquettes": {
    "theme": "discipline",
    "legende": "question sur une situation vécue",
-   "format_visuel": "cadre rouge"
+   "format_visuel": "plein écran"
   },
   "debut_passage": -0.0,
   "v": 2,
   "statut_le": "2026-12-15T15:57:56+00:00",
   "images_ambigues": 1,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0015_compresse.mp4",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0015_v2_compresse.mp4",
   "duree": 31.0,
   "algorithme": {
    "score": 94,
@@ -1358,7 +1358,7 @@
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
      "etat": "moyen",
-     "detail": "1.7 Mbit/s"
+     "detail": "2.6 Mbit/s"
     },
     {
      "groupe": "Qualité",
@@ -1382,7 +1382,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 92/255"
+     "detail": "luminosité 106/255"
     },
     {
      "groupe": "Rétention",
@@ -1457,10 +1457,10 @@
      "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
     }
    ],
-   "le": "2026-12-15T15:57:56+00:00"
+   "le": "2026-12-15T18:56:42+00:00"
   },
   "prevision": 0.0,
-  "remonter": true
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4"
  },
  {
   "id": "JC-AUTO-0016",
