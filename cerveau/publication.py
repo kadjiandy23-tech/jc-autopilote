@@ -174,6 +174,13 @@ def main():
     à la fin → le système tourne en continu, même si le planificateur de GitHub ne déclenche rien."""
     budget = float(os.environ.get("RESTER_MIN") or 40) * 60
     debut = time.time()
+    if os.environ.get("RELANCER"):
+        # Signal de vie : la tâche cloud du matin relance la veille si « fin_prevue » est dépassée.
+        from datetime import timedelta
+        maintenant = etat.maintenant()
+        etat.ecrire("veille.json", {"debut": maintenant.isoformat(timespec="seconds"),
+                                    "fin_prevue": (maintenant + timedelta(seconds=budget)).isoformat(timespec="seconds")})
+        synchroniser("Veille démarrée")
     while True:
         synchroniser()
         orchestrer()
