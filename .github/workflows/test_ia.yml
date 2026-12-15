@@ -4,11 +4,24 @@ permissions: {contents: read, models: read}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests
-      - env: {GITHUB_TOKEN: "${{ github.token }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
-        run: cd cerveau && python -c "import llm; print(llm.demander('Tu es bref.', 'Dis bonjour en une phrase.'))"
+      - name: IA open source locale (secours sans limite)
+        continue-on-error: true
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1 || exit 0
+          (ollama serve >/tmp/ollama.log 2>&1 &) ; sleep 3
+          (ollama pull qwen2.5:7b >/tmp/ollama_pull.log 2>&1 &)
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: cd cerveau && python test_ia.py

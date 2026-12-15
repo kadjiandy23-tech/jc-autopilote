@@ -1,7 +1,12 @@
-"""Le cerveau IA, en version gratuite.
+"""Le cerveau IA, en version gratuite et sans limite.
 
-1er choix : Google Gemini (offre gratuite, clé GEMINI_API_KEY dans les secrets GitHub).
-Secours : GitHub Models (plusieurs familles de modèles), puis un second tour après une minute.
+Ordre (si une méthode échoue ou est saturée, on passe à la suivante, sans jamais s'arrêter) :
+1) Google Gemini (offre gratuite, secret GEMINI_API_KEY) ;
+2) GitHub Models (OpenAI, Meta Llama, Mistral, Microsoft Phi), inclus avec GitHub ;
+3) IA open source gratuites en ligne, activées dès que leur clé est ajoutée dans les secrets GitHub :
+   GROQ_API_KEY, CEREBRAS_API_KEY, MISTRAL_API_KEY, OPENROUTER_API_KEY, NVIDIA_API_KEY ;
+4) en dernier recours, une IA open source (Qwen 2.5) qui tourne SUR la machine GitHub elle-même (Ollama) :
+   aucune clé, aucun quota, aucune limite — plus lente, mais elle répond toujours.
 """
 import json
 import os
@@ -29,6 +34,54 @@ def _github(messages, modele):
     return r.json()["choices"][0]["message"]["content"]
 
 
+# Fournisseurs « compatibles OpenAI » d'IA open source (Llama, Qwen, DeepSeek, Mistral, GPT-OSS), offres gratuites.
+# Un fournisseur n'est utilisé que si sa clé existe ; un modèle retiré par le fournisseur est simplement sauté.
+OUVERTS = [
+    ("GROQ_API_KEY", "https://api.groq.com/openai/v1",
+     ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"]),
+    ("CEREBRAS_API_KEY", "https://api.cerebras.ai/v1",
+     ["llama-3.3-70b", "qwen-3-235b-a22b-instruct-2507", "gpt-oss-120b"]),
+    ("MISTRAL_API_KEY", "https://api.mistral.ai/v1",
+     ["mistral-small-latest", "open-mistral-nemo", "mistral-medium-latest"]),
+    ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1",
+     ["meta-llama/llama-3.3-70b-instruct:free", "deepseek/deepseek-chat-v3-0324:free", "qwen/qwen3-235b-a22b:free"]),
+    ("NVIDIA_API_KEY", "https://integrate.api.nvidia.com/v1",
+     ["meta/llama-3.3-70b-instruct", "qwen/qwen2.5-coder-32b-instruct", "mistralai/mistral-small-24b-instruct"]),
+]
+LOCAL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
+MODELE_LOCAL = os.environ.get("OLLAMA_MODELE", "qwen2.5:7b")
+
+
+def _ouvert(messages, base, cle, modele, json_attendu=False):
+    r = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {cle}", "Content-Type": "application/json"},
+                      json={"model": modele, "messages": messages, "temperature": 0.3, "max_tokens": 8192,
+                            **({"response_format": {"type": "json_object"}} if json_attendu else {})}, timeout=180)
+    if r.status_code == 400 and json_attendu:  # certains modèles refusent le mode JSON : on redemande sans
+        return _ouvert(messages, base, cle, modele, False)
+    if r.status_code >= 400:
+        raise RuntimeError(f"{modele} → {r.status_code} {r.text[:200]}")
+    return r.json()["choices"][0]["message"]["content"]
+
+
+def _local(messages, json_attendu=False):
+    """IA open source sur la machine elle-même (Ollama). Démarrée en arrière-plan par le workflow."""
+    for _ in range(60):  # le téléchargement du modèle peut être en train de finir
+        try:
+            noms = [m["name"] for m in requests.get(f"{LOCAL}/api/tags", timeout=5).json().get("models", [])]
+            if any(n.startswith(MODELE_LOCAL) for n in noms):
+                break
+        except requests.RequestException:
+            pass
+        time.sleep(10)
+    else:
+        raise RuntimeError("IA locale pas disponible (Ollama non démarré)")
+    r = requests.post(f"{LOCAL}/api/chat", json={"model": MODELE_LOCAL, "messages": messages, "stream": False,
+                                                 **({"format": "json"} if json_attendu else {}),
+                                                 "options": {"temperature": 0.3, "num_ctx": 32768}}, timeout=1800)
+    r.raise_for_status()
+    return r.json()["message"]["content"]
+
+
 def _gemini(messages, modele=None, json_attendu=False):
     cle = os.environ.get("GEMINI_API_KEY")
     if not cle:
@@ -47,7 +100,7 @@ def _gemini(messages, modele=None, json_attendu=False):
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 
-def demander(systeme, utilisateur, sauter=(), json_attendu=False):
+def demander(systeme, utilisateur, sauter=(), json_attendu=False):  # noqa: C901
     """Plusieurs méthodes en cascade : si l'une échoue, on passe à la suivante, sans jamais bloquer.
     1) les modèles Gemini gratuits (chacun a son propre quota) ;
     2) GitHub Models : plusieurs familles de modèles (OpenAI, Meta, Mistral…), chacune avec son quota ;
@@ -90,9 +143,28 @@ def demander(systeme, utilisateur, sauter=(), json_attendu=False):
                     return rep
                 except Exception as e:
                     erreurs.append(f"{modele}: {str(e)[:120]}")
+        for nom_cle, base, modeles in OUVERTS:
+            cle = os.environ.get(nom_cle, "").strip()
+            for modele in modeles if cle else []:
+                if time.time() > fin or modele in sauter:
+                    continue
+                try:
+                    rep = _ouvert(messages, base, cle, modele, json_attendu)
+                    dernier_modele = modele
+                    return rep
+                except Exception as e:
+                    erreurs.append(f"{modele}: {str(e)[:120]}")
         if time.time() + 75 > fin:
             break
         time.sleep(60)  # tout est saturé : on laisse passer la minute de quota, puis dernier tour
+    # Dernier recours, sans limite : l'IA open source installée sur la machine GitHub.
+    if "local" not in sauter and os.environ.get("CI"):
+        try:
+            rep = _local(messages, json_attendu)
+            dernier_modele = "local"
+            return rep
+        except Exception as e:
+            erreurs.append(f"IA locale: {str(e)[:120]}")
     erreurs = list(dict.fromkeys(erreurs))
     raise RuntimeError(" | ".join(erreurs[:2] + erreurs[-2:]) or "aucune IA disponible (clés manquantes)")
 
