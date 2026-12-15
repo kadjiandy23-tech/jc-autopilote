@@ -9,6 +9,7 @@ puis relue une seconde fois par l'IA. Une fiche qui échoue est écartée, jamai
 Usage : python cerveau/selection.py [--besoin 4]
 """
 import json
+import time
 import os
 import subprocess
 import sys
@@ -284,6 +285,7 @@ def main(besoin=4):
     numero = 1 + max([int(i["id"].split("-")[-1]) for i in file if i["id"].split("-")[-1].isdigit()] or [0])
     crees = 0
     lot = experiences.plan(besoin)
+    limite = time.time() + 45 * 60  # au-delà, on s'arrête et on monte ce qui est prêt (l'IA gratuite peut saturer)
     # Doubler les gagnants : le premier extrait du lot reprend le thème d'un Reel qui a fait > 3× la médiane.
     for i, g in enumerate(lecons.get("gagnants", [])[:max(1, besoin // 2)]):
         if g.get("theme") in experiences.VARIABLES["theme"] and i < len(lot):
@@ -291,6 +293,9 @@ def main(besoin=4):
     for vid, info in sorted(reg.items(), key=lambda kv: -sources.score_succes(kv[0])):  # les plus populaires d'abord
         if crees >= besoin or info.get("epuise"):
             continue
+        if time.time() > limite:
+            etat.journal(f"Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec {crees}/{besoin} fiche(s)", "alerte")
+            break
         mots = json.loads((etat.DONNEES / "transcriptions" / f"{vid}.json").read_text(encoding="utf-8"))
         try:
             inten = Intensite(vid)

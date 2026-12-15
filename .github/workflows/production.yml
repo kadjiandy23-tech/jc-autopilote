@@ -23,6 +23,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: cd cerveau && python sources.py --max 2
       - name: Cerveau éditorial
+        timeout-minutes: 70
         env:
           GITHUB_TOKEN: ${{ github.token }}
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
@@ -30,9 +31,16 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: cd cerveau && python selection.py --besoin ${{ github.event.inputs.besoin || '4' }}
       - name: Montage et mise en ligne
+        timeout-minutes: 150
         env:
           GH_TOKEN: ${{ github.token }}
         run: cd cerveau && python montage.py --max 4
+      - name: Signaler un échec
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+        run: cd cerveau && python -c "import etat; etat.journal('Production interrompue avant la fin (le passage suivant rattrapera le stock)', 'erreur')" || true
       - name: Enregistrer
         if: always()
         run: |
