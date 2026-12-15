@@ -438,5 +438,10 @@
   "t": "2026-12-15T06:33:01+00:00",
   "niveau": "info",
   "message": "TikTok : aucune vidéo aujourd'hui"
+ },
+ {
+  "t": "2026-12-15T07:43:22+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 0 Reels mesurés, médiane 0, 0 gagnant(s)"
  }
 ]

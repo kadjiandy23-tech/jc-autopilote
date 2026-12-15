@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-15",
+ "mediane_14j": 0,
+ "gagnants": [],
+ "experiences": {
+  "theme": [
+   {
+    "option": "argent",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "travail",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "famille",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "couple et pureté",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "découragement",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "peur",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "prière",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "identité en Christ",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "discipline",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "pardon",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   }
+  ],
+  "accroche": [
+   {
+    "option": "phrase-choc du pasteur",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "question directe",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "promesse (écoute jusqu'au bout)",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "émotion (phrase qui touche le cœur)",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   }
+  ],
+  "duree": [
+   {
+    "option": "courte (30-45 s)",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "moyenne (45-60 s)",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "longue (60-80 s)",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   }
+  ],
+  "legende": [
+   {
+    "option": "question sur une situation vécue",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "affirmation forte",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "mini-histoire",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   }
+  ],
+  "format_visuel": [
+   {
+    "option": "cadre rouge",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   },
+   {
+    "option": "plein écran",
+    "essais": 0,
+    "moyenne": null,
+    "statut": "en test"
+   }
+  ]
+ },
+ "meilleurs": [],
+ "moins_bons": []
+}
