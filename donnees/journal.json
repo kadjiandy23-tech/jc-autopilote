@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-15T10:56:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « Arrête de mépriser la source ! » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T10:56:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où sont tes aides de destinée ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-15T10:58:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LE VRAI TRAVAIL ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-15T10:58:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI SONT CEUX QUE DIEU FAIT BRILLER ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T10:58:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE COMPTER SUR TES EFFORTS ! » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:01:15+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour CWRBBe0wJoA, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
-  "t": "2026-12-15T11:06:18+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour UUw9kE8TySQ, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
-  "t": "2026-12-15T11:06:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCANTER VOS BLOCAGES ? » écarté : 1 passages (il en faut 3 à 8)"
- },
- {
-  "t": "2026-12-15T11:06:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI ES-TU DANS L'INTIMITÉ DE DIEU ? » écarté : phrase 1 de 1.8 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:06:33+00:00",
-  "niveau": "info",
-  "message": "Extrait «  QUEL EST L' ÉTAT DE TON CŒUR ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:08:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PASSER LES LIMITES PAR LA FOI EN JÉSUS ? » écarté : phrase 1 de 1.0 s (2 à 20 s)"
- },
- {
-  "t": "2026-12-15T11:08:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI EST TON VRAI PÈRE DANS LES ÉPREUVES ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:08:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT ARRÊTER LE PÉCHÉ PAR L'HONNEUR ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T11:11:38+00:00",
-  "niveau": "info",
-  "message": "Cerveau : pas de réponse lisible pour pyVQiyKvuQk, prédication suivante (gemini-flash-latest: Gemini 429 : trop de demandes, il faut patienter | gemini-flash-lite-latest: gemini-flash-lite-latest → 503 {\n  \"error\": {\n    \"c)"
- },
- {
   "t": "2026-12-15T11:11:55+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS SA VIE ? » écarté : phrase 4 de 1.6 s (2 à 20 s)"
@@ -1490,6 +1420,21 @@
   "message": "Nouvelle fiche JC-AUTO-0017 « ARRÊTE DE DÉPENDRE DES RELATIONS ! » (30 s, 1 corrections écartées)"
  },
  {
+  "t": "2026-12-15T17:32:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE MÉPRISER LA SOURCE ! » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:38:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi prier trois fois ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:38:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE DIRE NON ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
   "t": "2026-12-15T17:39:03+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 9 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1498,5 +1443,60 @@
   "t": "2026-12-15T17:40:07+00:00",
   "niveau": "erreur",
   "message": "Analyse des résultats : arrêt anormal (cancelled). Réparation automatique en cours."
+ },
+ {
+  "t": "2026-12-15T17:40:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi paniques-tu sans argent? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:40:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes blocages te retiennent? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T17:40:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE VIVRE EN AVEUGLE ! » écarté (durée 11 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T17:40:26+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:40:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour XpYFvpAFLBo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:41:48+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour Yl_6b4twsuo (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:41:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE MÉPRISER LES AUTRES ? » écarté par la relecture : Le texte ne respecte pas la règle absolue de relier explicitement le message à Jésus (ni dans l'extrait, ni dans la légende fournie). De plus, la répétition initiale et les hésitations ('j'ai on a') nuisent à la fluidité requise pour un Reel percutant, bien que le sujet (respect/honneur) soit pertinent pour la vie réelle."
+ },
+ {
+  "t": "2026-12-15T17:41:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT ÊTRE CONSCIENT DE DIEU ? » écarté par la relecture : Le texte ne respecte pas la règle du sens complet. Il est incohérent, fragmenté et contient des répétitions inutiles ('l'âme ? l'âme', 'conscient... conscient... conscient') qui rendent le message confus et difficile à comprendre seul. De plus, il ne relie pas explicitement le message à Jésus (il parle de 'Sa présence' sans nommer Jésus, ce qui est ambigu pour un jeune chrétien qui doit comprendre le lien direct avec Christ selon la charte). Enfin, la structure est trop hachée pour tenir l'attention sur 30-60 secondes sans perdre le spectateur."
+ },
+ {
+  "t": "2026-12-15T17:41:56+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:42:02+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour lf_Dk-un7MM (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-15T17:42:02+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0018 « Pourquoi la paix de Christ compte-t-elle? » (30 s, 0 corrections écartées)"
  }
 ]
