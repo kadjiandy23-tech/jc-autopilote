@@ -1283,5 +1283,10 @@
   "t": "2026-12-15T12:14:39+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 2 vidéo(s) disponible(s) pour 6 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-15T12:15:49+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0010 « POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ? » monté (31 s) et mis en ligne"
  }
 ]
