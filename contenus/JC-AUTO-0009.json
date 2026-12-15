@@ -1,0 +1,55 @@
+{
+ "id": "JC-AUTO-0009",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI AS-TU PEUR DANS LES ÉPREUVES ?",
+ "source": "sources_externes/auto/Yl_6b4twsuo.mp4",
+ "source_id": "Yl_6b4twsuo",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   644.42,
+   651.76
+  ],
+  [
+   671.64,
+   682.7
+  ],
+  [
+   748.22,
+   753.04
+  ],
+  [
+   759.12,
+   762.52
+  ]
+ ],
+ "texte_ouverture": "Oublier le *bras* de Dieu",
+ "mots": "donnees/transcriptions/Yl_6b4twsuo.json",
+ "ambiance": "espoir",
+ "legende": "Dans le désert et la peur, as-tu oublié que Jésus combat pour toi ? Regarde à Lui. ❤️ #peur #Jésus #foi",
+ "commentaire": "Dans quelle situation as-tu l'impression d'oublier que Dieu est avec toi ? Confie-le à Jésus dans la prière.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #peur",
+ "corrections": [
+  [
+   "c'est la même puissante qui a agi",
+   "c'est la même puissance qui a agi"
+  ],
+  [
+   "Faran",
+   "Pharaon"
+  ],
+  [
+   "réaliser",
+   "de réaliser"
+  ]
+ ],
+ "texte_final": "que pour eux, ils avaient oublié cette présence glorieuse qui les avait délivrés de tout leur combat et il a le Dieu invisible c'est la même puissance qui a agi qui a opéré, qui a brisé les chaînes c'est ce bras puissant qui a frappé Pharaon frère quel que soit le sujet de prière que tu vas faire est-ce que tu prends le temps de réaliser que Dieu est là",
+ "etiquettes": {
+  "theme": "peur",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran"
+}
