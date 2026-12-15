@@ -769,5 +769,24 @@
   },
   "prevision": 0.0,
   "creneau": "2026-12-15T18:00:00+00:00"
+ },
+ {
+  "id": "JC-AUTO-0011",
+  "titre": "COMMENT PRIER POUR SES FINANCES ?",
+  "statut": "fiche",
+  "legende": "Pourquoi tu demandes de l'*argent* à Dieu au lieu de lui demander ce dont tu…",
+  "commentaire": "Est-ce que tu arrives à confier tes besoins à Jésus sans t'inquiéter pour ton argent ? Dis-le-nous en commentaire, et abonne-toi pour grandir dans ta foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+  "source_id": "fb_1699935218249362",
+  "etiquettes": {
+   "theme": "argent",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "affirmation forte",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 11.0,
+  "v": 1,
+  "statut_le": "2026-12-15T12:21:27+00:00"
  }
 ]
