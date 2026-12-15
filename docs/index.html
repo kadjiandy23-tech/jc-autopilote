@@ -64,7 +64,7 @@
   .ligne-video { border-top: 1px solid var(--ligne); padding: 10px 0; }
   .ligne-video:first-of-type { border-top: 0; }
   .ligne-video .t { font-weight: 600; font-size: 14.5px; }
-  .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-top: 8px; }
+  .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; text-align: center; margin-top: 8px; }
   .chiffres b { display: block; font-size: 22px; color: var(--rouge); }
   .cliquable { cursor: pointer; } .cliquable:active { background: #f8f8fa; }
   .cliquable .t::after { content: " ›"; color: var(--gris); font-weight: 400; }
@@ -183,7 +183,8 @@ function problemesOuverts() {
 function etapesVideo(i) {
   const st = i.statut, rang = {fiche: 1, montee: 2, programmee: 3, echec_publication: 3, publiee: 4}[st] || 0;
   const c = (n, txt) => `<span class="${rang > n ? "ok" : rang === n ? "encours" : ""}">${rang > n ? "✓ " : ""}${txt}</span>`;
-  let h = c(0, "Passage choisi") + c(1, "Montage") + c(2, "Programmée");
+  let h = c(0, "Passage choisi") + c(1, st === "fiche" ? "Montage (en attente)" : "Montage")
+        + c(2, st === "montee" ? "Prête : heure attribuée chaque nuit à minuit" : "Programmée");
   h += st === "echec_publication" ? `<span class="ko">⚠️ Envoi échoué (nouvel essai auto)</span>`
      : `<span class="${rang >= 4 ? "ok" : rang === 3 ? "encours" : ""}">${rang >= 4 ? "✓ " : ""}Facebook + Instagram</span>`;
   if (i.tiktok === "programme") h += `<span class="${rang >= 4 ? "ok" : "encours"}">${rang >= 4 ? "✓ " : ""}TikTok${i.stories ? " + stories" : ""}</span>`;
@@ -212,14 +213,14 @@ function accueil() {
   return `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
       <div class="meta" style="margin:6px 0 0">Dernier contrôle du robot à ${d.maj ? hhs(d.maj) + " (" + ilya(d.maj) + ")" : "—"} · il vérifie tout chaque minute</div>
       ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
-      <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => ["fiche", "montee"].includes(i.statut)).length}</b>en préparation</div>
+      <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => i.statut === "montee").length}</b>prêtes (heure à venir)</div><div><b>${file.filter(i => i.statut === "fiche").length}</b>passage choisi, à monter</div>
         <div><b>${file.filter(i => i.statut === "publiee" && (i.envoye_le || "").slice(0, 10) === now.slice(0, 10)).length}</b>publiées aujourd'hui</div></div></div>
     <div class="carte"><h2>⏭️ Prochaine publication</h2>${proche ? `<div class="cliquable" onclick="ouvrir('${proche.id}')"><div class="t" style="font-weight:600">${echap(proche.titre)}</div></div>
       <div class="meta" style="margin:2px 0 0">${hh(proche.creneau)} (${dans(proche.creneau)}) · Facebook + Instagram${proche.tiktok ? " + TikTok" + (proche.stories ? " + stories" : "") : ""}</div>`
       : `<div class="meta">Aucune vidéo programmée pour l'instant — la fabrication est relancée automatiquement.</div>`}</div>
     <div class="carte"><h2>⚙️ En cours maintenant</h2>${enCours || `<div class="meta" style="margin:0">Aucune fabrication en cours. La veille publie aux heures prévues.</div>`}</div>
     <div class="carte"><h2>🗓️ Programmées et en préparation</h2>${aVenir.length ? aVenir.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
-      <div class="t">${echap(i.titre)}</div><div class="meta" style="margin:0">${i.creneau ? (jourDe(i.creneau) === jourDe(now) ? "Aujourd'hui " : heure(i.creneau).split(" ").slice(0, 3).join(" ") + " ") + hh(i.creneau) : "Heure attribuée dès qu'elle est prête"}</div>
+      <div class="t">${echap(i.titre)}</div><div class="meta" style="margin:0">${i.creneau ? (jourDe(i.creneau) === jourDe(now) ? "Aujourd'hui " : heure(i.creneau).split(" ").slice(0, 3).join(" ") + " ") + hh(i.creneau) : (i.statut === "montee" ? "Prête · passera demain (heure fixée cette nuit à minuit)" : "Passage choisi · montage à la fin de la fabrication en cours")}</div>
       ${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Rien en préparation.</div>`}</div>
     <div class="carte"><h2>📜 Historique</h2>${histo.length ? histo.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
       <div class="t">${echap(i.titre)}</div>
