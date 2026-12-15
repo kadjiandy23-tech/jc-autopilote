@@ -1592,8 +1592,7 @@
     }
    ],
    "le": "2026-12-15T18:36:26+00:00"
-  },
-  "prevision": 0.898
+  }
  },
  {
   "id": "JC-AUTO-0017",
@@ -1616,22 +1615,26 @@
  },
  {
   "id": "JC-AUTO-0018",
-  "titre": "Pourquoi la paix de Christ compte-t-elle?",
+  "titre": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?",
   "statut": "montee",
-  "legende": "La paix de Christ unit les cœurs. ✝️",
-  "commentaire": "Vous sentez la tension dans votre famille? Jésus offre la réconciliation. Suivez notre page pour plus de guidance spirituelle.",
-  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
-  "source_id": "lf_Dk-un7MM",
+  "legende": "Quand le découragement s'installe, tournera les yeux vers Jésus.",
+  "commentaire": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton appui sûr. Suis Jeune Chrétien pour grandir dans la foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+  "source_id": "fb_1692183065691244",
   "etiquettes": {
+   "theme": "découragement",
+   "accroche": "promesse (écoute jusqu'au bout)",
    "duree": "courte (30-45 s)",
-   "format_visuel": "cadre rouge"
+   "legende": "affirmation forte",
+   "format_visuel": "plein écran"
   },
-  "debut_passage": 28.4,
+  "debut_passage": 242.4,
   "v": 2,
-  "statut_le": "2026-12-15T17:46:56+00:00",
-  "images_ambigues": 0,
+  "statut_le": "2026-12-15T18:40:14+00:00",
+  "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_compresse.mp4",
-  "duree": 29.5,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@49a4b833843b741fe2bced601edff59cd5b0a9f4/JC-AUTO-0018_apercu.mp4",
+  "duree": 29.7,
   "algorithme": {
    "score": 97,
    "criteres": [
@@ -1644,20 +1647,20 @@
     {
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
-     "etat": "moyen",
-     "detail": "2.1 Mbit/s"
+     "etat": "ok",
+     "detail": "3.0 Mbit/s"
     },
     {
      "groupe": "Qualité",
      "critere": "Son clair et assez fort",
      "etat": "ok",
-     "detail": "volume moyen -15 dB"
+     "detail": "volume moyen -14 dB"
     },
     {
      "groupe": "Qualité",
      "critere": "Pas de bandes noires",
      "etat": "ok",
-     "detail": "hauteur utile 1920 px"
+     "detail": "hauteur utile 1774 px"
     },
     {
      "groupe": "Rétention",
@@ -1669,7 +1672,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 84/255"
+     "detail": "luminosité 79/255"
     },
     {
      "groupe": "Rétention",
@@ -1681,13 +1684,13 @@
      "groupe": "Rétention",
      "critere": "Accroche écrite dès la 1re image",
      "etat": "ok",
-     "detail": "« Paix *familiale* »"
+     "detail": "« La *douleur* qui paralyse ta foi »"
     },
     {
      "groupe": "Rétention",
      "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
      "etat": "ok",
-     "detail": "Pourquoi la paix de Christ compte-t-elle?"
+     "detail": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?"
     },
     {
      "groupe": "Rétention",
@@ -1729,7 +1732,7 @@
      "groupe": "Partages & commentaires",
      "critere": "1er commentaire = vraie question",
      "etat": "ok",
-     "detail": "Vous sentez la tension dans votre famille? Jésus offre la réconciliation. Suivez notre pag"
+     "detail": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton app"
     },
     {
      "groupe": "Partages & commentaires",
@@ -1740,14 +1743,12 @@
     {
      "groupe": "Pénalités évitées",
      "critere": "Aucune image pouvant être signalée",
-     "etat": "ok",
-     "detail": "contrôle nudité passé"
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
     }
    ],
-   "le": "2026-12-15T17:46:56+00:00"
-  },
-  "prevision": 0.0,
-  "remonter": true
+   "le": "2026-12-15T18:40:14+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0019",
