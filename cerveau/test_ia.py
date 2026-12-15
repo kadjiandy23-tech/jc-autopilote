@@ -11,6 +11,18 @@ if os.environ.get("GITHUB_TOKEN"):
             print("OK  GitHub", m, llm._github(msg, m)[:80])
         except Exception as e:
             print("NON GitHub", m, str(e)[:250])
+import requests
+for url, m in [("https://models.inference.ai.azure.com/chat/completions", "gpt-4o-mini"),
+               ("https://models.inference.ai.azure.com/chat/completions", "gpt-4.1"),
+               ("https://models.github.ai/inference/chat/completions?api-version=2024-05-01-preview", "openai/gpt-4o-mini"),
+               ("https://models.github.ai/orgs/kadjiandy23-tech/inference/chat/completions", "openai/gpt-4o-mini")]:
+    try:
+        r = requests.post(url, headers={"Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN','')}", "Content-Type": "application/json",
+                                        "Accept": "application/json"},
+                          json={"model": m, "messages": msg}, timeout=60)
+        print("URL", r.status_code, r.headers.get("content-type"), url, m, r.text[:150].replace("\n", " "))
+    except Exception as e:
+        print("URL erreur", url, e)
 print("Gemini :", "clé présente" if os.environ.get("GEMINI_API_KEY") else "pas de clé")
 for nom_cle, base, modeles in llm.OUVERTS:
     cle = os.environ.get(nom_cle, "").strip()
