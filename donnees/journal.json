@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-15T06:33:01+00:00",
-  "niveau": "info",
-  "message": "TikTok : aucune vidéo aujourd'hui"
- },
- {
-  "t": "2026-12-15T07:42:02+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 08h00 JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » (note +0.00) · 12h00 JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » (note +0.00)"
- },
- {
-  "t": "2026-12-15T08:00:05+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0004 « POURQUOI TU TE CACHES POUR PÉCHER ? » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-15T08:13:53+00:00",
-  "niveau": "info",
-  "message": "TikTok : JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » programmé à 12h00 (1/20 ce mois) — rattrapage manuel"
- },
- {
-  "t": "2026-12-15T10:20:16+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : Dois-je honorer les sorciers de ma famille ? | MIEUX QUE 1000 AILLEURS"
- },
- {
-  "t": "2026-12-15T10:23:15+00:00",
-  "niveau": "info",
-  "message": "Notifications : 1 téléphone(s) abonné(s)"
- },
- {
-  "t": "2026-12-15T10:23:15+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : 99 % DES BLOCAGES S’EXPLIQUENT PAR CE VERSET"
- },
- {
-  "t": "2026-12-15T10:26:34+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour fb_1103843232675465 : Unterminated string starting at: line 13 column 18 (char 452)"
- },
- {
-  "t": "2026-12-15T10:27:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-15T10:27:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU SI BRISÉ ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-15T10:27:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA PAIX ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T10:27:29+00:00",
-  "niveau": "erreur",
-  "message": "Cerveau indisponible pour 1C6s_T3Jsw4 : Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-15T10:30:19+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
   "t": "2026-12-15T10:30:46+00:00",
   "niveau": "alerte",
   "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1498,5 +1433,70 @@
   "t": "2026-12-15T15:31:44+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » (31 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-15T15:35:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE CONFONDRE SACRIFICE ET OBÉISSANCE ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:35:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'honneur change‑t‑il ta vie ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:38:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUE AS‑TU VRAIMENT ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-15T15:38:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI OUVRE TES PORTES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:48:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TE SENTIR PRISONNIER ! » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:52:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU PANIQUE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-15T15:52:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « IMAGINE QUE TU ES… ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:54:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE NE PAS HONORER DIEU ! » écarté par la relecture : Le texte manque de cohérence narrative et de sens complet. Le passage 'les gens ne l'ont pas honoré comme un prophète...' fait référence à un contexte (Jésus à Nazareth, Luc 4) qui n'est pas introduit, rendant la phrase confuse pour un spectateur isolé. De plus, la structure est hachée par des répétitions de 'parole' qui semblent être des artefacts de transcription ou des coupures mal faites, ce qui viole la règle 'on ne coupe jamais une phrase' et 'chaque phrase se comprend seule'. Il manque aussi le lien explicite avec Jésus dans la formulation finale pour ancrer le message."
+ },
+ {
+  "t": "2026-12-15T15:54:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TE LIMITER ! » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-15T15:54:30+00:00",
+  "niveau": "alerte",
+  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 2/4 fiche(s). IA utilisées : openai/gpt-oss-120b ×13 (2 s), gemini-flash-lite-latest ×6 (5 s), openai/gpt-oss-20b ×4 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×2 (54 s), qwen/qwen3.8-27b ×2 (1 s)"
+ },
+ {
+  "t": "2026-12-15T15:54:30+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 2/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-15T15:54:30+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 46 min · IA : openai/gpt-oss-120b ×13 (2 s), gemini-flash-lite-latest ×6 (5 s), openai/gpt-oss-20b ×4 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×2 (54 s), qwen/qwen3.8-27b ×2 (1 s)"
+ },
+ {
+  "t": "2026-12-15T15:56:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » monté (25 s) et mis en ligne"
  }
 ]
