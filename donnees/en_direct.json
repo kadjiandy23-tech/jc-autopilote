@@ -104,12 +104,16 @@
  ],
  "stock": {
   "creneaux_restants": 2,
-  "programmees": 0,
+  "programmees": 1,
   "pretes": 0,
-  "en_montage": 3,
+  "en_montage": 2,
   "besoin": 6
  },
- "prochaine": null,
+ "prochaine": {
+  "id": "JC-AUTO-0008",
+  "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+  "creneau": "2026-12-15T15:00:00+00:00"
+ },
  "derniere_reparation": "2026-12-15T11:16:15+00:00",
- "maj": "2026-12-15T12:11:25+00:00"
+ "maj": "2026-12-15T12:12:30+00:00"
 }
