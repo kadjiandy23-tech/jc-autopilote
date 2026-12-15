@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T10:30:46+00:00",
-  "niveau": "alerte",
-  "message": "Réparation automatique : 1 vidéo(s) disponible(s) pour 7 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
   "t": "2026-12-15T10:31:30+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER (3 min)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-15T15:56:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » monté (25 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-15T15:57:56+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » monté (31 s) et mis en ligne"
  }
 ]
