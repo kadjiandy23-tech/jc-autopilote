@@ -75,6 +75,9 @@ def modeles_disponibles(base, cle, preferes):
             ids = [m["id"] for m in r.json().get("data", [])] if r.ok else []
         except Exception:
             ids = []
+        if "openrouter" in base:  # OpenRouter vend aussi des modèles payants : on ne garde QUE les gratuits (« :free »)
+            ids = [m for m in ids if m.endswith(":free")]
+            preferes = [m for m in preferes if m.endswith(":free")]
         if not ids:
             _DISPO[base] = list(preferes)
         else:
