@@ -1043,5 +1043,10 @@
   "t": "2026-12-15T11:50:32+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
+ },
+ {
+  "t": "2026-12-15T12:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0005 « COMMENT JÉSUS EFFACE TON PASSÉ ? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]

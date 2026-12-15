@@ -296,7 +296,7 @@
  {
   "id": "JC-AUTO-0005",
   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
   "commentaire": "Jésus a le pouvoir royal d'annuler toutes les condamnations sur ta vie. Reçois Sa grâce aujourd'hui. Abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pardon",
@@ -430,7 +430,10 @@
    ],
    "le": "2026-12-15T10:18:57+00:00"
   },
-  "debut_passage": 704.8
+  "debut_passage": 704.8,
+  "v": 1,
+  "statut_le": "2026-12-15T12:00:03+00:00",
+  "envoye_le": "2026-12-15T12:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0006",
