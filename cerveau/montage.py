@@ -48,8 +48,11 @@ def apercu_telephone(chemin, depot=None):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(chemin), "-vf", "scale=540:-2", "-c:v", "libx264",
                     "-profile:v", "main", "-pix_fmt", "yuv420p", "-crf", "30", "-preset", "veryfast",
                     "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(sortie)], check=True)
+    env = {**os.environ, "GIT_AUTHOR_NAME": "jc-autopilote", "GIT_COMMITTER_NAME": "jc-autopilote",
+           "GIT_AUTHOR_EMAIL": "jc-autopilote@users.noreply.github.com",
+           "GIT_COMMITTER_EMAIL": "jc-autopilote@users.noreply.github.com"}
     git = lambda *a, **k: subprocess.run(["git", *a], cwd=etat.RACINE, capture_output=True, text=True,
-                                         check=True, **k).stdout.strip()
+                                         check=True, env=env, **k).stdout.strip()
     blob = git("hash-object", "-w", str(sortie))
     arbre = git("mktree", "-z", input=f"100644 blob {blob}\t{sortie.name}\0")  # -z : sans \r sous Windows
     commit = git("commit-tree", arbre, "-m", f"Aperçu {sortie.name}")
