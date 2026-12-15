@@ -910,8 +910,7 @@
    ],
    "le": "2026-12-15T12:43:37+00:00"
   },
-  "prevision": 0.939,
-  "remonter": true
+  "prevision": 0.939
  },
  {
   "id": "JC-AUTO-0012",
@@ -1048,8 +1047,7 @@
    ],
    "le": "2026-12-15T12:45:26+00:00"
   },
-  "prevision": 0.0,
-  "remonter": true
+  "prevision": 0.0
  },
  {
   "id": "JC-AUTO-0013",
@@ -1185,8 +1183,7 @@
    ],
    "le": "2026-12-15T14:52:54+00:00"
   },
-  "prevision": 0.898,
-  "remonter": true
+  "prevision": 0.898
  },
  {
   "id": "JC-AUTO-0014",
@@ -1323,8 +1320,7 @@
    ],
    "le": "2026-12-15T15:56:03+00:00"
   },
-  "prevision": 0.976,
-  "remonter": true
+  "prevision": 0.976
  },
  {
   "id": "JC-AUTO-0015",
@@ -1459,8 +1455,7 @@
    ],
    "le": "2026-12-15T15:57:56+00:00"
   },
-  "prevision": 0.0,
-  "remonter": true
+  "prevision": 0.0
  },
  {
   "id": "JC-AUTO-0016",
@@ -1616,8 +1611,8 @@
   },
   "debut_passage": 242.0,
   "v": 2,
-  "statut_le": "2026-12-15T17:45:26+00:00",
-  "erreur_montage": "contrôle algorithme : image trop compressée (0.7 Mbit/s) ; image figée 17 s sur 30 s"
+  "statut_le": "2026-12-15T18:37:52+00:00",
+  "erreur_montage": "contrôle algorithme : image trop compressée (1.0 Mbit/s) ; image figée 17 s sur 30 s"
  },
  {
   "id": "JC-AUTO-0018",
