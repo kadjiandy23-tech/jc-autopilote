@@ -18,8 +18,36 @@ import requests
 import etat
 
 
+MAX_LEGENDE = 110  # demande du 15/12/2026 : texte de la légende ≤ 110 caractères (hashtags à part)
+
+
+def couper(texte, maxi):
+    """Raccourcit proprement : on garde les phrases entières qui tiennent ; sinon on coupe à la fin d'un mot."""
+    import re
+    texte = " ".join(texte.split())
+    if len(texte) <= maxi:
+        return texte
+    garde = ""
+    for phrase in re.findall(r"[^.!?…]+[.!?…]+\S*|[^.!?…]+$", texte):  # (l'emoji reste collé à sa phrase)
+        if len((garde + " " + phrase.strip()).strip()) > maxi:
+            break
+        garde = (garde + " " + phrase.strip()).strip()
+    if len(garde) >= maxi * 0.4:
+        return garde
+    return texte[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–") + "…"
+
+
+def texte_legende(item, cfg):
+    """Légende ≤ 110 caractères : le texte de la vidéo, puis l'appel à partager s'il tient encore."""
+    texte = couper(item.get("legende", ""), MAX_LEGENDE)
+    appel = cfg["legende"].get("appel_court") or cfg["legende"]["appel"]
+    if len(texte) + 1 + len(appel) <= MAX_LEGENDE:
+        texte = f"{texte} {appel}"
+    return texte
+
+
 def legende(item, cfg):
-    return f"{item['legende']} {cfg['legende']['appel']} {item['hashtags']}".strip()
+    return f"{texte_legende(item, cfg)} {item['hashtags']}".strip()
 
 
 def prevision(item):

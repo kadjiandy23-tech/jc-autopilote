@@ -154,8 +154,9 @@ def tour(debut_veille=None, budget=None):
     }
     ancien = etat.lire("en_direct.json", {})
     change = {k: v for k, v in ancien.items() if k != "maj"} != json.loads(json.dumps(direct))
-    vieux = not ancien.get("maj") or now - datetime.fromisoformat(ancien["maj"]) > timedelta(minutes=10)
-    if change or vieux or reparation:  # écrit seulement quand quelque chose bouge (+ signe de vie toutes les 10 min)
+    # Signe de vie CHAQUE MINUTE (demande du 15/12 : l'appli doit être à jour en permanence).
+    vieux = not ancien.get("maj") or now - datetime.fromisoformat(ancien["maj"]) > timedelta(seconds=50)
+    if change or vieux or reparation:
         direct["maj"] = now.isoformat(timespec="seconds")
         etat.ecrire("en_direct.json", direct)
         etat.enregistrer("Suivi en direct")

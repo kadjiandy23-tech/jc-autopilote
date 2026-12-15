@@ -226,7 +226,7 @@ Règles :
 Pour chacun, renvoie un objet :
 {{"titre": "3 à 8 mots, une question ou un ordre comme dans les modèles (COMMENT… ?, POURQUOI… ?, ARRÊTE DE… !)", "segments": [[debut, fin], ...] (4 à 8 phrases fortes, dans l'ordre de la vidéo, durée totale selon la consigne),
  "texte_ouverture": "3 à 7 mots écrits en grand sur la 1re image (visible avant même le son) : la question ou le choc de la vidéo, avec le mot que les gens chercheraient, un *mot clé* entre astérisques",
- "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (max 140 caractères), avec les mots que les gens tapent dans la recherche (ex. argent, famille, foi, Jésus), sans lien ni appât",
+ "legende": "légende selon le style demandé + lien à Jésus + 1 emoji (60 caractères MAXIMUM, phrase courte et percutante), avec les mots que les gens tapent dans la recherche (ex. argent, famille, foi, Jésus), sans lien ni appât",
  "commentaire": "premier commentaire de la Page sous la vidéo (max 200 caractères) : une vraie question de réflexion liée au message OU la phrase-clé à retenir avec la référence de la prédication, puis une invitation sobre à suivre la Page ; jamais d'appât (« tape amen », « partage sinon… »)",
  "theme": "un hashtag sans #, ex. famille",
  "etiquettes": {{"theme": "...", "accroche": "...", "duree": "...", "legende": "..."}} (valeurs EXACTES des consignes, thème réellement traité),
@@ -436,6 +436,8 @@ def main(besoin=4):
             etiq["format_visuel"] = lot[min(crees, len(lot) - 1)].get("format_visuel", "cadre rouge")
             ident = f"JC-AUTO-{numero:04d}"
             numero += 1
+            import publication
+            p["legende"] = publication.couper(p.get("legende", ""), 80)  # légende courte (≤ 110 avec l'appel)
             fiche = {"id": ident, "format": "extrait_avatar", "titre": p["titre"],
                      "source": f"sources_externes/auto/{vid}.mp4", "source_id": vid,
                      "structure": "paroles fortes", "segments": clips,

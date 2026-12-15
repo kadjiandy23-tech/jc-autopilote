@@ -89,7 +89,7 @@
   <button onclick="charger()">↻</button>
 </header>
 <main>
-  <p class="etat" id="etat">Chargement…</p>
+  <p class="etat"><span id="etat">Chargement…</span> · <span id="horloge"></span></p>
   <section id="vue"></section>
 </main>
 <nav>
@@ -105,12 +105,17 @@ const DEPOT = "kadjiandy23-tech/jc-autopilote";
 let SOURCE = `https://raw.githubusercontent.com/${DEPOT}/main/donnees/`;
 // La branche « main » est gardée en cache jusqu'à 5 min par GitHub : on lit donc la toute dernière version
 // enregistrée (son numéro), qui elle n'est jamais en cache → l'appli est à jour à la minute près.
+let etiquette = "", versionVue = "";
 async function derniereVersion() {
+  // Requête conditionnelle : si rien n'a changé, GitHub répond « 304 » (rapide, ne consomme pas le quota).
   try {
-    const r = await fetch(`https://api.github.com/repos/${DEPOT}/commits/main`, {headers: {Accept: "application/vnd.github.sha"}, cache: "no-store"});
-    if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) SOURCE = `https://raw.githubusercontent.com/${DEPOT}/${sha}/donnees/`; }
+    const r = await fetch(`https://api.github.com/repos/${DEPOT}/commits/main`, {headers: {Accept: "application/vnd.github.sha", ...(etiquette ? {"If-None-Match": etiquette} : {})}, cache: "no-store"});
+    if (r.status === 304) return false;
+    if (r.ok) { etiquette = r.headers.get("ETag") || ""; const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) { const neuf = sha !== versionVue; versionVue = sha; SOURCE = `https://raw.githubusercontent.com/${DEPOT}/${sha}/donnees/`; return neuf; } }
   } catch {}
+  return true;
 }
+let derniereVerif = Date.now();
 let donnees = {}, onglet = (location.hash || "#accueil").slice(1);
 const faits = JSON.parse(localStorage.getItem("faits") || "{}");
 
@@ -123,14 +128,17 @@ async function lire(nom, defaut) {
   catch { return defaut; }
 }
 
-async function charger() {
+async function charger(force = true) {
+  const neuf = await derniereVersion();
+  derniereVerif = Date.now();
+  if (!neuf && !force && donnees.file) return;
   document.getElementById("etat").textContent = "Mise à jour…";
-  await derniereVersion();
   const [kits, file, stats, journal, direct, config, sources] = await Promise.all([
     lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
     lire("en_direct.json", {}), lire("config.json", {}), lire("sources.json", {})]);
   donnees = {kits, file, stats, journal, direct, config, sources};
-  document.getElementById("etat").textContent = "Mis à jour à " + new Date().toLocaleTimeString("fr-FR", {hour:"2-digit", minute:"2-digit"});
+  document.getElementById("etat").innerHTML = "En direct";
+  if (onglet.startsWith("video/")) return;  // ne pas couper une vidéo en cours de lecture
   afficher();
 }
 
@@ -144,9 +152,24 @@ function afficher() {
 
 // ---------------------------------------------------------------- 🏠 Accueil : où en est-on, en un coup d'œil.
 const minutes = iso => Math.round((Date.now() - new Date(iso)) / 60000);
-const ilya = iso => { const m = minutes(iso); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : `il y a ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; };
-const dans = iso => { const m = -minutes(iso); return m <= 0 ? "maintenant" : m < 60 ? `dans ${m} min` : `dans ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; };
+function duree(sec) {
+  sec = Math.max(0, Math.round(sec));
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
+  return h ? `${h} h ${String(m).padStart(2, "0")} min ${String(s).padStart(2, "0")} s` : m ? `${m} min ${String(s).padStart(2, "0")} s` : `${s} s`;
+}
+const texteIlya = iso => `il y a ${duree((Date.now() - new Date(iso)) / 1000)}`;
+const texteDans = iso => { const s = (new Date(iso) - Date.now()) / 1000; return s <= 0 ? "maintenant" : `dans ${duree(s)}`; };
+// Ces textes se mettent à jour CHAQUE SECONDE sans recharger la page (voir tic()).
+const ilya = iso => `<span class="tic" data-t="${iso}" data-m="ilya">${texteIlya(iso)}</span>`;
+const dans = iso => `<span class="tic" data-t="${iso}" data-m="dans">${texteDans(iso)}</span>`;
 const hh = iso => new Date(iso).toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit", timeZone: "Africa/Abidjan"});
+const hhs = iso => new Date(iso).toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit", second: "2-digit", timeZone: "Africa/Abidjan"});
+function tic() {
+  document.querySelectorAll(".tic").forEach(e => { e.textContent = e.dataset.m === "dans" ? texteDans(e.dataset.t) : texteIlya(e.dataset.t); });
+  const h = document.getElementById("horloge");
+  if (h) h.textContent = new Date().toLocaleTimeString("fr-FR", {timeZone: "Africa/Abidjan"}) + " · vérifié il y a " + Math.round((Date.now() - derniereVerif) / 1000) + " s";
+}
+setInterval(tic, 1000);
 const jourDe = iso => new Date(iso).toLocaleDateString("fr-FR", {timeZone: "Africa/Abidjan"});
 
 function problemesOuverts() {
@@ -187,7 +210,7 @@ function accueil() {
   const histo = file.filter(i => i.statut === "publiee").sort((a, b) => (b.envoye_le || b.creneau || "") < (a.envoye_le || a.creneau || "") ? -1 : 1).slice(0, 8);
   const st = d.stock || {};
   return `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
-      <div class="meta" style="margin:6px 0 0">Dernier contrôle ${d.maj ? ilya(d.maj) : "—"} · la surveillance vérifie tout chaque minute</div>
+      <div class="meta" style="margin:6px 0 0">Dernier contrôle du robot à ${d.maj ? hhs(d.maj) + " (" + ilya(d.maj) + ")" : "—"} · il vérifie tout chaque minute</div>
       ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
       <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => ["fiche", "montee"].includes(i.statut)).length}</b>en préparation</div>
         <div><b>${file.filter(i => i.statut === "publiee" && (i.envoye_le || "").slice(0, 10) === now.slice(0, 10)).length}</b>publiées aujourd'hui</div></div></div>
@@ -230,7 +253,9 @@ function detail(id) {
   const score = a ? Math.round(100 * pts / crit.length) : null;
   const coul = score >= 85 ? "#1f9d55" : score >= 65 ? "#d98a00" : "var(--rouge)";
   const groupes = [...new Set(crit.map(c => c.groupe))];
-  const legende = [i.legende, cfg.legende?.appel, i.hashtags].filter(Boolean).join(" ");
+  const appel = cfg.legende?.appel_court || cfg.legende?.appel || "";
+  const texteLeg = (i.legende || "").length + 1 + appel.length <= 110 ? `${i.legende || ""} ${appel}` : (i.legende || "");
+  const legende = [texteLeg, i.hashtags].filter(Boolean).join(" ");
   const quand = [i.statut_le && `Dernier changement : ${heure(i.statut_le)}`, i.creneau && `Créneau : ${heure(i.creneau)}`,
                  i.envoye_le && `Envoyée : ${heure(i.envoye_le)}`, i.duree && `Durée : ${Math.round(i.duree)} s`].filter(Boolean).join(" · ");
   return `<button class="retour" onclick="history.length > 1 ? history.back() : (onglet='accueil', afficher())">‹ Retour</button>
@@ -248,7 +273,7 @@ function detail(id) {
     <div class="carte"><h2>📝 Textes</h2>
       <div class="groupe-crit">Accroche à l'écran (1re image)</div><div class="bloc-texte" id="d-ouverture">…</div>
       <div class="groupe-crit">Ce que dit le pasteur (sous-titres)</div><div class="bloc-texte" id="d-texte">…</div>
-      <div class="groupe-crit">Légende publiée</div><div class="bloc-texte">${echap(legende)}</div>
+      <div class="groupe-crit">Légende publiée (${texteLeg.length}/110 caractères, hashtags à part)</div><div class="bloc-texte">${echap(legende)}</div>
       <div class="groupe-crit">1er commentaire de la Page</div><div class="bloc-texte">${echap(i.commentaire || "—")}</div></div>`;
 }
 async function completerDetail(id) {
@@ -267,7 +292,8 @@ function travail(id) {
   const etapes = (t.etapes || []).map(e => {
     const ic = e.etat === "completed" ? (e.resultat === "success" ? "✅" : e.resultat === "skipped" ? "⏭️" : "⚠️") : e.etat === "in_progress" ? "⏳" : "▫️";
     const duree = e.debut ? (e.fin ? Math.max(1, Math.round((new Date(e.fin) - new Date(e.debut)) / 60000)) + " min" : "depuis " + ilya(e.debut).replace("il y a ", "")) : "";
-    return `<div class="crit"><span>${ic}</span><div>${echap(e.nom)}<small>${e.etat === "in_progress" ? "en cours · " : ""}${duree}</small></div></div>`;
+    const quand = e.debut ? (e.fin ? `${hhs(e.debut)} → ${hhs(e.fin)}` : `depuis ${hhs(e.debut)}`) : "à venir";
+    return `<div class="crit"><span>${ic}</span><div>${echap(e.nom)}<small>${e.etat === "in_progress" ? "en cours · " : ""}${quand}${duree ? " · " + duree : ""}</small></div></div>`;
   }).join("");
   const depuis = t.depuis || "";
   const videos = (donnees.file || []).filter(i => (i.statut_le || "") >= depuis || ((i.statut === "fiche") && t.fichier === "production.yml"));
@@ -280,7 +306,7 @@ function travail(id) {
     <div class="carte"><h2>🎬 Vidéos en préparation dans ce travail</h2>${videos.length ? videos.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
       <div class="t">${echap(i.titre)}</div>${etapesVideo(i)}</div>`).join("")
       : `<div class="meta" style="margin:0">${t.etape.includes("passages") ? "L'IA écoute les prédications et choisit les meilleurs passages : chaque vidéo choisie apparaîtra ici (avec le passage à regarder) dès qu'elle est validée." : "Aucune vidéo encore choisie dans ce travail."}</div>`}</div>
-    <div class="carte"><h2>📋 Ce qui s'est passé</h2>${lignes.length ? lignes.map(x => `<div class="crit"><span>${x.niveau === "erreur" ? "❌" : x.niveau === "alerte" ? "⚠️" : "•"}</span><div>${echap(x.message)}<small>${hh(x.t)}</small></div></div>`).join("")
+    <div class="carte"><h2>📋 Ce qui s'est passé</h2>${lignes.length ? lignes.map(x => `<div class="crit"><span>${x.niveau === "erreur" ? "❌" : x.niveau === "alerte" ? "⚠️" : "•"}</span><div>${echap(x.message)}<small>${hhs(x.t)} · ${ilya(x.t)}</small></div></div>`).join("")
       : `<div class="meta" style="margin:0">Le détail apparaît ici au fur et à mesure (mise à jour chaque minute).</div>`}</div>`;
 }
 // Vidéo pas encore montée : on montre le passage choisi de la prédication (YouTube), là où il commence.
@@ -375,7 +401,7 @@ function alertes() {
 }
 
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { onglet = b.dataset.onglet; history.replaceState(null, "", "#" + onglet); afficher(); scrollTo(0, 0); });
-setInterval(() => { if (!document.hidden && !onglet.startsWith("video/")) charger(); }, 75000);  // la fiche d'un travail en cours se met aussi à jour  // (pas pendant qu'on regarde une vidéo)  // mise à jour automatique chaque minute
+setInterval(() => { if (!document.hidden) charger(false); }, 15000);  // vérification toutes les 15 s, rechargement dès qu'il y a du nouveau  // la fiche d'un travail en cours se met aussi à jour  // (pas pendant qu'on regarde une vidéo)  // mise à jour automatique chaque minute
 
 // Installation sur l'écran d'accueil (Android/Chrome). Sur iPhone : Partager > « Sur l'écran d'accueil ».
 let invite;
