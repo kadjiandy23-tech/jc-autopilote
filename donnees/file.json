@@ -2769,7 +2769,7 @@
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
   "source_id": "1C6s_T3Jsw4",
   "etiquettes": {
-   "format_visuel": "cadre rouge"
+   "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
   "v": 4,
@@ -2790,9 +2790,9 @@
    "faiblesses": []
   },
   "statut_le": "2026-12-16T07:18:43+00:00",
-  "images_ambigues": 3,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0028_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@7ae4289a4f0de71ef9234f430e3938dafffe4bc1/JC-AUTO-0028_apercu.mp4",
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0028_v2_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@6adc9245b04a23d3c7237caa38788f32508e174d/JC-AUTO-0028_v2_apercu.mp4",
   "duree": 43.0,
   "algorithme": {
    "score": 97,
@@ -2831,7 +2831,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 88/255"
+     "detail": "luminosité 102/255"
     },
     {
      "groupe": "Rétention",
@@ -2916,7 +2916,7 @@
      "groupe": "Mesures objectives",
      "critere": "Rythme visuel (changements de plan)",
      "etat": "moyen",
-     "detail": "0 changement(s) de plan, soit 0.0/min (prédication filmée : souvent peu)",
+     "detail": "2 changement(s) de plan, soit 2.8/min (prédication filmée : souvent peu)",
      "info": true
     },
     {
@@ -2930,15 +2930,14 @@
      "groupe": "Mesures objectives",
      "critere": "Pas de lassitude (thème et prédication variés)",
      "etat": "ok",
-     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
+     "detail": "thème « None » 1 fois dans les 4 vidéos précédentes",
      "info": true
     }
    ],
-   "le": "2026-12-16T02:08:24+00:00"
+   "le": "2026-12-16T07:22:43+00:00"
   },
   "prevision": 0.0,
-  "creneau": "2026-12-16T15:00:00+00:00",
-  "remonter": true
+  "creneau": "2026-12-16T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0029",
