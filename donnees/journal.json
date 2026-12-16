@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:21:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'attention est un honneur? » écarté par la relecture : Le texte contient des répétitions inutiles, des phrases incomplètes et des erreurs de ponctuation qui compromettent le sens complet et la clarté. Il ne respecte pas entièrement la charte éditoriale qui exige un sens complet et une formulation correcte sans ambiguïté."
- },
- {
   "t": "2026-12-15T18:23:57+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté (durée 20 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T03:30:34+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0031 « Pourquoi tu cherches l'argent au lieu de chercher Dieu ? » monté (27 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T03:33:08+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » monté (27 s) et mis en ligne"
  }
 ]
