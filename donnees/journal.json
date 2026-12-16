@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:40:32+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour XpYFvpAFLBo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T17:41:48+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour Yl_6b4twsuo (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T17:41:50+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE MÉPRISER LES AUTRES ? » écarté par la relecture : Le texte ne respecte pas la règle absolue de relier explicitement le message à Jésus (ni dans l'extrait, ni dans la légende fournie). De plus, la répétition initiale et les hésitations ('j'ai on a') nuisent à la fluidité requise pour un Reel percutant, bien que le sujet (respect/honneur) soit pertinent pour la vie réelle."
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T02:37:44+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0033 « Pourquoi l'honneur ne doit pas être compromis? » (49 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T02:37:46+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 3 fiche(s) en 23 min · IA : gemini-flash-lite-latest ×21 (3 s), openai/gpt-oss-20b ×8 (1 s), openai/gpt-oss-120b ×3 (1 s), qwen/qwen3.8-27b ×1 (0 s)"
+ },
+ {
+  "t": "2026-12-16T02:39:06+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0031 « QU'EST-CE QUI VOLE TA JOIE ? » monté (20 s) et mis en ligne"
  }
 ]
