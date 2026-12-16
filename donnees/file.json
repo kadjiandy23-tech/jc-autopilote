@@ -3861,10 +3861,10 @@
     "Débit très rapide (4.1 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-16T03:33:08+00:00",
+  "statut_le": "2026-12-16T03:43:12+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0034_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@43ee96d095b17653310a8bbb18357a305270638f/JC-AUTO-0034_apercu.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@5da2c89aec91b3172979d80df1031c206d1944e9/JC-AUTO-0034_apercu.mp4",
   "duree": 27.3,
   "algorithme": {
    "score": 97,
@@ -3891,7 +3891,7 @@
      "groupe": "Qualité",
      "critere": "Pas de bandes noires",
      "etat": "ok",
-     "detail": "hauteur utile 1858 px"
+     "detail": "hauteur utile 1856 px"
     },
     {
      "groupe": "Rétention",
@@ -4006,9 +4006,8 @@
      "info": true
     }
    ],
-   "le": "2026-12-16T03:33:08+00:00"
-  },
-  "prevision": 0.816
+   "le": "2026-12-16T03:43:12+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0035",
