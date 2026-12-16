@@ -4855,7 +4855,7 @@
  {
   "id": "JC-AUTO-0041",
   "titre": "QUELLE EST L'IMAGE DE L'ÉGLISE ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Qu'est-ce que le monde voit de nous ? Suivons Jésus ! ✝️",
   "commentaire": "Quelle image l'église renvoie-t-elle selon vous aujourd'hui ? Restons attachés à Jésus-Christ, notre modèle parfait.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -4867,7 +4867,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 959.6,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.7,
@@ -4887,6 +4887,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T22:17:55+00:00"
+  "statut_le": "2026-12-16T22:22:31+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 11 s sur 34 s"
  }
 ]
