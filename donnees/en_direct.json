@@ -11,7 +11,7 @@
    "depuis": "2026-12-16T01:59:52Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49697562849",
    "etape": "Préparation",
-   "n": 4,
+   "n": 5,
    "total": 13,
    "etapes": [
     {
@@ -44,16 +44,16 @@
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-16T02:00:29Z",
-     "fin": null
+     "fin": "2026-12-16T02:01:22Z"
     },
     {
      "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-16T02:01:22Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-16T02:00:29Z"
+   "etape_depuis": "2026-12-16T02:01:22Z"
   }
  ],
  "stock": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-16T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T01:48:46+00:00",
- "maj": "2026-12-16T02:01:13+00:00"
+ "maj": "2026-12-16T02:02:16+00:00"
 }
