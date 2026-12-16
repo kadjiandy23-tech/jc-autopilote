@@ -2540,7 +2540,7 @@
  {
   "id": "JC-AUTO-0026",
   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
   "commentaire": "« L'écrit doit être honoré. » (Prédication P. Sanogo). La Parole de Dieu est notre force. Suivez-nous pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #discipline",
@@ -2553,7 +2553,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.2,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.9,
@@ -2573,7 +2573,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T02:03:19+00:00",
+  "statut_le": "2026-12-16T09:00:04+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0026_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f80790c29ae0fb56cf4beaae17119ba70eb2f528/JC-AUTO-0026_apercu.mp4",
@@ -2724,7 +2724,9 @@
   "creneau": "2026-12-16T09:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=1745268647160859130",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-16T09:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0027",
