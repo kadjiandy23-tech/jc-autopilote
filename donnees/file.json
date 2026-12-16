@@ -4235,7 +4235,7 @@
  {
   "id": "JC-AUTO-0036",
   "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
   "commentaire": "As-tu déjà traversé une saison de découragement profond ? Comment as-tu gardé les yeux fixés sur Christ ? Suis la Page pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -4247,7 +4247,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 190.5,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.0,
@@ -4267,7 +4267,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T07:25:42+00:00",
+  "statut_le": "2026-12-16T18:00:03+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0036_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0eb53c1acef48f11eded1d6463aeedc43448b14e/JC-AUTO-0036_apercu.mp4",
@@ -4415,7 +4415,9 @@
    "le": "2026-12-16T03:38:34+00:00"
   },
   "prevision": 0.0,
-  "creneau": "2026-12-16T18:00:00+00:00"
+  "creneau": "2026-12-16T18:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-16T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0037",

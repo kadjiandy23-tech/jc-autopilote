@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T21:37:05+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1709047427338141 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T21:39:06+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1708557240720493 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T15:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-16T18:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
