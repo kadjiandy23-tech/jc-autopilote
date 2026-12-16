@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T21:31:01+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1717555723153978 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T21:33:02+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1719082949667922 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T21:35:03+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T14:32:24+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0038 « Pourquoi le roi est votre guide? » (34 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T14:32:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 34 min · IA : openai/gpt-oss-20b ×19 (1 s), qwen/qwen3.8-27b ×9 (1 s), openai/gpt-oss-120b ×7 (2 s)"
+ },
+ {
+  "t": "2026-12-16T14:35:39+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0038 « Pourquoi le roi est votre guide? » monté (34 s) et mis en ligne"
  }
 ]
