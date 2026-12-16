@@ -1,0 +1,102 @@
+{
+ "id": "JC-AUTO-0035",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI DIEU REGARDE TON CŒUR ?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   812.15,
+   816.31
+  ],
+  [
+   1006.46,
+   1011.36
+  ],
+  [
+   981.84,
+   984.16
+  ],
+  [
+   993.28,
+   998.82
+  ],
+  [
+   1089.37,
+   1096.57
+  ]
+ ],
+ "texte_ouverture": "L'obéissance vaut mieux que les *sacrifices*",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "Jésus ne cherche pas tes efforts, il cherche ton cœur 🙏 #Jésus",
+ "commentaire": "Faisons-nous les choses pour nous-mêmes ou par amour pour Jésus ? Partage ton avis et abonne-toi pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "vestir",
+   "vêtir"
+  ]
+ ],
+ "texte_final": "'est pourquoi les gens sont là, ils disent bon, quand ils disent on va travailler dans leur vie des chantres, ils vont apprendre les chantres. dépenser beaucoup d'argent, qui vont se vêtir Et à la fin, il n'y a rien. L'obéissance vaut mieux que le sacrifice. le sacrifice est moins important que d'avoir écouté ce qu'il t'a dit et puis d'aller faire ce qu'il t'a dit. Parce que si c'était vraiment pour Dieu, tu allais prendre le temps pour vraiment l'écouter et comprendre à l'intérieur quelle est sa volonté.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « 'est pourquoi les gens sont là, ils disent bon, quand ils disent on va travailler dans leu » (25 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "4 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "24 s, 3.7 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.57 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.2,
+  "faiblesses": [
+   "Première phrase longue (25 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
