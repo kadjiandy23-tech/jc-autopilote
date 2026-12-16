@@ -1,0 +1,110 @@
+{
+ "id": "JC-AUTO-0029",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE TE DÉCOURAGER !",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1380.86,
+   1388.52
+  ],
+  [
+   843.71,
+   860.02
+  ],
+  [
+   863.19,
+   871.55
+  ],
+  [
+   875.32,
+   883.38
+  ]
+ ],
+ "texte_ouverture": "Arrête de te décourager !",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "solennel",
+ "legende": "Vive Jésus 🤙",
+ "commentaire": "Pourquoi te laisser abattre ? Suivez-nous pour trouver l'espérance en Jésus !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+ "corrections": [
+  [
+   "a ceux qui sont fatigués, qui sont découragés",
+   "Arrête de te décourager !"
+  ],
+  [
+   "a ceux qui se sentent faits, qui ont cessé de rire",
+   "Arrête de te décourager !"
+  ],
+  [
+   "a ceux qui n'ont plus de force",
+   "Arrête de te décourager !"
+  ],
+  [
+   "ce que papa au moment n'aurait pas du fait",
+   "ce que papa n'aurait pas fait à ce moment"
+  ],
+  [
+   "ce que Tonton Tanti n'aurait pas du fait",
+   "ce que Tonton Tanti n'aurait pas fait"
+  ]
+ ],
+ "texte_final": "Dieu va-t-il laisser passer ces injustices qui sont en train de subir ce que papa n'aurait pas fait à ce moment ce que Tonton Tanti n'aurait pas fait ? Ils Arrête de te décourager ! Arrête de te décourager ! Arrête de te décourager ! Vite et fort.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Dieu va-t-il laisser passer ces injustices qui sont en train de subir ce que papa n'aurait » (29 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "40 s, 1.2 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 6 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.8,
+  "faiblesses": [
+   "Première phrase longue (29 mots) : l'idée arrive tard.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit lent (1.2 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

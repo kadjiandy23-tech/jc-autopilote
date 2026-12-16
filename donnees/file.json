@@ -2614,5 +2614,40 @@
    "faiblesses": []
   },
   "statut_le": "2026-12-16T00:40:45+00:00"
+ },
+ {
+  "id": "JC-AUTO-0029",
+  "titre": "ARRÊTE DE TE DÉCOURAGER !",
+  "statut": "fiche",
+  "legende": "Vive Jésus 🤙",
+  "commentaire": "Pourquoi te laisser abattre ? Suivez-nous pour trouver l'espérance en Jésus !",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+  "source_id": "fb_1463360635369374",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 843.7,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 5.8,
+   "notes": {
+    "accroche": 8,
+    "clarté": 8,
+    "utilité concrète": 4,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 6,
+    "originalité": 9,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Première phrase longue (29 mots) : l'idée arrive tard.",
+    "Aucune situation concrète de la vie active (argent, travail, famille…).",
+    "Débit lent (1.2 mots/s) : risque de décrochage."
+   ]
+  },
+  "statut_le": "2026-12-16T01:43:46+00:00"
  }
 ]
