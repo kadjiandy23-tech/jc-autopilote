@@ -1089,7 +1089,7 @@
  {
   "id": "JC-AUTO-0013",
   "titre": "POURQUOI ON TE COMBAT ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus a dit : « On vous combattra. » Sois prêt. 🕊️",
   "commentaire": "« Se préparer à la gloire, c'est se préparer à avoir beaucoup d'ennemis. » – P. Sanogo. Suis la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -1101,8 +1101,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 66.4,
-  "v": 5,
-  "statut_le": "2026-12-16T07:20:33+00:00",
+  "v": 6,
+  "statut_le": "2026-12-16T12:00:04+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0013_v2_compresse.mp4",
   "duree": 24.8,
@@ -1251,7 +1251,9 @@
   "prevision": 0.899,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@89c6ca961bc99dbf398d56041d6fd85689d5d2a9/JC-AUTO-0013_v2_apercu.mp4",
   "ouvre_question": true,
-  "creneau": "2026-12-16T12:00:00+00:00"
+  "creneau": "2026-12-16T12:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-16T12:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0014",

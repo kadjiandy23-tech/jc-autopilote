@@ -495,5 +495,91 @@
    }
   ],
   "notification": "https://github.com/kadjiandy23-tech/jc-autopilote/issues/7"
+ },
+ "JC-AUTO-0013": {
+  "titre": "POURQUOI ON TE COMBAT ?",
+  "lien": "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab",
+  "date": "2026-12-16",
+  "partages": [
+   {
+    "groupe": "Groupe chrétiens",
+    "url_groupe": "",
+    "message": "Coucou ! Sais-tu pourquoi les épreuves surviennent parfois juste après un choix fort pour Dieu ? Regarde cette vidéo, elle va t'encourager !",
+    "fait": false
+   },
+   {
+    "groupe": "Actualité Gospel",
+    "url_groupe": "",
+    "message": "Salut ! Jésus nous avait prévenus, mais comment garder la paix au milieu des combats ? Cette courte vidéo t'app insuffle de l'espoir.",
+    "fait": false
+   },
+   {
+    "groupe": "LES AMOUREUX DE JÉSUS-CHRIST",
+    "url_groupe": "",
+    "message": "Bonjour à toi ! As-tu déjà eu l'impression d'être ciblé injustement ? Prends un instant pour écouter cette réflexion.",
+    "fait": false
+   },
+   {
+    "groupe": "Les amis qui aiment pasteur mohamed sanogo",
+    "url_groupe": "",
+    "message": "Coucou ! Et si nos batailles étaient en réalité le signe qu'on avance dans la bonne direction ? Qu'en penses-tu après avoir vu ceci ?",
+    "fait": false
+   },
+   {
+    "groupe": "Jesus christ",
+    "url_groupe": "",
+    "message": "Salut ! Es-tu prêt à affronter les turbulences avec la bonne perspective ? Je t'invite à découvrir ce message puissant.",
+    "fait": false
+   },
+   {
+    "groupe": "CHRÉTIENS DE TOUTES LES NATIONS",
+    "url_groupe": "",
+    "message": "Bonjour ! Pourquoi la foi suscite-t-elle autant d'opposition autour de nous ? Regarde cette vidéo pour comprendre ce qui se joue vraiment.",
+    "fait": false
+   },
+   {
+    "groupe": "L'Évangile de Dieu",
+    "url_groupe": "",
+    "message": "Coucou ! Comment rester debout quand tout semble s'agiter contre toi ? Cette pépite spirituelle m'a fait du bien, et toi ?",
+    "fait": false
+   },
+   {
+    "groupe": "Prêcher l'Évangile du Royaume",
+    "url_groupe": "",
+    "message": "Salut ! Savais-tu que ton combat prouve ta valeur aux yeux du Ciel ? Viens écouter pourquoi on te combat.",
+    "fait": false
+   },
+   {
+    "groupe": "Pasteur Marcello Tunasi",
+    "url_groupe": "",
+    "message": "Bonjour à tous ! As-tu parfois l'impression de nager à contre-courant ? Cette vidéo éclaire magnifiquement ce passage de notre marche.",
+    "fait": false
+   },
+   {
+    "groupe": "JÉSUS-CHRIST notre Seigneur et Sauveur personnel",
+    "url_groupe": "",
+    "message": "Coucou ! Comment réagis-tu face à l'adversité inattendue ? Laisse-toi interpeller par ce partage.",
+    "fait": false
+   },
+   {
+    "groupe": "Trace Gospel praise worship",
+    "url_groupe": "",
+    "message": "Salut ! Jésus l'avait annoncé sans filtre, mais comment traverser la tempête la tête haute ? Regarde un peu.",
+    "fait": false
+   },
+   {
+    "groupe": "TOP CHRÉTIEN",
+    "url_groupe": "",
+    "message": "Bonjour ! Et si tes plus grands combats révélaient ta véritable force en Christ ? Qu'en penses-tu ?",
+    "fait": false
+   },
+   {
+    "groupe": "Ami du pasteur marcello tunasi en cote d'ivoire",
+    "url_groupe": "",
+    "message": "Coucou ! As-tu besoin d'un rappel fort sur ton identité aujourd'hui ? Cette vidéo tombe à pic pour toi.",
+    "fait": false
+   }
+  ],
+  "notification": "https://github.com/kadjiandy23-tech/jc-autopilote/issues/9"
  }
 }
