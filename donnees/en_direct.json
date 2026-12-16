@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 4,
-  "programmees": 4,
+  "creneaux_restants": 3,
+  "programmees": 3,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 7,
-  "besoin": 12
+  "conformes": 6,
+  "besoin": 11
  },
  "prochaine": {
-  "id": "JC-AUTO-0026",
-  "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
-  "creneau": "2026-12-16T09:00:00+00:00"
+  "id": "JC-AUTO-0013",
+  "titre": "POURQUOI ON TE COMBAT ?",
+  "creneau": "2026-12-16T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T03:10:04+00:00",
- "maj": "2026-12-16T08:59:51+00:00"
+ "maj": "2026-12-16T09:00:20+00:00"
 }
