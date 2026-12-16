@@ -1,0 +1,116 @@
+{
+ "id": "JC-AUTO-0037",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi ne pas rester prisonnier ?",
+ "source": "sources_externes/auto/CWRBBe0wJoA.mp4",
+ "source_id": "CWRBBe0wJoA",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   29.97,
+   33.96
+  ],
+  [
+   34.42,
+   43.22
+  ],
+  [
+   43.72,
+   46.0
+  ],
+  [
+   46.4,
+   53.18
+  ],
+  [
+   54.14,
+   62.8
+  ],
+  [
+   64.06,
+   69.61
+  ]
+ ],
+ "texte_ouverture": "Conscience divine",
+ "mots": "donnees/transcriptions/CWRBBe0wJoA.json",
+ "ambiance": "espoir",
+ "legende": "Jésus libère nos âmes 🌟",
+ "commentaire": "Vous sentez-vous parfois prisonnier de vos douleurs ? Jésus vous libère. Suivez notre page pour découvrir comment vivre pleinement la liberté qu'Il offre.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #liberté",
+ "corrections": [
+  [
+   "bouleur",
+   "douleur"
+  ],
+  [
+   "sublime",
+   "sublime"
+  ],
+  [
+   "conscience que dieu élève",
+   "conscience que Dieu élève"
+  ],
+  [
+   "il n'est plus conscient de douleurs qu'il a",
+   "il n'est plus conscient des douleurs qu'il a"
+  ],
+  [
+   "cette conscience que Dieu élève plus grand que ce que je vis",
+   "cette conscience que Dieu élève, plus grande que ce que je vis"
+  ]
+ ],
+ "texte_final": "Ce matin, on va prier contre deux formes de prison. On imagine donc Paul est en prison, Paul est en prison avec Silas, et là, il n'est plus conscient des douleurs qu'il a Il n'est plus conscient de la souffrance qu'on lui a fait sublime Il n'est plus conscient de sa condition. Il n'est même pas conscient, il n'est plus conscient et il va honorer Dieu au-delà de sa douleur Donc cette conscience que Dieu élève, plus grande que ce que je vis c'est un grand acteur.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Ce matin, on va prier contre deux formes de prison. » (10 mots)"
+   },
+   "clarté": {
+    "note": 7,
+    "justification": "3 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "1 repère(s) de vie concrète, 3 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "36 s, 2.4 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.1,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

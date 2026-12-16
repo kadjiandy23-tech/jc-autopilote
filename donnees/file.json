@@ -4414,5 +4414,38 @@
   },
   "prevision": 0.0,
   "creneau": "2026-12-16T18:00:00+00:00"
+ },
+ {
+  "id": "JC-AUTO-0037",
+  "titre": "Pourquoi ne pas rester prisonnier ?",
+  "statut": "fiche",
+  "legende": "Jésus libère nos âmes 🌟",
+  "commentaire": "Vous sentez-vous parfois prisonnier de vos douleurs ? Jésus vous libère. Suivez notre page pour découvrir comment vivre pleinement la liberté qu'Il offre.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #liberté",
+  "source_id": "CWRBBe0wJoA",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 30.0,
+  "v": 1,
+  "ouvre_question": false,
+  "notation": {
+   "moyenne": 6.1,
+   "notes": {
+    "accroche": 6,
+    "clarté": 7,
+    "utilité concrète": 8,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 4,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+   ]
+  },
+  "statut_le": "2026-12-16T12:48:26+00:00"
  }
 ]

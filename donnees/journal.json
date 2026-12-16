@@ -1,135 +1,5 @@
 [
  {
-  "t": "2026-12-15T19:34:45+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T19:36:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'argent n'est pas la clé? » écarté par la relecture : Le texte contient plusieurs incohérences de sens, des phrases incomplètes et des répétitions qui nuisent à la clarté. Il ne respecte pas le principe de sens complet et ne forme pas un message clair et cohérent."
- },
- {
-  "t": "2026-12-15T19:39:27+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T19:39:29+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0022 « COMMENT HONORER PARENTS ? » (35 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-15T19:40:16+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-15T19:40:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la discipline mène à la gloire? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T19:40:21+00:00",
-  "niveau": "info",
-  "message": "Metricool : 1 Reels Facebook, 2 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 360 publications de 4 pages concurrentes (textes longs tronqués à ~200-300 caractères)"
- },
- {
-  "t": "2026-12-15T19:41:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TE DÉCOUVRIR » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T19:43:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu es *au dessus* ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T19:57:05+00:00",
-  "niveau": "info",
-  "message": "Nouvelles règles du 15/12 : 4 vidéos prêtes retirées (0011, 0012, 0019, 0022), 6 gardées (notes 6,3 à 7,7/10). Fabrication de remplaçantes lancée."
- },
- {
-  "t": "2026-12-15T20:03:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CROYER QUE L'HONNEUR EST FACILE ! » écarté : 53 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T20:03:39+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T20:03:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu bloque tes portes? » écarté par la relecture : Le texte contient des phrases incomplètes, des erreurs de ponctuation et de syntaxe qui nuisent à la compréhension. Il ne respecte pas le principe de sens complet et présente des formulations ambiguës qui pourraient être interprétées comme des déclarations non autorisées ou des instructions non conformes à la charte."
- },
- {
-  "t": "2026-12-15T20:03:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes relations ne reflètent-elles pas ton amour pour Jésus? » écarté par la relecture : Le texte ne respecte pas la règle du sens complet et de la cohérence narrative. La première phrase est grammaticalement confuse et difficilement compréhensible seule sans le contexte oral manquant. De plus, la dernière phrase est une question rhétorique inachevée qui ne forme pas une chute forte ni un message clair en soi ; elle coupe l'idée en plein vol. Enfin, la mention explicite du nom du pasteur dans la citation (« merci d'être passé par le Pasteur Sanogo ») peut être perçue comme une promotion personnelle ou un lien de dépendance à la personne plutôt qu'à Dieu, ce qui s'écarte de l'objectif de centrage exclusif sur Jésus et de la vie réelle quotidienne sans appât."
- },
- {
-  "t": "2026-12-15T20:07:05+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T20:07:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la gloire dépend de l'honneur » écarté par la relecture : Le texte contient une référence explicite à l'enfer ('tu vas à l'enfer'), ce qui relève du ton de menace/terreur souvent associé aux passages de délivrance ou de jugements, et qui ne correspond pas à la posture d'encouragement, de vie réelle positive et de douceur envers Jésus prônée par la charte pour les Reels. De plus, la structure est un peu confuse (question rhétorique non résolue clairement dans l'extrait) et le lien explicite avec Jésus (le nom) est absent, ce qui viole la règle de relier explicitement le message à Jésus."
- },
- {
-  "t": "2026-12-15T20:07:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TROP PENSER ? » écarté par la relecture : Le texte est incohérent et ne forme pas un message clair. Il mélange une question rhétorique sur un 'frère' qui dit non, une allusion confuse à la résurrection de Lazare (en disant que Marie et Marthe sont les 'seuls de Lazare' au lieu de sœurs) et une affirmation théologique erronée et non biblique selon laquelle la résurrection de Jésus serait due à Marie. De plus, la phrase initiale est coupée et sans contexte, violant la règle du sens complet."
- },
- {
-  "t": "2026-12-15T20:08:16+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T20:08:17+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0023 « Pourquoi la source n'est pas en vous ? » (26 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-15T20:08:23+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T20:09:25+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0024 « Pourquoi Jésus ne fait pas de miracles ici? » (33 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-15T20:09:26+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 4 fiche(s) en 52 min · IA : openai/gpt-oss-20b ×37 (1 s), qwen/qwen3.8-27b ×15 (1 s), openai/gpt-oss-120b ×7 (2 s)"
- },
- {
-  "t": "2026-12-15T20:11:44+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » monté (31 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T20:14:11+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0022 « COMMENT HONORER PARENTS ? » monté (35 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T20:15:20+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0023 : montage refusé (contrôle algorithme : image trop compressée (1.4 Mbit/s) ; image figée 20 s sur 26 s)"
- },
- {
-  "t": "2026-12-15T20:17:48+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0024 « Pourquoi Jésus ne fait pas de miracles ici? » monté (32 s) et mis en ligne"
- },
- {
   "t": "2026-12-15T20:20:07+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 7 vidéo(s) disponible(s) pour 8 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1495,8 +1365,138 @@
   "message": "« POURQUOI TU TE CACHES POUR PÉCHER ? » envoyée il y a 26 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
  },
  {
+  "t": "2026-12-16T11:35:31+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T11:35:33+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-16T11:36:33+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SAN (114 min)"
+ },
+ {
   "t": "2026-12-16T12:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-16T12:01:01+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SANOGO | Matinale de prière"
+ },
+ {
+  "t": "2026-12-16T12:01:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT AU LIEU DE DEMANDER À DIEU ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:01:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'Amalek te fait-il perdre espoir ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:05:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes amis te trahissent-ils ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:05:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu cherches l'argent au lieu de Dieu ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:17:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER SA VISION ? » écarté par la relecture : Présence de termes inappropriés issus d'une mauvaise transcription (\"fils de l'enfoir\") et mélange de propos nécessitant un nettoyage plus rigoureux pour s'adapter à la charte chrétienne et garder la dignité du message."
+ },
+ {
+  "t": "2026-12-16T12:17:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT CONSIDÈRES-TU TON ROI ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T12:17:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qu'est-ce que tu cherches vraiment ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:34:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE MEPRISER » écarté : 39 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T12:37:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PRIÈRES SONT-ELLES SILENCIEUSES ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-16T12:37:50+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:37:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'esprit de Jésus console-t-il l'âme? » écarté par la relecture : Le texte contient plusieurs erreurs de transcription (ex. \"restore\" → \"restaurer\", \"hôtels\" → \"ennemis\", \"Mâdien\" → \"Médien\"). De plus, la phrase « renverse tous types d'hôtels » est incohérente et ne respecte pas le sens complet requis. En l’état, le segment ne respecte pas la charte éditoriale."
+ },
+ {
+  "t": "2026-12-16T12:37:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE COURIR APRÈS L'ARGENT ! » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:39:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu appelles un homme père ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:39:59+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:40:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PRIER VAINEMENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T12:40:24+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:41:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T12:41:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « TU COMPRENDS ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-16T12:48:13+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:48:19+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:48:24+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T12:48:26+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » (36 s, 0 corrections écartées)"
  }
 ]

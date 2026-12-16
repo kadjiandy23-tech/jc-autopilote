@@ -250,6 +250,30 @@
    [
     229.48,
     234.55
+   ],
+   [
+    29.97,
+    33.96
+   ],
+   [
+    34.42,
+    43.22
+   ],
+   [
+    43.72,
+    46.0
+   ],
+   [
+    46.4,
+    53.18
+   ],
+   [
+    54.14,
+    62.8
+   ],
+   [
+    64.06,
+    69.61
    ]
   ]
  },
@@ -644,7 +668,8 @@
  "fb_1719082949667922": {
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/",
+  "epuise": true
  },
  "fb_1463360635369374": {
   "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
@@ -719,17 +744,20 @@
  "fb_1701655471410670": {
   "titre": "N'OUBLIE PAS QUI EST À TES CÔTÉS !",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/",
+  "epuise": true
  },
  "fb_1709047427338141": {
   "titre": "DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1709047427338141/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1709047427338141/",
+  "epuise": true
  },
  "fb_1708557240720493": {
   "titre": "COMMENT PASSER DU MANQUE À L’ABONDANCE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708557240720493/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708557240720493/",
+  "epuise": true
  },
  "fb_1709684770607740": {
   "titre": "COMMENT TRIOMPHER DE CES 3 VOLEURS DE GRÂCES ?",
@@ -834,7 +862,8 @@
  "fb_1721062166136667": {
   "titre": "C'EST QUOI LA VRAIE ABONDANCE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1721062166136667/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1721062166136667/",
+  "epuise": true
  },
  "fb_1694919652084252": {
   "titre": "QUI EST TON VÉRITABLE PÈRE ?",
@@ -845,5 +874,10 @@
   "titre": "POURQUOI DIEU REGARDE AU COEUR ?",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701530201423197/"
+ },
+ "fb_28902133222822058": {
+  "titre": "Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SANOGO | Matinale de prière",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/28902133222822058/"
  }
 }
