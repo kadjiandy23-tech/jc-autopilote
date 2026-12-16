@@ -1,0 +1,152 @@
+{
+ "id": "JC-AUTO-0028",
+ "format": "extrait_avatar",
+ "titre": "QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   152.22,
+   156.88
+  ],
+  [
+   119.33,
+   123.72
+  ],
+  [
+   90.87,
+   98.66
+  ],
+  [
+   99.68,
+   108.34
+  ],
+  [
+   108.34,
+   113.98
+  ],
+  [
+   114.1,
+   119.0
+  ],
+  [
+   124.08,
+   131.03
+  ]
+ ],
+ "texte_ouverture": "Tu dis que tu *aimes* Dieu ?",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "Jésus regarde ton cœur, pas tes paroles. ✝️",
+ "commentaire": "Est-ce que tes choix quotidiens prouvent que Dieu est ta priorité absolue ? Abonne-toi pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
+ "corrections": [
+  [
+   "abel croyaient en dieu",
+   "Abel croyait en Dieu"
+  ],
+  [
+   "cayet",
+   "Caïn"
+  ],
+  [
+   "le mot cabade",
+   "le mot hébreu kavod"
+  ],
+  [
+   "le mot timao",
+   "le verbe grec timao"
+  ],
+  [
+   "plus petitment",
+   "plus précisément"
+  ],
+  [
+   "au nord dieu",
+   "honorer Dieu"
+  ],
+  [
+   "ça fait du dieu",
+   "quand tu honoreras Dieu"
+  ],
+  [
+   "en life",
+   "dans ta vie"
+  ],
+  [
+   "Comment il pense, comment les gens qui ne donnent pas de grandes valeurs à Dieu pas, que Dieu peut tout. dit quelle est l'importance, quelle est la considération que tu donnes à Dieu dans ton cœur.",
+   "Comment pensent les gens qui ne donnent pas une grande valeur à Dieu ? C'est quelle est l'importance, quelle est la considération que tu donnes à Dieu dans ton cœur."
+  ],
+  [
+   "Abel croyait en Dieu Mais Caïn donnait plus de valeur à lui et à sa famille qu'à Dieu.",
+   "Abel croyait en Dieu, mais Caïn donnait plus de valeur à lui et à sa famille qu'à Dieu."
+  ],
+  [
+   "Et Abel donnait plus de valeur parce que le mot hébreu kavod comme je l'ai expliqué précédemment dans la version dans le grec, c'est le verbe grec timao C'est encore plus, c'est plus précisément on va dire fixer le prix.",
+   "Et Abel donnait de la valeur, parce que le mot hébreu kavod, comme je l'ai expliqué, ou dans le grec, c'est le verbe grec timao. C'est plus précisément on va dire fixer le prix."
+  ],
+  [
+   "Donc quand je te dis, on va dire honorer Dieu quand tu honoreras Dieu t'entends dire, valorise.",
+   "Donc quand je te dis d'honorer Dieu, quand tu honoreras Dieu, entends bien : valorise."
+  ],
+  [
+   "Et ça, c'est pas la bouche, c'est pas, oh tu sais, j'ai t'aime plus que tout, j'ai t'aime plus que tout.",
+   "Et ça, ce n'est pas par la bouche, ce n'est pas : oh tu sais, je t'aime plus que tout, je t'aime plus que tout."
+  ],
+  [
+   "Non, tu vas voir ça dans ta vie Tu vas voir ça dans ta vie",
+   "Non, tu vas voir ça dans ta vie. Tu vas voir ça dans ta vie."
+  ]
+ ],
+ "texte_final": "Comment pensent les gens qui ne donnent pas une grande valeur à Dieu ? C'est quelle est l'importance, quelle est la considération que tu donnes à Dieu dans ton cœur. Abel croyait en Dieu, mais Caïn donnait plus de valeur à lui et à sa famille qu'à Dieu. Et Abel donnait de la valeur, parce que le mot hébreu kavod, comme je l'ai expliqué, ou dans le grec, c'est le verbe grec timao. C'est plus précisément on va dire fixer le prix. Fixer le prix. Donc quand je te dis d'honorer Dieu, quand tu honoreras Dieu, entends bien : valorise. Et ça, ce n'est pas par la bouche, ce n'est pas : oh tu sais, je t'aime plus que tout, je t'aime plus que tout. Non, tu vas voir ça dans ta vie. Tu vas voir ça dans ta vie.",
+ "etiquettes": {
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « Comment pensent les gens qui ne donnent pas une grande valeur à Dieu ? » (14 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "10 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "2 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "4 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "43 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.6,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

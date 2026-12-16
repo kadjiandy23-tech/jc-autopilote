@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:27:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI L'ARGENT TE PIÈGE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:27:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CHANGER TA PRIÈRE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:27:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu n'arrives pas à avancer ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:27:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter le poids de la famille ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:27:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu tournes en rond dans ta vie » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:31:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI EST PRISONNIER ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-15T15:31:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « TU ES AU-DESSUS DE TOUT ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:31:44+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » (31 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-15T15:35:51+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE CONFONDRE SACRIFICE ET OBÉISSANCE ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-16T00:28:28+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0027 « ARRÊTE DE DOUTER ! » (42 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T00:33:53+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T00:33:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE T'OUBLIER ! » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T00:34:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LA PEUR VA CHANGER DE CAMP ? » écarté par la relecture : Le texte contient des déclarations prophétiques (« je vois Madian et Amalek s'enfuir », « je vois même les fils de l'Orient perdre le Nord ») ainsi qu'une invocation directe sous forme de prière prophétique (« Oh esprit de Dieu, viens et souffle un vent de restauration »), ce qui est explicitement interdit par la règle : « interdits : passages de délivrance, prophéties ou déclarations (« je déclare… », « au nom de Jésus, reçois… ») »."
+ },
+ {
+  "t": "2026-12-16T00:35:13+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T00:35:53+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 4T9_c-EDgek (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T00:40:25+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T00:40:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE MINIMISER TA FOI ! » écarté par la notation : Jésus absent (Première phrase longue (17 mots) : l'idée arrive tard.; La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).)"
+ },
+ {
+  "t": "2026-12-16T00:40:45+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » (43 s, 0 corrections écartées)"
  }
 ]
