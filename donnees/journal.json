@@ -1,48 +1,8 @@
 [
  {
-  "t": "2026-12-15T18:07:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE… ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:13:57+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T18:14:06+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0020 « ARRÊTE DE TE SENTIR LIMITÉ ! » (33 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-15T18:14:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE MARQUER L'EGO ! » écarté par la relecture : Le texte manque de sens complet et de cohérence narrative. Il commence par une métaphore inexpliquée ('barreau de la prison'), enchaîne sur une instruction vague ('rien ne doit se tourner autour de l'ego') sans lien explicite avec Jésus, puis bascule brutalement sur le récit des plaies d'Égypte (grenouilles) de manière décousue et répétitive. La fin est abrupte et ne forme pas une chute forte. De plus, l'absence de lien explicite avec Jésus-Christ dans l'extrait ou la légende proposée viole la règle absolue de relier le message à Jésus. Le sujet (plaies d'Égypte) est biblique mais traité ici de façon confuse, sans application claire à la vie réelle (argent, travail, famille, etc.) demandée par la charte."
- },
- {
-  "t": "2026-12-15T18:19:26+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T18:19:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE SOUFFRIR POUR DES CHANTS! » écarté par la relecture : Le texte présente des incohérences et un manque de clarté dans la transcription finale ('il a honoré et puis a chanté honneur Dieu dans tes prières. Mais il a la prière et puis a l'honneur. Ok? honneur Dieu Voilà'), ce qui nuit au sens complet et à la fluidité exigés pour un Reel à fort impact."
- },
- {
-  "t": "2026-12-15T18:19:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T18:21:50+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T18:21:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'attention est un honneur? » écarté par la relecture : Le texte contient des répétitions inutiles, des phrases incomplètes et des erreurs de ponctuation qui compromettent le sens complet et la clarté. Il ne respecte pas entièrement la charte éditoriale qui exige un sens complet et une formulation correcte sans ambiguïté."
  },
  {
   "t": "2026-12-15T18:23:57+00:00",
@@ -1498,5 +1458,45 @@
   "t": "2026-12-16T03:27:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » (33 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T03:27:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU AU QUOTIDIEN ? » écarté par la relecture : La transcription comporte des erreurs majeures et incompréhensibles à la fin (\"rien n'assauta la brasse-chlorine\") qui altèrent le sens complet exigé par la charte."
+ },
+ {
+  "t": "2026-12-16T03:27:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté : deux phrases se chevauchent"
+ },
+ {
+  "t": "2026-12-16T03:27:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T03:27:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi es-tu limité par ton passé ? » écarté par la relecture : L'extrait aborde le thème des liens de sang, des liens de souche et de délivrance (« délivre-moi de la colère, délivre-moi de toutes ces choses »). Bien que le pasteur parle ici de prière, les mentions de « liens de sang » et « liens de souche / autels » frôlent ou tombent dans le domaine des prières de délivrance de liens ancestraux, ce qui est formellement interdit par la règle : « interdits : passages de délivrance, prophéties ou déclarations ». De plus, le sens global reste confus et inachevé."
+ },
+ {
+  "t": "2026-12-16T03:28:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T03:28:06+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 4/5 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-16T03:28:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 4 fiche(s) en 41 min · IA : gemini-flash-lite-latest ×47 (3 s), nvidia/nemotron-3-ultra-550b-a55b:free ×3 (140 s), qwen/qwen3.8-27b ×2 (1 s), openai/gpt-oss-120b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-16T03:30:34+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0031 « Pourquoi tu cherches l'argent au lieu de chercher Dieu ? » monté (27 s) et mis en ligne"
  }
 ]
