@@ -1505,7 +1505,7 @@
  {
   "id": "JC-AUTO-0016",
   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
   "commentaire": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -1518,8 +1518,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": -0.0,
-  "v": 3,
-  "statut_le": "2026-12-16T00:00:16+00:00",
+  "v": 4,
+  "statut_le": "2026-12-16T02:11:40+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0016_v2_compresse.mp4",
   "duree": 24.7,
@@ -1639,8 +1639,7 @@
   },
   "prevision": 0.899,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
-  "creneau": "2026-12-16T18:00:00+00:00"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
  {
   "id": "JC-AUTO-0017",
@@ -2913,7 +2912,7 @@
  {
   "id": "JC-AUTO-0029",
   "titre": "ARRÊTE DE TE DÉCOURAGER !",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Vive Jésus 🤙",
   "commentaire": "Pourquoi te laisser abattre ? Suivez-nous pour trouver l'espérance en Jésus !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -2922,7 +2921,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 843.7,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.8,
@@ -2943,7 +2942,7 @@
     "Débit lent (1.2 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-16T02:11:29+00:00",
+  "statut_le": "2026-12-16T02:11:40+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0029_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@5ada8cf771d3a1f3f0eda6bddf54e44c9b59af00/JC-AUTO-0029_apercu.mp4",
@@ -3089,7 +3088,9 @@
     }
    ],
    "le": "2026-12-16T02:11:29+00:00"
-  }
+  },
+  "prevision": 0.83,
+  "creneau": "2026-12-16T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0030",
