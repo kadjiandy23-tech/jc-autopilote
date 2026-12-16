@@ -1101,13 +1101,13 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 66.4,
-  "v": 4,
-  "statut_le": "2026-12-16T00:00:16+00:00",
-  "images_ambigues": 1,
+  "v": 5,
+  "statut_le": "2026-12-16T07:20:33+00:00",
+  "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0013_v2_compresse.mp4",
-  "duree": 24.7,
+  "duree": 24.8,
   "algorithme": {
-   "score": 89,
+   "score": 92,
    "criteres": [
     {
      "groupe": "Qualité",
@@ -1118,14 +1118,14 @@
     {
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
-     "etat": "moyen",
-     "detail": "2.8 Mbit/s"
+     "etat": "ok",
+     "detail": "4.0 Mbit/s"
     },
     {
      "groupe": "Qualité",
      "critere": "Son clair et assez fort",
      "etat": "ok",
-     "detail": "volume moyen -16 dB"
+     "detail": "volume moyen -17 dB"
     },
     {
      "groupe": "Qualité",
@@ -1143,7 +1143,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 75/255"
+     "detail": "luminosité 57/255"
     },
     {
      "groupe": "Rétention",
@@ -1215,14 +1215,41 @@
      "groupe": "Pénalités évitées",
      "critere": "Aucune image pouvant être signalée",
      "etat": "moyen",
-     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
+     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "moyen",
+     "detail": "25.2 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "5 changement(s) de plan, soit 12.1/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « Jésus a dit,… » · fin « …faire du mal. »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
+     "info": true
     }
    ],
-   "le": "2026-12-15T18:51:51+00:00"
+   "le": "2026-12-16T07:20:24+00:00"
   },
   "prevision": 0.899,
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67424e53ae25d7b34e6fd2bf49e3eceb4c0f9870/JC-AUTO-0013_v2_apercu.mp4",
-  "remonter": true,
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@89c6ca961bc99dbf398d56041d6fd85689d5d2a9/JC-AUTO-0013_v2_apercu.mp4",
   "ouvre_question": true,
   "creneau": "2026-12-16T12:00:00+00:00"
  },
