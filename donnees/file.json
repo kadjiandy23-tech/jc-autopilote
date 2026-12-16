@@ -1663,7 +1663,7 @@
  {
   "id": "JC-AUTO-0018",
   "titre": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Quand le découragement s'installe, tourne les yeux vers Jésus.",
   "commentaire": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton appui sûr. Suis Jeune Chrétien pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -1676,8 +1676,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 242.4,
-  "v": 4,
-  "statut_le": "2026-12-16T02:08:32+00:00",
+  "v": 5,
+  "statut_le": "2026-12-16T02:15:05+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_v2_compresse.mp4",
   "duree": 29.7,
@@ -1798,7 +1798,8 @@
   "prevision": 0.923,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
+  "creneau": "2026-12-16T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0019",
@@ -2912,7 +2913,7 @@
  {
   "id": "JC-AUTO-0029",
   "titre": "ARRÊTE DE TE DÉCOURAGER !",
-  "statut": "programmee",
+  "statut": "rejetee",
   "legende": "Vive Jésus 🤙",
   "commentaire": "Pourquoi te laisser abattre ? Suivez-nous pour trouver l'espérance en Jésus !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -2921,7 +2922,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 843.7,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.8,
@@ -2942,7 +2943,7 @@
     "Débit lent (1.2 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-16T02:11:40+00:00",
+  "statut_le": "2026-12-16T02:15:05+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0029_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@5ada8cf771d3a1f3f0eda6bddf54e44c9b59af00/JC-AUTO-0029_apercu.mp4",
@@ -3090,12 +3091,12 @@
    "le": "2026-12-16T02:11:29+00:00"
   },
   "prevision": 0.83,
-  "creneau": "2026-12-16T18:00:00+00:00"
+  "raison": "Retirée au contrôle humain du 16/12 : question d'ouverture confuse (transcription incohérente), légende faible"
  },
  {
   "id": "JC-AUTO-0030",
   "titre": "POURQUOI LA PRIÈRE NE SUFFIT-ELLE PAS ?",
-  "statut": "montee",
+  "statut": "rejetee",
   "legende": "Jésus guérit ce que le monde ignore. 🕊️",
   "commentaire": "La drogue est souvent le symptôme d'une douleur profonde. Jésus voit ce que les yeux ne voient pas. Suivez-nous pour des paroles qui touchent le cœur.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -3104,7 +3105,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1390.8,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.4,
@@ -3123,7 +3124,7 @@
     "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-16T02:13:44+00:00",
+  "statut_le": "2026-12-16T02:15:05+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0030_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@fd76f600ded488a8a401a92d6992e631e7c4e6dd/JC-AUTO-0030_apercu.mp4",
@@ -3270,6 +3271,7 @@
    ],
    "le": "2026-12-16T02:13:44+00:00"
   },
-  "prevision": 0.83
+  "prevision": 0.83,
+  "raison": "Retirée au contrôle humain du 16/12 : sujet sensible (abus sur enfants) traité de façon confuse"
  }
 ]

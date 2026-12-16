@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:30:00+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : MÊME L'ARGENT NE PEUT PAS ACHETER ÇA !"
- },
- {
   "t": "2026-12-15T16:30:01+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : TU COMPTES SUR QUI DANS LA VIE ?"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:13:44+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0030 « POURQUOI LA PRIÈRE NE SUFFIT-ELLE PAS ? » monté (31 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T02:15:05+00:00",
+  "niveau": "info",
+  "message": "Contrôle du 16/12 : 0029 et 0030 (plan B sans IA) retirées ; 0018 « Comment reconnaître ce qui vole ta joie ? » reprend 18:00."
  }
 ]
