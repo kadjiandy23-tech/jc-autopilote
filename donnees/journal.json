@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:58:58+00:00",
-  "niveau": "alerte",
-  "message": "JC-AUTO-0018 : nouveau format impossible (Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUT) → l'ancienne version est gardée"
- },
- {
   "t": "2026-12-15T19:03:19+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 100 %"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T07:05:03+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (13 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-16T07:18:43+00:00",
+  "niveau": "info",
+  "message": "16/12 : toutes les vidéos passent en plein écran (décision de l'utilisateur) ; 0028, 0031 et 0032 (cadre rouge) seront refaites en plein écran à la même place."
  }
 ]

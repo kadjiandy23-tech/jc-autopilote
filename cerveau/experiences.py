@@ -22,7 +22,7 @@ VARIABLES = {
     # Données réelles (Metricool, oct-nov 2026) : temps moyen regardé ~9 s quelle que soit la durée → on ne teste
     # plus les vidéos longues (60-80 s), le public décroche avant.
     "duree": ["courte (30-45 s)", "moyenne (45-60 s)"],
-    "format_visuel": ["cadre rouge", "plein écran"],
+    "format_visuel": ["plein écran"],  # 16/12 : cadre rouge abandonné (364 vues en plein écran contre 190-245)
     "legende": ["question sur une situation vécue", "affirmation forte", "mini-histoire"],
 }
 BORNES_DUREE = {"courte (30-45 s)": (24, 47), "moyenne (45-60 s)": (43, 63), "longue (60-80 s)": (58, 85)}

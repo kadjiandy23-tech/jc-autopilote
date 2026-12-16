@@ -192,7 +192,7 @@ def crop_ratio(w, h, r):
 def build(cfg_path):
     global SUB_CX, SUB_Y, SUB_W
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
-    plein = cfg.get("format_visuel") == "plein écran"   # pasteur en grand, sans cadre rouge, logo + avatar (15/12)
+    plein = True   # 16/12, décision de l'utilisateur : TOUTES les vidéos en plein écran (pasteur en grand, logo + avatar), plus de cadre rouge
     if plein:
         SUB_CX, SUB_Y, SUB_W = 400, 1290, 640  # à gauche de l'avatar (coin bas-droit), au-dessus de l'interface
     ident = cfg["id"]

@@ -158,8 +158,7 @@
   "note": "Make : vérifié le 15/12 (16/1000 utilisés, renouvellement le 14). Metricool : 20 posts/mois répartis par la tâche du matin. IA : quotas par jour/minute, cascade Gemini → Groq → OpenRouter (gratuit) → IA locale. GitHub Actions : illimité (dépôt public)."
  },
  "formats_visuels": {
-  "plein écran": 0.75,
-  "cadre rouge": 0.25
+  "plein écran": 1.0
  },
- "formats_visuels_note": "15/12 : plein écran (logo + avatar, sans cadre rouge) par défaut ; 25 % cadre rouge en témoin. À revoir au bilan du 22/12."
+ "formats_visuels_note": "16/12 : décision de l'utilisateur, 100 % plein écran (logo + avatar). Cadre rouge abandonné : 15/12, plein écran 364 vues contre 190-245 au cadre rouge."
 }
