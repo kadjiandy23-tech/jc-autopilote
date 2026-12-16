@@ -4594,5 +4594,40 @@
    "le": "2026-12-16T12:51:49+00:00"
   },
   "prevision": 0.0
+ },
+ {
+  "id": "JC-AUTO-0038",
+  "titre": "Pourquoi le roi est votre guide?",
+  "statut": "fiche",
+  "legende": "Le Roi Jésus guide nos vies 🌟",
+  "commentaire": "Vous sentez-vous guidé par la souveraineté de Jésus dans votre quotidien? Suivez la Page pour plus d'inspiration.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #spiritualité",
+  "source_id": "fb_1181715817770862",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 4303.5,
+  "v": 1,
+  "ouvre_question": false,
+  "notation": {
+   "moyenne": 5.3,
+   "notes": {
+    "accroche": 6,
+    "clarté": 8,
+    "utilité concrète": 3,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 6,
+    "originalité": 7,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…).",
+    "Débit lent (1.0 mots/s) : risque de décrochage."
+   ]
+  },
+  "statut_le": "2026-12-16T14:32:24+00:00"
  }
 ]

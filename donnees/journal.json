@@ -1,95 +1,5 @@
 [
  {
-  "t": "2026-12-15T20:21:59+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT PASSER DU MANQUE À L’ABONDANCE ?"
- },
- {
-  "t": "2026-12-15T20:24:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi vous tournez en rond ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T20:26:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VIVRE DANS LA PEUR ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T20:28:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE PRIER POUR L'ARGENT ! » écarté (durée 46 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T20:39:07+00:00",
-  "niveau": "info",
-  "message": "Contrôle : 0021 (début coupé) et 0024 (promesse de miracles, hors charte) retirées. Notation renforcée : bloque désormais miracle/délivrance/sorcellerie dans titre ou légende, et pénalise un début coupé."
- },
- {
-  "t": "2026-12-15T20:44:30+00:00",
-  "niveau": "info",
-  "message": "Règle du 15/12 : chaque vidéo doit s'ouvrir sur une question prononcée par le pasteur. 0013 remontée avec sa question ; 0014, 0015, 0016, 0018 en réserve (publiées seulement si aucune vidéo conforme n'est prête)."
- },
- {
-  "t": "2026-12-15T20:44:55+00:00",
-  "niveau": "erreur",
-  "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
- },
- {
-  "t": "2026-12-15T20:49:54+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1692183065691244 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T20:50:47+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
-  "t": "2026-12-15T20:53:26+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 89 %"
- },
- {
-  "t": "2026-12-15T20:55:04+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-15T20:55:15+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : COMMENT TRIOMPHER DE CES 3 VOLEURS DE GRÂCES ? (8 min)"
- },
- {
-  "t": "2026-12-15T20:58:11+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT TRIOMPHER DE CES 3 VOLEURS DE GRÂCES ?"
- },
- {
-  "t": "2026-12-15T21:00:31+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1695244722051745 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T21:02:32+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1716498353259715 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T21:04:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu demandes l'argent à Dieu ? » écarté (durée 43 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T21:19:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE SEMER ? » écarté : 25 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T21:29:00+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T21:31:01+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1717555723153978 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1408,95 @@
   "t": "2026-12-16T13:30:11+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (13:30)"
+ },
+ {
+  "t": "2026-12-16T13:32:16+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T13:32:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-16T13:33:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : FLAMME MATINALE | Pst Mohammed SANOGO | 04/12/2026 (98 min)"
+ },
+ {
+  "t": "2026-12-16T13:58:18+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : FLAMME MATINALE | Pst Mohammed SANOGO | 04/12/2026"
+ },
+ {
+  "t": "2026-12-16T14:00:27+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T14:00:45+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1692183065691244 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T14:02:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu es différent ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T14:03:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-16T14:29:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la gloire vous attend? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T14:29:45+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T14:29:46+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'esprit de Jésus console-t-il ? » écarté par la relecture : Le texte contient des éléments de délivrance et de déclarations prophétiques ('la peur va changer de camp', 'je vois... s'enfuir', 'je vois même...'), ce qui est explicitement interdit par les règles absolues (interdits : passages de délivrance, prophéties ou déclarations). De plus, l'expression 'perdre le nord' est une erreur de transcription probable pour 'perdre le nord' (sens correct) ou une confusion avec 'perdre le fil', mais surtout le contenu théologique viole la charte en utilisant un langage de combat spirituel et de vision prophétique interdits."
+ },
+ {
+  "t": "2026-12-16T14:30:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton père spirituel ne te connaît‑t‑il pas ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T14:30:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI la peur nous envahit ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T14:30:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « EST‑CE QUE TU HONORES VRAIMENT DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T14:31:05+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T14:31:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi Jésus guérit-il? » écarté par la relecture : Le texte contient des appels à la guérison miraculeuse et des références à la 'matinale de miracle', ce qui relève de la délivrance et des déclarations de miracles, interdits par la charte. De plus, il ne respecte pas le critère de sens complet et comporte plusieurs incohérences de syntaxe."
+ },
+ {
+  "t": "2026-12-16T14:32:23+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T14:32:24+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0038 « Pourquoi le roi est votre guide? » (34 s, 0 corrections écartées)"
  }
 ]

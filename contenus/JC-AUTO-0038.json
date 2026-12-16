@@ -1,0 +1,95 @@
+{
+ "id": "JC-AUTO-0038",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi le roi est votre guide?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4303.54,
+   4309.11
+  ],
+  [
+   4309.43,
+   4323.82
+  ],
+  [
+   4323.82,
+   4330.6
+  ],
+  [
+   4330.6,
+   4337.49
+  ]
+ ],
+ "texte_ouverture": "Roi *souverain*",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "espoir",
+ "legende": "Le Roi Jésus guide nos vies 🌟",
+ "commentaire": "Vous sentez-vous guidé par la souveraineté de Jésus dans votre quotidien? Suivez la Page pour plus d'inspiration.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #spiritualité",
+ "corrections": [
+  [
+   "je vois le roi dans sa souveraineté. je vois le roi régner sur son trône et le paix. je vois le roi plier de son éclat. je vois le roi dans sa souveraineté.",
+   "Je vois le roi dans sa souveraineté. Je vois le roi régner sur son trône et la paix. Je vois le roi briller de son éclat. Je vois le roi dans sa souveraineté."
+  ]
+ ],
+ "texte_final": "Je vois le roi dans sa souveraineté. Je vois le roi régner sur son trône et la paix. Je vois le roi briller de son éclat. Je vois le roi dans sa souveraineté.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Je vois le roi dans sa souveraineté. » (7 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "34 s, 1.0 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 25 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.3,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit lent (1.0 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
