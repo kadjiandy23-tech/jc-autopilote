@@ -470,7 +470,8 @@
     236.93
    ]
   ],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1716498353259715/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1716498353259715/",
+  "epuise": true
  },
  "fb_1699935218249362": {
   "titre": "LE TYPE DE PRIÈRE QUI FAIT VIVRE L'ILLIMITÉ DE DIEU",
@@ -592,9 +593,45 @@
  },
  "fb_1717555723153978": {
   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
-  "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1717555723153978/",
-  "epuise": true
+  "utilise": [
+   [
+    4.35,
+    6.57
+   ],
+   [
+    37.07,
+    39.34
+   ],
+   [
+    39.56,
+    42.96
+   ],
+   [
+    43.18,
+    46.68
+   ],
+   [
+    46.82,
+    49.12
+   ],
+   [
+    49.49,
+    51.75
+   ],
+   [
+    59.59,
+    64.73
+   ],
+   [
+    65.03,
+    68.45
+   ],
+   [
+    82.67,
+    85.05
+   ]
+  ],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1717555723153978/"
  },
  "fb_1719082949667922": {
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
@@ -773,28 +810,7 @@
  },
  "fb_1709061000670117": {
   "titre": "QUI SONT CEUX QUE DIEU FAIT BRILLER ?",
-  "utilise": [
-   [
-    40.13,
-    45.21
-   ],
-   [
-    47.05,
-    51.87
-   ],
-   [
-    79.93,
-    82.58
-   ],
-   [
-    82.84,
-    86.47
-   ],
-   [
-    95.67,
-    99.63
-   ]
-  ],
+  "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1709061000670117/"
  }
 }

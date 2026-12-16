@@ -1,113 +1,158 @@
 {
  "id": "JC-AUTO-0031",
  "format": "extrait_avatar",
- "titre": "QU'EST-CE QUI VOLE TA JOIE ?",
- "source": "sources_externes/auto/fb_1708557240720493.mp4",
- "source_id": "fb_1708557240720493",
+ "titre": "Pourquoi tu cherches l'argent au lieu de chercher Dieu ?",
+ "source": "sources_externes/auto/fb_1717555723153978.mp4",
+ "source_id": "fb_1717555723153978",
  "structure": "paroles fortes",
  "segments": [
   [
-   206.13,
-   208.69
+   4.35,
+   6.57
   ],
   [
-   182.92,
-   185.72
+   37.07,
+   39.34
   ],
   [
-   170.47,
-   175.38
+   39.56,
+   42.96
   ],
   [
-   175.66,
-   178.17
+   43.18,
+   46.68
   ],
   [
-   179.81,
-   182.66
+   46.82,
+   49.12
   ],
   [
-   185.86,
-   190.35
+   49.49,
+   51.75
+  ],
+  [
+   59.59,
+   64.73
+  ],
+  [
+   65.03,
+   68.45
+  ],
+  [
+   82.67,
+   85.05
   ]
  ],
- "texte_ouverture": "Comment retrouver la *joie* ?",
- "mots": "donnees/transcriptions/fb_1708557240720493.json",
- "ambiance": "espoir",
- "legende": "La présence de Jésus chasse toute tristesse. 🕊️",
- "commentaire": "La vraie joie ne dépend pas des circonstances mais de notre communion avec Jésus. Qu'est-ce qui pèse sur ton cœur aujourd'hui ? Abonne-toi pour plus de partages.",
- "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+ "texte_ouverture": "Pourquoi chercher l' *argent* ?",
+ "mots": "donnees/transcriptions/fb_1717555723153978.json",
+ "ambiance": "solennel",
+ "legende": "La vraie provision vient de Jésus, pas de l'argent. 💰",
+ "commentaire": "Jésus nous invite à placer notre confiance en Dieu et non dans les richesses matérielles. Qu'as-tu choisi de chercher aujourd'hui ? Abonne-toi pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
  "corrections": [
   [
-   "Donc quand tu vas voir le ciel,",
-   "Quand tu vas voir le ciel,"
+   "Je vous dis cela parce que chercher l'argent.",
+   "Je vous dis cela parce que vous cherchez l'argent."
   ],
   [
-   "lorsqu'on t'en value les gars, on est rayonnant de joie. pareil.",
-   "lorsqu'on t'en donne les gages, on est rayonnant de joie. Pareil."
+   "vous n'allez pas voir la force qui vous a donné.",
+   "vous n'allez pas voir la force qu'il vous a donnée."
   ],
   [
-   "ce qui ça fait, quand vous voyez Dieu souvent, ça vaut du nom d'amour.",
-   "ce que ça fait, quand vous voyez Dieu souvent, ça part d'un mouvement d'amour."
+   "Oh, cela lui pièche.",
+   "Oh, cela vous piège."
+  ],
+  [
+   "Si tu regardes l'argent que tu n'as pas, jamais tu vas oublier à Dieu.",
+   "Si tu regardes l'argent que tu n'as pas, jamais tu ne vas obéir à Dieu."
+  ],
+  [
+   "Tu peux pas être à l'arrêcher de l'argent et puis trouver Dieu.",
+   "Tu ne peux pas courir après l'argent et puis trouver Dieu."
+  ],
+  [
+   "Tout chrétien qui cherche l'argent,",
+   "Tout chrétien qui cherche l'argent"
+  ],
+  [
+   "ce père.",
+   "s'égare."
+  ],
+  [
+   "Tout de suite là.",
+   "Tout de suite."
+  ],
+  [
+   "une temple",
+   "un temple"
+  ],
+  [
+   "Dieu Je vous dis",
+   "Dieu. Je vous dis"
+  ],
+  [
+   "parce que ce qu'il fait",
+   "parce que ce qu'il fournit"
+  ],
+  [
+   "sais. Donc",
+   "sais. Donc"
   ]
  ],
- "texte_final": "comment la consécration te conduit à la gloire. La beauté, lorsqu'on t'en donne les gages, on est rayonnant de joie. Pareil. Quand tu vas voir le ciel, ce que ça fait, quand vous voyez Dieu souvent, ça part d'un mouvement d'amour. C'est comme si votre cœur sort de toute rancune. tu n'as plus de tristesse devant sa face. La gloire, ceux qui vont vivre, ils seront heureux. La gloire donne de bonheur. C'est ce qui arrive.",
+ "texte_final": "Qu'est-ce qu'il a demandé à Dieu de pourvoir parce qu'il voulait construire un temple ? Dieu. Je vous dis cela parce que vous cherchez l'argent. Quand Dieu vous demande de faire quelque chose, vous n'allez pas voir la force qu'il vous a donnée. Vous allez commencer à regarder l'argent que vous n'avez pas. Oh, cela vous piège. Si tu regardes l'argent que tu n'as pas, jamais tu ne vas obéir à Dieu. parce que ce qu'il fournit n'est pas toujours l'argent. Tu ne peux pas courir après l'argent et puis trouver Dieu. Toute personne qui sait que cela s'enrichit, dit l'évangile, s'égare. Tout chrétien qui cherche l'argent s'égare. Ne cherchez pas l'argent. sais. Donc change ta prière. Tout de suite. T'as besoin de quoi?",
  "etiquettes": {
-  "theme": "découragement",
-  "accroche": "émotion (phrase qui touche le cœur)",
+  "theme": "argent",
+  "accroche": "phrase-choc du pasteur",
   "duree": "courte (30-45 s)",
-  "legende": "mini-histoire",
-  "format_visuel": "cadre rouge"
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
  },
- "format_visuel": "cadre rouge",
+ "format_visuel": "plein écran",
  "notation": {
   "notes": {
    "accroche": {
-    "note": 8,
-    "justification": "1re phrase : « comment la consécration te conduit à la gloire. » (8 mots)"
+    "note": 6,
+    "justification": "1re phrase : « Qu'est-ce qu'il a demandé à Dieu de pourvoir parce qu'il voulait construire un temple ? » (15 mots)"
    },
    "clarté": {
     "note": 10,
-    "justification": "8 phrases complètes ; fin nette"
+    "justification": "14 phrases complètes ; fin nette"
    },
    "utilité concrète": {
-    "note": 4,
-    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+    "note": 8,
+    "justification": "1 repère(s) de vie concrète, 4 verbe(s) d'action"
    },
    "émotion": {
-    "note": 8,
-    "justification": "3 mot(s) chargés d'émotion"
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
    },
    "Jésus au centre": {
     "note": 2,
     "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
    },
    "partageabilité": {
-    "note": 7,
-    "justification": "6 phrase(s) courte(s) citable(s)"
+    "note": 9,
+    "justification": "6 phrase(s) courte(s) citable(s) ; sujet universel"
    },
    "rythme": {
-    "note": 6,
-    "justification": "20 s, 3.8 mots/s"
+    "note": 8,
+    "justification": "27 s, 4.6 mots/s"
    },
    "originalité": {
-    "note": 6,
-    "justification": "ressemblance max avec nos 20 derniers titres : 38 %"
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
    },
    "pertinence niche": {
     "note": 10,
-    "justification": "thème « découragement » : ×2.63 chez les pages comparables"
+    "justification": "thème « argent » : ×2.16 chez les pages comparables"
    }
   },
-  "moyenne": 6.8,
+  "moyenne": 7.1,
   "faiblesses": [
-   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
-   "Aucune situation concrète de la vie active (argent, travail, famille…).",
-   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+   "Première phrase longue (15 mots) : l'idée arrive tard.",
+   "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
   ],
-  "corrections": [
-   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
-  ],
+  "corrections": [],
   "bloquant": null,
   "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
  }
