@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:29:56+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?"
- },
- {
   "t": "2026-12-15T16:29:57+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : COMMENT PASSER DU MANQUE À L’ABONDANCE ?"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:08:32+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0028 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 15:00"
+ },
+ {
+  "t": "2026-12-16T02:11:29+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0029 « ARRÊTE DE TE DÉCOURAGER ! » monté (40 s) et mis en ligne"
  }
 ]
