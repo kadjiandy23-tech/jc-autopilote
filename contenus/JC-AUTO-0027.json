@@ -1,0 +1,123 @@
+{
+ "id": "JC-AUTO-0027",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE DOUTER !",
+ "source": "sources_externes/auto/fb_1693225865586964.mp4",
+ "source_id": "fb_1693225865586964",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   48.97,
+   52.03
+  ],
+  [
+   7.85,
+   15.38
+  ],
+  [
+   15.58,
+   18.28
+  ],
+  [
+   18.52,
+   21.68
+  ],
+  [
+   21.84,
+   26.22
+  ],
+  [
+   27.46,
+   39.7
+  ],
+  [
+   39.7,
+   45.3
+  ],
+  [
+   45.36,
+   48.97
+  ]
+ ],
+ "texte_ouverture": "Dieu est avec toi !",
+ "mots": "donnees/transcriptions/fb_1693225865586964.json",
+ "ambiance": "solennel",
+ "legende": "Jésus dit : Je suis avec toi jusqu’au bout 🙏",
+ "commentaire": "Pourquoi te laisses-tu abattre ? Suivez-nous pour des encouragements quotidiens !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #espoir",
+ "corrections": [
+  [
+   "jésus a dit, je suis avec jusqu'à l'enfin du monde",
+   "Jésus a dit : Je suis avec toi jusqu'à la fin du monde."
+  ],
+  [
+   "ok chrétien qui ne dit pas dieu est avec moi",
+   "OK chrétien qui ne dit pas Dieu est avec moi"
+  ],
+  [
+   "C pour sortir des problèmes de tristesse",
+   "C pour sortir des problèmes de tristesse qui s'abattent sous ton âme"
+  ],
+  [
+   "OK chrétien qui ne dit pas Dieu est avec moi",
+   "OK, chrétien qui ne dit pas que Dieu est avec moi"
+  ],
+  [
+   "C'est papa qui a aimé moi",
+   "C'est que papa a aimé moi"
+  ]
+ ],
+ "texte_final": "Vaillant héros, mighty man, mais qu'est-ce qui fait le mighty ? C pour sortir des problèmes de tristesse qui s'abattent sous ton âme qui s'abattent sous ton âme, pour sortir du manque d'espoir, de rêve, de l'incapacité même de te mouvoir. Tu dois honorer une chose que Jésus a dit dans Mathieu 28. Jésus a dit : Je suis avec toi jusqu'à la fin du monde. OK, chrétien qui ne dit pas que Dieu est avec moi c'est-à-dire dans la galère. Honorer, ça veut dire valoriser quelque chose, élever une vérité de Dieu, c'est ça n'appelle l'honneur. Pourquoi Mahdiant sera vaincu ? Pourquoi Amalek sera vaincu ? C'est le fait que quand Dieu dit Agedon, va avec la force que tu as. C'est quelle force il a ? C'est que papa a aimé moi c'est tout. Parce qu'il lui dit, je suis avec toi et parce que je suis avec toi tu as la force, c'est ça non ?",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Vaillant héros, mighty man, mais qu'est-ce qui fait le mighty ? » (11 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "12 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "7 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "42 s, 3.8 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 10 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.3,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

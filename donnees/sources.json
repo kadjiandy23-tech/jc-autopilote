@@ -561,7 +561,8 @@
  "fb_1719082949667922": {
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/",
+  "epuise": true
  },
  "fb_1463360635369374": {
   "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
@@ -604,7 +605,8 @@
  "fb_1701655471410670": {
   "titre": "N'OUBLIE PAS QUI EST À TES CÔTÉS !",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/",
+  "epuise": true
  },
  "fb_1709047427338141": {
   "titre": "DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?",
@@ -633,7 +635,40 @@
  },
  "fb_1693225865586964": {
   "titre": "TU COMPTES SUR QUI DANS LA VIE ?",
-  "utilise": [],
+  "utilise": [
+   [
+    48.97,
+    52.03
+   ],
+   [
+    7.85,
+    15.38
+   ],
+   [
+    15.58,
+    18.28
+   ],
+   [
+    18.52,
+    21.68
+   ],
+   [
+    21.84,
+    26.22
+   ],
+   [
+    27.46,
+    39.7
+   ],
+   [
+    39.7,
+    45.3
+   ],
+   [
+    45.36,
+    48.97
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1693225865586964/"
  }
 }
