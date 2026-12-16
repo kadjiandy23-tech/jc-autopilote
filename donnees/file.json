@@ -2694,7 +2694,10 @@
    "le": "2026-12-16T02:02:57+00:00"
   },
   "prevision": 0.979,
-  "creneau": "2026-12-16T09:00:00+00:00"
+  "creneau": "2026-12-16T09:00:00+00:00",
+  "tiktok": "programme",
+  "stories": "programme",
+  "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=1745268647160859130"
  },
  {
   "id": "JC-AUTO-0027",
