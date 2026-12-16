@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:41:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT ÊTRE CONSCIENT DE DIEU ? » écarté par la relecture : Le texte ne respecte pas la règle du sens complet. Il est incohérent, fragmenté et contient des répétitions inutiles ('l'âme ? l'âme', 'conscient... conscient... conscient') qui rendent le message confus et difficile à comprendre seul. De plus, il ne relie pas explicitement le message à Jésus (il parle de 'Sa présence' sans nommer Jésus, ce qui est ambigu pour un jeune chrétien qui doit comprendre le lien direct avec Christ selon la charte). Enfin, la structure est trop hachée pour tenir l'attention sur 30-60 secondes sans perdre le spectateur."
- },
- {
   "t": "2026-12-15T17:41:56+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:39:45+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0031 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 18:00"
+ },
+ {
+  "t": "2026-12-16T02:39:48+00:00",
+  "niveau": "info",
+  "message": "Réserve rétablie : 8 vidéos prêtes"
  }
 ]

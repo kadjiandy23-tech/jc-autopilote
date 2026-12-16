@@ -18,9 +18,7 @@
   "derniere": "2026-12-16T02:29:22+00:00"
  },
  "production.yml 13:30": "2026-12-15",
- "prevention": {
-  "basse": "2026-12-16T02:15:56+00:00"
- },
+ "prevention": {},
  "analyse.yml 23:30": "2026-12-15",
  "production.yml 00:05": "2026-12-16"
 }
