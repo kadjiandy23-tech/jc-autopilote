@@ -113,14 +113,18 @@
   }
  ],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 5,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 1,
   "en_montage": 1,
   "conformes": 2,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
+ "prochaine": {
+  "id": "JC-AUTO-0014",
+  "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
+  "creneau": "2026-12-16T09:00:00+00:00"
+ },
  "derniere_reparation": "2026-12-15T21:59:53+00:00",
- "maj": "2026-12-15T23:57:10+00:00"
+ "maj": "2026-12-16T00:00:20+00:00"
 }
