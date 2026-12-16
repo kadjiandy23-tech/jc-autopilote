@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0031",
+ "format": "extrait_avatar",
+ "titre": "QU'EST-CE QUI VOLE TA JOIE ?",
+ "source": "sources_externes/auto/fb_1708557240720493.mp4",
+ "source_id": "fb_1708557240720493",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   206.13,
+   208.69
+  ],
+  [
+   182.92,
+   185.72
+  ],
+  [
+   170.47,
+   175.38
+  ],
+  [
+   175.66,
+   178.17
+  ],
+  [
+   179.81,
+   182.66
+  ],
+  [
+   185.86,
+   190.35
+  ]
+ ],
+ "texte_ouverture": "Comment retrouver la *joie* ?",
+ "mots": "donnees/transcriptions/fb_1708557240720493.json",
+ "ambiance": "espoir",
+ "legende": "La présence de Jésus chasse toute tristesse. 🕊️",
+ "commentaire": "La vraie joie ne dépend pas des circonstances mais de notre communion avec Jésus. Qu'est-ce qui pèse sur ton cœur aujourd'hui ? Abonne-toi pour plus de partages.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+ "corrections": [
+  [
+   "Donc quand tu vas voir le ciel,",
+   "Quand tu vas voir le ciel,"
+  ],
+  [
+   "lorsqu'on t'en value les gars, on est rayonnant de joie. pareil.",
+   "lorsqu'on t'en donne les gages, on est rayonnant de joie. Pareil."
+  ],
+  [
+   "ce qui ça fait, quand vous voyez Dieu souvent, ça vaut du nom d'amour.",
+   "ce que ça fait, quand vous voyez Dieu souvent, ça part d'un mouvement d'amour."
+  ]
+ ],
+ "texte_final": "comment la consécration te conduit à la gloire. La beauté, lorsqu'on t'en donne les gages, on est rayonnant de joie. Pareil. Quand tu vas voir le ciel, ce que ça fait, quand vous voyez Dieu souvent, ça part d'un mouvement d'amour. C'est comme si votre cœur sort de toute rancune. tu n'as plus de tristesse devant sa face. La gloire, ceux qui vont vivre, ils seront heureux. La gloire donne de bonheur. C'est ce qui arrive.",
+ "etiquettes": {
+  "theme": "découragement",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « comment la consécration te conduit à la gloire. » (8 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 8,
+    "justification": "3 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "6 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "20 s, 3.8 mots/s"
+   },
+   "originalité": {
+    "note": 6,
+    "justification": "ressemblance max avec nos 20 derniers titres : 38 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « découragement » : ×2.63 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.8,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

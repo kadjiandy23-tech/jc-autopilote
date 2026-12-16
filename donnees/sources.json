@@ -556,12 +556,14 @@
  "fb_1717555723153978": {
   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1717555723153978/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1717555723153978/",
+  "epuise": true
  },
  "fb_1719082949667922": {
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/",
+  "epuise": true
  },
  "fb_1463360635369374": {
   "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
@@ -636,7 +638,8 @@
  "fb_1701655471410670": {
   "titre": "N'OUBLIE PAS QUI EST À TES CÔTÉS !",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/",
+  "epuise": true
  },
  "fb_1709047427338141": {
   "titre": "DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?",
@@ -645,7 +648,32 @@
  },
  "fb_1708557240720493": {
   "titre": "COMMENT PASSER DU MANQUE À L’ABONDANCE ?",
-  "utilise": [],
+  "utilise": [
+   [
+    206.13,
+    208.69
+   ],
+   [
+    182.92,
+    185.72
+   ],
+   [
+    170.47,
+    175.38
+   ],
+   [
+    175.66,
+    178.17
+   ],
+   [
+    179.81,
+    182.66
+   ],
+   [
+    185.86,
+    190.35
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708557240720493/"
  },
  "fb_1709684770607740": {
@@ -705,5 +733,10 @@
   "titre": "POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ?",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1702705251305692/"
+ },
+ "fb_1709061000670117": {
+  "titre": "QUI SONT CEUX QUE DIEU FAIT BRILLER ?",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1709061000670117/"
  }
 }
