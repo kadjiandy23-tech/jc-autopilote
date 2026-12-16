@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
- "abonnes": 21170,
- "gagnes_30j": 30,
+ "date": "2026-12-16",
+ "abonnes": 21174,
+ "gagnes_30j": 35,
  "perdus_30j": 33,
  "source": "Metricool (FBEV17/47/48)",
  "historique": [
@@ -20,6 +20,10 @@
   {
    "date": "2026-12-15",
    "abonnes": 21170
+  },
+  {
+   "date": "2026-12-16",
+   "abonnes": 21174
   }
  ]
 }
