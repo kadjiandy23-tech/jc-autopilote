@@ -110,18 +110,14 @@
   }
  ],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 10,
   "en_montage": 0,
-  "conformes": 4,
-  "besoin": 9
+  "conformes": 3,
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0036",
-  "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
-  "creneau": "2026-12-16T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-16T03:10:04+00:00",
- "maj": "2026-12-16T17:57:46+00:00"
+ "maj": "2026-12-16T18:00:09+00:00"
 }
