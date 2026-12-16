@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:08:27+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?"
- },
- {
   "t": "2026-12-15T15:12:57+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE TOURNER EN ROND ! » écarté : phrase 4 commence par un mot faible"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T00:05:31+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-16T00:06:37+00:00",
+  "niveau": "erreur",
+  "message": "Analyse des résultats : arrêt anormal (cancelled). Réparation automatique en cours."
  }
 ]

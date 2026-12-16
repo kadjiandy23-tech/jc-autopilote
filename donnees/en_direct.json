@@ -15,16 +15,6 @@
    "total": 1
   },
   {
-   "id": 49674360370,
-   "nom": "Analyse des résultats",
-   "fichier": "analyse.yml",
-   "depuis": "2026-12-15T23:30:11Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49674360370",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
-  },
-  {
    "id": 49674286189,
    "nom": "Fabrication des vidéos",
    "fichier": "production.yml",
@@ -136,5 +126,5 @@
   "creneau": "2026-12-16T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-15T21:59:53+00:00",
- "maj": "2026-12-16T00:05:34+00:00"
+ "maj": "2026-12-16T00:06:37+00:00"
 }
