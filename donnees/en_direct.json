@@ -113,8 +113,8 @@
   "creneaux_restants": 4,
   "programmees": 4,
   "pretes": 2,
-  "en_montage": 4,
-  "conformes": 6,
+  "en_montage": 3,
+  "conformes": 5,
   "besoin": 12
  },
  "prochaine": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-16T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T01:48:46+00:00",
- "maj": "2026-12-16T02:03:21+00:00"
+ "maj": "2026-12-16T02:06:28+00:00"
 }
