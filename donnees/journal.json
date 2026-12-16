@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:29:54+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-15T16:29:55+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : N'OUBLIE PAS QUI EST À TES CÔTÉS !"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:05:26+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0027 : montage refusé (contrôle algorithme : bandes noires (hauteur utile 1570 px))"
+ },
+ {
+  "t": "2026-12-16T02:08:24+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » monté (43 s) et mis en ligne"
  }
 ]
