@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T22:03:08+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0025 : montage refusé (contrôle algorithme : image trop compressée (1.2 Mbit/s))"
- },
- {
-  "t": "2026-12-15T22:04:47+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-15T22:05:02+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : QUELLE VALEUR ACCORDES-TU À DIEU ? (4 min)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T18:37:13+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0039 « COMMENT HONORER DIEU AU QUOTIDIEN? » (52 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T18:37:15+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 34 min · IA : openai/gpt-oss-20b ×19 (1 s), openai/gpt-oss-120b ×10 (2 s), qwen/qwen3.8-27b ×10 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×3 (177 s), gemini-flash-latest ×2 (86 s)"
+ },
+ {
+  "t": "2026-12-16T18:40:50+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0039 : montage refusé (nudité détectée vers 10 s (MALE_GENITALIA_EXPOSED 0.49) : vidéo écartée)"
  }
 ]
