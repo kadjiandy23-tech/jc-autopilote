@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-16T01:59:52Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49697562849",
-   "etape": "Préparation",
-   "n": 5,
+   "etape": "Recherche de nouvelles prédications",
+   "n": 6,
    "total": 13,
    "etapes": [
     {
@@ -51,16 +51,16 @@
     },
     {
      "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-16T02:01:22Z",
-     "fin": null
+     "fin": "2026-12-16T02:13:46Z"
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-16T02:13:46Z",
      "fin": null
     },
     {
@@ -106,14 +106,14 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-16T02:01:22Z"
+   "etape_depuis": "2026-12-16T02:13:46Z"
   }
  ],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
-  "pretes": 4,
-  "en_montage": 1,
+  "pretes": 5,
+  "en_montage": 0,
   "conformes": 5,
   "besoin": 12
  },
@@ -123,5 +123,5 @@
   "creneau": "2026-12-16T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T01:48:46+00:00",
- "maj": "2026-12-16T02:11:43+00:00"
+ "maj": "2026-12-16T02:13:50+00:00"
 }
