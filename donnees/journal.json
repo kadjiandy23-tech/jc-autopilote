@@ -1,8 +1,8 @@
 [
  {
   "t": "2026-12-15T18:34:33+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 3/4 fiches créées — il faut de nouvelles prédications."
+  "niveau": "info",
+  "message": "Cerveau : 3 fiche(s) en 44 min · IA : gemini-flash-lite-latest ×20 (5 s), qwen/qwen3.8-27b ×13 (1 s), openai/gpt-oss-20b ×13 (1 s), openai/gpt-oss-120b ×5 (2 s), meta/muse-ember-1.1:free ×1 (36 s)"
  },
  {
   "t": "2026-12-15T18:36:26+00:00",
