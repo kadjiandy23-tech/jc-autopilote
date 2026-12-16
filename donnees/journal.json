@@ -1,68 +1,8 @@
 [
  {
-  "t": "2026-12-15T17:22:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « LE FEU EST‑IL SUR TA LAMPE ? » écarté par la relecture : Le texte comporte des erreurs de transcription (manque de préposition « que » après « afin », ponctuation manquante, majuscule après le chiffre, phrase incomplète à la fin). De plus, le segment final est tronqué et ne forme pas un sens complet, violant la règle du sens complet exigée par la charte."
- },
- {
-  "t": "2026-12-15T17:24:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « ES‑TU ENCHAÎNÉ AU TRAVAIL ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T17:30:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi sacrifier sans savoir ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T17:30:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VIVRE SANS PEUR ! » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T17:32:24+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0017 « ARRÊTE DE DÉPENDRE DES RELATIONS ! » (30 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-15T17:32:25+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE MÉPRISER LA SOURCE ! » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T17:38:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi prier trois fois ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T17:38:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE DIRE NON ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T17:39:03+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 9 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T17:40:07+00:00",
-  "niveau": "erreur",
-  "message": "Analyse des résultats : arrêt anormal (cancelled). Réparation automatique en cours."
- },
- {
-  "t": "2026-12-15T17:40:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi paniques-tu sans argent? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T17:40:18+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tes blocages te retiennent? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T17:40:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VIVRE EN AVEUGLE ! » écarté (durée 11 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-15T17:40:26+00:00",
@@ -1498,5 +1438,65 @@
   "t": "2026-12-16T02:35:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0031 « QU'EST-CE QUI VOLE TA JOIE ? » (20 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T02:35:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECEVOIR L'ABONDANCE DE JÉSUS ? » écarté par la relecture : Le texte contient une déclaration ('Quelle en soit ainsi dans le nom de Jésus ?') ce qui est formellement interdit par la règle 'pas de déclarations' de la charte."
+ },
+ {
+  "t": "2026-12-16T02:35:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté par la relecture : Le texte contient une déclaration ('Que ta joie soit restaurée dans le nom de Jésus'), ce qui est explicitement interdit par les règles de la page (pas de prophéties ou déclarations)."
+ },
+ {
+  "t": "2026-12-16T02:35:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté par la relecture : Le texte contient des erreurs de transcription grossières et incompréhensibles ('fils de l'enfoir', 'destination fou') qui nécessitent une réécriture complète pour respecter la clarté exigée par la charte."
+ },
+ {
+  "t": "2026-12-16T02:35:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT CONSIDÈRES-TU TON ROI ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T02:35:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI MÉPRISES-TU CE QUI VIENT DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T02:36:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu cherches vraiment l'argent ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T02:36:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu méprises ce que Jésus te donne ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T02:36:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-16T02:36:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « IL NE M'A JAMAIS LAISSÉ TOMBER ! » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T02:36:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE SOUVENIR QUAND TOUT VA MAL ? » écarté (durée 40 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T02:37:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI COURIR APRÈS L'ARGENT ? » écarté : phrase 3 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-16T02:37:12+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (20 s, 2 corrections écartées)"
  }
 ]

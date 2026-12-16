@@ -1,0 +1,113 @@
+{
+ "id": "JC-AUTO-0032",
+ "format": "extrait_avatar",
+ "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+ "source": "sources_externes/auto/fb_1709061000670117.mp4",
+ "source_id": "fb_1709061000670117",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   40.13,
+   45.21
+  ],
+  [
+   47.05,
+   51.87
+  ],
+  [
+   79.93,
+   82.58
+  ],
+  [
+   82.84,
+   86.47
+  ],
+  [
+   95.67,
+   99.63
+  ]
+ ],
+ "texte_ouverture": "Soit riche pour *Dieu*",
+ "mots": "donnees/transcriptions/fb_1709061000670117.json",
+ "ambiance": "espoir",
+ "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
+ "commentaire": "Jésus nous appelle à porter du fruit et à manifester Sa gloire au quotidien. Suis notre Page pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+ "corrections": [
+  [
+   "L'abondance ne vient pas pour nous-mêmes. Tu vas dormir dans combien de maisons à la fois.",
+   "L'abondance ne vient pas pour nous-mêmes. Tu vas dormir dans combien de maisons à la fois."
+  ],
+  [
+   "Mais Dieu va te donner une abondance, parce qu'il y en a d'autres qu'on a besoin.",
+   "Mais Dieu va te donner une abondance, parce qu'il y en a d'autres qui en ont besoin."
+  ],
+  [
+   "Soit riche pour le ciel.",
+   "Sois riche pour le ciel."
+  ],
+  [
+   "Tu dois danser les chaque nuit, ok ?",
+   "Tu vas dormir dans un seul lit, non ?"
+  ]
+ ],
+ "texte_final": "L'abondance ne vient pas pour nous-mêmes. Tu vas dormir dans combien de maisons à la fois. Tu vas dormir dans un seul lit, non ? Mais Dieu va te donner une abondance, parce qu'il y en a d'autres qui en ont besoin. L'abondance n'est pas pour nous. La richesse de Dieu, c'est que je te donne pour plusieurs. La richesse de Satan exploite le potentiel des autres pour ses intérêts. Soit riche pour Dieu. Sois riche pour le ciel. Soit riche à cause des pauvres.",
+ "etiquettes": {
+  "theme": "peur",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "cadre rouge"
+ },
+ "format_visuel": "cadre rouge",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « L'abondance ne vient pas pour nous-mêmes. » (6 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "10 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "8 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "20 s, 4.2 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 9 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.2,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (4.2 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
