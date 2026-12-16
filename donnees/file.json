@@ -4815,5 +4815,40 @@
   },
   "statut_le": "2026-12-16T18:40:50+00:00",
   "erreur_montage": "nudité détectée vers 10 s (MALE_GENITALIA_EXPOSED 0.49) : vidéo écartée"
+ },
+ {
+  "id": "JC-AUTO-0040",
+  "titre": "Sonde ton cœur dès aujourd'hui !",
+  "statut": "fiche",
+  "legende": "Jésus guide nos pas vers l'éternité 🕊️",
+  "commentaire": "As-tu déjà pris un temps pour laisser Jésus examiner tes motivations profondes ? Partage ton avis en commentaire et abonne-toi pour grandir dans la foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pureté",
+  "source_id": "fb_28902133222822058",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 5457.9,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 5.7,
+   "notes": {
+    "accroche": 6,
+    "clarté": 8,
+    "utilité concrète": 5,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 6,
+    "originalité": 8,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…).",
+    "Débit lent (0.9 mots/s) : risque de décrochage."
+   ]
+  },
+  "statut_le": "2026-12-16T22:16:04+00:00"
  }
 ]

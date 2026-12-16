@@ -1,0 +1,99 @@
+{
+ "id": "JC-AUTO-0040",
+ "format": "extrait_avatar",
+ "titre": "Sonde ton cœur dès aujourd'hui !",
+ "source": "sources_externes/auto/fb_28902133222822058.mp4",
+ "source_id": "fb_28902133222822058",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   5457.88,
+   5461.68
+  ],
+  [
+   6206.24,
+   6219.91
+  ],
+  [
+   6221.95,
+   6232.63
+  ],
+  [
+   6233.41,
+   6246.12
+  ]
+ ],
+ "texte_ouverture": "Seigneur, *sonde-moi* et connais mon cœur",
+ "mots": "donnees/transcriptions/fb_28902133222822058.json",
+ "ambiance": "solennel",
+ "legende": "Jésus guide nos pas vers l'éternité 🕊️",
+ "commentaire": "As-tu déjà pris un temps pour laisser Jésus examiner tes motivations profondes ? Partage ton avis en commentaire et abonne-toi pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pureté",
+ "corrections": [
+  [
+   "pour moi des ennemis. sonde -moi au dieu. éconnez mon cœur. éprouve -moi. éconnez mes pensées. regarde, si je suis sur une mauvaise voie, écondue -moi sur la voie de l'éternité. papa, regarde. si j'ai pris un mauvais chemin, si je suis sur une mauvaise voie, écondue -moi sur la voie de l'éternité. hallelujah.",
+   "Sonde-moi, ô Dieu, connais mon cœur! Éprouve-moi, et connais mes pensées! Regarde si je suis sur une mauvaise voie, et conduis-moi sur la voie de l'éternité."
+  ],
+  [
+   "comment la science de Dieu va avant que tu sois formée.",
+   "combien la science de Dieu va avant que tu sois formé."
+  ]
+ ],
+ "texte_final": "combien la science de Dieu va avant que tu sois formé. Sonde-moi, ô Dieu, connais mon cœur! Éprouve-moi, et connais mes pensées! Regarde si je suis sur une mauvaise voie, et conduis-moi sur la voie de l'éternité.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « combien la science de Dieu va avant que tu sois formé. » (11 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "41 s, 0.9 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.7,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit lent (0.9 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

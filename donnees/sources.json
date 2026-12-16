@@ -893,7 +893,8 @@
  "fb_1694919652084252": {
   "titre": "QUI EST TON VÉRITABLE PÈRE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1694919652084252/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1694919652084252/",
+  "epuise": true
  },
  "fb_1701530201423197": {
   "titre": "POURQUOI DIEU REGARDE AU COEUR ?",
@@ -902,7 +903,24 @@
  },
  "fb_28902133222822058": {
   "titre": "Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SANOGO | Matinale de prière",
-  "utilise": [],
+  "utilise": [
+   [
+    5457.88,
+    5461.68
+   ],
+   [
+    6206.24,
+    6219.91
+   ],
+   [
+    6221.95,
+    6232.63
+   ],
+   [
+    6233.41,
+    6246.12
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/28902133222822058/"
  },
  "fb_1181715817770862": {
@@ -931,5 +949,10 @@
   "titre": "REUSSIR 2026 I RDV DES CHAMPIONS - jour 31 | Orateur : Apôtre Mohammed SANOGO | Rendez-vous des champions",
   "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/2700655970363574/"
+ },
+ "fb_2452228395585949": {
+  "titre": "Sainte Cène - jour 8 | Orateur : Pst Mohammed SANOGO | Sainte Cène des 40 jours de jeûne",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/2452228395585949/"
  }
 }
