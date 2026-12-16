@@ -4819,7 +4819,7 @@
  {
   "id": "JC-AUTO-0040",
   "titre": "Sonde ton cœur dès aujourd'hui !",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus guide nos pas vers l'éternité 🕊️",
   "commentaire": "As-tu déjà pris un temps pour laisser Jésus examiner tes motivations profondes ? Partage ton avis en commentaire et abonne-toi pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #pureté",
@@ -4828,7 +4828,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 5457.9,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.7,
@@ -4849,7 +4849,8 @@
     "Débit lent (0.9 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-16T22:16:04+00:00"
+  "statut_le": "2026-12-16T22:20:00+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 24 s sur 41 s"
  },
  {
   "id": "JC-AUTO-0041",

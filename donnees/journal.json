@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:09:35+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:09:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VOIR » écarté par la relecture : Le texte ne respecte pas la règle de 'sens complet' et de 'fin forte'. La dernière phrase ('Donc le principe 1, le cœur.') est une chute incohérente et abrupte qui ne forme pas une conclusion satisfaisante pour un Reel autonome. De plus, la phrase 'pas là' dans le début est une transcription hésitante qui, même corrigée, rend l'entrée dans le sujet confuse et peu engageante pour un format court. Le message global est trop théorique et fragmenté pour tenir seul sans le contexte de la prédication complète."
- },
- {
   "t": "2026-12-15T23:09:47+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T22:17:55+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0041 « QUELLE EST L'IMAGE DE L'ÉGLISE ? » (34 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T22:17:57+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 11 min · IA : gemini-flash-lite-latest ×32 (2 s), openai/gpt-oss-20b ×3 (1 s), qwen/qwen3.8-27b ×3 (1 s), openai/gpt-oss-120b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-16T22:20:00+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0040 : montage refusé (contrôle algorithme : image figée 24 s sur 41 s)"
  }
 ]
