@@ -1,58 +1,8 @@
 [
  {
-  "t": "2026-12-15T18:01:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où sont tes aides de destinée ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T18:01:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton couple traverse des tempêtes ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:01:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU ? » écarté (durée 12 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T18:01:59+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU ENCORE BLOQUÉ DANS TA VIE ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T18:01:59+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE LIBÉRER DES BLESSURES DE *FAMILLE* ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T18:02:16+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0019 « COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ? » (21 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-15T18:02:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER SES PARENTS QUAND TOUT EST BRISÉ ? » écarté par la relecture : Le texte présente des ruptures de sens, des incohérences logiques (comparaison entre honorer Dieu, un père et un voleur) suite à des coupes dans l'extrait d'origine, rendant le message global confus et incomplet pour un public de jeunes adultes."
- },
- {
-  "t": "2026-12-15T18:02:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES EFFORTS SONT-ILS BLOQUÉS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:05:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VIVRE DANS LE STRESS FAMILIAL ! » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-15T18:07:47+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU FAIS TOUT CA ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:07:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE… ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
   "t": "2026-12-15T18:13:57+00:00",
@@ -1498,5 +1448,55 @@
   "t": "2026-12-16T03:11:47+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » (24 s, 7 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T03:11:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU VRAIMENT ? » écarté par la relecture : Le texte présente des incohérences de transcription et des ruptures de sens trop importantes ('Dieu s'en fout d'un chant', 'Dieu a des défis (besoins profonds)') qui ne respectent pas le niveau d'exigence éditorial et la clarté requise pour la page."
+ },
+ {
+  "t": "2026-12-16T03:11:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT L'HONNEUR SE MESURE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T03:12:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où mets-tu ta confiance ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T03:12:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI PEUT ÊTRE CONTRE TOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T03:16:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T03:16:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AVEC SON CŒUR ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-16T03:16:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T03:16:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tes efforts ne changent rien ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T03:27:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté par la relecture : Le texte d'origine contient des allusions ambigües aux blocages familiaux et à la 'puissance' qui frôlent les thématiques de délivrance ou de déclarations mystiques réglementées par la charte, et le sens global reste décousu et difficilement compréhensible sans le contexte initial."
+ },
+ {
+  "t": "2026-12-16T03:27:10+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » (33 s, 0 corrections écartées)"
  }
 ]

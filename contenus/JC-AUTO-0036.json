@@ -1,0 +1,108 @@
+{
+ "id": "JC-AUTO-0036",
+ "format": "extrait_avatar",
+ "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
+ "source": "sources_externes/auto/XpYFvpAFLBo.mp4",
+ "source_id": "XpYFvpAFLBo",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   535.26,
+   540.32
+  ],
+  [
+   190.53,
+   197.09
+  ],
+  [
+   197.41,
+   205.85
+  ],
+  [
+   209.19,
+   211.6
+  ],
+  [
+   211.72,
+   216.32
+  ],
+  [
+   216.32,
+   222.17
+  ]
+ ],
+ "texte_ouverture": "Quand la fatigue et l' *épuisement* gagnent",
+ "mots": "donnees/transcriptions/XpYFvpAFLBo.json",
+ "ambiance": "espoir",
+ "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
+ "commentaire": "As-tu déjà traversé une saison de découragement profond ? Comment as-tu gardé les yeux fixés sur Christ ? Suis la Page pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Je sais que beaucoup d'eux ne vous passent",
+   "Je sais que beaucoup d'entre vous passent"
+  ],
+  [
+   "de brismant",
+   "de brisement"
+  ]
+ ],
+ "texte_final": "pourquoi la louange de Paul et de Silas était passée en mode royal. Je sais que beaucoup d'entre vous passent par des moments de grand épuisement, de fatigue, de brisement d'injustice, comme Paul et Silas. Et ils sont jetés dans des prisons de tristesse, de peur, d'angoisse, de peur du lendemain, des problèmes spirituels, des blocages professionnels dans tous les domaines. Même si ça paraît triste, Paul pouvait dire ceci. Je lui ai dit « Je suis plus fort, je manifeste plus de puissance dans ta faiblesse ». Il y a une manière toute particulière d'adorer, de se comporter lorsque l'on est dans une forme de cette telle présence.",
+ "etiquettes": {
+  "theme": "découragement",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « pourquoi la louange de Paul et de Silas était passée en mode royal. » (13 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "33 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « découragement » : ×2.63 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.0,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
