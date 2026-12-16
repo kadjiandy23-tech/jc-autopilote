@@ -1,28 +1,8 @@
 [
  {
-  "t": "2026-12-15T18:30:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes choix valent-ils plus que tu ne le penses ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:32:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CREDOIR QUE LE POUVOIR EST À L'EXTÉRIEUR » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T18:34:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi honorer Dieu comme papa? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T18:34:33+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 3/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T18:34:33+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 3 fiche(s) en 44 min · IA : gemini-flash-lite-latest ×20 (5 s), qwen/qwen3.8-27b ×13 (1 s), openai/gpt-oss-20b ×13 (1 s), openai/gpt-oss-120b ×5 (2 s), meta/muse-ember-1.1:free ×1 (36 s)"
  },
  {
   "t": "2026-12-15T18:36:26+00:00",
@@ -1498,5 +1478,25 @@
   "t": "2026-12-16T03:43:12+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » monté (27 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T03:43:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T03:43:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-16T03:43:30+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : C'EST QUOI LA VRAIE ABONDANCE ? (1 min)"
+ },
+ {
+  "t": "2026-12-16T03:44:03+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : C'EST QUOI LA VRAIE ABONDANCE ?"
  }
 ]
