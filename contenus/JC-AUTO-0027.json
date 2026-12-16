@@ -1,7 +1,7 @@
 {
  "id": "JC-AUTO-0027",
  "format": "extrait_avatar",
- "titre": "ARRÊTE DE DOUTER !",
+ "titre": "ARRÊTE DE TE SENTIR SEUL !",
  "source": "sources_externes/auto/fb_1693225865586964.mp4",
  "source_id": "fb_1693225865586964",
  "structure": "paroles fortes",
@@ -39,35 +39,47 @@
    48.97
   ]
  ],
- "texte_ouverture": "Dieu est avec toi !",
+ "texte_ouverture": "Tu n'es jamais *seul*",
  "mots": "donnees/transcriptions/fb_1693225865586964.json",
- "ambiance": "solennel",
- "legende": "Jésus dit : Je suis avec toi jusqu’au bout 🙏",
- "commentaire": "Pourquoi te laisses-tu abattre ? Suivez-nous pour des encouragements quotidiens !",
- "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #espoir",
+ "ambiance": "espoir",
+ "legende": "Jésus est avec toi. 🙏",
+ "commentaire": "Et toi, tu as l'impression d'avoir la force de te lever aujourd'hui ? Découvre la vérité qui change tout sur la Page.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
  "corrections": [
   [
-   "jésus a dit, je suis avec jusqu'à l'enfin du monde",
-   "Jésus a dit : Je suis avec toi jusqu'à la fin du monde."
+   "mathieu",
+   "Matthieu"
   ],
   [
-   "ok chrétien qui ne dit pas dieu est avec moi",
-   "OK chrétien qui ne dit pas Dieu est avec moi"
+   "mahdiant",
+   "Amalek"
   ],
   [
-   "C pour sortir des problèmes de tristesse",
-   "C pour sortir des problèmes de tristesse qui s'abattent sous ton âme"
+   "agedon",
+   "Agnon"
   ],
   [
-   "OK chrétien qui ne dit pas Dieu est avec moi",
-   "OK, chrétien qui ne dit pas que Dieu est avec moi"
+   "je suis avec jusqu'à l'enfin du monde",
+   "je suis avec vous jusqu'à la fin du monde"
+  ],
+  [
+   "Agnon",
+   "Agag"
+  ],
+  [
+   "C pour sortir",
+   "C'est pour sortir"
+  ],
+  [
+   "C'est quelle force il a ?",
+   "Quelle force a-t-il ?"
   ],
   [
    "C'est papa qui a aimé moi",
-   "C'est que papa a aimé moi"
+   "C'est le Père qui m'a aimé"
   ]
  ],
- "texte_final": "Vaillant héros, mighty man, mais qu'est-ce qui fait le mighty ? C pour sortir des problèmes de tristesse qui s'abattent sous ton âme qui s'abattent sous ton âme, pour sortir du manque d'espoir, de rêve, de l'incapacité même de te mouvoir. Tu dois honorer une chose que Jésus a dit dans Mathieu 28. Jésus a dit : Je suis avec toi jusqu'à la fin du monde. OK, chrétien qui ne dit pas que Dieu est avec moi c'est-à-dire dans la galère. Honorer, ça veut dire valoriser quelque chose, élever une vérité de Dieu, c'est ça n'appelle l'honneur. Pourquoi Mahdiant sera vaincu ? Pourquoi Amalek sera vaincu ? C'est le fait que quand Dieu dit Agedon, va avec la force que tu as. C'est quelle force il a ? C'est que papa a aimé moi c'est tout. Parce qu'il lui dit, je suis avec toi et parce que je suis avec toi tu as la force, c'est ça non ?",
+ "texte_final": "Vaillant héros, mighty man, mais qu'est-ce qui fait le mighty ? C'est pour sortir des problèmes de tristesse qui s'abattent sous ton âme, pour sortir du manque d'espoir, de rêve, de l'incapacité même de te mouvoir. Tu dois honorer une chose que Jésus a dit dans Matthieu 28. Jésus a dit, je suis avec vous jusqu'à la fin du monde Ok chrétien qui ne dit pas Dieu est avec moi, c'est-à-dire dans la galère. Honorer, ça veut dire valoriser quelque chose, élever une vérité de Dieu, c'est ça n'appelle l'honneur. Pourquoi Amalek sera vaincu ? Pourquoi Amalek sera vaincu ? C'est le fait que quand Dieu dit Agag va avec la force que tu as. Quelle force a-t-il ? C'est le Père qui m'a aimé c'est tout. Parce qu'il lui dit, je suis avec toi et parce que je suis avec toi tu as la force, c'est ça non ?",
  "etiquettes": {
   "format_visuel": "plein écran"
  },
@@ -80,7 +92,7 @@
    },
    "clarté": {
     "note": 10,
-    "justification": "12 phrases complètes ; fin nette"
+    "justification": "11 phrases complètes ; fin nette"
    },
    "utilité concrète": {
     "note": 4,
@@ -96,25 +108,24 @@
    },
    "partageabilité": {
     "note": 7,
-    "justification": "7 phrase(s) courte(s) citable(s)"
+    "justification": "5 phrase(s) courte(s) citable(s)"
    },
    "rythme": {
-    "note": 8,
-    "justification": "42 s, 3.8 mots/s"
+    "note": 10,
+    "justification": "42 s, 3.5 mots/s"
    },
    "originalité": {
-    "note": 9,
-    "justification": "ressemblance max avec nos 20 derniers titres : 10 %"
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 20 %"
    },
    "pertinence niche": {
     "note": 5,
     "justification": "indisponible : pas assez de publications comparables sur ce thème"
    }
   },
-  "moyenne": 7.3,
+  "moyenne": 7.4,
   "faiblesses": [
-   "Aucune situation concrète de la vie active (argent, travail, famille…).",
-   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
   ],
   "corrections": [],
   "bloquant": null,

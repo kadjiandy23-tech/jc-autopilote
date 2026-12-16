@@ -1,95 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:35:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'honneur change‑t‑il ta vie ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:38:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUE AS‑TU VRAIMENT ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-15T15:38:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI OUVRE TES PORTES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:48:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TE SENTIR PRISONNIER ! » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:52:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU PANIQUE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T15:52:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « IMAGINE QUE TU ES… ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:54:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE NE PAS HONORER DIEU ! » écarté par la relecture : Le texte manque de cohérence narrative et de sens complet. Le passage 'les gens ne l'ont pas honoré comme un prophète...' fait référence à un contexte (Jésus à Nazareth, Luc 4) qui n'est pas introduit, rendant la phrase confuse pour un spectateur isolé. De plus, la structure est hachée par des répétitions de 'parole' qui semblent être des artefacts de transcription ou des coupures mal faites, ce qui viole la règle 'on ne coupe jamais une phrase' et 'chaque phrase se comprend seule'. Il manque aussi le lien explicite avec Jésus dans la formulation finale pour ancrer le message."
- },
- {
-  "t": "2026-12-15T15:54:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TE LIMITER ! » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T15:54:30+00:00",
-  "niveau": "alerte",
-  "message": "Cerveau : 45 min écoulées (IA lente ou saturée), arrêt avec 2/4 fiche(s). IA utilisées : openai/gpt-oss-120b ×13 (2 s), gemini-flash-lite-latest ×6 (5 s), openai/gpt-oss-20b ×4 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×2 (54 s), qwen/qwen3.8-27b ×2 (1 s)"
- },
- {
-  "t": "2026-12-15T15:54:30+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 2/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T15:54:30+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 46 min · IA : openai/gpt-oss-120b ×13 (2 s), gemini-flash-lite-latest ×6 (5 s), openai/gpt-oss-20b ×4 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×2 (54 s), qwen/qwen3.8-27b ×2 (1 s)"
- },
- {
-  "t": "2026-12-15T15:56:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » monté (25 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T15:57:56+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » monté (31 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T16:04:09+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 6 vidéo(s) disponible(s) pour 9 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T16:05:57+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-15T16:06:04+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : COMMENT RETROUVER SES AIDES DE DESTINÉE ? (3 min)"
- },
- {
-  "t": "2026-12-15T16:07:17+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : COMMENT RETROUVER SES AIDES DE DESTINÉE ?"
- },
- {
-  "t": "2026-12-15T16:11:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE TE SENTIR IGNORÉE ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-15T16:11:52+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu ne lis pas ta Bible ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1408,95 @@
   "t": "2026-12-16T00:43:57+00:00",
   "niveau": "erreur",
   "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
+ },
+ {
+  "t": "2026-12-16T00:45:27+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T00:45:44+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ? (5 min)"
+ },
+ {
+  "t": "2026-12-16T00:48:37+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ?"
+ },
+ {
+  "t": "2026-12-16T00:50:49+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1716498353259715 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T00:52:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu demandes l'argent ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T01:01:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « Quel était le rôle d'Amalek ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-16T01:12:45+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi cherchez-vous l'argent ? » écarté : 17 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T01:35:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qui l'a fabriqué ou bien ? » écarté : 17 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-16T01:35:03+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1719082949667922 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:04+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:05+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709047427338141 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708557240720493 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:08+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1709684770607740 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:10+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1702334078009476 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1693931162183101 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:13+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1693225865586964 (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T01:35:14+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0027 « ARRÊTE DE TE SENTIR SEUL ! » (42 s, 0 corrections écartées)"
  }
 ]
