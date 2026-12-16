@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:40:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE VIVRE EN AVEUGLE ! » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-15T17:40:26+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T17:40:32+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour XpYFvpAFLBo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T02:37:12+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (20 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T02:37:43+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T02:37:44+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0033 « Pourquoi l'honneur ne doit pas être compromis? » (49 s, 2 corrections écartées)"
  }
 ]
