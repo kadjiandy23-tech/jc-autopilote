@@ -1,0 +1,98 @@
+{
+ "id": "JC-AUTO-0030",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI LA PRIÈRE NE SUFFIT-ELLE PAS ?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1390.82,
+   1393.5
+  ],
+  [
+   1769.45,
+   1783.96
+  ],
+  [
+   1785.34,
+   1790.72
+  ],
+  [
+   1791.24,
+   1799.99
+  ]
+ ],
+ "texte_ouverture": "La blessure *cachée*",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "solennel",
+ "legende": "Jésus guérit ce que le monde ignore. 🕊️",
+ "commentaire": "La drogue est souvent le symptôme d'une douleur profonde. Jésus voit ce que les yeux ne voient pas. Suivez-nous pour des paroles qui touchent le cœur.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Pourquoi ne sont -ils pas plutôt condamnés, jugés ? ",
+   "Pourquoi ne sont-ils pas plutôt condamnés ou jugés ?"
+  ],
+  [
+   "c un des garçons s'est livré à la drogue",
+   "ce sont un des garçons qui se sont livrés à la drogue"
+  ],
+  [
+   "les parents qui sont confrontés à cela ne savent pas ils luttent contre quoi",
+   "les parents qui sont confrontés à cela ne savent pas ce qu'ils luttent contre"
+  ]
+ ],
+ "texte_final": "Pourquoi ne sont-ils pas plutôt condamnés ou jugés ? Et ce sont un des garçons qui se sont livrés à la drogue souvent c'est la réponse à ce type d'abus sur des enfants qui sont totalement traumatisés, qui vont après devenir addicts à la drogue et les parents qui sont confrontés à cela ne savent pas ce qu'ils luttent contre Tu vas lutter, mon enfant, arrête la drogue, on la mène à l'église, on prie et la drogue ne quitte pas. Il y a quelque chose qui s'est passé, quelque chose qui s'est passé, qui a détruit en lui tout ce qu'on appelle attachement et je t'assure, vous tous qui êtes confrontés à ce cas.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « Pourquoi ne sont-ils pas plutôt condamnés ou jugés ? » (9 mots)"
+   },
+   "clarté": {
+    "note": 7,
+    "justification": "3 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "2 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "31 s, 3.7 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 11 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.4,
+  "faiblesses": [
+   "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
