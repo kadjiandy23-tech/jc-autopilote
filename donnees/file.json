@@ -3306,7 +3306,7 @@
  {
   "id": "JC-AUTO-0031",
   "titre": "QU'EST-CE QUI VOLE TA JOIE ?",
-  "statut": "programmee",
+  "statut": "rejetee",
   "legende": "La présence de Jésus chasse toute tristesse. 🕊️",
   "commentaire": "La vraie joie ne dépend pas des circonstances mais de notre communion avec Jésus. Qu'est-ce qui pèse sur ton cœur aujourd'hui ? Abonne-toi pour plus de partages.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -3319,7 +3319,7 @@
    "format_visuel": "cadre rouge"
   },
   "debut_passage": 170.5,
-  "v": 4,
+  "v": 5,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.8,
@@ -3340,7 +3340,7 @@
     "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-16T07:18:43+00:00",
+  "statut_le": "2026-12-16T07:25:42+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0031_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@a4dfacbc15beea9391007cc8eecbe036ead033b5/JC-AUTO-0031_apercu.mp4",
@@ -3488,7 +3488,7 @@
    "le": "2026-12-16T02:39:06+00:00"
   },
   "prevision": 0.868,
-  "creneau": "2026-12-16T18:00:00+00:00"
+  "raison": "Cadre rouge abandonné le 16/12 et vidéo source plus téléchargeable : impossible de la refaire en plein écran"
  },
  {
   "id": "JC-AUTO-0032",
@@ -4229,7 +4229,7 @@
  {
   "id": "JC-AUTO-0036",
   "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
   "commentaire": "As-tu déjà traversé une saison de découragement profond ? Comment as-tu gardé les yeux fixés sur Christ ? Suis la Page pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -4241,7 +4241,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 190.5,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.0,
@@ -4261,7 +4261,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T03:38:34+00:00",
+  "statut_le": "2026-12-16T07:25:42+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0036_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0eb53c1acef48f11eded1d6463aeedc43448b14e/JC-AUTO-0036_apercu.mp4",
@@ -4408,6 +4408,7 @@
    ],
    "le": "2026-12-16T03:38:34+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "creneau": "2026-12-16T18:00:00+00:00"
  }
 ]
