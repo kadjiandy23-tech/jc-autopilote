@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:36:26+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » monté (25 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T18:37:52+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0017 : montage refusé (contrôle algorithme : image trop compressée (1.0 Mbit/s) ; image figée 17 s sur 30 s)"
- },
- {
-  "t": "2026-12-15T18:40:14+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » monté (30 s) et mis en ligne"
- },
- {
-  "t": "2026-12-15T18:41:54+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0019 « COMMENT SURMONTER LE *TRAVAIL* ET LA FATIGUE ? » monté (21 s) et mis en ligne"
- },
- {
   "t": "2026-12-15T18:43:38+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0020 : montage refusé (contrôle algorithme : image trop compressée (1.5 Mbit/s) ; image figée 16 s sur 33 s)"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-16T06:34:12+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » programmé à 09:00 (2/20 ce mois)"
+ },
+ {
+  "t": "2026-12-16T06:44:19+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T06:44:21+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-16T06:44:29+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : QUI EST TON VÉRITABLE PÈRE ? (3 min)"
+ },
+ {
+  "t": "2026-12-16T06:45:24+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : QUI EST TON VÉRITABLE PÈRE ?"
  }
 ]
