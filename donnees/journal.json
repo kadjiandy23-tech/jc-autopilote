@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:17:58+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour XpYFvpAFLBo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:18:04+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour Yl_6b4twsuo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:18:11+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T23:18:15+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour lf_Dk-un7MM (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-16T23:30:23+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-16T23:30:48+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-16T23:30:49+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
+ },
+ {
+  "t": "2026-12-16T23:30:49+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 37 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

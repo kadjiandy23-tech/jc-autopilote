@@ -7,15 +7,17 @@
    "creneau": "2026-12-14T16:56:00+00:00",
    "envoye_le": "2026-12-14T16:57:09+00:00",
    "stats": {
-    "vues": 62,
+    "vues": 86,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 2,
+    "reactions": 3,
     "abonnes": 0,
-    "retention": 0.14943960149439603
+    "retention": 0.11207970112079702
    },
-   "score": 101,
-   "mesure_le": "2026-12-16T10:16+00:00"
+   "score": 128,
+   "mesure_le": "2026-12-16T23:30+00:00",
+   "appris": true,
+   "score_relatif": -1.09
   },
   "JC-AUTO-0004": {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
@@ -29,6 +31,98 @@
    "creneau": "2026-12-15T08:00:00+00:00",
    "envoye_le": "2026-12-15T08:00:05+00:00",
    "stats": {
+    "vues": 364,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 24,
+    "abonnes": 0,
+    "retention": 0.27450980392156865
+   },
+   "score": 793,
+   "mesure_le": "2026-12-16T23:30+00:00"
+  },
+  "JC-AUTO-0005": {
+   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
+   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
+   "etiquettes": {
+    "theme": "pardon",
+    "accroche": "question directe",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "cadre rouge"
+   },
+   "creneau": "2026-12-15T12:00:00+00:00",
+   "envoye_le": "2026-12-15T12:00:03+00:00",
+   "stats": {
+    "vues": 191,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 11,
+    "abonnes": 0,
+    "retention": 0.19650655021834063
+   },
+   "score": 357,
+   "mesure_le": "2026-12-16T23:30+00:00"
+  },
+  "JC-AUTO-0008": {
+   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   },
+   "creneau": "2026-12-15T15:00:00+00:00",
+   "envoye_le": "2026-12-15T15:00:02+00:00",
+   "stats": {
+    "vues": 245,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.22598870056497175
+   },
+   "score": 480,
+   "mesure_le": "2026-12-16T23:30+00:00"
+  },
+  "JC-AUTO-0010": {
+   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
+   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
+   "etiquettes": {
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   },
+   "creneau": "2026-12-15T18:00:00+00:00",
+   "envoye_le": "2026-12-15T18:00:03+00:00",
+   "stats": {
+    "vues": 226,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.1935483870967742
+   },
+   "score": 410,
+   "mesure_le": "2026-12-16T23:30+00:00"
+  },
+  "JC-AUTO-0026": {
+   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+   "etiquettes": {
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-16T09:00:00+00:00",
+   "envoye_le": "2026-12-16T09:00:03+00:00",
+   "stats": {
     "vues": 0,
     "partages": 0,
     "commentaires": 1,
@@ -36,7 +130,7 @@
     "abonnes": 0
    },
    "score": 5,
-   "mesure_le": "2026-12-16T10:16+00:00"
+   "mesure_le": "2026-12-16T23:30+00:00"
   }
  },
  "abonnes": []

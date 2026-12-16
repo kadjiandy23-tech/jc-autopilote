@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "mediane_14j": 53,
+ "mediane_14j": 384,
  "gagnants": [],
  "experiences": {
   "theme": [
@@ -148,47 +148,120 @@
  },
  "meilleurs": [
   {
-   "titre": "Mets Dieu au centre",
-   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 101,
-   "etiquettes": {}
-  },
-  {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 5,
+   "score": 793,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
     "legende": "mini-histoire",
     "format_visuel": "plein écran"
    }
+  },
+  {
+   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
+   "score": 480,
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
+   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
+   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
+   "score": 410,
+   "etiquettes": {
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
+   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
+   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
+   "score": 357,
+   "etiquettes": {
+    "theme": "pardon",
+    "accroche": "question directe",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "score": 128,
+   "etiquettes": {}
   }
  ],
  "moins_bons": [
   {
+   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
+   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
+   "score": 480,
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
+   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
+   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
+   "score": 410,
+   "etiquettes": {
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
+   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
+   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
+   "score": 357,
+   "etiquettes": {
+    "theme": "pardon",
+    "accroche": "question directe",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "cadre rouge"
+   }
+  },
+  {
    "titre": "Mets Dieu au centre",
    "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 101,
+   "score": 128,
    "etiquettes": {}
   },
   {
-   "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
-   "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
    "score": 5,
    "etiquettes": {
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "moyenne (45-60 s)",
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
     "legende": "mini-histoire",
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Conseil 1 (Thème) : Lancer en priorité des tests sur les thèmes 'couple et pureté' et 'découragement', en s'appuyant sur le constat que les requêtes intimes et relationnelles génèrent historiquement plus d'engagement émotionnel.",
-  "Conseil 2 (Accroche) : Utiliser l'accroche 'phrase-choc du pasteur' ou 'question directe' dès la 1re seconde pour dépasser la médiane actuelle de 53, en veillant à bannir les 33 erreurs d'extraits trop courts de moins de 20 secondes.",
-  "Conseil 3 (Format et Durée) : Fixer la durée des Reels entre 45 et 60 secondes pour maximiser le taux de complétion, tout en éliminant les 2 erreurs de chevauchement de phrases signalées dans les rapports de fabrication.",
-  "Conseil 4 (Densité narrative) : Intégrer systématiquement au moins 4 phrases fortes et distinctes sur le même sujet pour corriger l'erreur récurrente des 25 publications jugées 'trop pauvres en texte'.",
-  "Conseil 5 (Légende et Rétention) : Rédiger les légendes sous forme de 'question sur une situation vécue' pour forcer l'interaction dans l'espace commentaires et propulser le score au-delà de la médiane de 53."
+  "Thème : Prioriser les sujets intimes et universels liés à la pureté, à la culpabilité et au regard des autres, car le meilleur contenu récent ('couple et pureté' / 'couple et pureté caché') atteint 793 vues, soit plus du double de la médiane (384).",
+  "Angles : Utiliser systématiquement l'angle de la 'mini-histoire' combinée à l'émotion, le top 1 reposant sur ce ressort narratif pour surperformer la médiane de 384 à 793 vues.",
+  "Accroches : Privilégier l'accroche émotionnelle ('phrase qui touche le cœur') au détriment des questions brutales ou culpabilisantes qui ont chuté à 5 vues.",
+  "Durées : Fixer la durée entre 45 et 60 secondes pour éviter les 48 erreurs d'extraits trop courts de moins de 20 secondes et permettre le développement d'au moins 4 phrases fortes.",
+  "Légendes et visuels : Associer systématiquement un format visuel en 'plein écran' à une légende sous forme de question sur une situation vécue, évitant ainsi l'échec des formats rigides en cadre rouge sous la médiane."
  ]
 }
