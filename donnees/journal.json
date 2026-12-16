@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:41:56+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T17:42:02+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour lf_Dk-un7MM (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:39:48+00:00",
   "niveau": "info",
   "message": "Réserve rétablie : 8 vidéos prêtes"
+ },
+ {
+  "t": "2026-12-16T02:40:30+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » monté (20 s) et mis en ligne"
  }
 ]
