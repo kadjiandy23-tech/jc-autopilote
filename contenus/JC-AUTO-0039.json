@@ -1,0 +1,135 @@
+{
+ "id": "JC-AUTO-0039",
+ "format": "extrait_avatar",
+ "titre": "COMMENT HONORER DIEU AU QUOTIDIEN?",
+ "source": "sources_externes/auto/7T0Lb_9oR6s.mp4",
+ "source_id": "7T0Lb_9oR6s",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   41.41,
+   52.75
+  ],
+  [
+   -0.03,
+   9.86
+  ],
+  [
+   9.86,
+   23.96
+  ],
+  [
+   24.42,
+   28.24
+  ],
+  [
+   28.24,
+   41.26
+  ]
+ ],
+ "texte_ouverture": "Honneur divin",
+ "mots": "donnees/transcriptions/7T0Lb_9oR6s.json",
+ "ambiance": "espoir",
+ "legende": "Honorez Dieu dans chaque geste, Jésus vous guide 🙏",
+ "commentaire": "Réfléchissez : votre façon d'honorer Dieu influence-t-elle votre quotidien? Suivez-nous pour plus d'inspiration spirituelle.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "ce type de gloire de dieu",
+   "Ce type de gloire de Dieu"
+  ],
+  [
+   "dégré",
+   "degré"
+  ],
+  [
+   "la sainteté n'attire pas là",
+   "la sainteté n'attire pas là"
+  ],
+  [
+   "est -ce qu'il faut",
+   "Est‑ce qu'il faut"
+  ],
+  [
+   "est -ce qu'on arriverait",
+   "Est‑ce qu'on arriverait"
+  ],
+  [
+   "Est‑ce qu'on arriverait à honorer Dieu de la même façon, à le louer de la même façon, avec autant de puissance, s'il avait déjà fait quelque chose ?",
+   "Est‑ce qu’on arriverait à honorer Dieu de la même façon, à le louer de la même façon, avec autant de puissance, s’il avait déjà fait quelque chose ?"
+  ],
+  [
+   "Est Ce type de gloire de Dieu dans votre vie n'est pas provoqué par votre vie de sainteté.",
+   "Ce type de gloire de Dieu dans votre vie n’est pas provoqué par votre vie de sainteté."
+  ],
+  [
+   "Comment ? Ce n'est pas provoqué par votre vie de sainteté, c'est provoqué par la manière dont vous honorez Dieu et le degré de votre honneur.",
+   "Comment ? Ce n’est pas provoqué par votre vie de sainteté, c’est provoqué par la manière dont vous honorez Dieu et le degré de votre honneur."
+  ],
+  [
+   "C'est le degré de l'honneur qui produit ça.",
+   "C’est le degré d’honneur qui produit cela."
+  ],
+  [
+   "Mais si tu ne marches pas dans la sainteté, tu vas à l'enfer. Mais la sainteté n'attire pas là",
+   "Mais si tu ne marches pas dans la sainteté, tu vas à l’enfer. Mais la sainteté n’attire pas là."
+  ],
+  [
+   "Est‑ce qu'il faut nécessairement une situation de difficulté par laquelle on passe, on voit déclencher cette puissance de Dieu.",
+   "Est‑ce qu’il faut nécessairement une situation de difficulté par laquelle on passe, pour voir déclencher cette puissance de Dieu ?"
+  ]
+ ],
+ "texte_final": "Est‑ce qu’on arriverait à honorer Dieu de la même façon, à le louer de la même façon, avec autant de puissance, s’il avait déjà fait quelque chose ? Ce type de gloire de Dieu dans votre vie n’est pas provoqué par votre vie de sainteté. Comment ? Ce n’est pas provoqué par votre vie de sainteté, c’est provoqué par la manière dont vous honorez Dieu et le degré de votre honneur. C’est le degré d’honneur qui produit cela. Mais si tu ne marches pas dans la sainteté, tu vas à l’enfer. Mais la sainteté n’attire pas là. La question que je voulais poser, Est‑ce qu’il faut nécessairement une situation de difficulté par laquelle on passe, pour voir déclencher cette puissance de Dieu ?",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Est‑ce qu’on arriverait à honorer Dieu de la même façon, à le louer de la même façon, avec » (28 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "52 s, 2.4 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.0,
+  "faiblesses": [
+   "Première phrase longue (28 mots) : l'idée arrive tard.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
