@@ -112,16 +112,16 @@
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
-  "pretes": 1,
-  "en_montage": 5,
+  "pretes": 2,
+  "en_montage": 4,
   "conformes": 6,
   "besoin": 12
  },
  "prochaine": {
-  "id": "JC-AUTO-0014",
-  "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
+  "id": "JC-AUTO-0026",
+  "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
   "creneau": "2026-12-16T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T01:48:46+00:00",
- "maj": "2026-12-16T02:02:16+00:00"
+ "maj": "2026-12-16T02:03:21+00:00"
 }
