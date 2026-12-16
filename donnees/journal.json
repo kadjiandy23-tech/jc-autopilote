@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:28:06+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
   "t": "2026-12-15T16:29:17+00:00",
   "niveau": "erreur",
   "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:02:57+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » monté (23 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T02:03:19+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0026 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0014 à 09:00"
  }
 ]

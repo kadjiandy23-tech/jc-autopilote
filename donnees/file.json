@@ -1229,7 +1229,7 @@
  {
   "id": "JC-AUTO-0014",
   "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Quand Satan t'attaque, quelle est ton arme ? ⚔️",
   "commentaire": "« L'écrit, c'est le dernier refuge. Un chrétien qui ne lit pas la Bible sera en danger. » — Pasteur Mohammed Sanogo. Suis-nous pour tenir ferme.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité en Christ",
@@ -1242,8 +1242,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 179.2,
-  "v": 3,
-  "statut_le": "2026-12-16T00:00:16+00:00",
+  "v": 4,
+  "statut_le": "2026-12-16T02:03:19+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_v2_compresse.mp4",
   "duree": 25.1,
@@ -1363,8 +1363,7 @@
   },
   "prevision": 0.979,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
-  "creneau": "2026-12-16T09:00:00+00:00"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
  {
   "id": "JC-AUTO-0015",
@@ -2516,7 +2515,7 @@
  {
   "id": "JC-AUTO-0026",
   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
   "commentaire": "« L'écrit doit être honoré. » (Prédication P. Sanogo). La Parole de Dieu est notre force. Suivez-nous pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #discipline",
@@ -2529,7 +2528,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.2,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.9,
@@ -2549,7 +2548,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T02:02:57+00:00",
+  "statut_le": "2026-12-16T02:03:19+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0026_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f80790c29ae0fb56cf4beaae17119ba70eb2f528/JC-AUTO-0026_apercu.mp4",
@@ -2695,7 +2694,9 @@
     }
    ],
    "le": "2026-12-16T02:02:57+00:00"
-  }
+  },
+  "prevision": 0.979,
+  "creneau": "2026-12-16T09:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0027",
