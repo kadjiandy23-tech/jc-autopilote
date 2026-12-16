@@ -952,7 +952,36 @@
  },
  "fb_2452228395585949": {
   "titre": "Sainte Cène - jour 8 | Orateur : Pst Mohammed SANOGO | Sainte Cène des 40 jours de jeûne",
-  "utilise": [],
+  "utilise": [
+   [
+    967.26,
+    971.86
+   ],
+   [
+    974.81,
+    982.7
+   ],
+   [
+    959.58,
+    963.91
+   ],
+   [
+    963.91,
+    967.26
+   ],
+   [
+    971.86,
+    974.81
+   ],
+   [
+    983.02,
+    987.11
+   ],
+   [
+    987.11,
+    993.9
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/2452228395585949/"
  }
 }

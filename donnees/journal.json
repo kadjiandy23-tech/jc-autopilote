@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:06:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE METTRE SON CŒUR LOIN DE DIEU ! » écarté par la relecture : Le texte contient des erreurs de transcription majeures qui rendent le sens incohérent ('monore d'élève', 'procéner'). De plus, la phrase d'ouverture 'C'est pourquoi l'océan dit ceci...' est inintelligible sans contexte et ne respecte pas la règle du sens complet et clair dès la première seconde. Le sujet (la louange) est pertinent, mais l'extrait tel quel est inutilisable sans une clarification du sens par le pasteur ou un autre segment plus clair."
- },
- {
-  "t": "2026-12-15T23:06:27+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:06:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE DONNER POUVOIR À TES PROBLÈMES ! » écarté par la relecture : Le texte souffre d'une incohérence théologique majeure et d'une confusion de registre (Dieu parle à la 1re personne 'mon bras' puis s'adresse aux fidèles en utilisant 'tu' et 'Jésus' comme tiers). La phrase 'Malgré que tu as donné ta vie à Jésus tu l'as dans le bras' est grammaticalement incorrecte et théologiquement floue (confusion entre le bras de Dieu et Jésus). De plus, la structure 'se plaindre dans la source' est incorrecte (on se plaint *à* une source ou *de* la source, mais le sens voulu est probablement 'se tourner vers la source'). Le message final est confus et ne forme pas un sens complet et clair tel que requis par la charte ('chaque phrase se comprend seule et l'ensemble forme un message clair')."
- },
- {
   "t": "2026-12-15T23:09:35+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-16T22:16:04+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0040 « Sonde ton cœur dès aujourd'hui ! » (41 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T22:16:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT COMBATTRE LES PENSÉES QUI TE BLOQUENT ? » écarté par la relecture : Le texte extrait contient des phrases inachevées ou coupées au milieu d'idées importantes (notamment dans la reprise du texte biblique de 2 Corinthiens 10), et la transcription comporte des erreurs majeures sur les termes spirituels ('autel' transformé en 'hôtel', 'hauteurs' en 'auteurs', 'vertu' en 'vertie') qui altèrent la clarté du message."
+ },
+ {
+  "t": "2026-12-16T22:17:39+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-16T22:17:55+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0041 « QUELLE EST L'IMAGE DE L'ÉGLISE ? » (34 s, 0 corrections écartées)"
  }
 ]

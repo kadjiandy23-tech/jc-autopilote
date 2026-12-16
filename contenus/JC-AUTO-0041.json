@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0041",
+ "format": "extrait_avatar",
+ "titre": "QUELLE EST L'IMAGE DE L'ÉGLISE ?",
+ "source": "sources_externes/auto/fb_2452228395585949.mp4",
+ "source_id": "fb_2452228395585949",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   967.26,
+   971.86
+  ],
+  [
+   974.81,
+   982.7
+  ],
+  [
+   959.58,
+   963.91
+  ],
+  [
+   963.91,
+   967.26
+  ],
+  [
+   971.86,
+   974.81
+  ],
+  [
+   983.02,
+   987.11
+  ],
+  [
+   987.11,
+   993.9
+  ]
+ ],
+ "texte_ouverture": "Quelle est l'image de l'*église* aujourd'hui ?",
+ "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "ambiance": "solennel",
+ "legende": "Qu'est-ce que le monde voit de nous ? Suivons Jésus ! ✝️",
+ "commentaire": "Quelle image l'église renvoie-t-elle selon vous aujourd'hui ? Restons attachés à Jésus-Christ, notre modèle parfait.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Aujourd'hui, quelle est l'image que le monde a de l'église ?",
+   "Aujourd'hui, quelle est l'image que le monde a de l'Église ?"
+  ],
+  [
+   "Est-ce une image qui donne un vic en regardant aujourd'hui tout ce qu'on voit sur les réseaux sociaux ?",
+   "Est-ce une image qui donne envie en regardant aujourd'hui tout ce qu'on voit sur les réseaux sociaux ?"
+  ],
+  [
+   "Tout Vous voyez, on voit, je pense",
+   "Vous voyez, on voit, je pense"
+  ]
+ ],
+ "texte_final": "Est-ce une image qui donne envie en regardant aujourd'hui tout ce qu'on voit sur les réseaux sociaux ? Vous voyez, on voit, je pense ce que nous à l'époque, lorsqu'on parlait du réveil par rapport aux églises mortes, par rapport aux églises éteintes. Aujourd'hui, quelle est l'image que le monde a de l'Église ? Quelle est l'image que le monde a de l'église ? ce qu'on voit de l'église ? Qu'est-ce qu'on voit ? Parce qu'on trouvait qu'elles ne reflétaient pas réellement la puissance de Jésus-Christ. Je crois qu'aujourd'hui, le monde nous regarde un peu, en tout cas en grande partie, comme des plaisantins, comme des gens bons.",
+ "etiquettes": {
+  "theme": "couple et pureté",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Est-ce une image qui donne envie en regardant aujourd'hui tout ce qu'on voit sur les résea » (18 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "34 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 7 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « couple et pureté » : ×1.09 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.7,
+  "faiblesses": [
+   "Première phrase longue (18 mots) : l'idée arrive tard.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
