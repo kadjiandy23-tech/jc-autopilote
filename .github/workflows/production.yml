@@ -24,6 +24,14 @@ jobs:
           curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1 || exit 0
           (ollama serve >/tmp/ollama.log 2>&1 &) ; sleep 3
           (ollama pull qwen2.5:7b >/tmp/ollama_pull.log 2>&1 &)
+      - name: Montage des fiches déjà prêtes (avant tout le reste)
+        # 16/12 : deux fois de suite, GitHub a coupé le cerveau avant le montage → des fiches restaient non montées.
+        # On monte d'abord ce qui attend : les vidéos sont prêtes en ~15 min quoi qu'il arrive ensuite.
+        continue-on-error: true
+        timeout-minutes: 60
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: cd cerveau && python montage.py --max 6
       - name: Nouvelles prédications
         continue-on-error: true  # si la recherche échoue ou dure trop, on fabrique quand même avec le stock
         timeout-minutes: 50
