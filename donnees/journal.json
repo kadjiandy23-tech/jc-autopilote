@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T20:20:07+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 7 vidéo(s) disponible(s) pour 8 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-15T20:20:47+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-15T20:20:54+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : COMMENT PASSER DU MANQUE À L’ABONDANCE ? (4 min)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-16T12:48:26+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » (36 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-16T12:48:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 47 min · IA : gemini-flash-lite-latest ×15 (4 s), openai/gpt-oss-20b ×14 (1 s), qwen/qwen3.8-27b ×14 (1 s), openai/gpt-oss-120b ×4 (2 s)"
+ },
+ {
+  "t": "2026-12-16T12:51:49+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » monté (36 s) et mis en ligne"
  }
 ]
