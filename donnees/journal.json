@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:50:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0012 « Pourquoi tu limites Dieu dans ta vie ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 97 %"
- },
- {
-  "t": "2026-12-15T18:52:02+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 89 %"
- },
- {
-  "t": "2026-12-15T18:54:11+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
- },
- {
-  "t": "2026-12-15T18:56:55+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0015 « Pourquoi persévérer quand on est frappé ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 94 %"
- },
- {
   "t": "2026-12-15T18:58:57+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-16T07:00:40+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-16T07:02:57+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-16T07:02:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-16T07:03:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : POURQUOI DIEU REGARDE AU COEUR ? (2 min)"
+ },
+ {
+  "t": "2026-12-16T07:03:52+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : POURQUOI DIEU REGARDE AU COEUR ?"
  }
 ]
