@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:23:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES BLOCAGES NE PARTENT PAS ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-15T18:26:04+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE NE PAS HONORER » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T03:33:08+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » monté (27 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T03:35:26+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » monté (24 s) et mis en ligne"
  }
 ]
