@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-16T11:33:17Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49786864782",
-   "etape": "Installation des outils",
-   "n": 1,
+   "etape": "Préparation",
+   "n": 4,
    "total": 13,
    "etapes": [
     {
@@ -23,30 +23,30 @@
     },
     {
      "nom": "Installation des outils",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-16T11:33:23Z",
-     "fin": null
+     "fin": "2026-12-16T11:33:26Z"
     },
     {
      "nom": "Installation du montage vidéo",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-16T11:33:26Z",
+     "fin": "2026-12-16T11:33:42Z"
     },
     {
      "nom": "Installation de l'IA",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-16T11:33:42Z",
+     "fin": "2026-12-16T11:33:57Z"
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-16T11:33:57Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-16T11:33:23Z"
+   "etape_depuis": "2026-12-16T11:33:57Z"
   }
  ],
  "stock": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-16T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-16T03:10:04+00:00",
- "maj": "2026-12-16T11:33:24+00:00"
+ "maj": "2026-12-16T11:34:28+00:00"
 }
