@@ -2767,7 +2767,7 @@
  {
   "id": "JC-AUTO-0028",
   "titre": "QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus regarde ton cœur, pas tes paroles. ✝️",
   "commentaire": "Est-ce que tes choix quotidiens prouvent que Dieu est ta priorité absolue ? Abonne-toi pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
@@ -2776,7 +2776,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
-  "v": 4,
+  "v": 5,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.6,
@@ -2793,7 +2793,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-16T07:18:43+00:00",
+  "statut_le": "2026-12-16T15:00:04+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0028_v2_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@6adc9245b04a23d3c7237caa38788f32508e174d/JC-AUTO-0028_v2_apercu.mp4",
@@ -2941,7 +2941,9 @@
    "le": "2026-12-16T07:22:43+00:00"
   },
   "prevision": 0.0,
-  "creneau": "2026-12-16T15:00:00+00:00"
+  "creneau": "2026-12-16T15:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-16T15:00:04+00:00"
  },
  {
   "id": "JC-AUTO-0029",

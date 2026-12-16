@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T21:35:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1701655471410670 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T21:37:05+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1709047427338141 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T14:35:39+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0038 « Pourquoi le roi est votre guide? » monté (34 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-16T15:00:04+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
