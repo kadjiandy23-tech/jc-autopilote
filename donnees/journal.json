@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:30:01+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : TU COMPTES SUR QUI DANS LA VIE ?"
- },
- {
   "t": "2026-12-15T16:30:02+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ?"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:15:05+00:00",
   "niveau": "info",
   "message": "Contrôle du 16/12 : 0029 et 0030 (plan B sans IA) retirées ; 0018 « Comment reconnaître ce qui vole ta joie ? » reprend 18:00."
+ },
+ {
+  "t": "2026-12-16T02:15:57+00:00",
+  "niveau": "alerte",
+  "message": "Réserve basse : 7 vidéo(s) prête(s), notification envoyée"
  }
 ]
