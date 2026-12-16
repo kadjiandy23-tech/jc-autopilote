@@ -3,18 +3,7 @@
   "debut": "2026-12-15T21:33:55+00:00",
   "fin_prevue": "2026-12-16T03:03:55+00:00"
  },
- "travaux": [
-  {
-   "id": 49686299095,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-16T00:44:54Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49686299095",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
@@ -28,6 +17,6 @@
   "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
   "creneau": "2026-12-16T09:00:00+00:00"
  },
- "derniere_reparation": "2026-12-15T21:59:53+00:00",
- "maj": "2026-12-16T01:47:44+00:00"
+ "derniere_reparation": "2026-12-16T01:48:46+00:00",
+ "maj": "2026-12-16T01:48:48+00:00"
 }
