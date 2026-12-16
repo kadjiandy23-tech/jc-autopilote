@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:30:02+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ?"
- },
- {
   "t": "2026-12-15T16:31:35+00:00",
   "niveau": "info",
   "message": "Émission Facebook téléchargée : J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 A (154 min)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T02:15:57+00:00",
   "niveau": "alerte",
   "message": "Réserve basse : 7 vidéo(s) prête(s), notification envoyée"
+ },
+ {
+  "t": "2026-12-16T02:29:23+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 3 vidéo(s) conforme(s) (ouverture en question) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
