@@ -693,8 +693,8 @@ def main(besoin=4):
     for vid, info in sorted(reg.items(), key=lambda kv: -sources.score_succes(kv[0])):  # les plus populaires d'abord
         if crees >= besoin or info.get("epuise"):
             continue
-        if time.time() > limite + 25 * 60:
-            etat.journal(f"Cerveau : 70 min écoulées, arrêt avec {crees}/{besoin} fiche(s). "
+        if time.time() > limite + 12 * 60:  # 16/12 : arrêt à 57 min, avant que GitHub coupe l'étape (70 min)
+            etat.journal(f"Cerveau : 57 min écoulées, arrêt avec {crees}/{besoin} fiche(s). "
                          f"IA utilisées : {llm.resume_stats()}", "alerte")
             break
         secours_seul = time.time() > limite  # après 45 min : plus d'attente derrière les grandes IA

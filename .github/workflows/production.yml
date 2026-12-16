@@ -31,7 +31,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: cd cerveau && python sources.py --max 2
       - name: Cerveau éditorial
-        timeout-minutes: 70
+        timeout-minutes: 85
         env:
           GITHUB_TOKEN: ${{ github.token }}
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
