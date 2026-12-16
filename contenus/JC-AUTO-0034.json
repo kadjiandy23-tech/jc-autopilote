@@ -1,0 +1,137 @@
+{
+ "id": "JC-AUTO-0034",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+ "source": "sources_externes/auto/fb_1709061000670117.mp4",
+ "source_id": "fb_1709061000670117",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   57.93,
+   61.95
+  ],
+  [
+   65.55,
+   68.9
+  ],
+  [
+   69.06,
+   71.34
+  ],
+  [
+   71.34,
+   73.34
+  ],
+  [
+   73.46,
+   75.53
+  ],
+  [
+   79.93,
+   82.74
+  ],
+  [
+   82.88,
+   86.4
+  ],
+  [
+   86.54,
+   91.19
+  ],
+  [
+   96.97,
+   99.57
+  ]
+ ],
+ "texte_ouverture": "Pourquoi courir après *l'argent* ?",
+ "mots": "donnees/transcriptions/fb_1709061000670117.json",
+ "ambiance": "solennel",
+ "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
+ "commentaire": "L'argent est un outil entre les mains de ceux qui vivent pour Jésus. Comment utilises-tu tes ressources pour impacter ton entourage aujourd'hui ? Suivez notre Page pour grandir dans la foi !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "C'est pourquoi vous ne devez pas courir après l'argent.",
+   "C'est pourquoi vous ne devez pas courir après l'argent."
+  ],
+  [
+   "Non, il y a un virus de l'égoïste, il faut pas faire ça.",
+   "Non, il y a un virus de l'égoïsme, il ne faut pas faire ça."
+  ],
+  [
+   "L'abondance de Dieu, c'est que tu t'enrichis.",
+   "L'abondance de Dieu, c'est que tu t'enrichisses."
+  ],
+  [
+   "Soit riche pour le ciel.",
+   "Sois riche pour le ciel."
+  ],
+  [
+   "tombent dans les pieds",
+   "tombent dans la tentation"
+  ],
+  [
+   "je poussais-te",
+   "je ne sais quoi"
+  ]
+ ],
+ "texte_final": "C'est pourquoi vous ne devez pas courir après l'argent. Ceux qui veulent s'enrichir tombent dans la tentation Il y a un côté égoïste dans l'enrichissement. C'est-à-dire, je ne sais quoi Non, il y a un virus de l'égoïsme, il ne faut pas faire ça. L'abondance de Dieu, c'est que tu t'enrichisses. Mais tu sens qu'il passe par toi pour aider les gens. La richesse de Dieu, c'est que je te donne pour plus de Dieu. La richesse de Satan exploite le potentiel des autres pour ses intérêts. La richesse de Dieu, c'est de l'abondance pour les autres. Visuellement, ça peut s'y ressembler. Sois riche pour le ciel. Soit riche à cause des pauvres.",
+ "etiquettes": {
+  "theme": "argent",
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « C'est pourquoi vous ne devez pas courir après l'argent. » (9 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "11 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "9 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "27 s, 4.1 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « argent » : ×2.16 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.9,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (4.1 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

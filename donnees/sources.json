@@ -381,44 +381,7 @@
  },
  "fb_1103843232675465": {
   "titre": "Dois-je honorer les sorciers de ma famille ? | MIEUX QUE 1000 AILLEURS",
-  "utilise": [
-   [
-    3677.79,
-    3682.27
-   ],
-   [
-    3231.62,
-    3235.13
-   ],
-   [
-    3235.39,
-    3237.75
-   ],
-   [
-    3238.33,
-    3245.09
-   ],
-   [
-    3245.57,
-    3249.47
-   ],
-   [
-    3249.97,
-    3256.23
-   ],
-   [
-    3256.51,
-    3261.29
-   ],
-   [
-    3261.99,
-    3270.83
-   ],
-   [
-    3271.79,
-    3279.5
-   ]
-  ],
+  "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/videos/1103843232675465/"
  },
  "pK2lGTr-W2Y": {
@@ -636,8 +599,7 @@
  "fb_1719082949667922": {
   "titre": "COMMENT RETROUVER SES AIDES DE DESTINÉE ?",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/",
-  "epuise": true
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1719082949667922/"
  },
  "fb_1463360635369374": {
   "titre": "J’ai été abusée par un proche. Comment pardonner et avancer ? | MIEUX QUE 1000 AILLEURS",
@@ -712,8 +674,7 @@
  "fb_1701655471410670": {
   "titre": "N'OUBLIE PAS QUI EST À TES CÔTÉS !",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/",
-  "epuise": true
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1701655471410670/"
  },
  "fb_1709047427338141": {
   "titre": "DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?",
@@ -722,32 +683,7 @@
  },
  "fb_1708557240720493": {
   "titre": "COMMENT PASSER DU MANQUE À L’ABONDANCE ?",
-  "utilise": [
-   [
-    206.13,
-    208.69
-   ],
-   [
-    182.92,
-    185.72
-   ],
-   [
-    170.47,
-    175.38
-   ],
-   [
-    175.66,
-    178.17
-   ],
-   [
-    179.81,
-    182.66
-   ],
-   [
-    185.86,
-    190.35
-   ]
-  ],
+  "utilise": [],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1708557240720493/"
  },
  "fb_1709684770607740": {
@@ -810,7 +746,44 @@
  },
  "fb_1709061000670117": {
   "titre": "QUI SONT CEUX QUE DIEU FAIT BRILLER ?",
-  "utilise": [],
+  "utilise": [
+   [
+    57.93,
+    61.95
+   ],
+   [
+    65.55,
+    68.9
+   ],
+   [
+    69.06,
+    71.34
+   ],
+   [
+    71.34,
+    73.34
+   ],
+   [
+    73.46,
+    75.53
+   ],
+   [
+    79.93,
+    82.74
+   ],
+   [
+    82.88,
+    86.4
+   ],
+   [
+    86.54,
+    91.19
+   ],
+   [
+    96.97,
+    99.57
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1709061000670117/"
  }
 }
