@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T19:16:17+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ? (5 min)"
- },
- {
   "t": "2026-12-15T19:17:51+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : DIEU A-T'IL PRÉVU DE TE RENDRE RICHE ?"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T07:22:57+00:00",
   "niveau": "alerte",
   "message": "JC-AUTO-0031 : nouveau format impossible (Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUT) → l'ancienne version est gardée"
+ },
+ {
+  "t": "2026-12-16T07:24:08+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
  }
 ]

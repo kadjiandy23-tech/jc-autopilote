@@ -3503,7 +3503,7 @@
    "accroche": "promesse (écoute jusqu'au bout)",
    "duree": "moyenne (45-60 s)",
    "legende": "question sur une situation vécue",
-   "format_visuel": "cadre rouge"
+   "format_visuel": "plein écran"
   },
   "debut_passage": 40.1,
   "v": 3,
@@ -3527,9 +3527,9 @@
    ]
   },
   "statut_le": "2026-12-16T07:18:43+00:00",
-  "images_ambigues": 1,
-  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0032_compresse.mp4",
-  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@6a1b3f3fc927bdc6af3c60ed3ac7b633477a125b/JC-AUTO-0032_apercu.mp4",
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0032_v2_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@721483f5bea2916b1fca17dddf8dbefecef45853/JC-AUTO-0032_v2_apercu.mp4",
   "duree": 20.1,
   "algorithme": {
    "score": 92,
@@ -3544,7 +3544,7 @@
      "groupe": "Qualité",
      "critere": "Image nette (≥ 3 Mbit/s)",
      "etat": "ok",
-     "detail": "4.0 Mbit/s"
+     "detail": "4.3 Mbit/s"
     },
     {
      "groupe": "Qualité",
@@ -3568,7 +3568,7 @@
      "groupe": "Rétention",
      "critere": "1re image lisible (ni blanche ni noire)",
      "etat": "ok",
-     "detail": "luminosité 89/255"
+     "detail": "luminosité 98/255"
     },
     {
      "groupe": "Rétention",
@@ -3652,8 +3652,8 @@
     {
      "groupe": "Mesures objectives",
      "critere": "Rythme visuel (changements de plan)",
-     "etat": "moyen",
-     "detail": "0 changement(s) de plan, soit 0.0/min (prédication filmée : souvent peu)",
+     "etat": "ok",
+     "detail": "6 changement(s) de plan, soit 17.9/min (prédication filmée : souvent peu)",
      "info": true
     },
     {
@@ -3671,10 +3671,9 @@
      "info": true
     }
    ],
-   "le": "2026-12-16T02:40:30+00:00"
+   "le": "2026-12-16T07:24:01+00:00"
   },
-  "prevision": 0.816,
-  "remonter": true
+  "prevision": 0.816
  },
  {
   "id": "JC-AUTO-0033",
