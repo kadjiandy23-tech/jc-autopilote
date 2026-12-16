@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "mediane_14j": 0,
+ "date": "2026-12-16",
+ "mediane_14j": 53,
  "gagnants": [],
  "experiences": {
   "theme": [
@@ -146,6 +146,49 @@
    }
   ]
  },
- "meilleurs": [],
- "moins_bons": []
+ "meilleurs": [
+  {
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "score": 101,
+   "etiquettes": {}
+  },
+  {
+   "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+   "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+   "score": 5,
+   "etiquettes": {
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   }
+  }
+ ],
+ "moins_bons": [
+  {
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "score": 101,
+   "etiquettes": {}
+  },
+  {
+   "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+   "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+   "score": 5,
+   "etiquettes": {
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   }
+  }
+ ],
+ "conseils": [
+  "Conseil 1 (Thème) : Lancer en priorité des tests sur les thèmes 'couple et pureté' et 'découragement', en s'appuyant sur le constat que les requêtes intimes et relationnelles génèrent historiquement plus d'engagement émotionnel.",
+  "Conseil 2 (Accroche) : Utiliser l'accroche 'phrase-choc du pasteur' ou 'question directe' dès la 1re seconde pour dépasser la médiane actuelle de 53, en veillant à bannir les 33 erreurs d'extraits trop courts de moins de 20 secondes.",
+  "Conseil 3 (Format et Durée) : Fixer la durée des Reels entre 45 et 60 secondes pour maximiser le taux de complétion, tout en éliminant les 2 erreurs de chevauchement de phrases signalées dans les rapports de fabrication.",
+  "Conseil 4 (Densité narrative) : Intégrer systématiquement au moins 4 phrases fortes et distinctes sur le même sujet pour corriger l'erreur récurrente des 25 publications jugées 'trop pauvres en texte'.",
+  "Conseil 5 (Légende et Rétention) : Rédiger les légendes sous forme de 'question sur une situation vécue' pour forcer l'interaction dans l'espace commentaires et propulser le score au-delà de la médiane de 53."
+ ]
 }

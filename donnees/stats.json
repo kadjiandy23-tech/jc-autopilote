@@ -1,4 +1,43 @@
 {
- "reels": {},
+ "reels": {
+  "JC-AUTO-0001": {
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "etiquettes": {},
+   "creneau": "2026-12-14T16:56:00+00:00",
+   "envoye_le": "2026-12-14T16:57:09+00:00",
+   "stats": {
+    "vues": 62,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 2,
+    "abonnes": 0,
+    "retention": 0.14943960149439603
+   },
+   "score": 101,
+   "mesure_le": "2026-12-16T10:16+00:00"
+  },
+  "JC-AUTO-0004": {
+   "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+   "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+   "etiquettes": {
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-15T08:00:00+00:00",
+   "envoye_le": "2026-12-15T08:00:05+00:00",
+   "stats": {
+    "vues": 0,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 0,
+    "abonnes": 0
+   },
+   "score": 5,
+   "mesure_le": "2026-12-16T10:16+00:00"
+  }
+ },
  "abonnes": []
 }

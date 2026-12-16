@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-15T19:22:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE t'enfermer dans la familiarité ! » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-15T19:24:25+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T19:24:27+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0021 « ARRÊTE DE PRIER POUR L'ARGENT! » (31 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-15T19:30:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CROISER L'ARGENT » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
   "t": "2026-12-15T19:32:43+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi l'amour se perd-il ? » écarté (durée 12 s ou passage déjà utilisé)"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-16T09:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-16T10:16:07+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 2 Reels mesurés, médiane 53, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-16T10:16:08+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-16T10:16:08+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 28 crédits utilisés, projection 420/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-16T10:16:08+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI TU TE CACHES POUR PÉCHER ? » envoyée il y a 26 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
  }
 ]
