@@ -5,11 +5,6 @@
   "message": "Metricool : 1 Reels Facebook, 2 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 360 publications de 4 pages concurrentes (textes tronqués à ~150 caractères), notre page : 21170 abonnés"
  },
  {
-  "t": "2026-12-15T23:11:18+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
- },
- {
   "t": "2026-12-15T23:12:52+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour UUw9kE8TySQ (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-16T22:22:31+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0041 : montage refusé (contrôle algorithme : image figée 11 s sur 34 s)"
+ },
+ {
+  "t": "2026-12-16T22:23:40+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
