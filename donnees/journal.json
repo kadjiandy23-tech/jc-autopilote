@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:29:23+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 3 vidéo(s) conforme(s) (ouverture en question) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
   "t": "2026-12-16T02:34:57+00:00",
   "niveau": "alerte",
   "message": "Extrait « QU'EST-CE QUE DIEU VEUT VRAIMENT POUR TOI ? » abandonné : too many values to unpack (expected 2)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T14:23:48+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » monté (33 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-17T14:24:12+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
