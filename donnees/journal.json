@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:43:44+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0033 « Pourquoi l'honneur ne doit pas être compromis? » monté (49 s) et mis en ligne"
- },
- {
   "t": "2026-12-16T02:46:37+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : QUI SONT CEUX QUE DIEU FAIT BRILLER ?"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T19:03:43+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-17T23:30:05+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
