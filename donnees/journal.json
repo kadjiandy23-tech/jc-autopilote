@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:35:53+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 4T9_c-EDgek (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-16T00:40:25+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
