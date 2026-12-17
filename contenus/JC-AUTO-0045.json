@@ -1,0 +1,137 @@
+{
+ "id": "JC-AUTO-0045",
+ "format": "extrait_avatar",
+ "titre": "COMBIEN DE PERSONNES SONT CONDAMNÉES ?",
+ "source": "sources_externes/auto/4T9_c-EDgek.mp4",
+ "source_id": "4T9_c-EDgek",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   319.29,
+   322.99
+  ],
+  [
+   390.36,
+   394.3
+  ],
+  [
+   322.99,
+   328.07
+  ],
+  [
+   354.25,
+   362.49
+  ],
+  [
+   339.93,
+   343.73
+  ],
+  [
+   396.54,
+   402.7
+  ],
+  [
+   336.83,
+   339.73
+  ]
+ ],
+ "texte_ouverture": "*condamnés* ?",
+ "mots": "donnees/transcriptions/4T9_c-EDgek.json",
+ "ambiance": "espoir",
+ "legende": "Jésus libère les cœurs prisonniers ✝️ #identité #Jésus",
+ "commentaire": "Quel fardeau porte‑tu ? Réfléchis à ton identité en Christ. 🙏 Suis la page pour plus.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+ "corrections": [
+  [
+   "la biblie que Jésus Christ est venu",
+   "la Bible que Jésus-Christ est venu"
+  ],
+  [
+   "Il m'a un poux.",
+   "Il m'a un pouvoir."
+  ],
+  [
+   "Combien de personnes que t'entends de me suivre sont condamnées ?",
+   "Combien de personnes que tu entends me suivre sont condamnées ?"
+  ],
+  [
+   "On La société, nous sommes dans une société pleine de stress, pleine de pression.",
+   "Nous vivons dans une société pleine de stress, pleine de pression."
+  ],
+  [
+   "a des condamnations qui pèsent dans leur vie qui sont dans des prisons, sont condamnées de manière injuste.",
+   "Il y a des condamnations qui pèsent dans leur vie, des personnes en prison, condamnées de manière injuste."
+  ],
+  [
+   "Si tu es dans une situation de pauvreté, l'esprit du Seigneur est là en ce moment et c'est la volonté de te délivrer.",
+   "Si tu es dans une situation de pauvreté, l'esprit du Seigneur est là en ce moment et c'est Sa volonté de te délivrer."
+  ],
+  [
+   "Jésus a dit que c'est l'esprit du Seigneur et celui de moi. Il m'a un pouvoir.",
+   "Jésus a dit que c'est l'esprit du Seigneur et le mien. Il a un pouvoir."
+  ],
+  [
+   "et toi qui me suis que certainement plusieurs d'entre vous sont dans ce cas mais Jésus a eu parole pour toi.",
+   "Et toi qui me suis, je sais que plusieurs d'entre vous sont dans ce cas, mais Jésus a une parole pour toi."
+  ],
+  [
+   "la Bible que Jésus-Christ est venu pour délivrer les captifs.",
+   "La Bible dit que Jésus-Christ est venu pour délivrer les captifs."
+  ]
+ ],
+ "texte_final": "Combien de personnes que tu entends me suivre sont condamnées ? Nous vivons dans une société pleine de stress, pleine de pression. Il y a des condamnations qui pèsent dans leur vie, des personnes en prison, condamnées de manière injuste. Si tu es dans une situation de pauvreté, l'esprit du Seigneur est là en ce moment et c'est Sa volonté de te délivrer. Jésus a dit que c'est l'esprit du Seigneur et le mien. Il a un pouvoir. Et toi qui me suis, je sais que plusieurs d'entre vous sont dans ce cas, mais Jésus a une parole pour toi. La Bible dit que Jésus-Christ est venu pour délivrer les captifs.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Combien de personnes que tu entends me suivre sont condamnées ? » (11 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 4 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "4 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "34 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 10,
+    "justification": "ressemblance max avec nos 20 derniers titres : 0 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.42 chez les pages comparables"
+   }
+  },
+  "moyenne": 8.2,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
