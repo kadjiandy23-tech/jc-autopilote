@@ -10,43 +10,43 @@
    "fichier": "production.yml",
    "depuis": "2026-12-17T00:05:28Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/49937911525",
-   "etape": "Préparation de la machine",
-   "n": 0,
+   "etape": "Préparation",
+   "n": 4,
    "total": 13,
    "etapes": [
     {
      "nom": "Préparation de la machine",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-17T00:09:42Z",
-     "fin": null
+     "fin": "2026-12-17T00:09:44Z"
     },
     {
      "nom": "Installation des outils",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-17T00:09:44Z",
+     "fin": "2026-12-17T00:09:48Z"
     },
     {
      "nom": "Installation du montage vidéo",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-17T00:09:48Z",
+     "fin": "2026-12-17T00:10:05Z"
     },
     {
      "nom": "Installation de l'IA",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-17T00:10:05Z",
+     "fin": "2026-12-17T00:10:21Z"
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-17T00:10:21Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-17T00:09:42Z"
+   "etape_depuis": "2026-12-17T00:10:21Z"
   }
  ],
  "stock": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-17T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-17T00:00:14+00:00",
- "maj": "2026-12-17T00:09:44+00:00"
+ "maj": "2026-12-17T00:10:47+00:00"
 }
