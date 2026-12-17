@@ -1,7 +1,9 @@
 {
  "options": {
   "theme": {
-   "argent": [],
+   "argent": [
+    0.224
+   ],
    "travail": [],
    "famille": [],
    "couple et pureté": [],
@@ -9,28 +11,57 @@
    "peur": [],
    "prière": [],
    "identité en Christ": [],
-   "discipline": [],
-   "pardon": []
+   "discipline": [
+    0.067
+   ],
+   "pardon": [
+    -0.071
+   ]
   },
   "accroche": {
-   "phrase-choc du pasteur": [],
-   "question directe": [],
+   "phrase-choc du pasteur": [
+    0.067
+   ],
+   "question directe": [
+    -0.071
+   ],
    "promesse (écoute jusqu'au bout)": [],
-   "émotion (phrase qui touche le cœur)": []
+   "émotion (phrase qui touche le cœur)": [
+    0.725,
+    0.224
+   ]
   },
   "duree": {
-   "courte (30-45 s)": [],
-   "moyenne (45-60 s)": [],
+   "courte (30-45 s)": [
+    0.224,
+    0.067
+   ],
+   "moyenne (45-60 s)": [
+    0.725,
+    -0.071
+   ],
    "longue (60-80 s)": []
   },
   "legende": {
-   "question sur une situation vécue": [],
+   "question sur une situation vécue": [
+    0.224,
+    0.067
+   ],
    "affirmation forte": [],
-   "mini-histoire": []
+   "mini-histoire": [
+    0.725,
+    -0.071
+   ]
   },
   "format_visuel": {
-   "cadre rouge": [],
-   "plein écran": []
+   "cadre rouge": [
+    -0.071,
+    0.224,
+    0.067
+   ],
+   "plein écran": [
+    0.725
+   ]
   }
  },
  "mises_de_cote": {

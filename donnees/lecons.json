@@ -6,8 +6,20 @@
   "theme": [
    {
     "option": "argent",
-    "essais": 0,
-    "moyenne": null,
+    "essais": 1,
+    "moyenne": 0.22,
+    "statut": "en test"
+   },
+   {
+    "option": "discipline",
+    "essais": 1,
+    "moyenne": 0.07,
+    "statut": "en test"
+   },
+   {
+    "option": "pardon",
+    "essais": 1,
+    "moyenne": -0.07,
     "statut": "en test"
    },
    {
@@ -51,31 +63,25 @@
     "essais": 0,
     "moyenne": null,
     "statut": "en test"
-   },
-   {
-    "option": "discipline",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
-   },
-   {
-    "option": "pardon",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
    }
   ],
   "accroche": [
    {
+    "option": "émotion (phrase qui touche le cœur)",
+    "essais": 2,
+    "moyenne": 0.47,
+    "statut": "en test"
+   },
+   {
     "option": "phrase-choc du pasteur",
-    "essais": 0,
-    "moyenne": null,
+    "essais": 1,
+    "moyenne": 0.07,
     "statut": "en test"
    },
    {
     "option": "question directe",
-    "essais": 0,
-    "moyenne": null,
+    "essais": 1,
+    "moyenne": -0.07,
     "statut": "en test"
    },
    {
@@ -83,25 +89,19 @@
     "essais": 0,
     "moyenne": null,
     "statut": "en test"
-   },
-   {
-    "option": "émotion (phrase qui touche le cœur)",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
    }
   ],
   "duree": [
    {
-    "option": "courte (30-45 s)",
-    "essais": 0,
-    "moyenne": null,
+    "option": "moyenne (45-60 s)",
+    "essais": 2,
+    "moyenne": 0.33,
     "statut": "en test"
    },
    {
-    "option": "moyenne (45-60 s)",
-    "essais": 0,
-    "moyenne": null,
+    "option": "courte (30-45 s)",
+    "essais": 2,
+    "moyenne": 0.15,
     "statut": "en test"
    },
    {
@@ -113,9 +113,15 @@
   ],
   "legende": [
    {
+    "option": "mini-histoire",
+    "essais": 2,
+    "moyenne": 0.33,
+    "statut": "en test"
+   },
+   {
     "option": "question sur une situation vécue",
-    "essais": 0,
-    "moyenne": null,
+    "essais": 2,
+    "moyenne": 0.15,
     "statut": "en test"
    },
    {
@@ -123,26 +129,20 @@
     "essais": 0,
     "moyenne": null,
     "statut": "en test"
-   },
-   {
-    "option": "mini-histoire",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
    }
   ],
   "format_visuel": [
    {
-    "option": "cadre rouge",
-    "essais": 0,
-    "moyenne": null,
+    "option": "plein écran",
+    "essais": 1,
+    "moyenne": 0.72,
     "statut": "en test"
    },
    {
-    "option": "plein écran",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
+    "option": "cadre rouge",
+    "essais": 3,
+    "moyenne": 0.07,
+    "statut": "mesuré"
    }
   ]
  },
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème de la pureté et de la culpabilité secrète : le meilleur contenu ('POURQUOI TU TE CACHES POUR PÉCHER ?') atteint 793 vues, soit plus du double de la médiane (384).",
-  "Utiliser systématiquement l'accroche émotionnelle ('phrase qui touche le cœur') plutôt que la phrase-choc de pasteur, cette dernière ayant généré le contenu le plus faible à 5 vues.",
-  "Fixer la durée des extraits entre 45 et 60 secondes pour éviter les 49 erreurs récentes d'extraits trop courts (moins de 20 s) et maximiser la rétention.",
-  "Adopter exclusivement le format visuel 'plein écran' couplé à une légende en 'mini-histoire', formula présente sur le contenu à 793 vues.",
-  "Bannir tout démarrage de phrase par un mot faible (et, donc, mais, alors...) pour corriger les 2 occurrences d'erreurs relevées et maintenir un impact immédiat dès la première seconde."
+  "Thèmes : Concentrer les efforts sur le thème de l'argent et de la vie quotidienne, qui affiche la meilleure moyenne d'essais (0.22) par rapport à la discipline (0.07) et au pardon (-0.07).",
+  "Angles et Accroches : Privilégier systématiquement l'accroche par l'émotion (phrase qui touche le cœur), seule option affichant une forte moyenne positive (0.47) contre -0.07 pour la question directe.",
+  "Formats Visuels : Abandonner définitivement le cadre rouge (moyenne mesurée à 0.07) au profit exclusif du format plein écran, qui surperforme massivement avec une moyenne de 0.72.",
+  "Durées : Maintenir les vidéos sur une durée moyenne de 45 à 60 secondes (moyenne 0.33) en éliminant les extraits trop courts de moins de 20 secondes pour respecter le seuil d'attention de l'algorithme.",
+  "Légendes et Structure : Utiliser des mini-histoires en légende (moyenne 0.33) tout en veillant à intégrer au moins 4 phrases fortes sur le même sujet sans aucun mot de liaison faible en début de phrase."
  ]
 }
