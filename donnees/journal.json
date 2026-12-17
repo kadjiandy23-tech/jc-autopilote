@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:40:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE MINIMISER TA FOI ! » écarté par la notation : Jésus absent (Première phrase longue (17 mots) : l'idée arrive tard.; La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).)"
- },
- {
-  "t": "2026-12-16T00:40:45+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » (43 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-16T00:43:57+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
-  "t": "2026-12-16T00:45:27+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T00:45:44+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ? (5 min)"
- },
- {
   "t": "2026-12-16T00:48:37+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : POURQUOI TA PROPHÉTIE TARDE À S'ACCOMPLIR ?"
@@ -1498,5 +1473,30 @@
   "t": "2026-12-17T07:00:54+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-17T07:02:39+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-17T07:02:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-17T07:02:43+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-17T07:02:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-17T07:02:46+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
