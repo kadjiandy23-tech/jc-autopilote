@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:19:44+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1709684770607740 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T00:19:45+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1702334078009476 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T00:19:47+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1693931162183101 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-16T00:23:05+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1693225865586964 (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-17T00:14:55+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-17T03:26:10+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-17T03:26:11+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
+ },
+ {
+  "t": "2026-12-17T03:26:11+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 37 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
