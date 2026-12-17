@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:39:06+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0031 « QU'EST-CE QUI VOLE TA JOIE ? » monté (20 s) et mis en ligne"
- },
- {
-  "t": "2026-12-16T02:39:45+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0031 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 18:00"
- },
- {
   "t": "2026-12-16T02:39:48+00:00",
   "niveau": "info",
   "message": "Réserve rétablie : 8 vidéos prêtes"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-17T18:57:00+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0048 « Pourquoi l'honneur compte? » (49 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-17T18:57:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 23 min · IA : openai/gpt-oss-20b ×14 (1 s), openai/gpt-oss-120b ×8 (2 s), qwen/qwen3.8-27b ×8 (1 s)"
+ },
+ {
+  "t": "2026-12-17T18:59:29+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0047 : montage refusé (nudité détectée vers 4 s (MALE_GENITALIA_EXPOSED 0.58) : vidéo écartée)"
  }
 ]
