@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0042",
+ "format": "extrait_avatar",
+ "titre": "COMMENT RECONQUÉRIR TA JOIE ?",
+ "source": "sources_externes/auto/fb_1709684770607740.mp4",
+ "source_id": "fb_1709684770607740",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   63.61,
+   71.09
+  ],
+  [
+   171.55,
+   174.39
+  ],
+  [
+   163.93,
+   168.11
+  ],
+  [
+   184.09,
+   187.57
+  ],
+  [
+   206.43,
+   208.88
+  ],
+  [
+   209.16,
+   211.61
+  ]
+ ],
+ "texte_ouverture": "Tu es riche mais *triste* ?",
+ "mots": "donnees/transcriptions/fb_1709684770607740.json",
+ "ambiance": "espoir",
+ "legende": "La paix et la joie que Jésus te donne face au stress. 🕊️",
+ "commentaire": "La joie est un don de Jésus pour traverser les saisons difficiles. As-tu l'impression d'avoir perdu ta paix ces derniers temps ? Abonne-toi à la Page Jeune Chrétien pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #joie",
+ "corrections": [
+  [
+   "si Madien t'a laissé, tu es riche mais tu es triste dans ta maison.",
+   "Si tu es riche mais triste dans ta maison,"
+  ],
+  [
+   "Que ta joie soit restaurée dans le nom de Jésus.",
+   "que ta joie soit restaurée en Jésus."
+  ],
+  [
+   "juge Six",
+   "Juges 6"
+  ]
+ ],
+ "texte_final": "comment il procède, il y a une belle histoire dans la parole de Dieu dont celle de Juges 6 qui raconte l'histoire de Gédéon. que ta joie soit restaurée en Jésus. Si tu es riche mais triste dans ta maison, Tu es riche. La joie est un don de Dieu. La joie doit rentrer dans ta vie et doit devenir abondante. il y a un esprit qui crée tous les problèmes pour t'attrister. Et c'est à force d'être blessé que tu n'as plus de joie.",
+ "etiquettes": {
+  "theme": "couple et pureté",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 5,
+    "justification": "1re phrase : « comment il procède, il y a une belle histoire dans la parole de Dieu dont celle de Juges 6 » (24 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "1 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "6 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "23 s, 3.7 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « couple et pureté » : ×0.99 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.1,
+  "faiblesses": [
+   "Première phrase longue (24 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

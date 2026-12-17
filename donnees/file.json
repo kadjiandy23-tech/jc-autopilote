@@ -4893,5 +4893,44 @@
   },
   "statut_le": "2026-12-16T22:22:31+00:00",
   "erreur_montage": "contrôle algorithme : image figée 11 s sur 34 s"
+ },
+ {
+  "id": "JC-AUTO-0042",
+  "titre": "COMMENT RECONQUÉRIR TA JOIE ?",
+  "statut": "fiche",
+  "legende": "La paix et la joie que Jésus te donne face au stress. 🕊️",
+  "commentaire": "La joie est un don de Jésus pour traverser les saisons difficiles. As-tu l'impression d'avoir perdu ta paix ces derniers temps ? Abonne-toi à la Page Jeune Chrétien pour grandir dans ta foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #joie",
+  "source_id": "fb_1709684770607740",
+  "etiquettes": {
+   "theme": "couple et pureté",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 63.6,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.1,
+   "notes": {
+    "accroche": 5,
+    "clarté": 9,
+    "utilité concrète": 4,
+    "émotion": 6,
+    "Jésus au centre": 9,
+    "partageabilité": 9,
+    "rythme": 6,
+    "originalité": 9,
+    "pertinence niche": 7
+   },
+   "faiblesses": [
+    "Première phrase longue (24 mots) : l'idée arrive tard.",
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+   ]
+  },
+  "statut_le": "2026-12-17T00:04:10+00:00"
  }
 ]

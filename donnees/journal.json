@@ -1,55 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:18:32+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:18:33+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/7 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-15T23:18:34+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 70 min · IA : qwen/qwen3.8-27b ×19 (1 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×1 (2 s)"
- },
- {
-  "t": "2026-12-15T23:19:45+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (5 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-15T23:25:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-15T23:25:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : MÊME L'ARGENT NE PEUT PAS ACHETER ÇA ! (4 min)"
- },
- {
-  "t": "2026-12-15T23:27:04+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : MÊME L'ARGENT NE PEUT PAS ACHETER ÇA !"
- },
- {
-  "t": "2026-12-15T23:29:10+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1716498353259715 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:29:31+00:00",
-  "niveau": "erreur",
-  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
- },
- {
-  "t": "2026-12-15T23:30:11+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
   "t": "2026-12-15T23:30:14+00:00",
   "niveau": "erreur",
   "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
@@ -1498,5 +1448,55 @@
   "t": "2026-12-17T00:00:15+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-17T00:03:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-17T00:03:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-17T00:03:15+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-17T00:03:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-17T00:03:18+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-17T00:03:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi demandes-tu de l'argent au lieu de demander à Dieu ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-17T00:03:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LE PASSÉ TE FAIT SI MAL ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-17T00:03:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-17T00:03:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser LES TRAHISONS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-17T00:04:10+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » (23 s, 3 corrections écartées)"
  }
 ]
