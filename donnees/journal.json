@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:47:48+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1692183065691244 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-15T23:47:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE laisser l'esprit briser ton travail » écarté par la relecture : Le texte ne forme pas un message complet et cohérent : il comporte de nombreuses phrases inachevées ou incohérentes, des références obscures (Mahdiens) et ne respecte pas la règle d'avoir un sens complet qui se comprend seul. De plus, il ne relie pas explicitement le message à Jésus, ce qui est obligatoire selon la charte."
- },
- {
   "t": "2026-12-16T00:00:16+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +0.98) · 12h00 JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » (note +0.90) · 15h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.92) · 18h00 JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (note +0.90)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-17T00:06:12+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0043 « Tu honores Dieu de cœur ? » (23 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-17T00:06:14+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 3 min · IA : gemini-flash-lite-latest ×17 (2 s), qwen/qwen3.8-27b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-17T00:07:39+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » monté (23 s) et mis en ligne"
  }
 ]
