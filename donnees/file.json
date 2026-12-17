@@ -3867,7 +3867,7 @@
  {
   "id": "JC-AUTO-0034",
   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
   "commentaire": "L'argent est un outil entre les mains de ceux qui vivent pour Jésus. Comment utilises-tu tes ressources pour impacter ton entourage aujourd'hui ? Suivez notre Page pour grandir dans la foi !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -3880,7 +3880,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 57.9,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.9,
@@ -3900,7 +3900,7 @@
     "Débit très rapide (4.1 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-17T00:00:11+00:00",
+  "statut_le": "2026-12-17T12:00:03+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0034_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@5da2c89aec91b3172979d80df1031c206d1944e9/JC-AUTO-0034_apercu.mp4",
@@ -4048,7 +4048,9 @@
    "le": "2026-12-16T03:43:12+00:00"
   },
   "prevision": 0.817,
-  "creneau": "2026-12-17T12:00:00+00:00"
+  "creneau": "2026-12-17T12:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-17T12:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0035",
