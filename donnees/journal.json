@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:18:19+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour ooUTkou2O0E (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T23:18:32+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T00:00:11+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0033 « Pourquoi l'honneur ne doit pas être compromis? » (note +0.81) · 12h00 JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » (note +0.82) · 15h00 JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » (note +0.00) · 18h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +0.98)"
+ },
+ {
+  "t": "2026-12-17T00:00:15+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]

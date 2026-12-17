@@ -5,14 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 10,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 6,
   "en_montage": 0,
   "conformes": 3,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
- "derniere_reparation": "2026-12-16T03:10:04+00:00",
- "maj": "2026-12-16T23:57:07+00:00"
+ "prochaine": {
+  "id": "JC-AUTO-0033",
+  "titre": "Pourquoi l'honneur ne doit pas être compromis?",
+  "creneau": "2026-12-17T09:00:00+00:00"
+ },
+ "derniere_reparation": "2026-12-17T00:00:14+00:00",
+ "maj": "2026-12-17T00:00:15+00:00"
 }
