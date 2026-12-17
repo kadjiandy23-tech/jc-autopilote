@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:34:57+00:00",
-  "niveau": "alerte",
-  "message": "Extrait « QU'EST-CE QUE DIEU VEUT VRAIMENT POUR TOI ? » abandonné : too many values to unpack (expected 2)"
- },
- {
   "t": "2026-12-16T02:35:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0031 « QU'EST-CE QUI VOLE TA JOIE ? » (20 s, 1 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T14:24:12+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-17T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
