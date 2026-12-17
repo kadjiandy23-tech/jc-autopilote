@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:00:20+00:00",
-  "niveau": "alerte",
-  "message": "Réserve basse : 5 vidéo(s) prête(s), notification envoyée"
- },
- {
   "t": "2026-12-16T00:01:44+00:00",
   "niveau": "info",
   "message": "Extrait « TU ES DIFFÉRENT ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T00:08:37+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0042 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0014 à 18:00"
+ },
+ {
+  "t": "2026-12-17T00:09:25+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0043 « Tu honores Dieu de cœur ? » monté (23 s) et mis en ligne"
  }
 ]
