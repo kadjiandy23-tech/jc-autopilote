@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 4,
-  "programmees": 4,
+  "creneaux_restants": 3,
+  "programmees": 3,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 4,
-  "besoin": 12
+  "conformes": 3,
+  "besoin": 11
  },
  "prochaine": {
-  "id": "JC-AUTO-0033",
-  "titre": "Pourquoi l'honneur ne doit pas être compromis?",
-  "creneau": "2026-12-17T09:00:00+00:00"
+  "id": "JC-AUTO-0034",
+  "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+  "creneau": "2026-12-17T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-17T00:00:14+00:00",
- "maj": "2026-12-17T08:56:31+00:00"
+ "maj": "2026-12-17T09:00:12+00:00"
 }
