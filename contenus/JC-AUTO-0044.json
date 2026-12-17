@@ -1,0 +1,123 @@
+{
+ "id": "JC-AUTO-0044",
+ "format": "extrait_avatar",
+ "titre": "Comment Dieu guide votre famille ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4660.78,
+   4665.98
+  ],
+  [
+   4649.82,
+   4655.43
+  ],
+  [
+   4658.37,
+   4660.78
+  ],
+  [
+   4667.6,
+   4675.56
+  ],
+  [
+   4676.48,
+   4681.27
+  ]
+ ],
+ "texte_ouverture": "Cherchez la *sagesse* divine",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "espoir",
+ "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
+ "commentaire": "Quel pas décisif prendrez‑vous aujourd’hui pour aligner votre couple et votre famille avec la volonté de Jésus ? Suivez‑nous pour plus d’inspiration.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "quelle éducation dieu veut que je leur donne ?",
+   "Quelle éducation Dieu veut‑Il que je leur donne ?"
+  ],
+  [
+   "quelle est l'attitude que dieu veut que j'ai avec mon conjoint ?",
+   "Quelle est l’attitude que Dieu veut‑Il que j’aie avec mon conjoint ?"
+  ],
+  [
+   "comment dieu veut que je le soutienne ?",
+   "Comment Dieu veut‑Il que je le soutienne ?"
+  ],
+  [
+   "quelle est le caractère, le comportement que dieu veut que j'ai avec ma femme ?",
+   "Quel est le caractère, le comportement que Dieu veut‑Il que j’aie avec ma femme ?"
+  ],
+  [
+   "c'est quoi l'atmosphère de notre maison ?",
+   "Quelle est l’atmosphère de notre maison ?"
+  ],
+  [
+   "on a dit maintenant pas ça, ils se sont mariés quand même.",
+   "On a dit « maintenant, pas ça », ils se sont mariés quand même."
+  ],
+  [
+   "chasser le célibat n'était pas le problème.",
+   "Chasser le célibat n’était pas le problème."
+  ],
+  [
+   "On a dit « maintenant, pas ça », ils se sont mariés quand même. Parce que Dieu a estimé que c'était pas... Chasser le célibat n’était pas le problème.",
+   "On a dit : « Non, pas maintenant. » Ils se sont mariés quand même. Parce que Dieu a estimé que ce n'était pas le moment. Chasser le célibat n'était pas le problème."
+  ]
+ ],
+ "texte_final": "Quel est le caractère, le comportement que Dieu veut‑Il que j’aie avec ma femme ? Quelle éducation Dieu veut‑Il que je leur donne ? Quelle est l’attitude que Dieu veut‑Il que j’aie avec mon conjoint ? Comment Dieu veut‑Il que je le soutienne ? Quelle est l’atmosphère de notre maison ? On a dit : « Non, pas maintenant. » Ils se sont mariés quand même. Parce que Dieu a estimé que ce n'était pas le moment. Chasser le célibat n'était pas le problème.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Quel est le caractère, le comportement que Dieu veut‑Il que j’aie avec ma femme ? » (15 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "3 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "8 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "26 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.6,
+  "faiblesses": [
+   "Première phrase longue (15 mots) : l'idée arrive tard."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
