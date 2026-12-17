@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:31:44+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-15T23:31:52+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : TU COMPTES SUR QUI DANS LA VIE ? (4 min)"
- },
- {
-  "t": "2026-12-15T23:33:44+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : TU COMPTES SUR QUI DANS LA VIE ?"
- },
- {
-  "t": "2026-12-15T23:35:51+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » (23 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-15T23:37:57+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-15T23:47:48+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1692183065691244 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1495,8 +1470,33 @@
   "message": "Nouvelle fiche JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » (23 s, 3 corrections écartées)"
  },
  {
+  "t": "2026-12-17T00:04:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : La transcription comporte des erreurs de reconnaissance vocale majeures qui déforment le sens théologique du message (ex: 'fils de l'enfoir', 'destination fou', 'pro vision'). De plus, l'association directe de la vision avec 'il y a beaucoup d'argent aussi' frôle la théologie de la prospérité interdite par les règles de la page sur les collectes ou l'amalgame financier."
+ },
+ {
+  "t": "2026-12-17T00:04:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton entourage bloque ton avenir ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-17T00:05:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « IL VEILLE SUR TOI » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-17T00:05:28+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-17T00:05:56+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-17T00:06:12+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0043 « Tu honores Dieu de cœur ? » (23 s, 3 corrections écartées)"
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0043",
+ "format": "extrait_avatar",
+ "titre": "Tu honores Dieu de cœur ?",
+ "source": "sources_externes/auto/fb_1701530201423197.mp4",
+ "source_id": "fb_1701530201423197",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   27.55,
+   33.4
+  ],
+  [
+   33.62,
+   36.96
+  ],
+  [
+   37.12,
+   41.01
+  ],
+  [
+   63.45,
+   67.2
+  ],
+  [
+   67.38,
+   70.42
+  ],
+  [
+   70.54,
+   73.49
+  ]
+ ],
+ "texte_ouverture": "Ton *cœur* est-il là ?",
+ "mots": "donnees/transcriptions/fb_1701530201423197.json",
+ "ambiance": "solennel",
+ "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
+ "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+ "corrections": [
+  [
+   "Est-ce qu'il t'a honoré ?",
+   "Est-ce qu'il t'a honoré ?"
+  ],
+  [
+   "Donc plus tu es conscient de sa présence, plus tu l'honores.",
+   "Plus tu es conscient de sa présence, plus tu l'honores."
+  ],
+  [
+   "le merci n'y est, pense pas",
+   "le merci n'y est point, pense-y"
+  ],
+  [
+   "c'est pensé soérieur",
+   "côté est éloigné"
+  ]
+ ],
+ "texte_final": "Est-ce qu'il t'a honoré ? Ça veut dire que le merci n'y est point, pense-y L'honneur, c'est le fait d'aligner les deux. Tu penses ce que tu dis. Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. Il dit, ce peuple m'honore des lèvres, mais son cœur, côté est éloigné Dieu est réel, et il est avec toi. Ça va parce que tes yeux physiques ne le voient pas, mais il est là. Plus tu es conscient de sa présence, plus tu l'honores. Et quand tu sais qu'il est là, ça va induire tes actes, et ça se voit.",
+ "etiquettes": {
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Est-ce qu'il t'a honoré ? » (5 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "23 s, 4.6 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 29 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.0,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

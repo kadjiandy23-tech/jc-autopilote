@@ -4932,5 +4932,42 @@
    ]
   },
   "statut_le": "2026-12-17T00:04:10+00:00"
+ },
+ {
+  "id": "JC-AUTO-0043",
+  "titre": "Tu honores Dieu de cœur ?",
+  "statut": "fiche",
+  "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
+  "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+  "source_id": "fb_1701530201423197",
+  "etiquettes": {
+   "accroche": "question directe",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 27.6,
+  "v": 1,
+  "ouvre_question": false,
+  "notation": {
+   "moyenne": 6.0,
+   "notes": {
+    "accroche": 9,
+    "clarté": 10,
+    "utilité concrète": 4,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 6,
+    "originalité": 7,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Aucune situation concrète de la vie active (argent, travail, famille…).",
+    "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
+   ]
+  },
+  "statut_le": "2026-12-17T00:06:12+00:00"
  }
 ]
