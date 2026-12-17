@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:40:25+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-16T00:40:35+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE MINIMISER TA FOI ! » écarté par la notation : Jésus absent (Première phrase longue (17 mots) : l'idée arrive tard.; La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T06:34:08+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » programmé à 18:00 (3/20 ce mois)"
+ },
+ {
+  "t": "2026-12-17T07:00:54+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
