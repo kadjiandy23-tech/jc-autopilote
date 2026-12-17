@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:30:14+00:00",
-  "niveau": "erreur",
-  "message": "Fabrication des vidéos : arrêt anormal (cancelled). Réparation automatique en cours."
- },
- {
   "t": "2026-12-15T23:31:44+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T00:04:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » (23 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-17T00:05:28+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (00:05)"
  }
 ]
