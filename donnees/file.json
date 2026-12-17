@@ -1258,7 +1258,7 @@
  {
   "id": "JC-AUTO-0014",
   "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Quand Satan t'attaque, quelle est ton arme ? ⚔️",
   "commentaire": "« L'écrit, c'est le dernier refuge. Un chrétien qui ne lit pas la Bible sera en danger. » — Pasteur Mohammed Sanogo. Suis-nous pour tenir ferme.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité en Christ",
@@ -1271,8 +1271,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 179.2,
-  "v": 4,
-  "statut_le": "2026-12-16T02:03:19+00:00",
+  "v": 5,
+  "statut_le": "2026-12-17T00:00:11+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_v2_compresse.mp4",
   "duree": 25.1,
@@ -1392,7 +1392,8 @@
   },
   "prevision": 0.983,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
+  "creneau": "2026-12-17T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0015",
@@ -3684,7 +3685,7 @@
  {
   "id": "JC-AUTO-0033",
   "titre": "Pourquoi l'honneur ne doit pas être compromis?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "L'honneur reflète l'amour de Jésus ❤️",
   "commentaire": "Comment votre perception de l'honneur influence-t-elle votre foi? Suivez notre page pour approfondir votre marche avec Jésus.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #honneur",
@@ -3693,7 +3694,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 3231.6,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.9,
@@ -3712,7 +3713,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-16T02:43:44+00:00",
+  "statut_le": "2026-12-17T00:00:11+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0033_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f69cf30d142b280b7eb895d534beeaf4efacaa24/JC-AUTO-0033_apercu.mp4",
@@ -3859,12 +3860,13 @@
    ],
    "le": "2026-12-16T02:43:44+00:00"
   },
-  "prevision": 0.811
+  "prevision": 0.811,
+  "creneau": "2026-12-17T09:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0034",
   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
   "commentaire": "L'argent est un outil entre les mains de ceux qui vivent pour Jésus. Comment utilises-tu tes ressources pour impacter ton entourage aujourd'hui ? Suivez notre Page pour grandir dans la foi !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -3877,7 +3879,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 57.9,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.9,
@@ -3897,7 +3899,7 @@
     "Débit très rapide (4.1 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-16T03:43:12+00:00",
+  "statut_le": "2026-12-17T00:00:11+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0034_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@5da2c89aec91b3172979d80df1031c206d1944e9/JC-AUTO-0034_apercu.mp4",
@@ -4044,12 +4046,13 @@
    ],
    "le": "2026-12-16T03:43:12+00:00"
   },
-  "prevision": 0.817
+  "prevision": 0.817,
+  "creneau": "2026-12-17T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0035",
   "titre": "POURQUOI DIEU REGARDE TON CŒUR ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus ne cherche pas tes efforts, il cherche ton cœur 🙏 #Jésus",
   "commentaire": "Faisons-nous les choses pour nous-mêmes ou par amour pour Jésus ? Partage ton avis et abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -4062,7 +4065,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 812.1,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.2,
@@ -4083,7 +4086,7 @@
     "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-16T03:35:26+00:00",
+  "statut_le": "2026-12-17T00:00:11+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0035_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@06cff37388956ba9635fbc2dda24e38a733cbdac/JC-AUTO-0035_apercu.mp4",
@@ -4230,7 +4233,8 @@
    ],
    "le": "2026-12-16T03:35:26+00:00"
   },
-  "prevision": 0.0
+  "prevision": 0.0,
+  "creneau": "2026-12-17T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0036",
