@@ -5709,7 +5709,7 @@
  {
   "id": "JC-AUTO-0048",
   "titre": "Pourquoi l'honneur compte?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Jésus nous guide vers l'honneur sincère ✝️",
   "commentaire": "Comment votre perception de l'honneur influence votre vie quotidienne? Suivez la Page pour approfondir votre foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #honneur",
@@ -5718,7 +5718,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 3231.6,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.6,
@@ -5737,6 +5737,152 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-17T18:57:00+00:00"
+  "statut_le": "2026-12-17T19:03:34+00:00",
+  "images_ambigues": 1,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0048_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@689a1fac3c8be05f2f39228d5fac16d954ddf11b/JC-AUTO-0048_apercu.mp4",
+  "duree": 48.6,
+  "algorithme": {
+   "score": 94,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "ok",
+     "detail": "4.2 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -16 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1836 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 49 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 92/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "moyen",
+     "detail": "49 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Comprendre l'honneur »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "Pourquoi l'honneur compte?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Comment votre perception de l'honneur influence votre vie quotidienne? Suivez la Page pour"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (1 image(s) ambiguë(s))"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "moyen",
+     "detail": "18.2 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "5 changement(s) de plan, soit 6.2/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « Est-ce qu'on peut… » · fin « …n'est-ce pas ? »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
+     "info": true
+    }
+   ],
+   "le": "2026-12-17T19:03:34+00:00"
+  }
  }
 ]
