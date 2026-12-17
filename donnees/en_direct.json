@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 3,
-  "programmees": 3,
+  "creneaux_restants": 2,
+  "programmees": 2,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 3,
-  "besoin": 11
+  "conformes": 2,
+  "besoin": 10
  },
  "prochaine": {
-  "id": "JC-AUTO-0034",
-  "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
-  "creneau": "2026-12-17T12:00:00+00:00"
+  "id": "JC-AUTO-0035",
+  "titre": "POURQUOI DIEU REGARDE TON CŒUR ?",
+  "creneau": "2026-12-17T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-17T00:00:14+00:00",
- "maj": "2026-12-17T11:55:35+00:00"
+ "maj": "2026-12-17T12:00:10+00:00"
 }
