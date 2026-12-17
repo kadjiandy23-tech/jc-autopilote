@@ -1258,7 +1258,7 @@
  {
   "id": "JC-AUTO-0014",
   "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Quand Satan t'attaque, quelle est ton arme ? ⚔️",
   "commentaire": "« L'écrit, c'est le dernier refuge. Un chrétien qui ne lit pas la Bible sera en danger. » — Pasteur Mohammed Sanogo. Suis-nous pour tenir ferme.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité en Christ",
@@ -1271,8 +1271,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 179.2,
-  "v": 5,
-  "statut_le": "2026-12-17T00:00:11+00:00",
+  "v": 6,
+  "statut_le": "2026-12-17T00:08:37+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_v2_compresse.mp4",
   "duree": 25.1,
@@ -1392,8 +1392,7 @@
   },
   "prevision": 0.983,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
-  "creneau": "2026-12-17T18:00:00+00:00"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
  {
   "id": "JC-AUTO-0015",
@@ -4897,7 +4896,7 @@
  {
   "id": "JC-AUTO-0042",
   "titre": "COMMENT RECONQUÉRIR TA JOIE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "La paix et la joie que Jésus te donne face au stress. 🕊️",
   "commentaire": "La joie est un don de Jésus pour traverser les saisons difficiles. As-tu l'impression d'avoir perdu ta paix ces derniers temps ? Abonne-toi à la Page Jeune Chrétien pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #joie",
@@ -4910,7 +4909,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 63.6,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.1,
@@ -4931,7 +4930,7 @@
     "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-17T00:07:39+00:00",
+  "statut_le": "2026-12-17T00:08:37+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0042_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@67fa6112b988cb6f2d0c2f4fb88f9701ed95c7f8/JC-AUTO-0042_apercu.mp4",
@@ -5077,7 +5076,9 @@
     }
    ],
    "le": "2026-12-17T00:07:39+00:00"
-  }
+  },
+  "prevision": 0.87,
+  "creneau": "2026-12-17T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0043",

@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T00:00:16+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 09h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +0.98) · 12h00 JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » (note +0.90) · 15h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.92) · 18h00 JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (note +0.90)"
- },
- {
   "t": "2026-12-16T00:00:20+00:00",
   "niveau": "alerte",
   "message": "Réserve basse : 5 vidéo(s) prête(s), notification envoyée"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-17T00:07:39+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » monté (23 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-17T00:08:37+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0042 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0014 à 18:00"
  }
 ]
