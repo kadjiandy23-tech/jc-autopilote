@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:25:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TE SENS-TU SEUL DANS TES BATAILLES ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T02:25:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « AS-PEUR DE LA PERSÉCUTION ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-16T02:29:23+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 3 vidéo(s) conforme(s) (ouverture en question) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-17T14:21:14+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (33 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-17T14:21:16+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 17 min · IA : openai/gpt-oss-120b ×7 (1 s), openai/gpt-oss-20b ×5 (1 s), qwen/qwen3.8-27b ×2 (1 s)"
+ },
+ {
+  "t": "2026-12-17T14:23:48+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » monté (33 s) et mis en ligne"
  }
 ]
