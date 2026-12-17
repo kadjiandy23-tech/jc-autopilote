@@ -112,8 +112,8 @@
  "stock": {
   "creneaux_restants": 2,
   "programmees": 2,
-  "pretes": 8,
-  "en_montage": 2,
+  "pretes": 9,
+  "en_montage": 1,
   "conformes": 4,
   "besoin": 10
  },
@@ -123,5 +123,5 @@
   "creneau": "2026-12-17T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-17T00:00:14+00:00",
- "maj": "2026-12-17T13:51:59+00:00"
+ "maj": "2026-12-17T13:54:05+00:00"
 }
