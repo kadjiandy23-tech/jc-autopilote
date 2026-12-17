@@ -1,0 +1,133 @@
+{
+ "id": "JC-AUTO-0046",
+ "format": "extrait_avatar",
+ "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   96.35,
+   99.24
+  ],
+  [
+   99.7,
+   103.82
+  ],
+  [
+   104.56,
+   111.62
+  ],
+  [
+   111.62,
+   114.48
+  ],
+  [
+   115.02,
+   119.3
+  ],
+  [
+   119.86,
+   126.46
+  ],
+  [
+   126.98,
+   131.85
+  ]
+ ],
+ "texte_ouverture": "Paix intérieure",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Jésus restaure l'âme brisée ✨",
+ "commentaire": "Comment votre quotidien change-t-il quand vous laissez Jésus guérir vos peines? Suivez-nous pour plus de réflexions spirituelles.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "il est l'onction qui brise toute forme de chaînes et le bras puissant qui renverse toutes types d'hôtels",
+   "il est l'onction qui brise toute forme de chaînes et le bras puissant qui renverse toutes sortes de hauteurs"
+  ],
+  [
+   "je vois madien et amalek s'enfuir",
+   "je vois Madién et Amalek s'enfuir"
+  ],
+  [
+   "les fils de l'orient perdre le nord",
+   "les fils de l'Orient perdre le nord"
+  ],
+  [
+   "Il est celui qui la restore",
+   "Il est celui qui la restaure"
+  ],
+  [
+   "il est l'onction",
+   "Il est l'onction"
+  ],
+  [
+   "s'enfuir",
+   "s'enfuient"
+  ],
+  [
+   "les fils de l'Orient perdre le nord",
+   "les fils de l'Orient perdent le nord"
+  ],
+  [
+   "Madién",
+   "Madian"
+  ]
+ ],
+ "texte_final": "Il est l'esprit qui console l'âme de ses peines. Il est celui qui la restaure et la conduit dans les sentiers de la justice. Il est l'onction qui brise toute forme de chaînes et le bras puissant qui renverse toutes sortes de hauteurs Aujourd'hui, la peur va changer de camp. Oh oui, je vois Madian et Amalek s'enfuient dans la confusion. Je vois même les fils de l'Orient perdent le nord juste à la mention de son nom, le nom de Jésus. Oh esprit de Dieu, viens et souffle un vent de restauration.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Il est l'esprit qui console l'âme de ses peines. » (9 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "33 s, 2.8 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 20 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.1,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

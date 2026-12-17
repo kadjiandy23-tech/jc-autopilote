@@ -1,73 +1,13 @@
 [
  {
-  "t": "2026-12-16T02:13:44+00:00",
+  "t": "2026-12-16T02:25:55+00:00",
   "niveau": "info",
-  "message": "JC-AUTO-0030 « POURQUOI LA PRIÈRE NE SUFFIT-ELLE PAS ? » monté (31 s) et mis en ligne"
- },
- {
-  "t": "2026-12-16T02:13:54+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T02:13:56+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T02:14:02+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : QUI SONT CEUX QUE DIEU FAIT BRILLER ? (2 min)"
- },
- {
-  "t": "2026-12-16T02:14:45+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : QUI SONT CEUX QUE DIEU FAIT BRILLER ?"
- },
- {
-  "t": "2026-12-16T02:14:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE LA PAUVRETÉ ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T02:15:05+00:00",
-  "niveau": "info",
-  "message": "Contrôle du 16/12 : 0029 et 0030 (plan B sans IA) retirées ; 0018 « Comment reconnaître ce qui vole ta joie ? » reprend 18:00."
- },
- {
-  "t": "2026-12-16T02:15:57+00:00",
-  "niveau": "alerte",
-  "message": "Réserve basse : 7 vidéo(s) prête(s), notification envoyée"
- },
- {
-  "t": "2026-12-16T02:17:07+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T02:17:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CONVOYER LA CONVOITÉ » écarté par la relecture : Le texte comporte plusieurs phrases qui ne forment pas un sens complet et contiennent des incohérences syntaxiques. De plus, il mentionne explicitement une demande de « maison » ou de « voiture » comme forme de prière, ce qui s'apparente à une demande matérielle directe et peut être considéré comme un appel à la prospérité, ce qui est interdit par la charte. Le contenu doit donc être révisé pour respecter le critère de sens complet et éviter les incitations à des prières centrées sur des biens matériels."
- },
- {
-  "t": "2026-12-16T02:25:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 17 s ou passage déjà utilisé)"
+  "message": "Extrait « AS-PEUR DE LA PERSÉCUTION ? » écarté (durée 20 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-16T02:25:55+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAVERSER LA TRAHISON ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T02:25:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TE SENS-TU SEUL DANS TES BATAILLES ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T02:25:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « AS-PEUR DE LA PERSÉCUTION ? » écarté (durée 20 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-16T02:29:23+00:00",
@@ -1498,5 +1438,65 @@
   "t": "2026-12-17T13:56:11+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-17T14:04:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-17T14:04:24+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-17T14:04:26+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-17T14:04:28+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-17T14:04:29+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-17T14:06:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VOTRE FAMILLE PEUT TROUVER LA PAIX ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-17T14:06:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton mariage se désintègre-t-il ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-17T14:17:23+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-17T14:17:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER SA VISION ? » écarté par la relecture : Le texte ne respecte pas la règle absolue de relier explicitement le message à Jésus. Bien que le sujet (vision, provision) soit pertinent pour la vie réelle, l'absence totale de mention de Jésus-Christ dans l'extrait ou la légende prévue viole la directive 'relier explicitement le message à Jésus'. De plus, la phrase 'Non, une telle' reste incohérente même après correction de la ponctuation, suggérant une transcription incomplète ou une phrase coupée, ce qui compromet le 'sens complet' exigé."
+ },
+ {
+  "t": "2026-12-17T14:19:33+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1702705251305692 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-17T14:20:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-17T14:21:14+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (33 s, 0 corrections écartées)"
  }
 ]
