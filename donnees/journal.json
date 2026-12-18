@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-16T22:14:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GARDER LES YEUX FIXÉS SUR JÉSUS ? » écarté par la relecture : Le texte contient des erreurs grossières de transcription dues à la reconnaissance vocale (confusion sur les versets bibliques), des annonces d'église locale hors sujet pour un Reel global ('le repas du Seigneur se prendra tout à l'heure à 15 heures ici'), et ne forme pas un message de vie réelle complet et autonome centré sur Jésus selon les exigences de la charte."
- },
- {
-  "t": "2026-12-16T22:14:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS CHAQUE ACTE ? » écarté : deux phrases se chevauchent"
- },
- {
   "t": "2026-12-16T22:16:00+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-18T14:13:40+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0053 « COMMENT VALORISER SA FAMILLE ? » (24 s, 7 corrections écartées)"
+ },
+ {
+  "t": "2026-12-18T14:13:42+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 42 min · IA : openai/gpt-oss-20b ×22 (1 s), openai/gpt-oss-120b ×19 (2 s), gemini-flash-lite-latest ×11 (3 s), qwen/qwen3.8-27b ×4 (1 s)"
+ },
+ {
+  "t": "2026-12-18T14:15:05+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0052 : montage refusé (contrôle algorithme : image figée 9 s sur 31 s)"
  }
 ]
