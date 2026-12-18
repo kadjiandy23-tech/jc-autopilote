@@ -1534,7 +1534,7 @@
  {
   "id": "JC-AUTO-0016",
   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
   "commentaire": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -1547,8 +1547,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": -0.0,
-  "v": 5,
-  "statut_le": "2026-12-18T00:00:52+00:00",
+  "v": 6,
+  "statut_le": "2026-12-18T18:00:04+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0016_v2_compresse.mp4",
   "duree": 24.7,
@@ -1669,7 +1669,9 @@
   "prevision": 2.027,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
-  "creneau": "2026-12-18T18:00:00+00:00"
+  "creneau": "2026-12-18T18:00:00+00:00",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-18T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0017",
