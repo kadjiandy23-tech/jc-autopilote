@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:52:20+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-16T17:52:24+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T04:55:18+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-18T07:00:44+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
