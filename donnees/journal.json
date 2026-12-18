@@ -1,18 +1,8 @@
 [
  {
-  "t": "2026-12-16T03:11:47+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » (24 s, 7 corrections écartées)"
- },
- {
   "t": "2026-12-16T03:11:58+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT HONORER DIEU VRAIMENT ? » écarté par la relecture : Le texte présente des incohérences de transcription et des ruptures de sens trop importantes ('Dieu s'en fout d'un chant', 'Dieu a des défis (besoins profonds)') qui ne respectent pas le niveau d'exigence éditorial et la clarté requise pour la page."
- },
- {
-  "t": "2026-12-16T03:11:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT L'HONNEUR SE MESURE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
   "t": "2026-12-16T03:12:14+00:00",
@@ -1498,5 +1488,15 @@
   "t": "2026-12-18T00:10:37+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0049 « COMMENT COMBATTRE LES PENSÉES QUI TE BLOQUENT ? » (51 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-18T00:10:39+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 8 min · IA : gemini-flash-lite-latest ×15 (1 s), openai/gpt-oss-20b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-18T00:13:20+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0049 : montage refusé (contrôle algorithme : image figée 29 s sur 51 s)"
  }
 ]
