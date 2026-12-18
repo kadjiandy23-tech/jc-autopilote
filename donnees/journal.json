@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T18:06:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-16T18:17:35+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T07:02:37+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T07:02:55+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
