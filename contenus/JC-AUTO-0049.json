@@ -1,0 +1,131 @@
+{
+ "id": "JC-AUTO-0049",
+ "format": "extrait_avatar",
+ "titre": "COMMENT COMBATTRE LES PENSÉES QUI TE BLOQUENT ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4475.58,
+   4484.12
+  ],
+  [
+   2771.37,
+   2787.15
+  ],
+  [
+   2794.99,
+   2805.27
+  ],
+  [
+   2812.53,
+   2817.75
+  ],
+  [
+   2828.25,
+   2839.47
+  ]
+ ],
+ "texte_ouverture": "Tes pensées bloquent ta *foi* en Jésus",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "solennel",
+ "legende": "Comment surmonter les doutes qui t'éloignent de Jésus ? 🕊️",
+ "commentaire": "Quelles pensées pèses sur ta foi aujourd'hui ? Confie-les à Jésus. Abonne-toi pour plus de partages.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "si nous marchons dans la chair nous ne combattons pas selon la chair on continue car les armes avec",
+   "Si nous marchons dans la chair, nous ne combattons pas selon la chair."
+  ],
+  [
+   "lesquelles nous combattons ne sont pas charnels mais elles sont puissantes par la vertie de",
+   "Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes par la vertu de Dieu."
+  ],
+  [
+   "auteurs qui s'élèvent contre la connaissance de dieu et nous amenons toute pensée captive à",
+   "Et nous amenons toute pensée captive à l'obéissance de Christ."
+  ],
+  [
+   "nous renversons la manière dont on pense qui nous font qu'on nous on ne connaît pas dieu et nous",
+   "Nous renversons la manière de penser qui empêche de connaître Dieu."
+  ],
+  [
+   "est-ce que tu sais quel entre guémé, hôtel de Dieu, hôtel spirituel, tu dois bâtir.",
+   "est-ce que tu sais quel autel, autel de Dieu, autel spirituel, tu dois bâtir."
+  ],
+  [
+   "nous marchons dans la chair nous ne combattons pas selon la chair on continue car les armes avec Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes par la vertu de Dieu.",
+   "Car si nous marchons dans la chair, nous ne combattons pas selon la chair. Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes par la vertu de Dieu."
+  ],
+  [
+   "dieu toutes Et nous amenons toute pensée captive à l'obéissance de Christ.",
+   "Nous amenons toute pensée captive à l'obéissance de Christ."
+  ],
+  [
+   "l'obéissance renversons les raisonnements et toutes auteurs qui s'élèvent contre la connaissance de dieu amène",
+   "Nous renversons les raisonnements et toute hauteur qui s'élève contre la connaissance de Dieu."
+  ],
+  [
+   "Nous renversons la manière de penser qui empêche de connaître Dieu. dit nous",
+   "Nous amenons toute pensée captive à l'obéissance de Christ."
+  ]
+ ],
+ "texte_final": "est-ce que tu sais quel autel, autel de Dieu, autel spirituel, tu dois bâtir. Car si nous marchons dans la chair, nous ne combattons pas selon la chair. Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes par la vertu de Dieu. Nous amenons toute pensée captive à l'obéissance de Christ. Nous renversons les raisonnements et toute hauteur qui s'élève contre la connaissance de Dieu. Nous amenons toute pensée captive à l'obéissance de Christ.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « est-ce que tu sais quel autel, autel de Dieu, autel spirituel, tu dois bâtir. » (14 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "5 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "51 s, 1.6 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 15 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.6,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit lent (1.6 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
