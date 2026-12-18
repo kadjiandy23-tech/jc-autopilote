@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:00:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
   "t": "2026-12-16T17:52:20+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T04:54:19+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T04:55:18+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
