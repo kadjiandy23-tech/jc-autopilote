@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:29:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la gloire vous attend? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T14:29:45+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T14:29:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'esprit de Jésus console-t-il ? » écarté par la relecture : Le texte contient des éléments de délivrance et de déclarations prophétiques ('la peur va changer de camp', 'je vois... s'enfuir', 'je vois même...'), ce qui est explicitement interdit par les règles absolues (interdits : passages de délivrance, prophéties ou déclarations). De plus, l'expression 'perdre le nord' est une erreur de transcription probable pour 'perdre le nord' (sens correct) ou une confusion avec 'perdre le fil', mais surtout le contenu théologique viole la charte en utilisant un langage de combat spirituel et de vision prophétique interdits."
- },
- {
-  "t": "2026-12-16T14:30:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton père spirituel ne te connaît‑t‑il pas ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T14:30:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI la peur nous envahit ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T14:30:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST‑CE QUE TU HONORES VRAIMENT DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T14:31:05+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-16T14:31:07+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi Jésus guérit-il? » écarté par la relecture : Le texte contient des appels à la guérison miraculeuse et des références à la 'matinale de miracle', ce qui relève de la délivrance et des déclarations de miracles, interdits par la charte. De plus, il ne respecte pas le critère de sens complet et comporte plusieurs incohérences de syntaxe."
@@ -1498,5 +1463,40 @@
   "t": "2026-12-18T02:17:52+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-18T02:37:24+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-18T02:37:24+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
+ },
+ {
+  "t": "2026-12-18T02:37:24+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 51 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-18T02:37:25+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI ON TE COMBAT ? » envoyée il y a 38 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T02:37:26+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI TU RESTES DANS LA GALÈRE ? » envoyée il y a 41 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T02:37:26+00:00",
+  "niveau": "alerte",
+  "message": "« QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyée il y a 35 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T02:37:27+00:00",
+  "niveau": "alerte",
+  "message": "« COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
  }
 ]

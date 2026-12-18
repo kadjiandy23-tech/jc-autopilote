@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "mediane_14j": 384,
  "gagnants": [],
  "experiences": {
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "Thèmes : Concentrer les efforts sur le thème de l'argent et de la vie quotidienne, qui affiche la meilleure moyenne d'essais (0.22) par rapport à la discipline (0.07) et au pardon (-0.07).",
-  "Angles et Accroches : Privilégier systématiquement l'accroche par l'émotion (phrase qui touche le cœur), seule option affichant une forte moyenne positive (0.47) contre -0.07 pour la question directe.",
-  "Formats Visuels : Abandonner définitivement le cadre rouge (moyenne mesurée à 0.07) au profit exclusif du format plein écran, qui surperforme massivement avec une moyenne de 0.72.",
-  "Durées : Maintenir les vidéos sur une durée moyenne de 45 à 60 secondes (moyenne 0.33) en éliminant les extraits trop courts de moins de 20 secondes pour respecter le seuil d'attention de l'algorithme.",
-  "Légendes et Structure : Utiliser des mini-histoires en légende (moyenne 0.33) tout en veillant à intégrer au moins 4 phrases fortes sur le même sujet sans aucun mot de liaison faible en début de phrase."
+  "Prioriser l'angle de la vulnérabilité intime et tester le thème 'couple et pureté' : Le record absolu à 793 vues (+106 % au-dessus de la médiane de 384) traite de la culpabilité cachée ('POURQUOI TU TE CACHES POUR PÉCHER ?'). Le thème 'argent' performe aussi positivement (+0,22), tandis que le 'pardon' sous-performe (-0,07). Concentre le sourcing sur les luttes secrètes concrètes (compromis, pureté, hypocrisie) plutôt que sur des concepts doctrinaux abstraits ou des sujets de délivrance prophétique non conformes.",
+  "Bannir la question directe et systématiser l'accroche 'émotion qui touche le cœur' dès 0:00 : Les tests montrent un surcroît d'engagement net de +0,47 pour l'émotion contre -0,07 pour les questions directes et +0,07 pour les phrases-choc. Évite les titres culpabilisants agressifs de type 'POURQUOI TU RESTES DANS LA GALÈRE ?' (effondrement à 5 vues). Ouvre immédiatement par une situation de détresse reconnaissable, sans mot de liaison parasite (supprimer 'et', 'mais', 'donc' qui plombent le watch-time initial).",
+  "Verrouiller le calibrage sur le format 'moyen' (45-60 s) avec au moins 4 phrases pivot : La durée moyenne surpasse le format court (+0,33 contre +0,15), offrant le temps nécessaire pour créer un arc narratif complet qui déclenche le partage. Ce format résout directement les 55 erreurs de rushs trop courts (<20 s) et les 30 erreurs de structure creuse : exige impérativement une construction en 4 temps (1. Constat de douleur, 2. Erreur humaine, 3. Vérité biblique/Jésus, 4. Espérance/action) pour maximiser le taux de rétention à 100 %.",
+  "Convertir l'audience en partages grâce à la légende 'mini-histoire' : La légende narrative affiche +0,33 de performance moyenne contre +0,15 pour les questions de situation. Une structure immersive ('Tu fermes la porte en pensant être seul... Jésus te voit avec amour') transforme le spectateur passif en relais de témoignage sur son fil, ce que l'algorithme Meta valorise le plus lourdement dans le signal de distribution organique.",
+  "Adopter définitivement le format visuel 'plein écran' (9:16 immersif) : Le plein écran génère une surperformance moyenne de +0,72 (porté par le score de 793), alors que le 'cadre rouge' plafonne à +0,07 sur 3 essais validés. Le cadre rouge réduit la surface utile perçue sur mobile et dégrade l'immersion psychologique ; exploite la totalité des pixels verticaux avec un sous-titrage contrasté centré pour maximiser le temps de visionnage sans le son."
  ]
 }
