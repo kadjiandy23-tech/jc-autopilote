@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-16T12:39:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu appelles un homme père ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T12:39:59+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-16T12:40:06+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE PRIER VAINEMENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-18T01:24:22+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0050 « IL VEILLE TOUJOURS SUR MOI » (21 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-18T01:24:24+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 1 min · IA : gemini-flash-lite-latest ×7 (2 s)"
+ },
+ {
+  "t": "2026-12-18T01:26:11+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0050 : montage refusé (nudité détectée vers 14 s (MALE_GENITALIA_EXPOSED 0.47) : vidéo écartée)"
  }
 ]

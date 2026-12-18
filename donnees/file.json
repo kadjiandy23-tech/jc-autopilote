@@ -5933,7 +5933,7 @@
  {
   "id": "JC-AUTO-0050",
   "titre": "IL VEILLE TOUJOURS SUR MOI",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Quand la tempête se lève, Jésus reste ton appui solide. Jésus",
   "commentaire": "Dans quelle situation as-tu particulièrement ressenti la présence de Jésus cette semaine ? Suivez la Page pour fortifier votre foi au quotidien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -5946,7 +5946,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 9111.8,
-  "v": 1,
+  "v": 2,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.4,
@@ -5967,6 +5967,7 @@
     "Débit lent (1.8 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-18T01:24:22+00:00"
+  "statut_le": "2026-12-18T01:26:11+00:00",
+  "erreur_montage": "nudité détectée vers 14 s (MALE_GENITALIA_EXPOSED 0.47) : vidéo écartée"
  }
 ]
