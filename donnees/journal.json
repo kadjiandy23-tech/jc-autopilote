@@ -1,85 +1,5 @@
 [
  {
-  "t": "2026-12-16T03:12:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où mets-tu ta confiance ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T03:12:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI PEUT ÊTRE CONTRE TOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T03:16:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T03:16:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AVEC SON CŒUR ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-16T03:16:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T03:16:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes efforts ne changent rien ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T03:27:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté par la relecture : Le texte d'origine contient des allusions ambigües aux blocages familiaux et à la 'puissance' qui frôlent les thématiques de délivrance ou de déclarations mystiques réglementées par la charte, et le sens global reste décousu et difficilement compréhensible sans le contexte initial."
- },
- {
-  "t": "2026-12-16T03:27:10+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » (33 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-16T03:27:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU AU QUOTIDIEN ? » écarté par la relecture : La transcription comporte des erreurs majeures et incompréhensibles à la fin (\"rien n'assauta la brasse-chlorine\") qui altèrent le sens complet exigé par la charte."
- },
- {
-  "t": "2026-12-16T03:27:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté : deux phrases se chevauchent"
- },
- {
-  "t": "2026-12-16T03:27:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T03:27:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi es-tu limité par ton passé ? » écarté par la relecture : L'extrait aborde le thème des liens de sang, des liens de souche et de délivrance (« délivre-moi de la colère, délivre-moi de toutes ces choses »). Bien que le pasteur parle ici de prière, les mentions de « liens de sang » et « liens de souche / autels » frôlent ou tombent dans le domaine des prières de délivrance de liens ancestraux, ce qui est formellement interdit par la règle : « interdits : passages de délivrance, prophéties ou déclarations ». De plus, le sens global reste confus et inachevé."
- },
- {
-  "t": "2026-12-16T03:28:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T03:28:06+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 4/5 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-16T03:28:06+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 4 fiche(s) en 41 min · IA : gemini-flash-lite-latest ×47 (3 s), nvidia/nemotron-3-ultra-550b-a55b:free ×3 (140 s), qwen/qwen3.8-27b ×2 (1 s), openai/gpt-oss-120b ×1 (1 s)"
- },
- {
-  "t": "2026-12-16T03:30:34+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0031 « Pourquoi tu cherches l'argent au lieu de chercher Dieu ? » monté (27 s) et mis en ligne"
- },
- {
   "t": "2026-12-16T03:33:08+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » monté (27 s) et mis en ligne"
@@ -1498,5 +1418,85 @@
   "t": "2026-12-18T00:13:27+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-18T00:15:57+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T00:16:01+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T00:16:03+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T00:16:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T00:16:05+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T00:16:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:16:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:16:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi traverses-tu cette trahison ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:16:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST PARTIE TA VISION ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:16:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ne penses qu'à tes propres intérêts ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:17:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:17:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE SOUVENIR DES BIENFAITS DE DIEU ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:18:12+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:18:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:19:08+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:19:32+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0049 « COMMENT RENVERSER LES FORTERESSES ? » (51 s, 2 corrections écartées)"
  }
 ]
