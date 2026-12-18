@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:02:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu es différent ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-16T14:03:02+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI ? » écarté : trop de retouches nécessaires (choix faible)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T02:17:01+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0051 « Comment protéger nos enfants ? » monté (32 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-18T02:17:49+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0051 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0014 à 15:00"
  }
 ]
