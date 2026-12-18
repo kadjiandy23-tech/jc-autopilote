@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:51:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU NE VIS PAS D'ABONDANCE ? » écarté par la relecture : Le texte contient des formulations qui relèvent de déclarations prophétiques ou de promesses spirituelles directes ('reçois l'art [la grâce]', 'manifeste-la'), ce qui est interdit par la charte (interdiction des prophéties et déclarations). De plus, la structure est fragmentaire et répétitive, ne formant pas un message clair et autonome de 30 à 60 secondes avec un début, un développement et une chute cohérents. La phrase 'Quelle en soit ainsi...' est grammaticalement incorrecte et confuse."
- },
- {
   "t": "2026-12-16T03:01:30+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI ATTACKE TON MARIAGE ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T00:00:56+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-18T00:05:08+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (00:05)"
  }
 ]
