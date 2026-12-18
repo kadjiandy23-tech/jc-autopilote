@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:52:24+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T17:53:43+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : REUSSIR 2026 I RDV DES CHAMPIONS - jour 31 | Orateur : Apôtre Mohammed SANOGO |  (134 min)"
- },
- {
-  "t": "2026-12-16T18:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-16T18:03:15+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : REUSSIR 2026 I RDV DES CHAMPIONS - jour 31 | Orateur : Apôtre Mohammed SANOGO | Rendez-vous des champions"
- },
- {
-  "t": "2026-12-16T18:04:59+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DEMANDES-TU LA PERMISSION À L'ARGENT ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-16T18:06:13+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1473,30 @@
   "t": "2026-12-18T07:00:44+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-18T07:02:30+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T07:02:32+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T07:02:34+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T07:02:36+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T07:02:37+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
