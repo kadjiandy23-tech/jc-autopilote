@@ -20,8 +20,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-18T13:30:28Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/50305444725",
-   "etape": "Montage des vidéos",
-   "n": 8,
+   "etape": "Vérification finale",
+   "n": 12,
    "total": 13,
    "etapes": [
     {
@@ -82,48 +82,48 @@
     },
     {
      "nom": "Montage des vidéos",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-18T14:13:42Z",
-     "fin": null
+     "fin": "2026-12-18T14:16:57Z"
     },
     {
      "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-18T14:16:57Z",
+     "fin": "2026-12-18T14:16:57Z"
     },
     {
      "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "skipped",
+     "debut": "2026-12-18T14:16:57Z",
+     "fin": "2026-12-18T14:16:57Z"
     },
     {
      "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-18T14:16:57Z",
+     "fin": "2026-12-18T14:16:58Z"
     },
     {
      "nom": "Vérification finale",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-18T14:16:58Z",
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-18T14:13:42Z"
+   "etape_depuis": "2026-12-18T14:16:58Z"
   }
  ],
  "stock": {
   "creneaux_restants": 2,
   "programmees": 2,
   "pretes": 8,
-  "en_montage": 1,
+  "en_montage": 0,
   "conformes": 1,
   "besoin": 10
  },
@@ -133,5 +133,5 @@
   "creneau": "2026-12-18T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-18T02:01:19+00:00",
- "maj": "2026-12-18T14:15:55+00:00"
+ "maj": "2026-12-18T14:16:58+00:00"
 }
