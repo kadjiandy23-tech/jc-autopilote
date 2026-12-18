@@ -1,127 +1,115 @@
 {
  "id": "JC-AUTO-0052",
  "format": "extrait_avatar",
- "titre": "Pourquoi sommes-nous créés?",
- "source": "sources_externes/auto/fb_28902133222822058.mp4",
- "source_id": "fb_28902133222822058",
+ "titre": "COMMENT NOURRIR TON INTIMITÉ AVEC DIEU ?",
+ "source": "sources_externes/auto/XpYFvpAFLBo.mp4",
+ "source_id": "XpYFvpAFLBo",
  "structure": "paroles fortes",
  "segments": [
   [
-   5498.24,
-   5500.34
+   396.87,
+   404.48
   ],
   [
-   5786.0,
-   5794.89
+   404.64,
+   408.59
   ],
   [
-   5795.45,
-   5797.49
+   430.43,
+   435.68
   ],
   [
-   5798.21,
-   5801.35
+   435.96,
+   440.51
   ],
   [
-   5802.57,
-   5806.75
+   450.01,
+   452.95
   ],
   [
-   5807.33,
-   5815.35
+   505.96,
+   510.31
   ],
   [
-   5815.83,
-   5818.56
+   510.73,
+   513.65
+  ],
+  [
+   513.85,
+   517.6
   ]
  ],
- "texte_ouverture": "Créature merveilleuse, pourquoi?",
- "mots": "donnees/transcriptions/fb_28902133222822058.json",
+ "texte_ouverture": "As-tu une vraie *intimité* avec Jésus ?",
+ "mots": "donnees/transcriptions/XpYFvpAFLBo.json",
  "ambiance": "espoir",
- "legende": "Jésus nous révèle notre valeur divine 🌟",
- "commentaire": "Vous sentez-vous parfois invisible dans votre quotidien? Jésus vous rappelle que vous êtes une création précieuse. Suivez notre page pour découvrir comment vivre cette vérité chaque jour.",
- "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #création",
+ "legende": "La paix et l'amour se trouvent dans ton intimité avec Jésus. 🕊️",
+ "commentaire": "Comment cultives-tu ton temps de communion personnelle avec le Seigneur au quotidien ? Dis-le-nous en commentaire et abonne-toi à la Page pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
  "corrections": [
   [
-   "je te loue de ce que je suis une créature si merveilleuse",
-   "Je te loue, car je suis une créature si merveilleuse"
+   "l'honneur qu'il y a à l'intimité c'est généralement ta vie avec ton papa. Donc vous êtes vous de vous parler, de vos challenges, vous discuter.",
+   "L'honneur qu'il y a dans l'intimité, c'est généralement ta vie avec ton Père. Donc vous êtes là à vous parler, de vos challenges, vous discutez."
   ],
   [
-   "et mon âme le reconnaît bien",
-   "et mon âme le reconnaît"
-  ],
-  [
-   "mon corps n'était point caché devant toi",
-   "mon corps n'était point caché devant toi"
-  ],
-  [
-   "lorsque j'ai été fait dans un lieu secret, tu sais dans le profondeur de la terre",
-   "lorsque j'ai été fait dans un lieu secret, tu sais dans la profondeur de la terre"
-  ],
-  [
-   "c'est ici qu'ils réveillent où dieu conçoit les hommes",
-   "c'est ici qu'ils réveillent où Dieu conçoit les hommes"
-  ],
-  [
-   "oeuvres",
-   "œuvres"
-  ],
-  [
-   "Hallelujah",
-   "Hélas, l'orthographe de Hélas est correcte ici."
+   "avec ton paix qui est dans le ciel.",
+   "avec ton Père qui est dans le ciel."
   ]
  ],
- "texte_final": "N'est-ce pas toi qui a créé la médecine des hommes? Je te loue, car je suis une créature si merveilleuse Amen. On continue. Des œuvres sont admirables. et mon âme le reconnaît Hélas, l'orthographe de Hélas est correcte ici. mon corps n'était point caché devant toi lorsque j'ai été fait dans un lieu secret, tu sais dans la profondeur de la terre Amen. Petit parenthèse, petit parenthèse. c'est ici qu'ils réveillent où Dieu conçoit les hommes",
+ "texte_final": "Les fruits de l'intimité, c'est la paix, c'est la joie, c'est l'amour, c'est le bonheur, c'est la joie de vivre, c'est la capacité d'enfanter des vies. Donc, aujourd'hui, c'est très important. le roi, quand tu veux l'adorer, la première loi c'est l'état du cœur. C'est dans le cœur qu'on honore Dieu. Jésus pouvait dire ceci, ce peuple m'honore des lèvres, mais son cœur est loin de moi. soit aligné avec la déclaration et ce que tu dis. L'honneur qu'il y a dans l'intimité, c'est généralement ta vie avec ton Père. Donc vous êtes là à vous parler, de vos challenges, vous discutez. C'est quelque chose de très personnel avec ton Père qui est dans le ciel.",
  "etiquettes": {
+  "theme": "découragement",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
   "format_visuel": "plein écran"
  },
  "format_visuel": "plein écran",
  "notation": {
   "notes": {
    "accroche": {
-    "note": 9,
-    "justification": "1re phrase : « N'est-ce pas toi qui a créé la médecine des hommes? » (10 mots)"
+    "note": 3,
+    "justification": "1re phrase : « Les fruits de l'intimité, c'est la paix, c'est la joie, c'est l'amour, c'est le bonheur, c » (26 mots)"
    },
    "clarté": {
-    "note": 6,
-    "justification": "7 phrases complètes ; fin coupée"
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
    },
    "utilité concrète": {
-    "note": 3,
-    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+    "note": 4,
+    "justification": "1 repère(s) de vie concrète, 0 verbe(s) d'action"
    },
    "émotion": {
-    "note": 3,
-    "justification": "0 mot(s) chargés d'émotion"
+    "note": 9,
+    "justification": "4 mot(s) chargés d'émotion"
    },
    "Jésus au centre": {
-    "note": 2,
-    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
    },
    "partageabilité": {
-    "note": 7,
-    "justification": "4 phrase(s) courte(s) citable(s)"
+    "note": 9,
+    "justification": "7 phrase(s) courte(s) citable(s) ; sujet universel"
    },
    "rythme": {
     "note": 10,
-    "justification": "31 s, 2.4 mots/s"
+    "justification": "35 s, 3.3 mots/s"
    },
    "originalité": {
     "note": 8,
-    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
    },
    "pertinence niche": {
-    "note": 5,
-    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+    "note": 10,
+    "justification": "thème « découragement » : ×2.03 chez les pages comparables"
    }
   },
-  "moyenne": 5.9,
+  "moyenne": 8.0,
   "faiblesses": [
-   "La dernière phrase ne semble pas terminée.",
-   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   "Première phrase longue (26 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
   ],
   "corrections": [
-   "Prolonger ou couper l'extrait à la fin d'une phrase."
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
   ],
   "bloquant": null,
   "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
