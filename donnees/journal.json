@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T12:01:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT AU LIEU DE DEMANDER À DIEU ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-16T12:01:47+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi l'Amalek te fait-il perdre espoir ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T00:52:33+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-18T01:21:15+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
