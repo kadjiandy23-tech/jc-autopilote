@@ -6190,7 +6190,7 @@
  {
   "id": "JC-AUTO-0053",
   "titre": "COMMENT VALORISER SA FAMILLE ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Donne la vraie valeur à tes proches, Jésus te montre le chemin 🙏 #famille",
   "commentaire": "Quelle valeur donnes‑tu à ta famille aujourd’hui ? Réfléchis et suis-nous pour plus de vérité biblique.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -6203,7 +6203,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 300.0,
-  "v": 1,
+  "v": 2,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.8,
@@ -6224,6 +6224,7 @@
     "Débit très rapide (4.2 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-18T14:13:40+00:00"
+  "statut_le": "2026-12-18T14:16:55+00:00",
+  "erreur_montage": "nudité détectée vers 2 s (FEMALE_BREAST_EXPOSED 0.47) : vidéo écartée"
  }
 ]
