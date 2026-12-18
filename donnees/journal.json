@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-17T13:53:12+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0044 « Comment Dieu guide votre famille ? » monté (26 s) et mis en ligne"
- },
- {
-  "t": "2026-12-17T13:55:07+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0045 : montage refusé (contrôle algorithme : image figée 10 s sur 34 s)"
- },
- {
-  "t": "2026-12-17T13:56:11+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-17T14:04:18+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-17T14:04:24+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-17T14:04:26+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-17T14:04:28+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-17T14:04:29+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-17T14:06:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VOTRE FAMILLE PEUT TROUVER LA PAIX ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-17T14:06:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton mariage se désintègre-t-il ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-17T14:17:23+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-17T14:17:30+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TROUVER SA VISION ? » écarté par la relecture : Le texte ne respecte pas la règle absolue de relier explicitement le message à Jésus. Bien que le sujet (vision, provision) soit pertinent pour la vie réelle, l'absence totale de mention de Jésus-Christ dans l'extrait ou la légende prévue viole la directive 'relier explicitement le message à Jésus'. De plus, la phrase 'Non, une telle' reste incohérente même après correction de la ponctuation, suggérant une transcription incomplète ou une phrase coupée, ce qui compromet le 'sens complet' exigé."
@@ -1498,5 +1443,60 @@
   "t": "2026-12-18T23:31:01+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-18T23:32:13+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-18T23:32:13+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
+ },
+ {
+  "t": "2026-12-18T23:32:14+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 65 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-18T23:32:15+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI ON TE COMBAT ? » envoyée il y a 59 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:15+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI TU RESTES DANS LA GALÈRE ? » envoyée il y a 62 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:16+00:00",
+  "niveau": "alerte",
+  "message": "« QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyée il y a 56 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:16+00:00",
+  "niveau": "alerte",
+  "message": "« Pourquoi l'honneur ne doit pas être compromis? » envoyée il y a 38 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:17+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » envoyée il y a 35 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:17+00:00",
+  "niveau": "alerte",
+  "message": "« POURQUOI DIEU REGARDE TON CŒUR ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:18+00:00",
+  "niveau": "alerte",
+  "message": "« COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyée il y a 53 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T23:32:18+00:00",
+  "niveau": "alerte",
+  "message": "« COMMENT RECONQUÉRIR TA JOIE ? » envoyée il y a 29 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
  }
 ]

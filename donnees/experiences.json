@@ -12,7 +12,8 @@
    "prière": [],
    "identité en Christ": [],
    "discipline": [
-    0.067
+    0.067,
+    -4.16
    ],
    "pardon": [
     -0.071
@@ -20,7 +21,8 @@
   },
   "accroche": {
    "phrase-choc du pasteur": [
-    0.067
+    0.067,
+    -4.16
    ],
    "question directe": [
     -0.071
@@ -34,7 +36,8 @@
   "duree": {
    "courte (30-45 s)": [
     0.224,
-    0.067
+    0.067,
+    -4.16
    ],
    "moyenne (45-60 s)": [
     0.725,
@@ -50,7 +53,8 @@
    "affirmation forte": [],
    "mini-histoire": [
     0.725,
-    -0.071
+    -0.071,
+    -4.16
    ]
   },
   "format_visuel": {
@@ -60,7 +64,8 @@
     0.067
    ],
    "plein écran": [
-    0.725
+    0.725,
+    -4.16
    ]
   }
  },
