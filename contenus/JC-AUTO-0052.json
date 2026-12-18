@@ -1,0 +1,129 @@
+{
+ "id": "JC-AUTO-0052",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi sommes-nous créés?",
+ "source": "sources_externes/auto/fb_28902133222822058.mp4",
+ "source_id": "fb_28902133222822058",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   5498.24,
+   5500.34
+  ],
+  [
+   5786.0,
+   5794.89
+  ],
+  [
+   5795.45,
+   5797.49
+  ],
+  [
+   5798.21,
+   5801.35
+  ],
+  [
+   5802.57,
+   5806.75
+  ],
+  [
+   5807.33,
+   5815.35
+  ],
+  [
+   5815.83,
+   5818.56
+  ]
+ ],
+ "texte_ouverture": "Créature merveilleuse, pourquoi?",
+ "mots": "donnees/transcriptions/fb_28902133222822058.json",
+ "ambiance": "espoir",
+ "legende": "Jésus nous révèle notre valeur divine 🌟",
+ "commentaire": "Vous sentez-vous parfois invisible dans votre quotidien? Jésus vous rappelle que vous êtes une création précieuse. Suivez notre page pour découvrir comment vivre cette vérité chaque jour.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #création",
+ "corrections": [
+  [
+   "je te loue de ce que je suis une créature si merveilleuse",
+   "Je te loue, car je suis une créature si merveilleuse"
+  ],
+  [
+   "et mon âme le reconnaît bien",
+   "et mon âme le reconnaît"
+  ],
+  [
+   "mon corps n'était point caché devant toi",
+   "mon corps n'était point caché devant toi"
+  ],
+  [
+   "lorsque j'ai été fait dans un lieu secret, tu sais dans le profondeur de la terre",
+   "lorsque j'ai été fait dans un lieu secret, tu sais dans la profondeur de la terre"
+  ],
+  [
+   "c'est ici qu'ils réveillent où dieu conçoit les hommes",
+   "c'est ici qu'ils réveillent où Dieu conçoit les hommes"
+  ],
+  [
+   "oeuvres",
+   "œuvres"
+  ],
+  [
+   "Hallelujah",
+   "Hélas, l'orthographe de Hélas est correcte ici."
+  ]
+ ],
+ "texte_final": "N'est-ce pas toi qui a créé la médecine des hommes? Je te loue, car je suis une créature si merveilleuse Amen. On continue. Des œuvres sont admirables. et mon âme le reconnaît Hélas, l'orthographe de Hélas est correcte ici. mon corps n'était point caché devant toi lorsque j'ai été fait dans un lieu secret, tu sais dans la profondeur de la terre Amen. Petit parenthèse, petit parenthèse. c'est ici qu'ils réveillent où Dieu conçoit les hommes",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « N'est-ce pas toi qui a créé la médecine des hommes? » (10 mots)"
+   },
+   "clarté": {
+    "note": 6,
+    "justification": "7 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "31 s, 2.4 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.9,
+  "faiblesses": [
+   "La dernière phrase ne semble pas terminée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

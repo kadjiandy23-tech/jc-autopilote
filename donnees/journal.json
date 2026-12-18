@@ -1,105 +1,5 @@
 [
  {
-  "t": "2026-12-16T18:21:02+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:21:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'esprit de Jésus console ? » écarté par la relecture : Le texte contient des fautes de transcription (mots mal orthographiés, majuscules manquantes) et une expression inappropriée (« tous types d'hôtels») qui ne correspond pas au sens attendu et pourrait être perçue comme incohérente. Après correction orthographique, le contenu respecte la charte (sens complet, aucune interdiction)."
- },
- {
-  "t": "2026-12-16T18:21:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE CONFONDRE DIEU ET PAPA ! » écarté par la relecture : Le texte contient des répétitions incohérentes (doublons de phrases), une structure confuse qui nuit au sens complet, et des formulations qui pourraient être perçues comme une attaque contre d'autres églises ou prédicateurs (interdit par la charte). De plus, la phrase 'Dieu guérit davantage son fils qui est malade que ton fils qui est malade' est théologiquement ambiguë et potentiellement blessante, ce qui va à l'encontre du ton d'encouragement et de l'amour de Jésus prôné par la page."
- },
- {
-  "t": "2026-12-16T18:25:09+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:25:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la sorcellerie touche-t-elle les familles? » écarté par la relecture : Le texte contient plusieurs fautes de transcription (capitalisation, répétitions, incohérences de majuscules) et ne respecte pas la charte éditoriale qui exige un sens complet et une correction des erreurs de transcription. Il doit être révisé avant publication."
- },
- {
-  "t": "2026-12-16T18:25:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « HONORE-TOI VRAIMENT ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T18:25:52+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:26:31+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:26:48+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:29:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMBIEN DE NOUS SONT CONDAMNÉS ? » écarté : 14 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T18:29:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu n'as pas peur ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-16T18:29:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST-CE QUE TA VIE DÉPEND DE LUI ? » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T18:37:11+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T18:37:13+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0039 « COMMENT HONORER DIEU AU QUOTIDIEN? » (52 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-16T18:37:15+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 34 min · IA : openai/gpt-oss-20b ×19 (1 s), openai/gpt-oss-120b ×10 (2 s), qwen/qwen3.8-27b ×10 (1 s), nvidia/nemotron-3-ultra-550b-a55b:free ×3 (177 s), gemini-flash-latest ×2 (86 s)"
- },
- {
-  "t": "2026-12-16T18:40:50+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0039 : montage refusé (nudité détectée vers 10 s (MALE_GENITALIA_EXPOSED 0.49) : vidéo écartée)"
- },
- {
-  "t": "2026-12-16T18:41:21+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-16T21:54:01+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T21:54:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T21:55:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : Sainte Cène - jour 8 | Orateur : Pst Mohammed SANOGO | Sainte Cène des 40 jours  (26 min)"
- },
- {
   "t": "2026-12-16T22:06:27+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : Sainte Cène - jour 8 | Orateur : Pst Mohammed SANOGO | Sainte Cène des 40 jours de jeûne"
@@ -1498,5 +1398,105 @@
   "t": "2026-12-18T13:30:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (13:30)"
+ },
+ {
+  "t": "2026-12-18T13:31:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T13:32:04+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T13:32:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T13:32:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T13:32:12+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T13:32:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU À TON ARGENT ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:32:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:32:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:40:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser LES trahisons ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:40:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU combattu ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:41:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est passée ta joie ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:41:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté par la relecture : Le texte contient des erreurs grossières de transcription ('fils de l'enfoir', 'destination fou') qui n'ont pas encore été corrigées pour donner un sens pleinement édifiant et correct, et l'expression 'destination fou' nuit à la clarté du message."
+ },
+ {
+  "t": "2026-12-18T13:45:26+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1702705251305692 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T13:46:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « IL VEILLE SUR TOI ! » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T13:46:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi rester fatigué ? » écarté : phrase 5 de 53.5 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-18T13:47:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T13:48:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ne pas rester silencieux ? » écarté par la relecture : L'extrait aborde un sujet d'abus intrafamilial (\"lorsque l'abus vient des parents\", \"porter plainte a valu la prison au père\") et contient des formulations s'apparentant à une prière de délivrance/guérison (\"que Dieu dans Sa grâce vienne vous guérir cela j’élève la voix pour chacun d’entre vous\"), ce qui va à l'encontre des interdits de la charte (pas de passages de délivrance, sujet trop lourd/sensible pour le format court sans contexte de suivi approprié)."
+ },
+ {
+  "t": "2026-12-18T13:48:50+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T13:48:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi Jésus guérit-il les maladies ? » écarté par la relecture : Le texte viole la règle absolue interdisant les 'passages de délivrance' et les récits de miracles médicaux (guérison du cancer/prostate). De plus, la fin de l'extrait est incohérente et coupée arbitrairement ('ça manquait aussi nos trois cultes'), ce qui brise le sens complet et la structure narrative exigée par la charte."
+ },
+ {
+  "t": "2026-12-18T13:53:07+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0052 « Pourquoi sommes-nous créés? » (31 s, 0 corrections écartées)"
  }
 ]
