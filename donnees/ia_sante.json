@@ -4,35 +4,35 @@
   "ko": 6.007414836711797,
   "temps": 62.1,
   "ko_suite": 3,
-  "dernier_ko": 1797601404.6191473
+  "dernier_ko": 1797604095.4556277
  },
  "gemini-flash-lite-latest": {
-  "ok": 5.142350012758174,
-  "ko": 4.857649987238606,
-  "temps": 2.9,
-  "ko_suite": 3,
-  "dernier_ko": 1797602020.0552485
+  "ok": 6.747751750132328,
+  "ko": 3.2522482498674425,
+  "temps": 3.3,
+  "ko_suite": 1,
+  "dernier_ko": 1797605036.5812073
  },
  "gemini-2.5-flash": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797600886.3705456
+  "dernier_ko": 1797603709.2164583
  },
  "gemini-2.5-flash-lite": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797600894.3571498
+  "dernier_ko": 1797603717.2105057
  },
  "gemini-2.0-flash": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797600902.3544302
+  "dernier_ko": 1797603725.225274
  },
  "mistral-small-latest": {
   "ok": 0.0,
@@ -46,21 +46,21 @@
   "ko": 5.881627214629443,
   "temps": 153.3,
   "ko_suite": 5,
-  "dernier_ko": 1797601184.142025
+  "dernier_ko": 1797603827.8608744
  },
  "google/gemma-4-31b-it:free": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797601184.3029854
+  "dernier_ko": 1797603827.9473288
  },
  "google/gemma-4-26b-a4b-it:free": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797601184.413612
+  "dernier_ko": 1797603828.0653026
  },
  "meta/muse-ember-1.1:free": {
   "ok": 0.7290000000000001,
@@ -70,39 +70,39 @@
   "dernier_ko": 1797357866.2855394
  },
  "openai/gpt-oss-120b": {
-  "ok": 7.694384706030062,
-  "ko": 2.305598132432609,
+  "ok": 7.997379960676197,
+  "ko": 2.0026028777864737,
   "temps": 1.8,
   "ko_suite": 0,
-  "dernier_ko": 1797603090.0437446
+  "dernier_ko": 1797604890.536091
  },
  "qwen/qwen3.8-27b": {
-  "ok": 6.368966517872651,
-  "ko": 3.631033467376933,
-  "temps": 0.8,
+  "ok": 7.142551020314761,
+  "ko": 2.857448971846265,
+  "temps": 0.6,
   "ko_suite": 0,
-  "dernier_ko": 1797602242.478522
+  "dernier_ko": 1797604483.1489527
  },
  "openai/gpt-oss-20b": {
-  "ok": 6.826990530006144,
-  "ko": 3.1730094666194346,
-  "temps": 0.8,
+  "ok": 6.793003887715013,
+  "ko": 3.2069960975345713,
+  "temps": 0.5,
   "ko_suite": 1,
-  "dernier_ko": 1797603092.251341
+  "dernier_ko": 1797604891.807084
  },
  "mistral-medium-latest": {
   "ok": 0.0,
   "ko": 2.71,
   "temps": 30,
   "ko_suite": 3,
-  "dernier_ko": 1797600903.6922612
+  "dernier_ko": 1797603767.4965246
  },
  "scaledown/toolcall-fast:free": {
   "ok": 0.0,
   "ko": 6.12579511,
   "temps": 30,
   "ko_suite": 9,
-  "dernier_ko": 1797601184.5259259
+  "dernier_ko": 1797603828.1858737
  },
  "codestral-2508": {
   "ok": 0.0,
