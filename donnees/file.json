@@ -5279,7 +5279,7 @@
  {
   "id": "JC-AUTO-0044",
   "titre": "Comment Dieu guide votre famille ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
   "commentaire": "Quel pas décisif prendrez‑vous aujourd’hui pour aligner votre couple et votre famille avec la volonté de Jésus ? Suivez‑nous pour plus d’inspiration.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -5289,7 +5289,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 4649.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.6,
@@ -5308,7 +5308,7 @@
     "Première phrase longue (15 mots) : l'idée arrive tard."
    ]
   },
-  "statut_le": "2026-12-18T00:00:52+00:00",
+  "statut_le": "2026-12-18T12:00:03+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0044_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@7cda4ea54ea9b3210c56b531f7d94c03bae871e9/JC-AUTO-0044_apercu.mp4",
@@ -5456,7 +5456,9 @@
    "le": "2026-12-17T13:53:12+00:00"
   },
   "prevision": 1.597,
-  "creneau": "2026-12-18T12:00:00+00:00"
+  "creneau": "2026-12-18T12:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-18T12:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0045",
