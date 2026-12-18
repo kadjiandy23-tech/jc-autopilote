@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:31:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi Jésus guérit-il? » écarté par la relecture : Le texte contient des appels à la guérison miraculeuse et des références à la 'matinale de miracle', ce qui relève de la délivrance et des déclarations de miracles, interdits par la charte. De plus, il ne respecte pas le critère de sens complet et comporte plusieurs incohérences de syntaxe."
- },
- {
-  "t": "2026-12-16T14:32:23+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T14:32:24+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0038 « Pourquoi le roi est votre guide? » (34 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-16T14:32:28+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 34 min · IA : openai/gpt-oss-20b ×19 (1 s), qwen/qwen3.8-27b ×9 (1 s), openai/gpt-oss-120b ×7 (2 s)"
- },
- {
-  "t": "2026-12-16T14:35:39+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0038 « Pourquoi le roi est votre guide? » monté (34 s) et mis en ligne"
- },
- {
   "t": "2026-12-16T15:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
@@ -1498,5 +1473,30 @@
   "t": "2026-12-18T02:37:27+00:00",
   "niveau": "alerte",
   "message": "« COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-18T04:54:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T04:54:14+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T04:54:16+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T04:54:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T04:54:19+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
