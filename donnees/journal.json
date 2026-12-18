@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T22:16:04+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0040 « Sonde ton cœur dès aujourd'hui ! » (41 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-16T22:16:36+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT COMBATTRE LES PENSÉES QUI TE BLOQUENT ? » écarté par la relecture : Le texte extrait contient des phrases inachevées ou coupées au milieu d'idées importantes (notamment dans la reprise du texte biblique de 2 Corinthiens 10), et la transcription comporte des erreurs majeures sur les termes spirituels ('autel' transformé en 'hôtel', 'hauteurs' en 'auteurs', 'vertu' en 'vertie') qui altèrent la clarté du message."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T14:16:55+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0053 : montage refusé (nudité détectée vers 2 s (FEMALE_BREAST_EXPOSED 0.47) : vidéo écartée)"
+ },
+ {
+  "t": "2026-12-18T14:18:02+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
