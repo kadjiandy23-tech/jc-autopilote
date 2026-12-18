@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:51:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUE DIEU VEUT VRAIMENT POUR TOI ? » écarté par la relecture : La transcription comporte des erreurs de reconnaissance vocale incompréhensibles ('cotabaisse', 'opion') qui altèrent le sens malgré les corrections possibles, et le propos décousu nuit à la règle du sens complet et de la fluidité exigée pour capter l'attention sur la durée."
- },
- {
   "t": "2026-12-16T02:51:24+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU NE VIS PAS D'ABONDANCE ? » écarté par la relecture : Le texte contient des formulations qui relèvent de déclarations prophétiques ou de promesses spirituelles directes ('reçois l'art [la grâce]', 'manifeste-la'), ce qui est interdit par la charte (interdiction des prophéties et déclarations). De plus, la structure est fragmentaire et répétitive, ne formant pas un message clair et autonome de 30 à 60 secondes avec un début, un développement et une chute cohérents. La phrase 'Quelle en soit ainsi...' est grammaticalement incorrecte et confuse."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T00:00:52+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0048 « Pourquoi l'honneur compte? » (note +1.54) · 12h00 JC-AUTO-0044 « Comment Dieu guide votre famille ? » (note +1.60) · 15h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +2.25) · 18h00 JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (note +2.03)"
+ },
+ {
+  "t": "2026-12-18T00:00:56+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]

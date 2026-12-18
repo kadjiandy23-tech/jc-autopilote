@@ -5,14 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 11,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 7,
   "en_montage": 0,
   "conformes": 2,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
- "derniere_reparation": "2026-12-17T00:00:14+00:00",
- "maj": "2026-12-17T23:56:47+00:00"
+ "prochaine": {
+  "id": "JC-AUTO-0048",
+  "titre": "Pourquoi l'honneur compte?",
+  "creneau": "2026-12-18T09:00:00+00:00"
+ },
+ "derniere_reparation": "2026-12-18T00:00:55+00:00",
+ "maj": "2026-12-18T00:00:56+00:00"
 }
