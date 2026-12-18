@@ -1,0 +1,143 @@
+{
+ "id": "JC-AUTO-0050",
+ "format": "extrait_avatar",
+ "titre": "IL VEILLE TOUJOURS SUR MOI",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   9111.76,
+   9116.58
+  ],
+  [
+   9117.34,
+   9120.28
+  ],
+  [
+   9121.22,
+   9124.28
+  ],
+  [
+   9125.12,
+   9128.56
+  ],
+  [
+   9130.82,
+   9133.34
+  ],
+  [
+   9156.88,
+   9161.16
+  ]
+ ],
+ "texte_ouverture": "Dieu veille sur *toi* aujourd'hui",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Quand la tempête se lève, Jésus reste ton appui solide. Jésus",
+ "commentaire": "Dans quelle situation as-tu particulièrement ressenti la présence de Jésus cette semaine ? Suivez la Page pour fortifier votre foi au quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "il ne m'a jamais laissé tomber",
+   "Il ne m'a jamais laissé tomber."
+  ],
+  [
+   "le dieu tout puissant",
+   "Le Dieu Tout-Puissant"
+  ],
+  [
+   "est de mon côté",
+   "est de mon côté."
+  ],
+  [
+   "même quand l'indemise",
+   "Même quand l'adversité"
+  ],
+  [
+   "se lève contre moi",
+   "se lève contre moi,"
+  ],
+  [
+   "en lui je suis caché",
+   "en Lui je suis caché."
+  ],
+  [
+   "je garde la foi",
+   "Je garde la foi."
+  ],
+  [
+   "il veille sur moi",
+   "Il veille sur moi."
+  ],
+  [
+   "des échoues jamais Emmanuel",
+   "Tu n'échoues jamais, Emmanuel."
+  ],
+  [
+   "il Il veille sur moi. il Tu n'échoues jamais, Emmanuel. tu",
+   "Il veille sur moi. Tu n'échoues jamais, Emmanuel."
+  ]
+ ],
+ "texte_final": "Il ne m'a jamais laissé tomber. Le Dieu Tout-Puissant est de mon côté. Même quand l'adversité se lève contre moi, en Lui je suis caché. Je garde la foi. Il veille sur moi. Tu n'échoues jamais, Emmanuel.",
+ "etiquettes": {
+  "theme": "discipline",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Il ne m'a jamais laissé tomber. » (6 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 4,
+    "justification": "21 s, 1.8 mots/s"
+   },
+   "originalité": {
+    "note": 10,
+    "justification": "ressemblance max avec nos 20 derniers titres : 0 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « discipline » : ×1.98 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.4,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit lent (1.8 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

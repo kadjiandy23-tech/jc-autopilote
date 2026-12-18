@@ -5929,5 +5929,44 @@
   },
   "statut_le": "2026-12-18T00:21:17+00:00",
   "erreur_montage": "contrôle algorithme : image figée 28 s sur 51 s"
+ },
+ {
+  "id": "JC-AUTO-0050",
+  "titre": "IL VEILLE TOUJOURS SUR MOI",
+  "statut": "fiche",
+  "legende": "Quand la tempête se lève, Jésus reste ton appui solide. Jésus",
+  "commentaire": "Dans quelle situation as-tu particulièrement ressenti la présence de Jésus cette semaine ? Suivez la Page pour fortifier votre foi au quotidien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_1463360635369374",
+  "etiquettes": {
+   "theme": "discipline",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "moyenne (45-60 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 9111.8,
+  "v": 1,
+  "ouvre_question": false,
+  "notation": {
+   "moyenne": 6.4,
+   "notes": {
+    "accroche": 8,
+    "clarté": 9,
+    "utilité concrète": 5,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 4,
+    "originalité": 10,
+    "pertinence niche": 10
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…).",
+    "Débit lent (1.8 mots/s) : risque de décrochage."
+   ]
+  },
+  "statut_le": "2026-12-18T01:24:22+00:00"
  }
 ]
