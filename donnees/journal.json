@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-16T03:33:08+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0034 « POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » monté (27 s) et mis en ligne"
- },
- {
-  "t": "2026-12-16T03:35:26+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » monté (24 s) et mis en ligne"
- },
- {
   "t": "2026-12-16T03:38:34+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0036 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » monté (33 s) et mis en ligne"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-18T00:19:32+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0049 « COMMENT RENVERSER LES FORTERESSES ? » (51 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-18T00:19:33+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 3 min · IA : gemini-flash-lite-latest ×23 (1 s)"
+ },
+ {
+  "t": "2026-12-18T00:21:17+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0049 : montage refusé (contrôle algorithme : image figée 28 s sur 51 s)"
  }
 ]
