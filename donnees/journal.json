@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-16T12:41:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-16T12:41:42+00:00",
-  "niveau": "info",
-  "message": "Extrait « TU COMPRENDS ? » écarté : deux phrases se chevauchent"
- },
- {
-  "t": "2026-12-16T12:48:13+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T12:48:19+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 7T0Lb_9oR6s (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T12:48:24+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour CWRBBe0wJoA (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-16T12:48:26+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » (36 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-16T12:48:28+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 47 min · IA : gemini-flash-lite-latest ×15 (4 s), openai/gpt-oss-20b ×14 (1 s), qwen/qwen3.8-27b ×14 (1 s), openai/gpt-oss-120b ×4 (2 s)"
- },
- {
-  "t": "2026-12-16T12:51:49+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » monté (36 s) et mis en ligne"
- },
- {
-  "t": "2026-12-16T13:30:11+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (13:30)"
- },
- {
-  "t": "2026-12-16T13:32:16+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T13:32:18+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T13:33:08+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : FLAMME MATINALE | Pst Mohammed SANOGO | 04/12/2026 (98 min)"
- },
- {
-  "t": "2026-12-16T13:58:18+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : FLAMME MATINALE | Pst Mohammed SANOGO | 04/12/2026"
- },
- {
   "t": "2026-12-16T14:00:27+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1699935218249362 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1433,70 @@
   "t": "2026-12-18T02:01:20+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-18T02:02:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T02:03:03+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T02:03:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T02:03:07+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T02:03:07+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T02:03:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu demandes de l'argent à Dieu ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T02:03:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMBIEN DE PERSONNES SONT‑ELLES ATTACKÉES ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T02:07:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT FACE À LA TRAHISON ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T02:07:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI EMPÊCHE LA JOIE ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T02:11:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DIEU VEUT QUE TU PRIES ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T02:14:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI JE SUIS SI INSECUR ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T02:15:03+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T02:15:05+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0051 « Comment protéger nos enfants ? » (32 s, 1 corrections écartées)"
  }
 ]

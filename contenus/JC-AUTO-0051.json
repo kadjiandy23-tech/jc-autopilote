@@ -1,0 +1,128 @@
+{
+ "id": "JC-AUTO-0051",
+ "format": "extrait_avatar",
+ "titre": "Comment protéger nos enfants ?",
+ "source": "sources_externes/auto/fb_1103843232675465.mp4",
+ "source_id": "fb_1103843232675465",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2293.23,
+   2298.75
+  ],
+  [
+   2262.55,
+   2267.22
+  ],
+  [
+   2267.82,
+   2275.22
+  ],
+  [
+   2276.1,
+   2283.48
+  ],
+  [
+   2283.68,
+   2290.96
+  ]
+ ],
+ "texte_ouverture": "Abus familial, agissez maintenant",
+ "mots": "donnees/transcriptions/fb_1103843232675465.json",
+ "ambiance": "espoir",
+ "legende": "Jésus nous montre le chemin de la protection familiale 🙏",
+ "commentaire": "Comment réagissez‑vous face à la souffrance d’un enfant ? Suivez‑nous pour des enseignements qui ancrent la foi au quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "benis",
+   "béni"
+  ],
+  [
+   "sorcerie",
+   "sorcellerie"
+  ],
+  [
+   "un parent qui est abusé par son paix",
+   "un parent qui est abusé par son père"
+  ],
+  [
+   "un enfant qui est abusé par son paix",
+   "un enfant qui est abusé par son père"
+  ],
+  [
+   "comment est-ce qu'un enfant peut honorer son papa lorsque son papa l'a violé?",
+   "comment est‑ce qu’un enfant peut honorer son papa lorsque son papa l’a violé?"
+  ],
+  [
+   "Ok que le nom du Seigneur soit béni amen.",
+   "Ok, que le nom du Seigneur soit béni, amen."
+  ],
+  [
+   "Tout Pasteur est confronté.",
+   "Tout pasteur est confronté."
+  ],
+  [
+   "des enfants qui sont abusés par le parent",
+   "des enfants qui sont abusés par les parents"
+  ],
+  [
+   "On est vraiment dans les cas comme je dis ça.",
+   "On est vraiment dans les cas comme je le dis."
+  ],
+  [
+   "Il y a un parent qui est abusé par son père il y a un enfant qui est abusé par son père c'est de la sorcellerie",
+   "Il y a un parent abusé par son père, un enfant abusé par son père : c’est de la sorcellerie."
+  ]
+ ],
+ "texte_final": "comment est‑ce qu’un enfant peut honorer son papa lorsque son papa l’a violé? Amen, gloire à Dieu. Ok, que le nom du Seigneur soit béni, amen. Alors vraiment c'est une grande réalité à laquelle Tout pasteur est confronté. Tout pasteur est confronté. C'est vrai je parle de la sorcellerie mais il y a des abus, des enfants qui sont abusés par les parents On est vraiment dans les cas comme je le dis. Il y a un parent abusé par son père, un enfant abusé par son père : c’est de la sorcellerie.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « comment est‑ce qu’un enfant peut honorer son papa lorsque son papa l’a violé? » (13 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "2 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "32 s, 2.9 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.8,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

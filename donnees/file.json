@@ -5969,5 +5969,36 @@
   },
   "statut_le": "2026-12-18T01:26:11+00:00",
   "erreur_montage": "nudité détectée vers 14 s (MALE_GENITALIA_EXPOSED 0.47) : vidéo écartée"
+ },
+ {
+  "id": "JC-AUTO-0051",
+  "titre": "Comment protéger nos enfants ?",
+  "statut": "fiche",
+  "legende": "Jésus nous montre le chemin de la protection familiale 🙏",
+  "commentaire": "Comment réagissez‑vous face à la souffrance d’un enfant ? Suivez‑nous pour des enseignements qui ancrent la foi au quotidien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "fb_1103843232675465",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 2262.6,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.8,
+   "notes": {
+    "accroche": 10,
+    "clarté": 9,
+    "utilité concrète": 6,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 10,
+    "originalité": 8,
+    "pertinence niche": 5
+   },
+   "faiblesses": []
+  },
+  "statut_le": "2026-12-18T02:15:05+00:00"
  }
 ]
