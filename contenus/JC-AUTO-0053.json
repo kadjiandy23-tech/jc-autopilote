@@ -1,0 +1,126 @@
+{
+ "id": "JC-AUTO-0053",
+ "format": "extrait_avatar",
+ "titre": "COMMENT VALORISER SA FAMILLE ?",
+ "source": "sources_externes/auto/lf_Dk-un7MM.mp4",
+ "source_id": "lf_Dk-un7MM",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   300.02,
+   304.98
+  ],
+  [
+   306.82,
+   312.64
+  ],
+  [
+   322.04,
+   324.66
+  ],
+  [
+   329.78,
+   337.58
+  ],
+  [
+   357.8,
+   360.2
+  ]
+ ],
+ "texte_ouverture": "*valeur* de la famille",
+ "mots": "donnees/transcriptions/lf_Dk-un7MM.json",
+ "ambiance": "espoir",
+ "legende": "Donne la vraie valeur à tes proches, Jésus te montre le chemin 🙏 #famille",
+ "commentaire": "Quelle valeur donnes‑tu à ta famille aujourd’hui ? Réfléchis et suis-nous pour plus de vérité biblique.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Par exemple quand la Bible dit honorer ton père et ta mère,",
+   "Par exemple, quand la Bible dit « Honore ton père et ta mère »,"
+  ],
+  [
+   "ça veut dire donner une grande valeur à tes parents.",
+   "Cela veut dire donner une grande valeur à tes parents."
+  ],
+  [
+   "Tes parents auront le coup que tu leur donnes.",
+   "Tes parents recevront le traitement que tu leur donnes."
+  ],
+  [
+   "cuit",
+   "cuit"
+  ],
+  [
+   "c’est ce que le monde va te donner",
+   "c’est ce que le monde va te rendre"
+  ],
+  [
+   "ou la valeur commerciale est différente de la valeur intrinsèque",
+   "ou bien la valeur commerciale diffère de la valeur intrinsèque"
+  ],
+  [
+   "ça coûte tout le temps en partant sur la valeur de fabrication",
+   "ça coûte toujours en se basant sur la valeur de fabrication"
+  ]
+ ],
+ "texte_final": "Par exemple, quand la Bible dit « Honore ton père et ta mère », Cela veut dire donner une grande valeur à tes parents. Tes parents sont importants. Tes parents recevront le traitement que tu leur donnes. Si tu dis que mes parents sont égo à mes amis, c’est ce que le monde va te rendre ou bien la valeur commerciale diffère de la valeur intrinsèque Quelqu'un peut fabriquer, peut prendre une chaussure de cuit et puis dire voilà ça coûte toujours en se basant sur la valeur de fabrication de valoriser ou de dévaloriser quelque chose sur la terre.",
+ "etiquettes": {
+  "theme": "famille",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « Par exemple, quand la Bible dit « Honore ton père et ta mère », Cela veut dire donner une  » (24 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "2 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "24 s, 4.2 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 11 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « famille » : ×0.9 chez les pages comparables"
+   }
+  },
+  "moyenne": 5.8,
+  "faiblesses": [
+   "Première phrase longue (24 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (4.2 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
