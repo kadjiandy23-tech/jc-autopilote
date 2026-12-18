@@ -1258,7 +1258,7 @@
  {
   "id": "JC-AUTO-0014",
   "titre": "JÉSUS A RÉPONDU : « IL EST ÉCRIT »",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Quand Satan t'attaque, quelle est ton arme ? ⚔️",
   "commentaire": "« L'écrit, c'est le dernier refuge. Un chrétien qui ne lit pas la Bible sera en danger. » — Pasteur Mohammed Sanogo. Suis-nous pour tenir ferme.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité en Christ",
@@ -1271,8 +1271,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 179.2,
-  "v": 6,
-  "statut_le": "2026-12-17T00:08:37+00:00",
+  "v": 7,
+  "statut_le": "2026-12-18T00:00:52+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0014_v2_compresse.mp4",
   "duree": 25.1,
@@ -1392,7 +1392,8 @@
   },
   "prevision": 2.248,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
+  "creneau": "2026-12-18T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0015",
@@ -1534,7 +1535,7 @@
  {
   "id": "JC-AUTO-0016",
   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
   "commentaire": "Quel poste élevé es-tu prêt à accepter malgré les ennemis ? 🙏 Suis la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -1547,8 +1548,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": -0.0,
-  "v": 4,
-  "statut_le": "2026-12-16T02:11:40+00:00",
+  "v": 5,
+  "statut_le": "2026-12-18T00:00:52+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0016_v2_compresse.mp4",
   "duree": 24.7,
@@ -1668,7 +1669,8 @@
   },
   "prevision": 2.027,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0fd0de423c23a55e3be47bcf135ed4c08b0c4ecf/JC-AUTO-0016_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
+  "creneau": "2026-12-18T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0017",
@@ -5278,7 +5280,7 @@
  {
   "id": "JC-AUTO-0044",
   "titre": "Comment Dieu guide votre famille ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
   "commentaire": "Quel pas décisif prendrez‑vous aujourd’hui pour aligner votre couple et votre famille avec la volonté de Jésus ? Suivez‑nous pour plus d’inspiration.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -5288,7 +5290,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 4649.8,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.6,
@@ -5307,7 +5309,7 @@
     "Première phrase longue (15 mots) : l'idée arrive tard."
    ]
   },
-  "statut_le": "2026-12-17T13:53:12+00:00",
+  "statut_le": "2026-12-18T00:00:52+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0044_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@7cda4ea54ea9b3210c56b531f7d94c03bae871e9/JC-AUTO-0044_apercu.mp4",
@@ -5454,7 +5456,8 @@
    ],
    "le": "2026-12-17T13:53:12+00:00"
   },
-  "prevision": 1.597
+  "prevision": 1.597,
+  "creneau": "2026-12-18T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0045",
@@ -5709,7 +5712,7 @@
  {
   "id": "JC-AUTO-0048",
   "titre": "Pourquoi l'honneur compte?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus nous guide vers l'honneur sincère ✝️",
   "commentaire": "Comment votre perception de l'honneur influence votre vie quotidienne? Suivez la Page pour approfondir votre foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #honneur",
@@ -5718,7 +5721,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 3231.6,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.6,
@@ -5737,7 +5740,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-17T19:03:34+00:00",
+  "statut_le": "2026-12-18T00:00:52+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0048_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@689a1fac3c8be05f2f39228d5fac16d954ddf11b/JC-AUTO-0048_apercu.mp4",
@@ -5884,6 +5887,7 @@
    ],
    "le": "2026-12-17T19:03:34+00:00"
   },
-  "prevision": 1.536
+  "prevision": 1.536,
+  "creneau": "2026-12-18T09:00:00+00:00"
  }
 ]
