@@ -1,160 +1,5 @@
 [
  {
-  "t": "2026-12-16T03:43:17+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T03:43:23+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T03:43:30+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : C'EST QUOI LA VRAIE ABONDANCE ? (1 min)"
- },
- {
-  "t": "2026-12-16T03:44:03+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : C'EST QUOI LA VRAIE ABONDANCE ?"
- },
- {
-  "t": "2026-12-16T06:34:12+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » programmé à 09:00 (2/20 ce mois)"
- },
- {
-  "t": "2026-12-16T06:44:19+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T06:44:21+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T06:44:29+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : QUI EST TON VÉRITABLE PÈRE ? (3 min)"
- },
- {
-  "t": "2026-12-16T06:45:24+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : QUI EST TON VÉRITABLE PÈRE ?"
- },
- {
-  "t": "2026-12-16T06:46:13+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (13 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-16T07:00:40+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
-  "t": "2026-12-16T07:02:57+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T07:02:58+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T07:03:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : POURQUOI DIEU REGARDE AU COEUR ? (2 min)"
- },
- {
-  "t": "2026-12-16T07:03:52+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : POURQUOI DIEU REGARDE AU COEUR ?"
- },
- {
-  "t": "2026-12-16T07:05:03+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (13 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-16T07:18:43+00:00",
-  "niveau": "info",
-  "message": "16/12 : toutes les vidéos passent en plein écran (décision de l'utilisateur) ; 0028, 0031 et 0032 (cadre rouge) seront refaites en plein écran à la même place."
- },
- {
-  "t": "2026-12-16T07:20:33+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
- },
- {
-  "t": "2026-12-16T07:22:55+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0028 « QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 97 %"
- },
- {
-  "t": "2026-12-16T07:22:57+00:00",
-  "niveau": "alerte",
-  "message": "JC-AUTO-0031 : nouveau format impossible (Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/jc-autopilote/jc-autopilote/moteur/extrait_avatar.py', '/home/runner/work/jc-autopilote/jc-autopilote/contenus/JC-AUT) → l'ancienne version est gardée"
- },
- {
-  "t": "2026-12-16T07:24:08+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » refaite au nouveau format (plein écran + logo + avatar), même place dans le programme, bilan 92 %"
- },
- {
-  "t": "2026-12-16T07:25:42+00:00",
-  "niveau": "info",
-  "message": "0031 (cadre rouge, source introuvable) retirée ; 0036 « Comment traverser le découragement ? » (plein écran, question du pasteur) prend 18:00."
- },
- {
-  "t": "2026-12-16T09:00:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0026 « POURQUOI TU RESTES DANS LA GALÈRE ? » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-16T10:16:07+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 2 Reels mesurés, médiane 53, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-16T10:16:08+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 360 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
- },
- {
-  "t": "2026-12-16T10:16:08+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 28 crédits utilisés, projection 420/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-16T10:16:08+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI TU TE CACHES POUR PÉCHER ? » envoyée il y a 26 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-16T11:35:31+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-16T11:35:33+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-16T11:36:33+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SAN (114 min)"
- },
- {
-  "t": "2026-12-16T12:00:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0013 « POURQUOI ON TE COMBAT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
   "t": "2026-12-16T12:01:01+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : Matinale de prière jour 12 des 40 jours de jeûne | Orateur : Apôtre Mohammed SANOGO | Matinale de prière"
@@ -1498,5 +1343,160 @@
   "t": "2026-12-18T00:41:12+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-18T00:42:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-18T00:42:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-18T00:42:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-18T00:42:54+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-18T00:42:54+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-18T00:42:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU À TON ARGENT ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:43:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:43:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAversER LA TRAHISON D'UN AMI ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:43:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:43:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton entourage ne change pas ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-18T00:43:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « IL NE M'A JAMAIS LAISSÉ TOMBER ! » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:47:29+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:47:38+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER AVEC SON CŒUR ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:48:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:48:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VAINCRE LES PENSÉES QUI T'ÉLOIGNENT DE DIEU ? » écarté (durée 39 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:49:49+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-18T00:50:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 33 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:50:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:50:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté (durée 27 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:50:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:50:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:50:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi est-ce que tu paniques ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:50:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES EFFORTS SONT-ILS LIMITÉS ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:51:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PENSER AUX AUTRES DANS LE BESOIN ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:51:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:51:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU COMME UN ROI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:51:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU DANS TA VIE ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:51:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi es-tu prisonnier de ton passé ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-18T00:51:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU COMME TON PÈRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-18T00:51:49+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-18T00:51:49+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×33 (1 s), gemini-flash-latest ×2 (83 s)"
  }
 ]
