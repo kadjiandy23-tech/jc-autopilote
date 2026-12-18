@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-17T00:14:55+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-17T03:26:10+00:00",
   "niveau": "info",
   "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T14:46:33+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0052 « COMMENT NOURRIR TON INTIMITÉ AVEC DIEU ? » monté (35 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-18T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0051 « Comment protéger nos enfants ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
