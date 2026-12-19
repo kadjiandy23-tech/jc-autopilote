@@ -7157,7 +7157,7 @@
  {
   "id": "JC-AUTO-0059",
   "titre": "QU'EST-CE QUE DIEU CHERCHE VRAIMENT ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Tu donnes vraiment ce que Jésus attend de ton *cœur* ? ✝️",
   "commentaire": "Dieu ne cherche pas seulement nos chants ou nos sacrifices, mais un cœur attentif à Sa volonté. Et toi, comment écoutes-tu Sa voix aujourd'hui ? Suis notre Page pour grandir ensemble.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -7170,7 +7170,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 152.2,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.3,
@@ -7191,7 +7191,7 @@
     "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-19T01:00:11+00:00",
+  "statut_le": "2026-12-19T15:00:03+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0059_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@0f4cbd07ea1341a5b8692ecc720aaf079e30b467/JC-AUTO-0059_apercu.mp4",
@@ -7342,7 +7342,9 @@
   "creneau": "2026-12-19T15:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=7895606109801762144",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-19T15:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0060",
