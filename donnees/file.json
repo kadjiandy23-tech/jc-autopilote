@@ -6748,7 +6748,7 @@
  {
   "id": "JC-AUTO-0056",
   "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Les soucis vous écrasent? Jésus vous donne vraie identité 🙏 #identité",
   "commentaire": "Quel fardeau devez‑vous laisser à Jésus? #identité – Suivez la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
@@ -6760,7 +6760,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 994.1,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.1,
@@ -6777,7 +6777,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-19T00:48:46+00:00",
+  "statut_le": "2026-12-19T12:00:05+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0056_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0278d3dfd5ab4869e613b5b2fb764373c4255ab/JC-AUTO-0056_apercu.mp4",
@@ -6925,7 +6925,9 @@
    "le": "2026-12-19T00:44:28+00:00"
   },
   "prevision": -1.775,
-  "creneau": "2026-12-19T12:00:00+00:00"
+  "creneau": "2026-12-19T12:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-19T12:00:04+00:00"
  },
  {
   "id": "JC-AUTO-0057",
