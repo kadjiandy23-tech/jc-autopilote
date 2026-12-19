@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 4,
-  "programmees": 4,
+  "creneaux_restants": 3,
+  "programmees": 3,
   "pretes": 10,
   "en_montage": 0,
-  "conformes": 3,
-  "besoin": 12
+  "conformes": 2,
+  "besoin": 11
  },
  "prochaine": {
-  "id": "JC-AUTO-0054",
-  "titre": "POURQUOI CONNAÎTRE DIEU ?",
-  "creneau": "2026-12-19T09:00:00+00:00"
+  "id": "JC-AUTO-0056",
+  "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
+  "creneau": "2026-12-19T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-19T00:00:54+00:00",
- "maj": "2026-12-19T08:58:19+00:00"
+ "maj": "2026-12-19T09:00:21+00:00"
 }
