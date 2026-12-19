@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:50:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:50:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:50:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi est-ce que tu paniques ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T00:50:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES EFFORTS SONT-ILS LIMITÉS ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:51:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PENSER AUX AUTRES DANS LE BESOIN ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-18T00:51:12+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1473,30 @@
   "t": "2026-12-19T07:00:45+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-19T07:02:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-19T07:02:56+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-19T07:02:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-19T07:03:00+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-19T07:03:00+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
