@@ -1,0 +1,122 @@
+{
+ "id": "JC-AUTO-0058",
+ "format": "extrait_avatar",
+ "titre": "Où est Jésus dans toute la Bible ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1140.75,
+   1146.13
+  ],
+  [
+   1944.71,
+   1947.35
+  ],
+  [
+   1949.91,
+   1952.19
+  ],
+  [
+   1976.11,
+   1980.87
+  ],
+  [
+   1990.99,
+   1993.35
+  ],
+  [
+   1994.05,
+   1996.83
+  ]
+ ],
+ "texte_ouverture": "Toute la Bible parle de *Jésus*",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "espoir",
+ "legende": "Découvre comment toute l'Écriture pointe vers Jésus. 📖",
+ "commentaire": "As-tu déjà réalisé que chaque page de la Bible pointe vers l'œuvre de Jésus-Christ ? Dis-le-nous en commentaire et abonne-toi à la Page pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "dans le livre de l'Ébreu, dans l'Ébreu chapitre 10",
+   "dans le livre des Hébreux, dans Hébreux chapitre 10"
+  ],
+  [
+   "Elle a le verset 4 à 7",
+   "Dans le verset 4 à 7"
+  ],
+  [
+   "'est pourquoi la Bible, l'heure vient déjà venue où les vrais adorateurs voient le père en esprit et en vérité.",
+   "C'est pourquoi la Bible dit : L'heure vient, et elle est déjà venue, où les vrais adorateurs adoreront le Père en esprit et en vérité."
+  ],
+  [
+   "Vous savez, dans le livre des Hébreux, dans Hébreux chapitre 10 Dans le verset 4 à 7 Voici, je viens dans le rouleau du livre Il est question de moi",
+   "Vous savez, dans le livre des Hébreux, dans Hébreux chapitre 10, verset 4 à 7 : Voici, je viens... dans le rouleau du livre il est question de moi."
+  ],
+  [
+   "Dans le rouleau du livre, c'est-à-dire dans la Bible Toute la Bible C'est question de lui C",
+   "Dans le rouleau du livre, c'est-à-dire dans la Bible. Toute la Bible, c'est une question de Lui."
+  ]
+ ],
+ "texte_final": "C'est pourquoi la Bible dit : L'heure vient, et elle est déjà venue, où les vrais adorateurs adoreront le Père en esprit et en vérité. Vous savez, dans le livre des Hébreux, dans Hébreux chapitre 10, verset 4 à 7 : Voici, je viens... dans le rouleau du livre il est question de moi. Dans le rouleau du livre, c'est-à-dire dans la Bible. Toute la Bible, c'est une question de Lui.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "question directe",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « C'est pourquoi la Bible dit : L'heure vient, et elle est déjà venue, où les vrais adorateu » (25 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "20 s, 3.5 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 5 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.42 chez les pages comparables"
+   }
+  },
+  "moyenne": 5.9,
+  "faiblesses": [
+   "Première phrase longue (25 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
