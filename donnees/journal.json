@@ -1,48 +1,13 @@
 [
  {
-  "t": "2026-12-17T18:57:00+00:00",
+  "t": "2026-12-17T23:30:34+00:00",
   "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0048 « Pourquoi l'honneur compte? » (49 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-17T18:57:01+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 23 min · IA : openai/gpt-oss-20b ×14 (1 s), openai/gpt-oss-120b ×8 (2 s), qwen/qwen3.8-27b ×8 (1 s)"
- },
- {
-  "t": "2026-12-17T18:59:29+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0047 : montage refusé (nudité détectée vers 4 s (MALE_GENITALIA_EXPOSED 0.58) : vidéo écartée)"
- },
- {
-  "t": "2026-12-17T19:03:34+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0048 « Pourquoi l'honneur compte? » monté (49 s) et mis en ligne"
- },
- {
-  "t": "2026-12-17T19:03:43+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-17T23:30:05+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+  "message": "Quotas du mois : Make ≈ 51 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  },
  {
   "t": "2026-12-17T23:30:34+00:00",
   "niveau": "info",
   "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-17T23:30:34+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-17T23:30:34+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 51 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  },
  {
   "t": "2026-12-17T23:30:35+00:00",
@@ -1498,5 +1463,40 @@
   "t": "2026-12-19T00:28:28+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0056 « POURQUOI NOUS PORTONS DES FARDES ? » (32 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:30:38+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 4T9_c-EDgek (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T00:36:41+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T00:36:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU VALORISES DIEU AU QUOTIDIEN ? » écarté par la relecture : Le texte contient des formulations familières ou inadaptées ('en live') et des tournures orales décousues qui nuisent à la clarté exigée par la charte pour un Reel à fort impact."
+ },
+ {
+  "t": "2026-12-19T00:36:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-19T00:37:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT OBTENIR LA GRÂCE DE DIEU ?  » écarté (durée 31 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:37:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PEUR QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:37:29+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » (28 s, 4 corrections écartées)"
  }
 ]
