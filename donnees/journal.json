@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-17T14:17:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER SA VISION ? » écarté par la relecture : Le texte ne respecte pas la règle absolue de relier explicitement le message à Jésus. Bien que le sujet (vision, provision) soit pertinent pour la vie réelle, l'absence totale de mention de Jésus-Christ dans l'extrait ou la légende prévue viole la directive 'relier explicitement le message à Jésus'. De plus, la phrase 'Non, une telle' reste incohérente même après correction de la ponctuation, suggérant une transcription incomplète ou une phrase coupée, ce qui compromet le 'sens complet' exigé."
- },
- {
   "t": "2026-12-17T14:19:33+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1702705251305692 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-18T23:32:18+00:00",
   "niveau": "alerte",
   "message": "« COMMENT RECONQUÉRIR TA JOIE ? » envoyée il y a 29 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-19T00:00:52+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 09h00 JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (note -0.89) · 12h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note -0.43) · 15h00 JC-AUTO-0038 « Pourquoi le roi est votre guide? » (note -0.99) · 18h00 JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » (note -1.72)"
  }
 ]
