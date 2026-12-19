@@ -1,160 +1,5 @@
 [
  {
-  "t": "2026-12-18T01:23:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU N'AVANCES PAS ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T01:23:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton couple traverse des tensions ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T01:24:22+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0050 « IL VEILLE TOUJOURS SUR MOI » (21 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-18T01:24:24+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 1 min · IA : gemini-flash-lite-latest ×7 (2 s)"
- },
- {
-  "t": "2026-12-18T01:26:11+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0050 : montage refusé (nudité détectée vers 14 s (MALE_GENITALIA_EXPOSED 0.47) : vidéo écartée)"
- },
- {
-  "t": "2026-12-18T01:26:28+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-18T02:01:20+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-18T02:02:58+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-18T02:03:03+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-18T02:03:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-18T02:03:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-18T02:03:07+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-18T02:03:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu demandes de l'argent à Dieu ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T02:03:54+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMBIEN DE PERSONNES SONT‑ELLES ATTACKÉES ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T02:07:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FACE À LA TRAHISON ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T02:07:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI EMPÊCHE LA JOIE ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T02:11:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DIEU VEUT QUE TU PRIES ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T02:14:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI JE SUIS SI INSECUR ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T02:15:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T02:15:05+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0051 « Comment protéger nos enfants ? » (32 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-18T02:15:07+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 12 min · IA : openai/gpt-oss-120b ×6 (2 s), gemini-flash-lite-latest ×2 (4 s), openai/gpt-oss-20b ×2 (1 s), gemini-flash-latest ×2 (56 s), qwen/qwen3.8-27b ×2 (1 s)"
- },
- {
-  "t": "2026-12-18T02:17:01+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0051 « Comment protéger nos enfants ? » monté (32 s) et mis en ligne"
- },
- {
-  "t": "2026-12-18T02:17:49+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0051 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0014 à 15:00"
- },
- {
-  "t": "2026-12-18T02:17:52+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-18T02:37:24+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-18T02:37:24+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-18T02:37:24+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 51 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-18T02:37:25+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI ON TE COMBAT ? » envoyée il y a 38 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T02:37:26+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI TU RESTES DANS LA GALÈRE ? » envoyée il y a 41 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T02:37:26+00:00",
-  "niveau": "alerte",
-  "message": "« QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyée il y a 35 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T02:37:27+00:00",
-  "niveau": "alerte",
-  "message": "« COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
   "t": "2026-12-18T04:54:12+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1343,160 @@
   "t": "2026-12-19T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-19T17:47:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-19T17:47:22+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-19T17:47:25+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-19T17:47:27+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-19T17:47:27+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-19T17:47:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU À TON ARGENT ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:47:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:47:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi as-tu peur de la persécution ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:47:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST PASSÉE TA JOIE ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:48:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:48:57+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T17:48:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE SOUVENIR DES BIENFAITS DE DIEU ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:49:43+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T17:49:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AVEC TON CŒUR ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:50:40+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T17:50:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:51:44+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T17:51:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE IMAGE LE MONDE A DE L'ÉGLISE ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:52:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:52:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:52:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI CONTRÔLE TA VIE ? » écarté (durée 11 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:52:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 31 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:52:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:53:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu te sens différent ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-19T17:53:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT L'HONNEUR CHANGE‑TU ? » écarté par la relecture : Le texte ne fait pas de lien explicite à Jésus, ce qui est obligatoire selon la charte de la page. De plus, certaines phrases restent incohérentes ou incomplètes, ce qui nuit au sens complet requis."
+ },
+ {
+  "t": "2026-12-19T17:54:40+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T17:54:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS LIMITER DIEU DANS TA VIE ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:54:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU ENCORE LIMITÉ ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T17:55:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU COMME SON PÈRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T17:55:05+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-19T17:55:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 8 min · IA : gemini-flash-lite-latest ×37 (1 s), openai/gpt-oss-120b ×2 (1 s), openai/gpt-oss-20b ×1 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
  }
 ]
