@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-17T23:30:34+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-17T23:30:34+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 51 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
   "t": "2026-12-17T23:30:35+00:00",
   "niveau": "alerte",
   "message": "« POURQUOI ON TE COMBAT ? » envoyée il y a 35 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
@@ -1498,5 +1488,15 @@
   "t": "2026-12-19T00:37:29+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » (28 s, 4 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:37:31+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 4 fiche(s) en 35 min · IA : openai/gpt-oss-120b ×21 (1 s), openai/gpt-oss-20b ×18 (1 s), qwen/qwen3.8-27b ×11 (1 s), gemini-flash-lite-latest ×9 (1 s)"
+ },
+ {
+  "t": "2026-12-19T00:40:10+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » monté (41 s) et mis en ligne"
  }
 ]
