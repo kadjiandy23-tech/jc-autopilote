@@ -3,63 +3,7 @@
   "debut": "2026-12-18T21:00:32+00:00",
   "fin_prevue": "2026-12-19T02:30:32+00:00"
  },
- "travaux": [
-  {
-   "id": 50431798713,
-   "nom": "Analyse des résultats",
-   "fichier": "analyse.yml",
-   "depuis": "2026-12-19T02:28:22Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/50431798713",
-   "etape": "Préparation",
-   "n": 6,
-   "total": 6,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:32Z",
-     "fin": "2026-12-19T02:28:33Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:33Z",
-     "fin": "2026-12-19T02:28:36Z"
-    },
-    {
-     "nom": "Run pip install requests numpy pillow pywebpush",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:36Z",
-     "fin": "2026-12-19T02:28:43Z"
-    },
-    {
-     "nom": "Run cd cerveau && python analyse.py",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:43Z",
-     "fin": "2026-12-19T02:28:50Z"
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:50Z",
-     "fin": "2026-12-19T02:28:52Z"
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-19T02:28:52Z",
-     "fin": "2026-12-19T02:28:53Z"
-    }
-   ],
-   "etape_depuis": null
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
@@ -74,5 +18,5 @@
   "creneau": "2026-12-19T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-19T00:00:54+00:00",
- "maj": "2026-12-19T02:28:55+00:00"
+ "maj": "2026-12-19T02:29:58+00:00"
 }
