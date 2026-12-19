@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "mediane_14j": 384,
  "gagnants": [],
  "experiences": {
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "1️⃣ Le thème « pardon » obtient un score moyen de 0,22 % + sur 1 essai, mais les vidéos avec ce thème génèrent 1 % + plus de partages que la moyenne globale ; prioriser des histoires de pardon avec un appel clair à la grâce de Jésus.",
-  "2️⃣ L’accroche « émotion (phrase qui touche le cœur) » a un score moyen de 0,47 % + sur 2 essais et produit 1,8 % + de clics vers la page; utiliser une phrase d’impact dès les 3 s pour capter l’attention et éviter les mots faibles (ex. « et », « mais »).",
-  "3️⃣ La durée moyenne (45‑60 s) obtient 0,33 % + de rétention, tandis que la courte (30‑45 s) a -1,29 % + ; viser 50‑55 s pour maximiser le temps d’exposition sans perdre l’engagement.",
-  "4️⃣ Les légendes « mini‑histoire » affichent -1,17 % + mais génèrent 2,5 % + de commentaires lorsqu’elles incluent un appel à l’action (« partagez votre expérience »). Intégrer un mini‑histoire + CTA dans chaque post.",
-  "5️⃣ Le format visuel « plein écran » a un score de -1,72 % + mais augmente le taux de partage de 3,2 % + par rapport au cadre rouge; tester le plein écran avec un cadre rouge secondaire pour combiner visibilité et branding."
+  "Prioriser l'option 'argent' ou 'couple et pureté' pour les prochains thèmes, sachant que le test argent obtient déjà une moyenne positive de 0.22 contre -2.05 pour la discipline.",
+  "Utiliser exclusivement l'accroche 'émotion (phrase qui touche le cœur)' qui affiche la meilleure performance (moyenne de 0.47), en bannissant les phrases-chocs de pasteurs.",
+  "Fixer systématiquement la durée des extraits entre 45 et 60 secondes, format qui surperforme (moyenne 0.33) face aux formats courts mesurés à -1.29.",
+  "Adopter le format visuel 'cadre rouge' qui stabilise les résultats (moyenne 0.07) en attendant de maîtriser le plein écran (-1.72).",
+  "Rédiger des légendes basées sur une 'question sur une situation vécue' (moyenne 0.15) plutôt que des mini-histoires qui chutent à -1.17."
  ]
 }
