@@ -5,18 +5,14 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 10,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 9
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0037",
-  "titre": "Pourquoi ne pas rester prisonnier ?",
-  "creneau": "2026-12-19T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-19T00:00:54+00:00",
- "maj": "2026-12-19T17:55:28+00:00"
+ "maj": "2026-12-19T18:00:09+00:00"
 }
