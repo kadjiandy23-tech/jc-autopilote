@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:56:52+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0047 « Pourquoi souffrir quand Dieu est avec nous? » (34 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-17T18:57:00+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0048 « Pourquoi l'honneur compte? » (49 s, 1 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-19T00:28:25+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0055 « Pourquoi ne peux‑tu pas servir Jésus ? » (26 s, 5 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:28:28+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0056 « POURQUOI NOUS PORTONS DES FARDES ? » (32 s, 1 corrections écartées)"
  }
 ]
