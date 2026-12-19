@@ -3502,7 +3502,7 @@
  {
   "id": "JC-AUTO-0032",
   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
   "commentaire": "Jésus nous appelle à porter du fruit et à manifester Sa gloire au quotidien. Suis notre Page pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -3515,7 +3515,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 40.1,
-  "v": 4,
+  "v": 5,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.2,
@@ -3535,7 +3535,7 @@
     "Débit très rapide (4.2 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-19T00:00:52+00:00",
+  "statut_le": "2026-12-19T00:48:46+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0032_v2_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@721483f5bea2916b1fca17dddf8dbefecef45853/JC-AUTO-0032_v2_apercu.mp4",
@@ -3682,8 +3682,7 @@
    ],
    "le": "2026-12-16T07:24:01+00:00"
   },
-  "prevision": -0.428,
-  "creneau": "2026-12-19T12:00:00+00:00"
+  "prevision": -0.428
  },
  {
   "id": "JC-AUTO-0033",
@@ -6748,7 +6747,7 @@
  {
   "id": "JC-AUTO-0056",
   "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Les soucis vous écrasent? Jésus vous donne vraie identité 🙏 #identité",
   "commentaire": "Quel fardeau devez‑vous laisser à Jésus? #identité – Suivez la page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
@@ -6760,7 +6759,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 994.1,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.1,
@@ -6777,7 +6776,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-19T00:44:28+00:00",
+  "statut_le": "2026-12-19T00:48:46+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0056_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0278d3dfd5ab4869e613b5b2fb764373c4255ab/JC-AUTO-0056_apercu.mp4",
@@ -6923,7 +6922,9 @@
     }
    ],
    "le": "2026-12-19T00:44:28+00:00"
-  }
+  },
+  "prevision": -1.775,
+  "creneau": "2026-12-19T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0057",
@@ -7107,6 +7108,7 @@
     }
    ],
    "le": "2026-12-19T00:46:32+00:00"
-  }
+  },
+  "prevision": -2.387
  }
 ]

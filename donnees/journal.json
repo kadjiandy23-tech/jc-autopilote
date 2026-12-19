@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:05:08+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (00:05)"
- },
- {
   "t": "2026-12-18T00:08:03+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu as peur de la persécution ? » écarté (durée 15 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-19T00:48:36+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » (25 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:48:46+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0056 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
  }
 ]
