@@ -1,90 +1,5 @@
 [
  {
-  "t": "2026-12-17T14:21:14+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (33 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-17T14:21:16+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 17 min · IA : openai/gpt-oss-120b ×7 (1 s), openai/gpt-oss-20b ×5 (1 s), qwen/qwen3.8-27b ×2 (1 s)"
- },
- {
-  "t": "2026-12-17T14:23:48+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » monté (33 s) et mis en ligne"
- },
- {
-  "t": "2026-12-17T14:24:12+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-17T15:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0035 « POURQUOI DIEU REGARDE TON CŒUR ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-17T18:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0042 « COMMENT RECONQUÉRIR TA JOIE ? » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-17T18:34:23+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-17T18:34:24+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-17T18:34:26+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-17T18:34:28+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-17T18:34:29+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-17T18:36:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE DEMANDER L'ARGENT ? » écarté (durée 45 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-17T18:36:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « Le rôle d'Amalek ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-17T18:52:18+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-17T18:52:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI EMPÊCHE VOTRE VIE ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-17T18:54:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUI EST TON VOISIN ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-17T18:56:16+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-17T18:56:17+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi les abus de l'enfance nuisent-ils au mariage? » écarté par la relecture : Le texte viole la règle du 'sens complet' et de la cohérence narrative. Il commence par une question très spécifique et personnelle ('Comment cesser d'en vouloir à ma mère...') qui n'est pas reliée au reste du discours. La suite parle de Dieu qui veut intervenir, puis saute soudainement sur le sujet des difficultés maritales liées aux abus d'enfance, sans transition logique avec la première phrase. L'ensemble ne forme pas un message clair et autonome ; c'est un assemblage de fragments hétérogènes (règle : 'l'ensemble forme un message clair'). De plus, la mention de 'genouillère' (probablement une erreur de transcription pour 'genouillère' ou un terme technique médical/psychologique mal transcrit, ou peut-être 'génération' ?) rend le sens obscur et incohérent dans ce contexte, ce qui contredit l'exigence de sous-titres en français correct et compréhensible."
@@ -1495,8 +1410,93 @@
   "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  },
  {
+  "t": "2026-12-19T00:02:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-19T00:02:53+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-19T00:02:55+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-19T00:02:57+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-19T00:02:57+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
   "t": "2026-12-19T00:05:07+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-19T00:08:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Il doit manger, il est heureux » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:08:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI AMALEK DÉTRUIT VOTRE TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:17:17+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T00:17:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ta joie disparaît‑elle ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:17:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:19:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT AIMER VRAIMENT TON VOISIN ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:20:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI JESU EST-IL NOTRE FORCE ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:20:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la peur du remariage te retient‑elle ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:21:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOUS RETIENT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:21:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SURMONTER LA PEUR ? » écarté par la relecture : Le texte contient des phrases incomplètes et incohérentes (ex: 'De Le feu est sur ta lampe', 'Je déclare dans le nom de Jésus à prier puis laisser lui battre Au'), ce qui viole la règle du sens complet. De plus, il contient une déclaration prophétique interdite ('Je déclare dans le nom de Jésus...') et des passages de délivrance/feux spirituels non conformes à la charte."
+ },
+ {
+  "t": "2026-12-19T00:23:29+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T00:23:47+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » (41 s, 0 corrections écartées)"
  }
 ]

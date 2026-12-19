@@ -1,0 +1,137 @@
+{
+ "id": "JC-AUTO-0054",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI CONNAÎTRE DIEU ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1140.75,
+   1146.13
+  ],
+  [
+   1693.71,
+   1698.3
+  ],
+  [
+   1699.0,
+   1702.14
+  ],
+  [
+   1702.14,
+   1705.2
+  ],
+  [
+   1705.72,
+   1709.32
+  ],
+  [
+   1709.62,
+   1717.96
+  ],
+  [
+   1718.86,
+   1722.03
+  ],
+  [
+   1723.35,
+   1732.69
+  ]
+ ],
+ "texte_ouverture": "Pourquoi *connaître* Dieu ?",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "espoir",
+ "legende": "Découvre comment connaître Jésus transforme ton identité 🙏 #identité #Jésus",
+ "commentaire": "Quel impact a la vraie connaissance de Jésus sur ta vie ? Suis-nous pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+ "corrections": [
+  [
+   "Tu ne peux pas faire véritablement plaisir à quelqu'un si tu ne le connais pas.",
+   "Tu ne peux pas réellement faire plaisir à quelqu'un si tu ne le connais pas."
+  ],
+  [
+   "Même le jour où tu allais lui faire plaisir, ce serait un coup par hasard.",
+   "Même le jour où tu essaies de lui faire plaisir, c’est souvent par hasard."
+  ],
+  [
+   "Mais lorsque Dieu est touché, quand tu fais monter des choses qui touchent son cœur.",
+   "Mais quand Dieu est touché, tes actions qui touchent son cœur portent fruit."
+  ],
+  [
+   "Dieu l'a béné. Wow, super. La Bible dit que Noé, au sortie de l'arche, il est venu la faire sacrifier sa Dieu.",
+   "Dieu l’a béni. La Bible raconte que Noé, à la sortie de l’arche, a offert un sacrifice à Dieu."
+  ],
+  [
+   "'est pourquoi la Bible, l'heure vient déjà venue",
+   "C'est pourquoi la Bible, l'heure vient déjà"
+  ],
+  [
+   "tu ne sais pas vraiment qu'est-ce que tu as fait et puis ça a touché",
+   "tu ne sais pas vraiment ce que tu as fait et puis ça a touché"
+  ],
+  [
+   "Lorsque Abel a amené nos francs qui lui a fait plaisir",
+   "Lorsque Abel a offert un sacrifice qui lui a fait plaisir"
+  ]
+ ],
+ "texte_final": "C'est pourquoi la Bible, l'heure vient déjà où les vrais adorateurs voient le père en esprit et en vérité. Tu ne peux pas réellement faire plaisir à quelqu'un si tu ne le connais pas. Si tu ne le connais pas, tu ne feras pas souvent plaisir. Même le jour où tu essaies de lui faire plaisir, c’est souvent par hasard. Et tu ne sais pas vraiment ce que tu as fait et puis ça a touché Mais quand Dieu est touché, tes actions qui touchent son cœur portent fruit. Amen. Lorsque Abel a offert un sacrifice qui lui a fait plaisir Dieu l’a béni. La Bible raconte que Noé, à la sortie de l’arche, a offert un sacrifice à Dieu.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « C'est pourquoi la Bible, l'heure vient déjà où les vrais adorateurs voient le père en espr » (19 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "41 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.42 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.7,
+  "faiblesses": [
+   "Première phrase longue (19 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
