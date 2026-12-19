@@ -20,8 +20,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-19T00:00:55Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/50414765938",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 7,
+   "etape": "Montage des vidéos",
+   "n": 8,
    "total": 13,
    "etapes": [
     {
@@ -75,16 +75,16 @@
     },
     {
      "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-19T00:02:57Z",
-     "fin": null
+     "fin": "2026-12-19T00:37:31Z"
     },
     {
      "nom": "Montage des vidéos",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-19T00:37:31Z",
      "fin": null
     },
     {
@@ -116,14 +116,14 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-19T00:02:57Z"
+   "etape_depuis": "2026-12-19T00:37:31Z"
   }
  ],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
   "pretes": 4,
-  "en_montage": 3,
+  "en_montage": 4,
   "conformes": 2,
   "besoin": 12
  },
@@ -133,5 +133,5 @@
   "creneau": "2026-12-19T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-19T00:00:54+00:00",
- "maj": "2026-12-19T00:34:12+00:00"
+ "maj": "2026-12-19T00:38:23+00:00"
 }
