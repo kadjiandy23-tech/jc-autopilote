@@ -7114,7 +7114,7 @@
  {
   "id": "JC-AUTO-0058",
   "titre": "Où est Jésus dans toute la Bible ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Découvre comment toute l'Écriture pointe vers Jésus. 📖",
   "commentaire": "As-tu déjà réalisé que chaque page de la Bible pointe vers l'œuvre de Jésus-Christ ? Dis-le-nous en commentaire et abonne-toi à la Page pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -7127,7 +7127,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1140.8,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.9,
@@ -7148,7 +7148,8 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-19T00:53:10+00:00"
+  "statut_le": "2026-12-19T00:58:32+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 8 s sur 20 s"
  },
  {
   "id": "JC-AUTO-0059",
