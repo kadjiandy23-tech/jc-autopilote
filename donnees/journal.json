@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-17T14:20:11+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-17T14:21:14+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (33 s, 0 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-19T00:00:55+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-19T00:05:07+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (00:05)"
  }
 ]
