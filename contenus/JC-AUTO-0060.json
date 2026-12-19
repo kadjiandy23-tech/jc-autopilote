@@ -1,0 +1,125 @@
+{
+ "id": "JC-AUTO-0060",
+ "format": "extrait_avatar",
+ "titre": "COMMENT DÉBLOQUER TA SITUATION ?",
+ "source": "sources_externes/auto/XpYFvpAFLBo.mp4",
+ "source_id": "XpYFvpAFLBo",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   642.0,
+   651.17
+  ],
+  [
+   651.27,
+   655.66
+  ],
+  [
+   657.74,
+   662.16
+  ],
+  [
+   663.88,
+   667.33
+  ],
+  [
+   667.33,
+   673.02
+  ],
+  [
+   681.32,
+   687.76
+  ],
+  [
+   696.64,
+   702.42
+  ]
+ ],
+ "texte_ouverture": "Et si ton *blocage* servait les autres ?",
+ "mots": "donnees/transcriptions/XpYFvpAFLBo.json",
+ "ambiance": "espoir",
+ "legende": "Et si ta *foi* en Jésus changeait tout autour de toi ? 🙏",
+ "commentaire": "Comment portes-tu les fardeaux des autres dans tes moments difficiles ? Jésus nous appelle à élever les yeux vers Lui. Suivez la Page pour plus de partages.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "très souvent, les types de blocages",
+   "Très souvent, les types de blocages"
+  ],
+  [
+   "ne se rend pas décanter.",
+   "ne se laissent pas décanter."
+  ],
+  [
+   "il est dans la pauvreté,",
+   "Il est dans la pauvreté,"
+  ],
+  [
+   "Vous ne se retirez pas des prisons",
+   "On ne se retire pas des prisons"
+  ],
+  [
+   "si vous restez dans l'axe de l'intimité",
+   "si vous restez dans l'axe de l'individualité"
+  ]
+ ],
+ "texte_final": "Très souvent, les types de blocages qui sont fréquents dans votre famille, dans votre entourage ne se laissent pas décanter. On ne se retire pas des prisons si vous restez dans l'axe de l'individualité parce que Dieu veut que vous fassiez sortir d'autres personnes qui sont aussi attachées avec vous. Donc, généralement, ceux qui vont déclencher la puissance, c'est ce que vous allez voir. Donc, tous les hommes de Dieu qui sont utilisés en puissance, ils ont généralement dans le cœur une pensée pour les autres. Même s'ils sont quelqu'un qui va chercher la royale, Il est dans la pauvreté, mais il pense à tous les pauvres. élever Dieu en mode royal, vous transportez le phare d'autres personnes.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « Très souvent, les types de blocages qui sont fréquents dans votre famille, dans votre ento » (20 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 9,
+    "justification": "2 repère(s) de vie concrète, 3 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "39 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.42 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.1,
+  "faiblesses": [
+   "Première phrase longue (20 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

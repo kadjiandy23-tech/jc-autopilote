@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:17:28+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T00:17:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE SOUVENIR DES BIENFAITS DE DIEU ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T00:18:12+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T00:18:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-18T00:19:08+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-19T00:55:08+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » (21 s, 14 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:55:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où mets-tu ta confiance ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:55:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LA GRÂCE AGIT VRAIMENT ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:55:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI PANIOUES-TU QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:55:47+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0060 « COMMENT DÉBLOQUER TA SITUATION ? » (39 s, 4 corrections écartées)"
  }
 ]
