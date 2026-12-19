@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19T02:28",
+ "date": "2026-12-19T23:07",
  "limites": [
   "Vues et rétention des concurrents : indisponibles (non publiques via Metricool).",
   "TikTok concurrents : indisponible (aucun connecteur). YouTube : indisponible sans clé API.",
@@ -55,67 +55,67 @@
  "comptes": [
   {
    "nom": "Pasteur Marcello tunasi",
-   "abonnes": 3759877,
-   "publications_30j": 88,
-   "rythme_par_jour": 2.9,
-   "reactions_medianes": 2520,
-   "partages_medians": 40,
+   "abonnes": 3764915,
+   "publications_30j": 95,
+   "rythme_par_jour": 3.2,
+   "reactions_medianes": 2686,
+   "partages_medians": 41,
    "taux_partage_pour_1000_abonnes": 0.01,
    "meilleures_heures_utc": [
-    "17 h (×2.8)",
-    "18 h (×2.0)",
-    "06 h (×1.7)"
+    "17 h (×2.7)",
+    "13 h (×1.9)",
+    "11 h (×1.9)"
    ],
    "vues": "indisponible (Metricool ne fournit pas les vues des concurrents)",
-   "evolution_abonnes": "+1,366 depuis le 2026-12-15"
+   "evolution_abonnes": "+6,404 depuis le 2026-12-15"
   },
   {
    "nom": "Pasteur Mohammed Sanogo",
-   "abonnes": 1477756,
-   "publications_30j": 76,
-   "rythme_par_jour": 2.5,
-   "reactions_medianes": 1864,
-   "partages_medians": 171,
-   "taux_partage_pour_1000_abonnes": 0.12,
+   "abonnes": 1478435,
+   "publications_30j": 72,
+   "rythme_par_jour": 2.4,
+   "reactions_medianes": 1684,
+   "partages_medians": 170,
+   "taux_partage_pour_1000_abonnes": 0.11,
    "meilleures_heures_utc": [
-    "11 h (×5.4)",
+    "11 h (×3.4)",
     "20 h (×2.7)",
-    "12 h (×1.7)"
+    "21 h (×2.3)"
    ],
    "vues": "indisponible (Metricool ne fournit pas les vues des concurrents)",
-   "evolution_abonnes": "+233 depuis le 2026-12-15"
+   "evolution_abonnes": "+912 depuis le 2026-12-15"
   },
   {
    "nom": "Yvan Castanou",
-   "abonnes": 1289021,
-   "publications_30j": 71,
-   "rythme_par_jour": 2.4,
-   "reactions_medianes": 494,
-   "partages_medians": 48,
-   "taux_partage_pour_1000_abonnes": 0.04,
+   "abonnes": 1289220,
+   "publications_30j": 69,
+   "rythme_par_jour": 2.3,
+   "reactions_medianes": 380,
+   "partages_medians": 45,
+   "taux_partage_pour_1000_abonnes": 0.03,
    "meilleures_heures_utc": [
-    "11 h (×15.6)",
-    "20 h (×6.9)",
-    "19 h (×4.3)"
+    "20 h (×8.2)",
+    "19 h (×4.9)",
+    "10 h (×4.5)"
    ],
    "vues": "indisponible (Metricool ne fournit pas les vues des concurrents)",
-   "evolution_abonnes": "+8 depuis le 2026-12-15"
+   "evolution_abonnes": "+207 depuis le 2026-12-15"
   },
   {
    "nom": "Influenceur Chrétien",
-   "abonnes": 87573,
-   "publications_30j": 126,
-   "rythme_par_jour": 4.2,
-   "reactions_medianes": 100,
+   "abonnes": 87559,
+   "publications_30j": 118,
+   "rythme_par_jour": 3.9,
+   "reactions_medianes": 98,
    "partages_medians": 1,
    "taux_partage_pour_1000_abonnes": 0.01,
    "meilleures_heures_utc": [
-    "18 h (×2.8)",
-    "22 h (×2.0)",
-    "11 h (×1.8)"
+    "22 h (×3.6)",
+    "11 h (×2.2)",
+    "18 h (×1.9)"
    ],
    "vues": "indisponible (Metricool ne fournit pas les vues des concurrents)",
-   "evolution_abonnes": "-4 depuis le 2026-12-15"
+   "evolution_abonnes": "-18 depuis le 2026-12-15"
   }
  ],
  "top": [
@@ -123,10 +123,10 @@
    "concurrent": "Influenceur Chrétien",
    "date": "20261129123715",
    "accroche": "Pardon accepte JESUS pendant qu’il est temps 🙏🏽 #influence_chretienne",
-   "reactions": 29437,
+   "reactions": 29411,
    "commentaires": 1236,
    "partages": 147,
-   "perf_relative": 291.45,
+   "perf_relative": 292.53,
    "themes": [
     "autre"
    ],
@@ -137,10 +137,10 @@
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261121094224",
    "accroche": "Que le seigneur te protège en cette fin d’année #protection #prière",
-   "reactions": 544681,
-   "commentaires": 67761,
-   "partages": 5530,
-   "perf_relative": 223.1,
+   "reactions": 562602,
+   "commentaires": 69818,
+   "partages": 5643,
+   "perf_relative": 212.93,
    "themes": [
     "prière"
    ],
@@ -151,28 +151,14 @@
    "concurrent": "Influenceur Chrétien",
    "date": "20261203114135",
    "accroche": "Quand on me demande quand est-ce que je me marie 💆🏽‍♂️ ? Est-ce que j'ai quelqu'un dans ma vie et tout 🤣🤣 #influence_chretienne",
-   "reactions": 4054,
+   "reactions": 4179,
    "commentaires": 119,
-   "partages": 519,
-   "perf_relative": 57.11,
+   "partages": 530,
+   "perf_relative": 58.89,
    "themes": [
     "couple et pureté"
    ],
    "lien": "https://www.facebook.com/210638134298596/posts/1183486567538257",
-   "hors_charte": false
-  },
-  {
-   "concurrent": "Yvan Castanou",
-   "date": "20261118113628",
-   "accroche": "Tu veux faire partie de ceux qui écrivent l’histoire ? Décide de payer le prix !📈",
-   "reactions": 16076,
-   "commentaires": 283,
-   "partages": 915,
-   "perf_relative": 30.12,
-   "themes": [
-    "autre"
-   ],
-   "lien": "https://www.facebook.com/97435171885/posts/1668966391265665",
    "hors_charte": false
   },
   {
@@ -182,7 +168,7 @@
    "reactions": 2543,
    "commentaires": 105,
    "partages": 5,
-   "perf_relative": 24.87,
+   "perf_relative": 24.98,
    "themes": [
     "famille"
    ],
@@ -193,10 +179,10 @@
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261204080644",
    "accroche": "(vidéo sans texte)",
-   "reactions": 43928,
-   "commentaires": 1424,
-   "partages": 2755,
-   "perf_relative": 18.36,
+   "reactions": 47478,
+   "commentaires": 1514,
+   "partages": 2926,
+   "perf_relative": 18.28,
    "themes": [
     "autre"
    ],
@@ -207,10 +193,10 @@
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261209111532",
    "accroche": "(vidéo sans texte)",
-   "reactions": 43254,
-   "commentaires": 4078,
-   "partages": 392,
-   "perf_relative": 16.83,
+   "reactions": 47246,
+   "commentaires": 4411,
+   "partages": 420,
+   "perf_relative": 16.96,
    "themes": [
     "autre"
    ],
@@ -218,27 +204,13 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Pasteur Marcello tunasi",
-   "date": "20261124171328",
-   "accroche": "(vidéo sans texte)",
-   "reactions": 39056,
-   "commentaires": 1599,
-   "partages": 1001,
-   "perf_relative": 14.69,
-   "themes": [
-    "autre"
-   ],
-   "lien": "https://www.facebook.com/665152753528669/posts/1732749138219568",
-   "hors_charte": false
-  },
-  {
    "concurrent": "Yvan Castanou",
    "date": "20261208174942",
    "accroche": "LEADER OU SIMPLE RESPONSABLE ? 🤔",
-   "reactions": 7045,
-   "commentaires": 60,
-   "partages": 278,
-   "perf_relative": 12.28,
+   "reactions": 8325,
+   "commentaires": 67,
+   "partages": 327,
+   "perf_relative": 16.72,
    "themes": [
     "autre"
    ],
@@ -247,12 +219,40 @@
   },
   {
    "concurrent": "Pasteur Marcello tunasi",
+   "date": "20261124171328",
+   "accroche": "(vidéo sans texte)",
+   "reactions": 40613,
+   "commentaires": 1654,
+   "partages": 1024,
+   "perf_relative": 14.11,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/665152753528669/posts/1732749138219568",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Pasteur Marcello tunasi",
+   "date": "20261216135202",
+   "accroche": "(vidéo sans texte)",
+   "reactions": 36141,
+   "commentaires": 1285,
+   "partages": 1484,
+   "perf_relative": 13.12,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/665152753528669/posts/1757109689116846",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Pasteur Marcello tunasi",
    "date": "20261124171419",
    "accroche": "(vidéo sans texte)",
-   "reactions": 34103,
-   "commentaires": 670,
-   "partages": 587,
-   "perf_relative": 12.0,
+   "reactions": 35182,
+   "commentaires": 690,
+   "partages": 601,
+   "perf_relative": 11.45,
    "themes": [
     "autre"
    ],
@@ -263,10 +263,10 @@
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261124171333",
    "accroche": "(vidéo sans texte)",
-   "reactions": 28500,
-   "commentaires": 2057,
-   "partages": 1218,
-   "perf_relative": 11.91,
+   "reactions": 29256,
+   "commentaires": 2096,
+   "partages": 1240,
+   "perf_relative": 11.28,
    "themes": [
     "autre"
    ],
@@ -274,41 +274,13 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Yvan Castanou",
-   "date": "20261118144520",
-   "accroche": "#commandeaumatin 🙌",
-   "reactions": 5726,
-   "commentaires": 150,
-   "partages": 359,
-   "perf_relative": 11.07,
-   "themes": [
-    "autre"
-   ],
-   "lien": "https://www.facebook.com/97435171885/posts/1669123794583258",
-   "hors_charte": false
-  },
-  {
-   "concurrent": "Pasteur Mohammed Sanogo",
-   "date": "20261120210550",
-   "accroche": "COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER",
-   "reactions": 21728,
-   "commentaires": 495,
-   "partages": 1594,
-   "perf_relative": 10.43,
-   "themes": [
-    "autre"
-   ],
-   "lien": "https://www.facebook.com/207689899338299/posts/1695244722051745",
-   "hors_charte": false
-  },
-  {
    "concurrent": "Influenceur Chrétien",
    "date": "20261201105711",
    "accroche": "Depuis Janvier jusqu'à aujourd'hui, tu dépasses les publications sans réagir.🤣",
-   "reactions": 745,
+   "reactions": 744,
    "commentaires": 200,
    "partages": 3,
-   "perf_relative": 10.38,
+   "perf_relative": 10.41,
    "themes": [
     "autre"
    ],
@@ -316,13 +288,55 @@
    "hors_charte": false
   },
   {
+   "concurrent": "Pasteur Mohammed Sanogo",
+   "date": "20261120210550",
+   "accroche": "COMMENT VAINCRE CE QUI T’EMPÊCHE D’AVANCER",
+   "reactions": 21974,
+   "commentaires": 500,
+   "partages": 1611,
+   "perf_relative": 10.27,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/207689899338299/posts/1695244722051745",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Yvan Castanou",
+   "date": "20261202205534",
+   "accroche": "FINI LA STÉRILITÉ ⛓️‍💥🔥",
+   "reactions": 4478,
+   "commentaires": 227,
+   "partages": 177,
+   "perf_relative": 9.66,
+   "themes": [
+    "prière"
+   ],
+   "lien": "https://www.facebook.com/97435171885/posts/1684098936419077",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Yvan Castanou",
+   "date": "20261216150114",
+   "accroche": "Ta vie peut être en retard sans même que tu le saches 👀 Certaines de tes habitudes révèlent l’image que tu as de toi et ce à quoi tu donnes ",
+   "reactions": 4103,
+   "commentaires": 67,
+   "partages": 309,
+   "perf_relative": 9.37,
+   "themes": [
+    "discipline"
+   ],
+   "lien": "https://www.facebook.com/97435171885/posts/1699216161574021",
+   "hors_charte": false
+  },
+  {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261127094518",
    "accroche": "IL N’EST PAS TROP TARD 🚨#changement #foi #jésus #PasteurMarcello",
-   "reactions": 22190,
-   "commentaires": 2153,
-   "partages": 514,
-   "perf_relative": 9.07,
+   "reactions": 23086,
+   "commentaires": 2229,
+   "partages": 525,
+   "perf_relative": 8.71,
    "themes": [
     "autre"
    ],
@@ -330,17 +344,17 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Pasteur Marcello tunasi",
-   "date": "20261202075840",
-   "accroche": "Jésus-Christ est le Fils de Dieu : pleinement Dieu, distinct du Père et du Saint-Esprit.🚨",
-   "reactions": 16214,
-   "commentaires": 4784,
-   "partages": 325,
-   "perf_relative": 8.6,
+   "concurrent": "Pasteur Mohammed Sanogo",
+   "date": "20261119215353",
+   "accroche": "LE SECRET D'UN COUPLE HEUREUX",
+   "reactions": 18016,
+   "commentaires": 236,
+   "partages": 1551,
+   "perf_relative": 8.62,
    "themes": [
-    "autre"
+    "couple et pureté"
    ],
-   "lien": "https://www.facebook.com/665152753528669/posts/1740990284062120",
+   "lien": "https://www.facebook.com/207689899338299/posts/1694242098818674",
    "hors_charte": false
   },
   {
@@ -350,7 +364,7 @@
    "reactions": 906,
    "commentaires": 19,
    "partages": 2,
-   "perf_relative": 8.54,
+   "perf_relative": 8.58,
    "themes": [
     "famille",
     "couple et pureté"
@@ -359,56 +373,13 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Pasteur Mohammed Sanogo",
-   "date": "20261119215353",
-   "accroche": "LE SECRET D'UN COUPLE HEUREUX",
-   "reactions": 17381,
-   "commentaires": 232,
-   "partages": 1496,
-   "perf_relative": 8.54,
-   "themes": [
-    "couple et pureté"
-   ],
-   "lien": "https://www.facebook.com/207689899338299/posts/1694242098818674",
-   "hors_charte": false
-  },
-  {
-   "concurrent": "Yvan Castanou",
-   "date": "20261202205534",
-   "accroche": "FINI LA STÉRILITÉ ⛓️‍💥🔥",
-   "reactions": 4481,
-   "commentaires": 227,
-   "partages": 177,
-   "perf_relative": 8.37,
-   "themes": [
-    "prière",
-    "identité en Christ"
-   ],
-   "lien": "https://www.facebook.com/97435171885/posts/1684098936419077",
-   "hors_charte": false
-  },
-  {
-   "concurrent": "Yvan Castanou",
-   "date": "20261117122338",
-   "accroche": "Tes pensées peuvent contredire tes prières car c’est ce que tu penses qui a un pouvoir créateur ! 🔥",
-   "reactions": 4255,
-   "commentaires": 151,
-   "partages": 259,
-   "perf_relative": 8.3,
-   "themes": [
-    "prière"
-   ],
-   "lien": "https://www.facebook.com/97435171885/posts/1668058024689835",
-   "hors_charte": false
-  },
-  {
    "concurrent": "Pasteur Marcello tunasi",
    "date": "20261204080714",
    "accroche": "(vidéo sans texte)",
-   "reactions": 19646,
-   "commentaires": 533,
-   "partages": 1240,
-   "perf_relative": 8.16,
+   "reactions": 21475,
+   "commentaires": 573,
+   "partages": 1357,
+   "perf_relative": 8.24,
    "themes": [
     "autre"
    ],
@@ -416,27 +387,27 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Pasteur Marcello tunasi",
-   "date": "20261116185215",
-   "accroche": "(vidéo sans texte)",
-   "reactions": 19322,
-   "commentaires": 546,
-   "partages": 1237,
-   "perf_relative": 8.06,
+   "concurrent": "Yvan Castanou",
+   "date": "20261119104957",
+   "accroche": "La clé pour accéder aux choses cachées de Dieu … 🗝️",
+   "reactions": 3481,
+   "commentaires": 80,
+   "partages": 279,
+   "perf_relative": 8.15,
    "themes": [
     "autre"
    ],
-   "lien": "https://www.facebook.com/665152753528669/posts/1724666182361197",
+   "lien": "https://www.facebook.com/97435171885/posts/1669916274504010",
    "hors_charte": false
   },
   {
    "concurrent": "Influenceur Chrétien",
    "date": "20261120140121",
    "accroche": "Quelqu’un a besoin d’entendre ça ❤️‍🩹",
-   "reactions": 660,
+   "reactions": 661,
    "commentaires": 37,
    "partages": 41,
-   "perf_relative": 8.05,
+   "perf_relative": 8.1,
    "themes": [
     "autre"
    ],
@@ -444,97 +415,120 @@
    "hors_charte": false
   },
   {
-   "concurrent": "Pasteur Marcello tunasi",
-   "date": "20261126075016",
-   "accroche": "Il n’est jamais trop tard pour changer, faire les bons choix et avancer avec l’aide de Dieu.🚨",
-   "reactions": 20972,
-   "commentaires": 962,
-   "partages": 441,
-   "perf_relative": 7.83,
-   "themes": [
-    "autre"
-   ],
-   "lien": "https://www.facebook.com/665152753528669/posts/1734467161381099",
-   "hors_charte": false
-  },
-  {
    "concurrent": "Influenceur Chrétien",
    "date": "20261213183601",
    "accroche": "Je n’ai pas pu résister 🤣🕺🏽❤️, il fallait que je danse avec eux un peu… J’aime le Rythme 🎶 Senoufo #influence_chretienne",
-   "reactions": 775,
-   "commentaires": 29,
-   "partages": 4,
-   "perf_relative": 7.61,
+   "reactions": 812,
+   "commentaires": 30,
+   "partages": 5,
+   "perf_relative": 8.04,
    "themes": [
     "autre"
    ],
    "lien": "https://www.facebook.com/210638134298596/posts/1195003583053222",
    "hors_charte": false
+  },
+  {
+   "concurrent": "Yvan Castanou",
+   "date": "20261208135109",
+   "accroche": "Le délai de Dieu ne signifie pas l’annulation de Sa promesse. 🙏",
+   "reactions": 2389,
+   "commentaires": 274,
+   "partages": 436,
+   "perf_relative": 8.02,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/97435171885/posts/1690410749121229",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Pasteur Marcello tunasi",
+   "date": "20261202075840",
+   "accroche": "Jésus-Christ est le Fils de Dieu : pleinement Dieu, distinct du Père et du Saint-Esprit.🚨",
+   "reactions": 16216,
+   "commentaires": 4784,
+   "partages": 325,
+   "perf_relative": 7.96,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/665152753528669/posts/1740990284062120",
+   "hors_charte": false
+  },
+  {
+   "concurrent": "Pasteur Mohammed Sanogo",
+   "date": "20261210112940",
+   "accroche": "ARRÊTE DE MÉPRISER LA BIBLE !",
+   "reactions": 15546,
+   "commentaires": 358,
+   "partages": 1394,
+   "perf_relative": 7.62,
+   "themes": [
+    "autre"
+   ],
+   "lien": "https://www.facebook.com/207689899338299/posts/1716498353259715",
+   "hors_charte": false
   }
  ],
  "themes": [
   {
-   "theme": "identité en Christ",
-   "publications": 8,
-   "perf_mediane": 2.42
-  },
-  {
-   "theme": "argent",
-   "publications": 5,
-   "perf_mediane": 2.09
-  },
-  {
-   "theme": "découragement",
-   "publications": 10,
-   "perf_mediane": 2.03
-  },
-  {
    "theme": "discipline",
-   "publications": 7,
-   "perf_mediane": 1.98
+   "publications": 4,
+   "perf_mediane": 6.58
+  },
+  {
+   "theme": "identité en Christ",
+   "publications": 5,
+   "perf_mediane": 3.07
   },
   {
    "theme": "pardon",
    "publications": 5,
-   "perf_mediane": 1.74
+   "perf_mediane": 1.69
+  },
+  {
+   "theme": "argent",
+   "publications": 4,
+   "perf_mediane": 1.44
   },
   {
    "theme": "autre",
-   "publications": 223,
-   "perf_mediane": 1.27
+   "publications": 226,
+   "perf_mediane": 1.25
   },
   {
-   "theme": "couple et pureté",
+   "theme": "découragement",
    "publications": 12,
-   "perf_mediane": 0.99
+   "perf_mediane": 1.18
   },
   {
    "theme": "prière",
-   "publications": 31,
-   "perf_mediane": 0.93
+   "publications": 26,
+   "perf_mediane": 1.12
+  },
+  {
+   "theme": "couple et pureté",
+   "publications": 13,
+   "perf_mediane": 1.03
   },
   {
    "theme": "famille",
-   "publications": 27,
-   "perf_mediane": 0.9
-  },
-  {
-   "theme": "travail",
-   "publications": 3,
-   "perf_mediane": 0.39
+   "publications": 12,
+   "perf_mediane": 0.77
   }
  ],
  "faits": [
-  "Thème « identité en Christ » : 8 publications, performance médiane ×2.42 par rapport à l'habitude de chaque page.",
-  "Thème « argent » : 5 publications, performance médiane ×2.09 par rapport à l'habitude de chaque page.",
-  "Thème « découragement » : 10 publications, performance médiane ×2.03 par rapport à l'habitude de chaque page.",
-  "Thème « discipline » : 7 publications, performance médiane ×1.98 par rapport à l'habitude de chaque page.",
-  "Thème « pardon » : 5 publications, performance médiane ×1.74 par rapport à l'habitude de chaque page.",
-  "Accroche en question : ×1.9 (n=30) contre ×1.18 sans (n=270).",
-  "Titre en MAJUSCULES : ×1.41 (n=84) contre ×1.07 sans (n=216).",
-  "Jésus/Christ nommé : ×1.32 (n=52) contre ×1.21 sans (n=248).",
-  "Texte court (< 200 caractères) : ×1.06 (n=190) contre ×1.44 sans (n=110).",
-  "23 publications hors charte (délivrance, miracles…) mesurées, médiane ×0.87 : jamais retenues comme opportunités."
+  "Thème « discipline » : 4 publications, performance médiane ×6.58 par rapport à l'habitude de chaque page.",
+  "Thème « identité en Christ » : 5 publications, performance médiane ×3.07 par rapport à l'habitude de chaque page.",
+  "Thème « pardon » : 5 publications, performance médiane ×1.69 par rapport à l'habitude de chaque page.",
+  "Thème « argent » : 4 publications, performance médiane ×1.44 par rapport à l'habitude de chaque page.",
+  "Thème « autre » : 226 publications, performance médiane ×1.25 par rapport à l'habitude de chaque page.",
+  "Accroche en question : ×1.9 (n=26) contre ×1.18 sans (n=271).",
+  "Titre en MAJUSCULES : ×1.55 (n=69) contre ×1.03 sans (n=228).",
+  "Jésus/Christ nommé : ×1.34 (n=45) contre ×1.25 sans (n=252).",
+  "Texte court (< 200 caractères) : ×1.07 (n=239) contre ×2.26 sans (n=58).",
+  "14 publications hors charte (délivrance, miracles…) mesurées, médiane ×0.7 : jamais retenues comme opportunités."
  ],
  "hypotheses": [
   {
@@ -544,59 +538,34 @@
   },
   {
    "hypothese": "Titre en MAJUSCULES aide la performance dans cette niche.",
-   "confiance": "moyenne",
-   "base": "médiane ×1.41 contre ×1.07"
+   "confiance": "élevée",
+   "base": "médiane ×1.55 contre ×1.03"
   }
  ],
  "opportunites": [
   {
    "theme": "identité en Christ",
-   "perf_mediane_chez_les_autres": 2.42,
+   "perf_mediane_chez_les_autres": 3.07,
    "notre_part_14j": "35 %",
-   "pourquoi": "sur-performe chez des pages comparables (×2.42, n=8)",
+   "pourquoi": "sur-performe chez des pages comparables (×3.07, n=5)",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [
-    {
-     "page": "Yvan Castanou",
-     "accroche": "FINI LA STÉRILITÉ ⛓️‍💥🔥",
-     "perf": 8.37,
-     "lien": "https://www.facebook.com/97435171885/posts/1684098936419077"
-    }
-   ],
-   "confiance": "moyenne"
+   "exemples_observes": [],
+   "confiance": "faible"
   },
   {
-   "theme": "argent",
-   "perf_mediane_chez_les_autres": 2.09,
-   "notre_part_14j": "12 %",
-   "pourquoi": "sur-performe chez des pages comparables (×2.09, n=5)",
+   "theme": "pardon",
+   "perf_mediane_chez_les_autres": 1.69,
+   "notre_part_14j": "6 %",
+   "pourquoi": "sur-performe chez des pages comparables (×1.69, n=5) et nous l'avons peu traité",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
    "exemples_observes": [],
    "confiance": "faible"
   },
   {
    "theme": "découragement",
-   "perf_mediane_chez_les_autres": 2.03,
+   "perf_mediane_chez_les_autres": 1.18,
    "notre_part_14j": "12 %",
-   "pourquoi": "sur-performe chez des pages comparables (×2.03, n=10)",
-   "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [],
-   "confiance": "moyenne"
-  },
-  {
-   "theme": "discipline",
-   "perf_mediane_chez_les_autres": 1.98,
-   "notre_part_14j": "18 %",
-   "pourquoi": "sur-performe chez des pages comparables (×1.98, n=7)",
-   "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
-   "exemples_observes": [],
-   "confiance": "moyenne"
-  },
-  {
-   "theme": "pardon",
-   "perf_mediane_chez_les_autres": 1.74,
-   "notre_part_14j": "6 %",
-   "pourquoi": "sur-performe chez des pages comparables (×1.74, n=5) et nous l'avons peu traité",
+   "pourquoi": "sur-performe chez des pages comparables (×1.18, n=12)",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
    "exemples_observes": [],
    "confiance": "faible"
@@ -604,17 +573,17 @@
  ],
  "ma_niche": {
   "definition": "Vie chrétienne et motivation centrée sur Jésus pour jeunes adultes francophones (Côte d'Ivoire / Afrique de l'Ouest), à partir d'extraits de prédication du Pasteur Mohammed Sanogo, sur les problèmes concrets de la vie active (argent, travail, famille, couple, discipline).",
-  "abonnes": 21174,
+  "abonnes": 21172,
   "rang_parmi_les_pages_suivies": "5e sur 5",
-  "reels_30j": 17,
-  "jours_publies_30j": 5,
-  "vues_medianes": 226,
-  "temps_moyen_regarde_s": 9,
+  "reels_30j": 21,
+  "jours_publies_30j": 6,
+  "vues_medianes": 261,
+  "temps_moyen_regarde_s": 8,
   "constats": [
-   "Page la plus proche en taille : Influenceur Chrétien (87 573 abonnés, 4.1× nous), 4.2 publications/jour.",
-   "Abonnés : +0 depuis le 2026-11-15 (gagnés 35, perdus 33 sur 30 jours) : la page stagne.",
-   "17 Reels publiés par le système sur 30 jours, sur 5 jour(s) (les pages suivies publient 2 à 4 fois par jour, tous les jours).",
-   "Temps moyen regardé sur nos Reels mesurés : 9 s."
+   "Page la plus proche en taille : Influenceur Chrétien (87 559 abonnés, 4.1× nous), 3.9 publications/jour.",
+   "Abonnés : -2 depuis le 2026-11-15 (gagnés 31, perdus 33 sur 30 jours) : la page stagne.",
+   "21 Reels publiés par le système sur 30 jours, sur 6 jour(s) (les pages suivies publient 2 à 4 fois par jour, tous les jours).",
+   "Temps moyen regardé sur nos Reels mesurés : 8 s."
   ],
   "notre_angle": "Format court sous-titré (30-60 s), une situation de vie précise par vidéo, Jésus nommé, crédit au pasteur. Les grandes pages suivies publient beaucoup de cultes, annonces et lives (observé dans leurs textes) : la vidéo courte « une situation, une réponse » est notre place."
  }
