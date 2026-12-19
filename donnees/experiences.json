@@ -2,15 +2,22 @@
  "options": {
   "theme": {
    "argent": [
-    0.224
+    0.224,
+    0.661
    ],
    "travail": [],
    "famille": [],
-   "couple et pureté": [],
-   "découragement": [],
+   "couple et pureté": [
+    -0.099
+   ],
+   "découragement": [
+    0.163
+   ],
    "peur": [],
    "prière": [],
-   "identité en Christ": [],
+   "identité en Christ": [
+    -0.136
+   ],
    "discipline": [
     0.067,
     -4.16
@@ -22,22 +29,32 @@
   "accroche": {
    "phrase-choc du pasteur": [
     0.067,
-    -4.16
+    -4.16,
+    -0.136
    ],
    "question directe": [
-    -0.071
+    -0.071,
+    0.661
    ],
-   "promesse (écoute jusqu'au bout)": [],
+   "promesse (écoute jusqu'au bout)": [
+    0.106
+   ],
    "émotion (phrase qui touche le cœur)": [
     0.725,
-    0.224
+    0.224,
+    -0.099
    ]
   },
   "duree": {
    "courte (30-45 s)": [
     0.224,
     0.067,
-    -4.16
+    -4.16,
+    0.106,
+    0.661,
+    -0.136,
+    0.163,
+    -0.099
    ],
    "moyenne (45-60 s)": [
     0.725,
@@ -48,13 +65,19 @@
   "legende": {
    "question sur une situation vécue": [
     0.224,
-    0.067
+    0.067,
+    0.106,
+    0.661,
+    -0.099
    ],
-   "affirmation forte": [],
+   "affirmation forte": [
+    -0.136
+   ],
    "mini-histoire": [
     0.725,
     -0.071,
-    -4.16
+    -4.16,
+    0.163
    ]
   },
   "format_visuel": {
@@ -65,7 +88,14 @@
    ],
    "plein écran": [
     0.725,
-    -4.16
+    -4.16,
+    0.106,
+    0.113,
+    -0.936,
+    0.661,
+    -0.136,
+    0.163,
+    -0.099
    ]
   }
  },

@@ -7,15 +7,15 @@
    "creneau": "2026-12-14T16:56:00+00:00",
    "envoye_le": "2026-12-14T16:57:09+00:00",
    "stats": {
-    "vues": 86,
+    "vues": 100,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 3,
+    "reactions": 4,
     "abonnes": 0,
-    "retention": 0.11207970112079702
+    "retention": 0.09962640099626402
    },
-   "score": 128,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 144,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": -1.09
   },
@@ -31,15 +31,15 @@
    "creneau": "2026-12-15T08:00:00+00:00",
    "envoye_le": "2026-12-15T08:00:05+00:00",
    "stats": {
-    "vues": 364,
+    "vues": 408,
     "partages": 0,
     "commentaires": 1,
-    "reactions": 24,
+    "reactions": 26,
     "abonnes": 0,
     "retention": 0.27450980392156865
    },
-   "score": 793,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 887,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": 0.73
   },
@@ -56,15 +56,15 @@
    "creneau": "2026-12-15T12:00:00+00:00",
    "envoye_le": "2026-12-15T12:00:03+00:00",
    "stats": {
-    "vues": 191,
+    "vues": 208,
     "partages": 0,
     "commentaires": 1,
-    "reactions": 11,
+    "reactions": 12,
     "abonnes": 0,
-    "retention": 0.19650655021834063
+    "retention": 0.17467248908296945
    },
-   "score": 357,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 370,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": -0.07
   },
@@ -81,15 +81,15 @@
    "creneau": "2026-12-15T15:00:00+00:00",
    "envoye_le": "2026-12-15T15:00:02+00:00",
    "stats": {
-    "vues": 245,
+    "vues": 279,
     "partages": 0,
     "commentaires": 1,
-    "reactions": 9,
+    "reactions": 12,
     "abonnes": 0,
     "retention": 0.22598870056497175
    },
-   "score": 480,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 548,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": 0.22
   },
@@ -106,15 +106,15 @@
    "creneau": "2026-12-15T18:00:00+00:00",
    "envoye_le": "2026-12-15T18:00:03+00:00",
    "stats": {
-    "vues": 226,
+    "vues": 262,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 9,
+    "reactions": 10,
     "abonnes": 0,
-    "retention": 0.1935483870967742
+    "retention": 0.22580645161290322
    },
-   "score": 410,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 509,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": 0.07
   },
@@ -131,16 +131,263 @@
    "creneau": "2026-12-16T09:00:00+00:00",
    "envoye_le": "2026-12-16T09:00:03+00:00",
    "stats": {
-    "vues": 0,
+    "vues": 292,
     "partages": 0,
     "commentaires": 1,
-    "reactions": 0,
-    "abonnes": 0
+    "reactions": 14,
+    "abonnes": 0,
+    "retention": 0.35398230088495575
    },
-   "score": 5,
-   "mesure_le": "2026-12-19T02:28+00:00",
+   "score": 724,
+   "mesure_le": "2026-12-19T23:31+00:00",
    "appris": true,
    "score_relatif": -4.16
+  },
+  "JC-AUTO-0013": {
+   "titre": "POURQUOI ON TE COMBAT ?",
+   "legende": "Jésus a dit : « On vous combattra. » Sois prêt. 🕊️",
+   "etiquettes": {
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-16T12:00:00+00:00",
+   "envoye_le": "2026-12-16T12:00:03+00:00",
+   "stats": {
+    "vues": 281,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 13,
+    "abonnes": 0,
+    "retention": 0.24193548387096772
+   },
+   "score": 566,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": 0.11
+  },
+  "JC-AUTO-0016": {
+   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
+   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
+   "etiquettes": {
+    "theme": "travail",
+    "accroche": "question directe",
+    "duree": "courte (30-45 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-18T18:00:00+00:00",
+   "envoye_le": "2026-12-18T18:00:03+00:00",
+   "stats": {
+    "vues": 242,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 14,
+    "abonnes": 0,
+    "retention": 0.3643724696356275
+   },
+   "score": 614,
+   "mesure_le": "2026-12-19T23:31+00:00"
+  },
+  "JC-AUTO-0028": {
+   "titre": "QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ?",
+   "legende": "Jésus regarde ton cœur, pas tes paroles. ✝️",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-16T15:00:00+00:00",
+   "envoye_le": "2026-12-16T15:00:04+00:00",
+   "stats": {
+    "vues": 276,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 12,
+    "abonnes": 0,
+    "retention": 0.2558139534883721
+   },
+   "score": 570,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": 0.11
+  },
+  "JC-AUTO-0033": {
+   "titre": "Pourquoi l'honneur ne doit pas être compromis?",
+   "legende": "L'honneur reflète l'amour de Jésus ❤️",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-17T09:00:00+00:00",
+   "envoye_le": "2026-12-17T09:00:02+00:00",
+   "stats": {
+    "vues": 137,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 6,
+    "abonnes": 0,
+    "retention": 0.102880658436214
+   },
+   "score": 199,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": -0.94
+  },
+  "JC-AUTO-0034": {
+   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+   "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "question directe",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-17T12:00:00+00:00",
+   "envoye_le": "2026-12-17T12:00:02+00:00",
+   "stats": {
+    "vues": 395,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 13,
+    "abonnes": 0,
+    "retention": 0.3663003663003663
+   },
+   "score": 987,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": 0.66
+  },
+  "JC-AUTO-0035": {
+   "titre": "POURQUOI DIEU REGARDE TON CŒUR ?",
+   "legende": "Jésus ne cherche pas tes efforts, il cherche ton cœur 🙏 #Jésus",
+   "etiquettes": {
+    "theme": "identité en Christ",
+    "accroche": "phrase-choc du pasteur",
+    "duree": "courte (30-45 s)",
+    "legende": "affirmation forte",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-17T15:00:00+00:00",
+   "envoye_le": "2026-12-17T15:00:02+00:00",
+   "stats": {
+    "vues": 261,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 10,
+    "abonnes": 0,
+    "retention": 0.16597510373443983
+   },
+   "score": 444,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": -0.14
+  },
+  "JC-AUTO-0036": {
+   "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
+   "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
+   "etiquettes": {
+    "theme": "découragement",
+    "duree": "courte (30-45 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-16T18:00:00+00:00",
+   "envoye_le": "2026-12-16T18:00:03+00:00",
+   "stats": {
+    "vues": 299,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.24316109422492402
+   },
+   "score": 599,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": 0.16
+  },
+  "JC-AUTO-0042": {
+   "titre": "COMMENT RECONQUÉRIR TA JOIE ?",
+   "legende": "La paix et la joie que Jésus te donne face au stress. 🕊️",
+   "etiquettes": {
+    "theme": "couple et pureté",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-17T18:00:00+00:00",
+   "envoye_le": "2026-12-17T18:00:03+00:00",
+   "stats": {
+    "vues": 240,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 6,
+    "abonnes": 0,
+    "retention": 0.2183406113537118
+   },
+   "score": 461,
+   "mesure_le": "2026-12-19T23:31+00:00",
+   "appris": true,
+   "score_relatif": -0.1
+  },
+  "JC-AUTO-0044": {
+   "titre": "Comment Dieu guide votre famille ?",
+   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
+   "etiquettes": {
+    "duree": "courte (30-45 s)",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-18T12:00:00+00:00",
+   "envoye_le": "2026-12-18T12:00:02+00:00",
+   "stats": {
+    "vues": 73,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 2,
+    "abonnes": 0,
+    "retention": 0.19230769230769232
+   },
+   "score": 131,
+   "mesure_le": "2026-12-19T23:31+00:00"
+  },
+  "JC-AUTO-0048": {
+   "titre": "Pourquoi l'honneur compte?",
+   "legende": "Jésus nous guide vers l'honneur sincère ✝️",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-18T09:00:00+00:00",
+   "envoye_le": "2026-12-18T09:00:03+00:00",
+   "stats": {
+    "vues": 179,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.1646090534979424
+   },
+   "score": 306,
+   "mesure_le": "2026-12-19T23:31+00:00"
+  },
+  "JC-AUTO-0051": {
+   "titre": "Comment protéger nos enfants ?",
+   "legende": "Jésus nous montre le chemin de la protection familiale 🙏",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-18T15:00:00+00:00",
+   "envoye_le": "2026-12-18T15:00:02+00:00",
+   "stats": {
+    "vues": 182,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 4,
+    "abonnes": 0,
+    "retention": 0.18633540372670807
+   },
+   "score": 322,
+   "mesure_le": "2026-12-19T23:31+00:00"
   }
  },
  "abonnes": []

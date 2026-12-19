@@ -1,19 +1,37 @@
 {
  "date": "2026-12-19",
- "mediane_14j": 384,
+ "mediane_14j": 509,
  "gagnants": [],
  "experiences": {
   "theme": [
    {
     "option": "argent",
+    "essais": 2,
+    "moyenne": 0.44,
+    "statut": "en test"
+   },
+   {
+    "option": "découragement",
     "essais": 1,
-    "moyenne": 0.22,
+    "moyenne": 0.16,
     "statut": "en test"
    },
    {
     "option": "pardon",
     "essais": 1,
     "moyenne": -0.07,
+    "statut": "en test"
+   },
+   {
+    "option": "couple et pureté",
+    "essais": 1,
+    "moyenne": -0.1,
+    "statut": "en test"
+   },
+   {
+    "option": "identité en Christ",
+    "essais": 1,
+    "moyenne": -0.14,
     "statut": "en test"
    },
    {
@@ -35,18 +53,6 @@
     "statut": "en test"
    },
    {
-    "option": "couple et pureté",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
-   },
-   {
-    "option": "découragement",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
-   },
-   {
     "option": "peur",
     "essais": 0,
     "moyenne": null,
@@ -57,38 +63,32 @@
     "essais": 0,
     "moyenne": null,
     "statut": "en test"
-   },
-   {
-    "option": "identité en Christ",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
    }
   ],
   "accroche": [
    {
-    "option": "émotion (phrase qui touche le cœur)",
+    "option": "question directe",
     "essais": 2,
-    "moyenne": 0.47,
+    "moyenne": 0.3,
     "statut": "en test"
    },
    {
-    "option": "question directe",
+    "option": "émotion (phrase qui touche le cœur)",
+    "essais": 3,
+    "moyenne": 0.28,
+    "statut": "mesuré"
+   },
+   {
+    "option": "promesse (écoute jusqu'au bout)",
     "essais": 1,
-    "moyenne": -0.07,
+    "moyenne": 0.11,
     "statut": "en test"
    },
    {
     "option": "phrase-choc du pasteur",
-    "essais": 2,
-    "moyenne": -2.05,
-    "statut": "en test"
-   },
-   {
-    "option": "promesse (écoute jusqu'au bout)",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": -1.41,
+    "statut": "mesuré"
    }
   ],
   "duree": [
@@ -100,8 +100,8 @@
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 3,
-    "moyenne": -1.29,
+    "essais": 8,
+    "moyenne": -0.4,
     "statut": "mesuré"
    },
    {
@@ -114,21 +114,21 @@
   "legende": [
    {
     "option": "question sur une situation vécue",
-    "essais": 2,
-    "moyenne": 0.15,
-    "statut": "en test"
-   },
-   {
-    "option": "mini-histoire",
-    "essais": 3,
-    "moyenne": -1.17,
+    "essais": 5,
+    "moyenne": 0.19,
     "statut": "mesuré"
    },
    {
     "option": "affirmation forte",
-    "essais": 0,
-    "moyenne": null,
+    "essais": 1,
+    "moyenne": -0.14,
     "statut": "en test"
+   },
+   {
+    "option": "mini-histoire",
+    "essais": 4,
+    "moyenne": -0.84,
+    "statut": "mesuré"
    }
   ],
   "format_visuel": [
@@ -140,17 +140,29 @@
    },
    {
     "option": "plein écran",
-    "essais": 2,
-    "moyenne": -1.72,
-    "statut": "en test"
+    "essais": 9,
+    "moyenne": -0.4,
+    "statut": "mesuré"
    }
   ]
  },
  "meilleurs": [
   {
+   "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+   "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
+   "score": 987,
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "question directe",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 793,
+   "score": 887,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -159,109 +171,87 @@
    }
   },
   {
-   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
-   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
-   "score": 480,
-   "etiquettes": {
-    "theme": "argent",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
-    "legende": "question sur une situation vécue",
-    "format_visuel": "cadre rouge"
-   }
-  },
-  {
-   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
-   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
-   "score": 410,
+   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+   "score": 724,
    "etiquettes": {
     "theme": "discipline",
     "accroche": "phrase-choc du pasteur",
     "duree": "courte (30-45 s)",
-    "legende": "question sur une situation vécue",
-    "format_visuel": "cadre rouge"
-   }
-  },
-  {
-   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
-   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
-   "score": 357,
-   "etiquettes": {
-    "theme": "pardon",
-    "accroche": "question directe",
-    "duree": "moyenne (45-60 s)",
     "legende": "mini-histoire",
-    "format_visuel": "cadre rouge"
+    "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "Mets Dieu au centre",
-   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 128,
-   "etiquettes": {}
+   "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
+   "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
+   "score": 614,
+   "etiquettes": {
+    "theme": "travail",
+    "accroche": "question directe",
+    "duree": "courte (30-45 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
+   "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
+   "score": 599,
+   "etiquettes": {
+    "theme": "découragement",
+    "duree": "courte (30-45 s)",
+    "legende": "mini-histoire",
+    "format_visuel": "plein écran"
+   }
   }
  ],
  "moins_bons": [
   {
-   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
-   "legende": "Tu travailles dur mais tu ressens toujours un vide profond malgré ton salaire ? Jésus est la seule source capable de combler ton cœur. ✝️ #argent #travail #Jésus",
-   "score": 480,
+   "titre": "Comment protéger nos enfants ?",
+   "legende": "Jésus nous montre le chemin de la protection familiale 🙏",
+   "score": 322,
    "etiquettes": {
-    "theme": "argent",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
-    "legende": "question sur une situation vécue",
-    "format_visuel": "cadre rouge"
+    "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "POURQUOI ES-TU TRISTE À CAUSE DES HOMMES ?",
-   "legende": "Est-ce que ta joie dépend de ce que les autres font pour toi ? Jésus est ta seule source inépuisable. 🕊️ #foi #Jésus #paix #tristesse",
-   "score": 410,
+   "titre": "Pourquoi l'honneur compte?",
+   "legende": "Jésus nous guide vers l'honneur sincère ✝️",
+   "score": 306,
    "etiquettes": {
-    "theme": "discipline",
-    "accroche": "phrase-choc du pasteur",
-    "duree": "courte (30-45 s)",
-    "legende": "question sur une situation vécue",
-    "format_visuel": "cadre rouge"
+    "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
-   "legende": "Rejetée de tous, elle a honoré Jésus. En un instant, le Roi a effacé tout son passé par Sa grâce royale 🕊️",
-   "score": 357,
+   "titre": "Pourquoi l'honneur ne doit pas être compromis?",
+   "legende": "L'honneur reflète l'amour de Jésus ❤️",
+   "score": 199,
    "etiquettes": {
-    "theme": "pardon",
-    "accroche": "question directe",
-    "duree": "moyenne (45-60 s)",
-    "legende": "mini-histoire",
-    "format_visuel": "cadre rouge"
+    "format_visuel": "plein écran"
    }
   },
   {
    "titre": "Mets Dieu au centre",
    "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 128,
+   "score": 144,
    "etiquettes": {}
   },
   {
-   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
-   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
-   "score": 5,
+   "titre": "Comment Dieu guide votre famille ?",
+   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
+   "score": 131,
    "etiquettes": {
-    "theme": "discipline",
-    "accroche": "phrase-choc du pasteur",
     "duree": "courte (30-45 s)",
-    "legende": "mini-histoire",
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Prioriser l'option 'argent' ou 'couple et pureté' pour les prochains thèmes, sachant que le test argent obtient déjà une moyenne positive de 0.22 contre -2.05 pour la discipline.",
-  "Utiliser exclusivement l'accroche 'émotion (phrase qui touche le cœur)' qui affiche la meilleure performance (moyenne de 0.47), en bannissant les phrases-chocs de pasteurs.",
-  "Fixer systématiquement la durée des extraits entre 45 et 60 secondes, format qui surperforme (moyenne 0.33) face aux formats courts mesurés à -1.29.",
-  "Adopter le format visuel 'cadre rouge' qui stabilise les résultats (moyenne 0.07) en attendant de maîtriser le plein écran (-1.72).",
-  "Rédiger des légendes basées sur une 'question sur une situation vécue' (moyenne 0.15) plutôt que des mini-histoires qui chutent à -1.17."
+  "Miser en priorité sur le thème de l'argent et du matériel, qui affiche la meilleure moyenne actuelle (+0.44) sur 2 essais.",
+  "Privilégier les accroches par 'question directe' ou 'émotion', qui surperforment (moyennes de 0.3 et 0.28) par rapport aux phrases-chocs de pasteurs (-1.41).",
+  "Allonger la durée des vidéos vers le format moyen (45-60 s), qui obtient une moyenne positive de 0.33, contrairement au format court (30-45 s) qui chute à -0.4.",
+  "Rédiger les légendes sous forme de 'question sur une situation vécue' (moyenne de 0.19) pour stimuler l'interaction, en bannissant les mini-histoires qui sous-performent (-0.84).",
+  "Éliminer totalement les extraits de moins de 20 secondes, responsables de 61 échecs récents de fabrication, et renforcer la relecture pour éviter les erreurs de transcription."
  ]
 }
