@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:00:52+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 09h00 JC-AUTO-0048 « Pourquoi l'honneur compte? » (note +1.54) · 12h00 JC-AUTO-0044 « Comment Dieu guide votre famille ? » (note +1.60) · 15h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +2.25) · 18h00 JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (note +2.03)"
- },
- {
-  "t": "2026-12-18T00:00:56+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-18T00:02:45+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-18T00:02:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-18T00:02:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-18T00:02:55+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-18T00:02:56+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-18T00:02:59+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu demandes de l'argent à Dieu ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:03:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu perds l'espoir? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-18T00:05:08+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
@@ -1498,5 +1453,50 @@
   "t": "2026-12-19T00:46:32+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » monté (28 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-19T00:48:04+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-19T00:48:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-19T00:48:06+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-19T00:48:07+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-19T00:48:08+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-19T00:48:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU À TON ARGENT ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:48:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER SANS LIMITER SA FOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:48:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TOUT S'EFFONDRE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:48:36+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » (25 s, 3 corrections écartées)"
  }
 ]
