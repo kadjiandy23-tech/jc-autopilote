@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:16:05+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-18T00:16:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:16:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:16:25+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi traverses-tu cette trahison ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T00:16:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ EST PARTIE TA VISION ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:16:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu ne penses qu'à tes propres intérêts ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-18T00:17:28+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-19T00:53:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0058 « Où est Jésus dans toute la Bible ? » (20 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:54:10+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-19T00:54:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:54:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS PORTER LES FARDEAUX DE LA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-19T00:54:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:55:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU FAIS TOUT CE TRAVAIL ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-19T00:55:08+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » (21 s, 14 corrections écartées)"
  }
 ]

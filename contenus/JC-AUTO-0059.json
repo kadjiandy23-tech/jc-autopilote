@@ -1,0 +1,106 @@
+{
+ "id": "JC-AUTO-0059",
+ "format": "extrait_avatar",
+ "titre": "QU'EST-CE QUE DIEU CHERCHE VRAIMENT ?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   152.22,
+   156.88
+  ],
+  [
+   646.19,
+   653.17
+  ],
+  [
+   663.77,
+   668.97
+  ],
+  [
+   872.69,
+   876.67
+  ]
+ ],
+ "texte_ouverture": "Qu'est-ce que *Dieu* attend de toi ?",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "Tu donnes vraiment ce que Jésus attend de ton *cœur* ? ✝️",
+ "commentaire": "Dieu ne cherche pas seulement nos chants ou nos sacrifices, mais un cœur attentif à Sa volonté. Et toi, comment écoutes-tu Sa voix aujourd'hui ? Suis notre Page pour grandir ensemble.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Comment il pense, comment les gens qui ne donnent pas de grandes valeurs à Dieu pas, que Dieu peut tout.",
+   "Comment il pense, comment les gens qui ne donnent pas de grande valeur à Dieu pensent que Dieu peut tout."
+  ],
+  [
+   "pour satisfaire le besoin de celui que tu veux honorer",
+   "Pour satisfaire le besoin de celui que tu veux honorer"
+  ],
+  [
+   "la plupart des gens ne donnent pas à Dieu ce que Dieu veut.",
+   "La plupart des gens ne donnent pas à Dieu ce que Dieu veut."
+  ]
+ ],
+ "texte_final": "Comment il pense, comment les gens qui ne donnent pas de grande valeur à Dieu pensent que Dieu peut tout. Pour satisfaire le besoin de celui que tu veux honorer il faut souvent prendre le temps de l'écouter. Avant de poser les actes d'honneur profond, il faut souvent prendre le temps de l'écouter. La plupart des gens ne donnent pas à Dieu ce que Dieu veut. Ils donnent à Dieu ce qu'ils ont envie de donner.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "question directe",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 5,
+    "justification": "1re phrase : « Comment il pense, comment les gens qui ne donnent pas de grande valeur à Dieu pensent que  » (20 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "21 s, 3.7 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 13 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×2.42 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.3,
+  "faiblesses": [
+   "Première phrase longue (20 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
