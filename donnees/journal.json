@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:47:29+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T00:47:38+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRIER AVEC SON CŒUR ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T00:48:28+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T00:48:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VAINCRE LES PENSÉES QUI T'ÉLOIGNENT DE DIEU ? » écarté (durée 39 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T00:49:49+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-18T00:50:04+00:00",
   "niveau": "info",
   "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 33 s ou passage déjà utilisé)"
@@ -1498,5 +1473,30 @@
   "t": "2026-12-19T02:28:49+00:00",
   "niveau": "alerte",
   "message": "« COMMENT RECONQUÉRIR TA JOIE ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
+ },
+ {
+  "t": "2026-12-19T04:46:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-19T04:46:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-19T04:46:15+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-19T04:46:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-19T04:46:17+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
