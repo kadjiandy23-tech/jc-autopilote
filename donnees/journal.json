@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:56:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi les abus de l'enfance nuisent-ils au mariage? » écarté par la relecture : Le texte viole la règle du 'sens complet' et de la cohérence narrative. Il commence par une question très spécifique et personnelle ('Comment cesser d'en vouloir à ma mère...') qui n'est pas reliée au reste du discours. La suite parle de Dieu qui veut intervenir, puis saute soudainement sur le sujet des difficultés maritales liées aux abus d'enfance, sans transition logique avec la première phrase. L'ensemble ne forme pas un message clair et autonome ; c'est un assemblage de fragments hétérogènes (règle : 'l'ensemble forme un message clair'). De plus, la mention de 'genouillère' (probablement une erreur de transcription pour 'genouillère' ou un terme technique médical/psychologique mal transcrit, ou peut-être 'génération' ?) rend le sens obscur et incohérent dans ce contexte, ce qui contredit l'exigence de sous-titres en français correct et compréhensible."
- },
- {
-  "t": "2026-12-17T18:56:51+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-17T18:56:52+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0047 « Pourquoi souffrir quand Dieu est avec nous? » (34 s, 0 corrections écartées)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-19T00:23:47+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » (41 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:25:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « EST‑CE QUE LA PEUR VOUS RETIENT ? » écarté : phrase 2 de 33.9 s (2 à 20 s)"
+ },
+ {
+  "t": "2026-12-19T00:28:25+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0055 « Pourquoi ne peux‑tu pas servir Jésus ? » (26 s, 5 corrections écartées)"
  }
 ]

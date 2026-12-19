@@ -1,0 +1,107 @@
+{
+ "id": "JC-AUTO-0055",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi ne peux‑tu pas servir Jésus ?",
+ "source": "sources_externes/auto/fb_2452228395585949.mp4",
+ "source_id": "fb_2452228395585949",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   728.94,
+   735.23
+  ],
+  [
+   713.8,
+   723.15
+  ],
+  [
+   723.43,
+   727.82
+  ],
+  [
+   735.57,
+   741.04
+  ]
+ ],
+ "texte_ouverture": "Pourquoi ne peux‑tu pas servir Jésus ?",
+ "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "ambiance": "solennel",
+ "legende": "Quand tu es délivré du péché, tu peux servir Jésus ! ✝️",
+ "commentaire": "Qu’est‑ce qui t’empêche d’être délivré ? Suis‑nous pour découvrir la liberté en Christ.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+ "corrections": [
+  [
+   "Si on n'est pas délivrés",
+   "Si on n'est pas délivré"
+  ],
+  [
+   "Allez, nous, y a, on va ensemble prier.",
+   "Allez, nous allons prier ensemble."
+  ],
+  [
+   "Mais lorsqu'on est déliés, on doit comprendre si qu'on est déliés pour se mettre à sa disposition.",
+   "Mais lorsqu'on est délivré, on doit comprendre si on est délivré pour se mettre à sa disposition."
+  ],
+  [
+   "Et tu vas détourner tous ceux qui est dans ta vie, tous liens, toutes lourdeurs, toutes fatigues.",
+   "Et tu vas détourner tous ceux qui sont dans ta vie, tous liens, toutes lourdeurs, toutes fatigues."
+  ]
+ ],
+ "texte_final": "Allez, nous allons prier ensemble. Avant de prendre le repas du Seigneur, tu vas lever la voix, battre les mains, prier. Si on n'est pas délivré du péché, de l'impudicité, d'un démon, de la lourdeur, on ne peut pas efficacement servir Jésus. Mais lorsqu'on est délivré, on doit comprendre si on est délivré pour se mettre à sa disposition. Et tu vas détourner tous ceux qui sont dans ta vie, tous liens, toutes lourdeurs, toutes fatigues.",
+ "etiquettes": {
+  "legende": "mini-histoire",
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Allez, nous allons prier ensemble. » (5 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "26 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.7,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
