@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:19:08+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T00:19:32+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0049 « COMMENT RENVERSER LES FORTERESSES ? » (51 s, 2 corrections écartées)"
- },
- {
   "t": "2026-12-18T00:19:33+00:00",
   "niveau": "info",
   "message": "Cerveau : 1 fiche(s) en 3 min · IA : gemini-flash-lite-latest ×23 (1 s)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-19T00:55:47+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0060 « COMMENT DÉBLOQUER TA SITUATION ? » (39 s, 4 corrections écartées)"
+ },
+ {
+  "t": "2026-12-19T00:55:49+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 4 fiche(s) en 8 min · IA : gemini-flash-lite-latest ×51 (1 s)"
+ },
+ {
+  "t": "2026-12-19T00:57:32+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0054 « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » monté (25 s) et mis en ligne"
  }
 ]
