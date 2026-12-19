@@ -1390,7 +1390,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": -5.233,
+  "prevision": -2.185,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -1527,7 +1527,7 @@
    ],
    "le": "2026-12-15T18:56:42+00:00"
   },
-  "prevision": -3.619,
+  "prevision": -2.251,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -1827,7 +1827,7 @@
    ],
    "le": "2026-12-15T19:03:07+00:00"
   },
-  "prevision": -2.084,
+  "prevision": 0.264,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
@@ -3682,7 +3682,7 @@
    ],
    "le": "2026-12-16T07:24:01+00:00"
   },
-  "prevision": -0.426
+  "prevision": 1.048
  },
  {
   "id": "JC-AUTO-0033",
@@ -4794,7 +4794,7 @@
    ],
    "le": "2026-12-16T14:35:39+00:00"
   },
-  "prevision": -0.991
+  "prevision": 0.331
  },
  {
   "id": "JC-AUTO-0039",
@@ -5279,7 +5279,7 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": -2.143
+  "prevision": 0.484
  },
  {
   "id": "JC-AUTO-0044",
@@ -5681,7 +5681,7 @@
    ],
    "le": "2026-12-17T14:23:48+00:00"
   },
-  "prevision": -0.889
+  "prevision": 0.433
  },
  {
   "id": "JC-AUTO-0047",
@@ -6745,7 +6745,7 @@
    ],
    "le": "2026-12-19T00:42:12+00:00"
   },
-  "prevision": -3.564
+  "prevision": -1.016
  },
  {
   "id": "JC-AUTO-0056",
@@ -7114,7 +7114,7 @@
    ],
    "le": "2026-12-19T00:46:32+00:00"
   },
-  "prevision": -2.387
+  "prevision": -0.454
  },
  {
   "id": "JC-AUTO-0058",
@@ -7531,6 +7531,6 @@
    ],
    "le": "2026-12-19T01:03:08+00:00"
   },
-  "prevision": -2.933
+  "prevision": -0.442
  }
 ]
