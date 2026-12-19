@@ -5,14 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 8,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 4,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
- "derniere_reparation": "2026-12-18T02:01:19+00:00",
- "maj": "2026-12-18T23:55:43+00:00"
+ "prochaine": {
+  "id": "JC-AUTO-0046",
+  "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+  "creneau": "2026-12-19T09:00:00+00:00"
+ },
+ "derniere_reparation": "2026-12-19T00:00:54+00:00",
+ "maj": "2026-12-19T00:00:55+00:00"
 }
