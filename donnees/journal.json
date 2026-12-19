@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-17T23:30:36+00:00",
-  "niveau": "alerte",
-  "message": "« QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
   "t": "2026-12-18T00:00:52+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0048 « Pourquoi l'honneur compte? » (note +1.54) · 12h00 JC-AUTO-0044 « Comment Dieu guide votre famille ? » (note +1.60) · 15h00 JC-AUTO-0014 « JÉSUS A RÉPONDU : « IL EST ÉCRIT » » (note +2.25) · 18h00 JC-AUTO-0016 « PRÉPARE-TOI À DES POSTES ÉLEVÉS ! » (note +2.03)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-19T00:44:28+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0056 « POURQUOI NOUS PORTONS DES FARDES ? » monté (32 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-19T00:46:32+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » monté (28 s) et mis en ligne"
  }
 ]
