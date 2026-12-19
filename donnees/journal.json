@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:50:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 33 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-18T00:50:12+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 23 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-19T04:46:17+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-19T04:46:48+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (14 vidéo(s) en stock)"
  }
 ]
