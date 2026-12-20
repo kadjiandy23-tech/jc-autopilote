@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-18T18:16:24+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-18T18:16:24+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-18T18:16:27+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-18T18:16:29+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-18T18:16:30+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
@@ -1498,5 +1478,25 @@
   "t": "2026-12-20T07:00:15+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-20T07:01:43+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-20T07:01:48+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-20T07:02:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : Pourquoi tu stagnes ? Découvre ce qui freine ta destinée. | Orateur : Apôtre Moh (154 min)"
+ },
+ {
+  "t": "2026-12-20T07:33:31+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : Pourquoi tu stagnes ? Découvre ce qui freine ta destinée. | Orateur : Apôtre Mohammed SANOGO | MIEUX QUE 1000 AILLEURS"
  }
 ]
