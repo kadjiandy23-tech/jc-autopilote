@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:48:08+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-19T00:48:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU DIEU À TON ARGENT ? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:48:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRIER SANS LIMITER SA FOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:48:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TOUT S'EFFONDRE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:48:36+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » (25 s, 3 corrections écartées)"
- },
- {
-  "t": "2026-12-19T00:48:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi as-tu peur de la persécution ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:48:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter la trahison d'un proche ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-19T00:48:46+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0056 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
@@ -1498,5 +1463,40 @@
   "t": "2026-12-20T17:55:35+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (26 s, 4 corrections écartées)"
+ },
+ {
+  "t": "2026-12-20T17:55:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T17:56:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « ILS NE T'ÉCHOUERONT JAMAIS EN JÉSUS ! » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:56:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRÉPARER SA SAISON ? » écarté par la relecture : Le texte contient des appels explicites à une mobilisation pour un événement (\"grande veillée\", \"venez en famille\") et fait la promotion d'une plateforme (\"rendez-vous sur notre plateforme dédié\"), ce qui contrevient directement aux règles de la page (interdiction des appels à l'action promotionnels, annonces d'événements et liens ou mentions de plateformes)."
+ },
+ {
+  "t": "2026-12-20T17:57:33+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T17:58:23+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T17:58:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE CE QUI T'ÉLOIGNE DE JÉSUS ? » écarté (durée 43 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:59:07+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0066 « MON TRAVAIL A-T-IL DU SENS ? » (25 s, 0 corrections écartées)"
  }
 ]

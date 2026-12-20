@@ -1,0 +1,106 @@
+{
+ "id": "JC-AUTO-0066",
+ "format": "extrait_avatar",
+ "titre": "MON TRAVAIL A-T-IL DU SENS ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2024.3,
+   2027.91
+  ],
+  [
+   2028.03,
+   2041.33
+  ],
+  [
+   2041.33,
+   2044.17
+  ],
+  [
+   2045.35,
+   2047.94
+  ],
+  [
+   2059.26,
+   2062.24
+  ]
+ ],
+ "texte_ouverture": "Quand ton *travail* n'a plus de sens",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "solennel",
+ "legende": "Est-ce que tu te sens vide malgré ton travail ? Jésus donne un sens à ta vie. ✝️",
+ "commentaire": "Le travail est important, mais sans Jésus, il manque l'essentiel. Qu'est-ce qui te motive chaque matin ? Dis-le-nous en commentaire et abonne-toi pour plus de force au quotidien !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+ "corrections": [
+  [
+   "si tu es pas là",
+   "si tu n'es pas là"
+  ],
+  [
+   "Mais j'ai pas de sens",
+   "Mais ma vie n'a pas de sens"
+  ]
+ ],
+ "texte_final": "Mon être n'a pas de sens, si tu n'es pas là. Ma personne n'a pas de sens, si tu n'es pas là Mais ma vie n'a pas de sens Mon travail n'a pas de sens. Mon travail n'a pas de sens.",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Mon être n'a pas de sens, si tu n'es pas là. » (11 mots)"
+   },
+   "clarté": {
+    "note": 7,
+    "justification": "3 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "1 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "25 s, 1.6 mots/s"
+   },
+   "originalité": {
+    "note": 10,
+    "justification": "ressemblance max avec nos 20 derniers titres : 0 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.8,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit lent (1.6 mots/s) : risque de décrochage."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Resserrer les silences ou choisir un passage plus dense."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
