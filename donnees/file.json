@@ -4617,7 +4617,7 @@
  {
   "id": "JC-AUTO-0038",
   "titre": "Pourquoi le roi est votre guide?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Le Roi Jésus guide nos vies 🌟",
   "commentaire": "Vous sentez-vous guidé par la souveraineté de Jésus dans votre quotidien? Suivez la Page pour plus d'inspiration.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #spiritualité",
@@ -4626,7 +4626,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 4303.5,
-  "v": 5,
+  "v": 6,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.3,
@@ -4647,7 +4647,7 @@
     "Débit lent (1.0 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-20T00:01:04+00:00",
+  "statut_le": "2026-12-20T14:33:14+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0038_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@3ec8afb7a5abc83d230b525140fe4f3d76b6a14c/JC-AUTO-0038_apercu.mp4",
@@ -4794,8 +4794,7 @@
    ],
    "le": "2026-12-16T14:35:39+00:00"
   },
-  "prevision": 0.331,
-  "creneau": "2026-12-20T18:00:00+00:00"
+  "prevision": 0.331
  },
  {
   "id": "JC-AUTO-0039",
@@ -8098,7 +8097,7 @@
  {
   "id": "JC-AUTO-0064",
   "titre": "COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus est ce Rocher qui étanche ta soif. 🕊️",
   "commentaire": "Face aux épreuves du travail ou de la famille, quelle est ta véritable source d'appui ? Dis-le-nous en commentaire et abonne-toi pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -8107,7 +8106,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 3292.1,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.0,
@@ -8126,7 +8125,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-20T14:32:53+00:00",
+  "statut_le": "2026-12-20T14:33:14+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0064_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@4154d140f606da5e6cbd7a9f42691931a3d5fb14/JC-AUTO-0064_apercu.mp4",
@@ -8272,6 +8271,8 @@
     }
    ],
    "le": "2026-12-20T14:32:53+00:00"
-  }
+  },
+  "prevision": 0.319,
+  "creneau": "2026-12-20T18:00:00+00:00"
  }
 ]
