@@ -1,83 +1,8 @@
 [
  {
-  "t": "2026-12-18T19:05:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi partager les biens? » écarté par la relecture : Le texte ne respecte pas la règle de 'sens complet' et de 'message clair'. La dernière phrase ('Ils pensent que je n'en ai pas') est incohérente avec le reste du récit (qui parle d'un tiers, 'un monsieur', et non de la première personne 'je' sans contexte préalable) et laisse le message inachevé. De plus, l'absence de lien explicite à Jésus dans l'extrait ou la légende proposée viole la règle absolue de relier le message au Christ."
- },
- {
-  "t": "2026-12-18T19:06:25+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour ooUTkou2O0E (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T19:06:35+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T19:06:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu ne mets pas Dieu au-dessus de tout ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T19:06:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ne pas être béni? » écarté par la relecture : Le texte ne respecte pas la règle de 'sens complet' et de 'message clair'. La phrase finale est inachevée et confuse ('la loi numéro 13' n'est pas une référence biblique standard compréhensible sans contexte supplémentaire, et la structure de la phrase est grammaticalement brisée). De plus, le début 'Pourquoi en fait vous prier...' est une question rhétorique qui reste sans réponse explicite dans l'extrait, rendant le message global flou et décousu. Il manque le lien explicite avec Jésus demandé par la charte."
- },
- {
-  "t": "2026-12-18T19:06:38+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-18T19:06:39+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 50 min · IA : openai/gpt-oss-120b ×30 (2 s), openai/gpt-oss-20b ×26 (1 s), qwen/qwen3.8-27b ×20 (1 s), gemini-flash-lite-latest ×11 (5 s)"
- },
- {
-  "t": "2026-12-18T19:07:41+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (8 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-18T23:31:01+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
-  "t": "2026-12-18T23:32:13+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-18T23:32:13+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 361 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 5 opportunité(s)."
- },
- {
-  "t": "2026-12-18T23:32:14+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 65 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-18T23:32:15+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI ON TE COMBAT ? » envoyée il y a 59 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T23:32:15+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI TU RESTES DANS LA GALÈRE ? » envoyée il y a 62 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
   "t": "2026-12-18T23:32:16+00:00",
   "niveau": "alerte",
   "message": "« QUELLE EST LA VRAIE VALEUR DE DIEU DANS TA VIE ? » envoyée il y a 56 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T23:32:16+00:00",
-  "niveau": "alerte",
-  "message": "« Pourquoi l'honneur ne doit pas être compromis? » envoyée il y a 38 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
  },
  {
   "t": "2026-12-18T23:32:17+00:00",
@@ -1498,5 +1423,80 @@
   "t": "2026-12-20T13:38:17+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0063 « OÙ TROUVER UN *ABRI* QUand TOUT S'EFFONDRE ? » (51 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-20T13:39:04+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T13:39:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SERVIR JÉSUS ÉFFICACEMENT ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:39:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T13:39:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DIEU REGARDE LE CŒUR ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:39:38+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où mets-tu ta confiance ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:39:46+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:39:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:40:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est ton cœur quand tu pries ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:40:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T13:40:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu limites Dieu dans tes projets ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T13:40:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi porter le poids de tes fardeaux ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T13:40:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VOIS-TU TON PÈRE ? » écarté par la relecture : L'extrait mentionne les 'grandes délivrances', ce qui contredit l'interdit absolu concernant les passages de délivrance fixé dans la règle éditoriale."
+ },
+ {
+  "t": "2026-12-20T13:40:42+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-20T13:40:42+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×60 (2 s)"
+ },
+ {
+  "t": "2026-12-20T13:42:37+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0063 : montage refusé (contrôle algorithme : image figée 23 s sur 51 s)"
  }
 ]
