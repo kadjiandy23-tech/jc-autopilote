@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 4,
-  "programmees": 4,
+  "creneaux_restants": 3,
+  "programmees": 3,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 2,
-  "besoin": 12
+  "conformes": 1,
+  "besoin": 11
  },
  "prochaine": {
-  "id": "JC-AUTO-0061",
-  "titre": "QU'EST-CE QUI PREND TON COEUR ?",
-  "creneau": "2026-12-20T09:00:00+00:00"
+  "id": "JC-AUTO-0062",
+  "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
+  "creneau": "2026-12-20T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-20T00:00:00+00:00",
- "maj": "2026-12-20T08:57:07+00:00"
+ "maj": "2026-12-20T09:00:12+00:00"
 }
