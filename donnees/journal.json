@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:41:19+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0052 « COMMENT NOURRIR TON INTIMITÉ AVEC DIEU ? » (35 s, 3 corrections écartées)"
- },
- {
   "t": "2026-12-18T14:41:27+00:00",
   "niveau": "info",
   "message": "Extrait « QU’EST‑CE QUE TON CŒUR DOIT FAIRE ? » écarté : trop de retouches nécessaires (choix faible)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T00:42:06+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » monté (31 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-20T00:42:49+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0062 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
  }
 ]
