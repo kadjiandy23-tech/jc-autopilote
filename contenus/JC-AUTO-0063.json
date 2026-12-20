@@ -1,0 +1,130 @@
+{
+ "id": "JC-AUTO-0063",
+ "format": "extrait_avatar",
+ "titre": "OÙ TROUVER UN *ABRI* QUand TOUT S'EFFONDRE ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   3639.38,
+   3644.58
+  ],
+  [
+   3464.1,
+   3473.05
+  ],
+  [
+   3473.59,
+   3477.5
+  ],
+  [
+   3478.58,
+   3482.41
+  ],
+  [
+   3483.33,
+   3493.04
+  ],
+  [
+   3587.78,
+   3595.55
+  ],
+  [
+   3596.27,
+   3603.92
+  ],
+  [
+   3609.78,
+   3614.08
+  ]
+ ],
+ "texte_ouverture": "Où est ton *abri* face aux tempêtes ?",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "solennel",
+ "legende": "Tu cherches un appui solide quand la vie devient instable ?",
+ "commentaire": "Dans les moments d'incertitude, sur quoi construis-tu ta vie ? Dis-le-nous en commentaire, et abonne-toi pour plus de force au quotidien avec Christ.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Ma hôte retraite est mon refuge.",
+   "Ma haute retraite est mon refuge."
+  ],
+  [
+   "Oh mon sauveur, tu me garantis de la violence.",
+   "Oh mon Sauveur, tu me garantis de la violence."
+  ],
+  [
+   "ce rocher c'est Christ.",
+   "Ce rocher, c'est Christ."
+  ],
+  [
+   "Lorsque Pierre a dit à Jésus a demandé, qui dites vous que je suis?",
+   "Lorsque Jésus a demandé : Qui dites-vous que je suis ?"
+  ],
+  [
+   "l'ouest soit l'éternel",
+   "Loué soit l'Éternel"
+  ],
+  [
+   "et qui est roché",
+   "et qui est rocher"
+  ]
+ ],
+ "texte_final": "Lorsque Jésus a demandé : Qui dites-vous que je suis ? Dieu est mon rocher, où je trouve un abri, mon bouclier et la force qui me sauve. Ma haute retraite est mon refuge. Oh mon Sauveur, tu me garantis de la violence. Je m'écris, Loué soit l'Éternel et je suis délivré de mes ennemis. car qui est Dieu si ce n'est l'éternel et qui est rocher si ce n'est notre Dieu. Amen, allé louillard, gloire à Dieu et qui est ce rocher si ce n'est le rocher, c'est Dieu. Ce rocher, c'est Christ. Jésus Christ est Dieu.",
+ "etiquettes": {
+  "theme": "prière",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Lorsque Jésus a demandé : Qui dites-vous que je suis ? » (11 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 4 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "51 s, 1.9 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 7 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « prière » : ×1.12 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.7,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

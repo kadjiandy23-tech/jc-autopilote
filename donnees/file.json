@@ -7914,5 +7914,42 @@
   "creneau": "2026-12-20T12:00:00+00:00",
   "instagram": "non (test 1/jour)",
   "envoye_le": "2026-12-20T12:00:02+00:00"
+ },
+ {
+  "id": "JC-AUTO-0063",
+  "titre": "OÙ TROUVER UN *ABRI* QUand TOUT S'EFFONDRE ?",
+  "statut": "fiche",
+  "legende": "Tu cherches un appui solide quand la vie devient instable ?",
+  "commentaire": "Dans les moments d'incertitude, sur quoi construis-tu ta vie ? Dis-le-nous en commentaire, et abonne-toi pour plus de force au quotidien avec Christ.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_2508121986263112",
+  "etiquettes": {
+   "theme": "prière",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "moyenne (45-60 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 3464.1,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.7,
+   "notes": {
+    "accroche": 9,
+    "clarté": 10,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 10,
+    "partageabilité": 8,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 7
+   },
+   "faiblesses": [
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-20T13:38:17+00:00"
  }
 ]
