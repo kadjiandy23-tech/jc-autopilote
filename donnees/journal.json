@@ -1,120 +1,5 @@
 [
  {
-  "t": "2026-12-18T23:32:17+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ? » envoyée il y a 35 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T23:32:17+00:00",
-  "niveau": "alerte",
-  "message": "« POURQUOI DIEU REGARDE TON CŒUR ? » envoyée il y a 32 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T23:32:18+00:00",
-  "niveau": "alerte",
-  "message": "« COMMENT TRAVERSER LE DÉCOURAGEMENT ? » envoyée il y a 53 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-18T23:32:18+00:00",
-  "niveau": "alerte",
-  "message": "« COMMENT RECONQUÉRIR TA JOIE ? » envoyée il y a 29 h mais introuvable sur Facebook. Ouvre Make et reconnecte Facebook (Connexions › Reauthorize), puis préviens-moi."
- },
- {
-  "t": "2026-12-19T00:00:52+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 09h00 JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (note -0.89) · 12h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note -0.43) · 15h00 JC-AUTO-0038 « Pourquoi le roi est votre guide? » (note -0.99) · 18h00 JC-AUTO-0037 « Pourquoi ne pas rester prisonnier ? » (note -1.72)"
- },
- {
-  "t": "2026-12-19T00:00:55+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 8 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-19T00:02:52+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-19T00:02:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-19T00:02:55+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-19T00:02:57+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-19T00:02:57+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-19T00:05:07+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (00:05)"
- },
- {
-  "t": "2026-12-19T00:08:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « Il doit manger, il est heureux » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:08:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI AMALEK DÉTRUIT VOTRE TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:17:17+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-19T00:17:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ta joie disparaît‑elle ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:17:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:19:25+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT AIMER VRAIMENT TON VOISIN ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:20:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI JESU EST-IL NOTRE FORCE ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:20:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la peur du remariage te retient‑elle ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:21:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI VOUS RETIENT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:21:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SURMONTER LA PEUR ? » écarté par la relecture : Le texte contient des phrases incomplètes et incohérentes (ex: 'De Le feu est sur ta lampe', 'Je déclare dans le nom de Jésus à prier puis laisser lui battre Au'), ce qui viole la règle du sens complet. De plus, il contient une déclaration prophétique interdite ('Je déclare dans le nom de Jésus...') et des passages de délivrance/feux spirituels non conformes à la charte."
- },
- {
-  "t": "2026-12-19T00:23:29+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-19T00:23:47+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » (41 s, 0 corrections écartées)"
@@ -1498,5 +1383,120 @@
   "t": "2026-12-20T13:43:33+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-20T14:12:18+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : JE CONSACRE TOUT POUR SA GLOIRE | Orateur : Pasteur MOHAMMED SANOGO | FLAMME MATINALE"
+ },
+ {
+  "t": "2026-12-20T14:12:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU AVEC TON ARGENT ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:12:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER SANS LIMITER SA FOI ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:12:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:12:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI MON TRAVAIL EST FRUSTRÉ ? » écarté (durée 35 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:13:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TES ÉMOTIONS DÉTRUISENT TON *TRAVAIL* ? » écarté par la relecture : L'extrait ne respecte pas la règle du sens complet : le début est coupé au milieu d'une idée (« De 7 ans, non, le premier taureau... »), une phrase est tronquée (« Je Qui te fait... »), et la conclusion est confuse et altérée par des erreurs de transcription (« par le taureau qui craint un comportement »). Le message global n'est ni autonome ni fluide."
+ },
+ {
+  "t": "2026-12-20T14:15:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON SUCCÈS ATTIRE DES ENNEMIS ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T14:15:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PARDONNER À CELUI QUI T'A TRAHI ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T14:16:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST PARTIE TA VISION ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:16:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : Le texte contient des insultes ou des erreurs de transcription graves ('fils de l'enfoir', 'destination fou') qui déforment complètement le message et nuisent à la qualité éditoriale."
+ },
+ {
+  "t": "2026-12-20T14:16:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:16:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ TROUVER LA VRAIE PAIX AU TRAVAIL ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:19:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T14:19:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qu'est-ce que l'honneur dans un couple ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:20:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « ILS NE T'ÉCHOUERONT JAMAIS » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:20:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser le découragement ? » écarté (durée 40 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:21:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR CETTE NOUVELLE SAISON ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:21:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI BLOQUE TON *AVENIR* ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:22:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT AVANCER DANS LA VIE AVEC DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T14:24:08+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T14:24:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCOUVRIR LA VRAIE PAIX ? » écarté (durée 50 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T14:28:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2508121986263112 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T14:28:47+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0063 « COMMENT VOIR LA GLOIRE DE DIEU ? » (34 s, 0 corrections écartées)"
  }
 ]
