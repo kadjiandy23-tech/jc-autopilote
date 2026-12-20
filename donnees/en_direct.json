@@ -5,14 +5,14 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
+  "creneaux_restants": 4,
   "programmees": 0,
   "pretes": 10,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 8
+  "besoin": 12
  },
  "prochaine": null,
- "derniere_reparation": "2026-12-19T00:00:54+00:00",
- "maj": "2026-12-19T23:57:54+00:00"
+ "derniere_reparation": "2026-12-20T00:00:00+00:00",
+ "maj": "2026-12-20T00:00:01+00:00"
 }
