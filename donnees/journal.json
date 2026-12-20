@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-18T07:02:36+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-18T07:02:37+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T00:01:04+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.48) · 12h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note +1.05) · 15h00 JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » (note +0.43) · 18h00 JC-AUTO-0038 « Pourquoi le roi est votre guide? » (note +0.33)"
+ },
+ {
+  "t": "2026-12-20T00:05:17+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (00:05)"
  }
 ]
