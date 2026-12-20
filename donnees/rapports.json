@@ -1,0 +1,197 @@
+[
+ {
+  "semaine_du": "2026-12-14",
+  "au": "2026-12-20",
+  "reels_publies": 21,
+  "vues_totales": 4114,
+  "meilleurs": [
+   {
+    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
+    "score": 987,
+    "etiquettes": {
+     "theme": "argent",
+     "accroche": "question directe",
+     "duree": "courte (30-45 s)",
+     "legende": "question sur une situation vécue",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+    "score": 887,
+    "etiquettes": {
+     "accroche": "émotion (phrase qui touche le cœur)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "mini-histoire",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+    "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+    "score": 724,
+    "etiquettes": {
+     "theme": "discipline",
+     "accroche": "phrase-choc du pasteur",
+     "duree": "courte (30-45 s)",
+     "legende": "mini-histoire",
+     "format_visuel": "plein écran"
+    }
+   }
+  ],
+  "gagnants": [],
+  "experiences": {
+   "theme": [
+    {
+     "option": "argent",
+     "essais": 2,
+     "moyenne": 0.44,
+     "statut": "en test"
+    },
+    {
+     "option": "découragement",
+     "essais": 1,
+     "moyenne": 0.16,
+     "statut": "en test"
+    },
+    {
+     "option": "pardon",
+     "essais": 1,
+     "moyenne": -0.07,
+     "statut": "en test"
+    },
+    {
+     "option": "couple et pureté",
+     "essais": 1,
+     "moyenne": -0.1,
+     "statut": "en test"
+    },
+    {
+     "option": "identité en Christ",
+     "essais": 1,
+     "moyenne": -0.14,
+     "statut": "en test"
+    },
+    {
+     "option": "discipline",
+     "essais": 2,
+     "moyenne": -2.05,
+     "statut": "en test"
+    },
+    {
+     "option": "travail",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    },
+    {
+     "option": "famille",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    },
+    {
+     "option": "peur",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    },
+    {
+     "option": "prière",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "accroche": [
+    {
+     "option": "question directe",
+     "essais": 2,
+     "moyenne": 0.3,
+     "statut": "en test"
+    },
+    {
+     "option": "émotion (phrase qui touche le cœur)",
+     "essais": 3,
+     "moyenne": 0.28,
+     "statut": "mesuré"
+    },
+    {
+     "option": "promesse (écoute jusqu'au bout)",
+     "essais": 1,
+     "moyenne": 0.11,
+     "statut": "en test"
+    },
+    {
+     "option": "phrase-choc du pasteur",
+     "essais": 3,
+     "moyenne": -1.41,
+     "statut": "mesuré"
+    }
+   ],
+   "duree": [
+    {
+     "option": "moyenne (45-60 s)",
+     "essais": 2,
+     "moyenne": 0.33,
+     "statut": "en test"
+    },
+    {
+     "option": "courte (30-45 s)",
+     "essais": 8,
+     "moyenne": -0.4,
+     "statut": "mesuré"
+    },
+    {
+     "option": "longue (60-80 s)",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "legende": [
+    {
+     "option": "question sur une situation vécue",
+     "essais": 5,
+     "moyenne": 0.19,
+     "statut": "mesuré"
+    },
+    {
+     "option": "affirmation forte",
+     "essais": 1,
+     "moyenne": -0.14,
+     "statut": "en test"
+    },
+    {
+     "option": "mini-histoire",
+     "essais": 4,
+     "moyenne": -0.84,
+     "statut": "mesuré"
+    }
+   ],
+   "format_visuel": [
+    {
+     "option": "cadre rouge",
+     "essais": 3,
+     "moyenne": 0.07,
+     "statut": "mesuré"
+    },
+    {
+     "option": "plein écran",
+     "essais": 9,
+     "moyenne": -0.4,
+     "statut": "mesuré"
+    }
+   ]
+  },
+  "decisions": [
+   "1. Miser en priorité sur le thème de l'argent ou du découragement, qui affichent respectivement 0.44 et 0.16 de moyenne, pour maximiser l'intérêt immédiat.",
+   "2. Privilégier systématiquement une durée moyenne de 45 à 60 secondes, seule option testée affichant un score positif de 0.33, contrairement aux formats trop courts.",
+   "3. Utiliser exclusivement l'accroche par 'question directe' ou 'émotion', ces options obtenant les meilleures moyennes (0.3 et 0.28), tout en proscrivant les phrases-chocs de pasteurs qui plombent les scores à -1.41.",
+   "4. Adopter la légende sous forme de question sur une situation vécue (moyenne de 0.19) et abandonner les mini-histoires qui atteignent une moyenne négative de -0.84.",
+   "5. Appliquer un contrôle qualité strict pour éradiquer les 66 erreurs d'extraits trop courts ou mal retranscrits, en s'assurant d'avoir au moins 4 phrases fortes et percutantes dès l'introduction sans mots faibles."
+  ]
+ }
+]

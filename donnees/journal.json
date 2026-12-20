@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:41:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU’EST‑CE QUE TON CŒUR DOIT FAIRE ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T14:41:32+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T14:43:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITER DIEU DANS TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:43:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU TRISTE POUR CE QUI NE T'APPARTIENT PAS ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-18T14:44:00+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI HONORER DIEU COMME PAPA ? » écarté par la relecture : Le texte comporte de nombreuses erreurs de transcription qui rendent les phrases incompréhensibles et le sens global n'est pas clair. Il ne forme pas un message complet et cohérent, ce qui contrevient à la charte qui exige un sens complet et une compréhension autonome."
@@ -1498,5 +1478,25 @@
   "t": "2026-12-20T00:42:49+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0062 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
+ },
+ {
+  "t": "2026-12-20T02:09:41+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 17 Reels mesurés, médiane 509, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-20T02:09:42+00:00",
+  "niveau": "info",
+  "message": "Rapport hebdomadaire écrit et envoyé"
+ },
+ {
+  "t": "2026-12-20T02:09:42+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 354 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-20T02:09:42+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 79 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

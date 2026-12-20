@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "mediane_14j": 509,
  "gagnants": [],
  "experiences": {
@@ -248,10 +248,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème de l'argent et du matériel, qui affiche la meilleure moyenne actuelle (+0.44) sur 2 essais.",
-  "Privilégier les accroches par 'question directe' ou 'émotion', qui surperforment (moyennes de 0.3 et 0.28) par rapport aux phrases-chocs de pasteurs (-1.41).",
-  "Allonger la durée des vidéos vers le format moyen (45-60 s), qui obtient une moyenne positive de 0.33, contrairement au format court (30-45 s) qui chute à -0.4.",
-  "Rédiger les légendes sous forme de 'question sur une situation vécue' (moyenne de 0.19) pour stimuler l'interaction, en bannissant les mini-histoires qui sous-performent (-0.84).",
-  "Éliminer totalement les extraits de moins de 20 secondes, responsables de 61 échecs récents de fabrication, et renforcer la relecture pour éviter les erreurs de transcription."
+  "1. Miser en priorité sur le thème de l'argent ou du découragement, qui affichent respectivement 0.44 et 0.16 de moyenne, pour maximiser l'intérêt immédiat.",
+  "2. Privilégier systématiquement une durée moyenne de 45 à 60 secondes, seule option testée affichant un score positif de 0.33, contrairement aux formats trop courts.",
+  "3. Utiliser exclusivement l'accroche par 'question directe' ou 'émotion', ces options obtenant les meilleures moyennes (0.3 et 0.28), tout en proscrivant les phrases-chocs de pasteurs qui plombent les scores à -1.41.",
+  "4. Adopter la légende sous forme de question sur une situation vécue (moyenne de 0.19) et abandonner les mini-histoires qui atteignent une moyenne négative de -0.84.",
+  "5. Appliquer un contrôle qualité strict pour éradiquer les 66 erreurs d'extraits trop courts ou mal retranscrits, en s'assurant d'avoir au moins 4 phrases fortes et percutantes dès l'introduction sans mots faibles."
  ]
 }
