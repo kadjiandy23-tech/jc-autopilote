@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:44:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI HONORER DIEU COMME PAPA ? » écarté par la relecture : Le texte comporte de nombreuses erreurs de transcription qui rendent les phrases incompréhensibles et le sens global n'est pas clair. Il ne forme pas un message complet et cohérent, ce qui contrevient à la charte qui exige un sens complet et une compréhension autonome."
- },
- {
-  "t": "2026-12-18T14:44:01+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-18T14:44:01+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 25 min · IA : gemini-flash-lite-latest ×32 (4 s), openai/gpt-oss-120b ×21 (1 s), openai/gpt-oss-20b ×10 (1 s), qwen/qwen3.8-27b ×10 (1 s)"
- },
- {
   "t": "2026-12-18T14:46:33+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0052 « COMMENT NOURRIR TON INTIMITÉ AVEC DIEU ? » monté (35 s) et mis en ligne"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-20T02:09:42+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 79 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-20T04:36:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-20T04:37:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : QUI S'ATTAQUE À TON ÂME POUR VOLER TA JOIE ? (2 min)"
+ },
+ {
+  "t": "2026-12-20T04:37:43+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : QUI S'ATTAQUE À TON ÂME POUR VOLER TA JOIE ?"
  }
 ]
