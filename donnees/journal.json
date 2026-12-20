@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:49:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:49:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où cours-tu vraiment dans ta vie ? » écarté par la relecture : Le texte contient des erreurs majeures de transcription (notamment des termes inappropriés comme 'fils de l'enfoir') et une incohérence dans le fil de la pensée qui nuit au sens complet exigé par la charte éditoriale."
- },
- {
   "t": "2026-12-19T00:49:17+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté (durée 17 s ou passage déjà utilisé)"
@@ -1495,8 +1485,18 @@
   "message": "Nouvelle fiche JC-AUTO-0066 « MON TRAVAIL A-T-IL DU SENS ? » (25 s, 0 corrections écartées)"
  },
  {
+  "t": "2026-12-20T17:59:08+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 5 min · IA : gemini-flash-lite-latest ×28 (2 s)"
+ },
+ {
   "t": "2026-12-20T18:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0064 « COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-20T18:01:34+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » monté (26 s) et mis en ligne"
  }
 ]
