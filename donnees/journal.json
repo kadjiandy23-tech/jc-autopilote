@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI CETTE DOULEUR RESTE ? » écarté (durée 17 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-18T18:16:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
- },
- {
   "t": "2026-12-18T18:17:03+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAVERSER LES TRAHISONS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T09:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-20T12:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
