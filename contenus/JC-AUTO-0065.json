@@ -1,0 +1,128 @@
+{
+ "id": "JC-AUTO-0065",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+ "source": "sources_externes/auto/fb_1722272766015607.mp4",
+ "source_id": "fb_1722272766015607",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   45.82,
+   51.05
+  ],
+  [
+   24.31,
+   27.98
+  ],
+  [
+   27.98,
+   30.64
+  ],
+  [
+   30.82,
+   32.82
+  ],
+  [
+   32.96,
+   35.9
+  ],
+  [
+   36.12,
+   38.95
+  ],
+  [
+   43.23,
+   45.64
+  ],
+  [
+   101.59,
+   106.17
+  ]
+ ],
+ "texte_ouverture": "Tu as l'*argent* mais tu es malheureux",
+ "mots": "donnees/transcriptions/fb_1722272766015607.json",
+ "ambiance": "solennel",
+ "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
+ "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "On peut, tu peux être riche avec l'argent et être pauvre avec l'âme.",
+   "On peut, tu peux être riche avec l'argent et être pauvre dans ton âme."
+  ],
+  [
+   "La richesse de l'âme, c'est lorsqu'il a, il a le bonheur intérieur.",
+   "La richesse de l'âme, c'est lorsqu'on a le bonheur intérieur."
+  ],
+  [
+   "Il s'agit pas d'aller savoir un bureau, il s'agit d'être content.",
+   "Il ne s'agit pas d'avoir un bureau, il s'agit d'être content."
+  ],
+  [
+   "Non, c'est moi qui ai un bureau, mais tu es heureux d'être diète.",
+   "Non, tu peux avoir un bureau, mais es-tu heureux ?"
+  ],
+  [
+   "J'en dis, prosper comme prosper en l'état de ton âme.",
+   "Je te dis, prospère comme prospère l'état de ton âme."
+  ]
+ ],
+ "texte_final": "La richesse de l'âme, c'est lorsqu'on a le bonheur intérieur. La richesse de l'âme, c'est être heureux. On peut, tu peux être riche avec l'argent et être pauvre dans ton âme. Ton âme ne consomme pas les billets. Ton âme ne dort pas dans une maison. Ton âme ne dort pas dans un lit. Je te dis, prospère comme prospère l'état de ton âme. La richesse de l'âme, c'est la grande paix. Il ne s'agit pas d'avoir un bureau, il s'agit d'être content. Non, tu peux avoir un bureau, mais es-tu heureux ?",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « La richesse de l'âme, c'est lorsqu'on a le bonheur intérieur. » (10 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "10 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "2 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "10 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "26 s, 3.5 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 14 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.7,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

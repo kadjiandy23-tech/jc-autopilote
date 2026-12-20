@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:36:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VALORISES DIEU AU QUOTIDIEN ? » écarté par la relecture : Le texte contient des formulations familières ou inadaptées ('en live') et des tournures orales décousues qui nuisent à la clarté exigée par la charte pour un Reel à fort impact."
- },
- {
-  "t": "2026-12-19T00:36:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-19T00:37:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT OBTENIR LA GRÂCE DE DIEU ?  » écarté (durée 31 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:37:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU AS PEUR QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:37:29+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » (28 s, 4 corrections écartées)"
- },
- {
-  "t": "2026-12-19T00:37:31+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 4 fiche(s) en 35 min · IA : openai/gpt-oss-120b ×21 (1 s), openai/gpt-oss-20b ×18 (1 s), qwen/qwen3.8-27b ×11 (1 s), gemini-flash-lite-latest ×9 (1 s)"
- },
- {
-  "t": "2026-12-19T00:40:10+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » monté (41 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T00:40:27+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0054 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0046 à 09:00"
- },
- {
-  "t": "2026-12-19T00:42:12+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0055 « Pourquoi ne peux‑tu pas servir Jésus ? » monté (26 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T00:44:28+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0056 « POURQUOI NOUS PORTONS DES FARDES ? » monté (32 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T00:46:32+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0057 « COMMENT DÉCANTER LES BLOCAGES DE TA FAMILLE ? » monté (28 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T00:48:04+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-19T00:48:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-19T00:48:06+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-19T00:48:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-19T00:48:08+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
@@ -1498,5 +1423,80 @@
   "t": "2026-12-20T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-20T17:54:04+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-20T17:54:09+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-20T17:54:10+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-20T17:54:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-20T17:54:13+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-20T17:54:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT À DIEU ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:54:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:54:33+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-20T17:54:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TON *FOYER* ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:54:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LE PASSÉ DESTRUIT TON COUPLE ? » écarté (durée 82 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:54:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi as-tu peur de la persécution ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:54:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment surmonter la trahison ? » écarté (durée 12 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:55:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T17:55:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI T'FAIT COURIR ? » écarté par la relecture : Le texte contient encore plusieurs erreurs de transcription graves dans les corrections (« tes fils de l'enfoir », « paris pour les evangeliser », « destination fou ») qui déforment complètement le propos du pasteur. De plus, il manque la référence biblique exacte pour la citation implicite de Proverbes 29:18 (« quand il n'y a pas de vision, le peuple est sans frein »)."
+ },
+ {
+  "t": "2026-12-20T17:55:35+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (26 s, 4 corrections écartées)"
  }
 ]
