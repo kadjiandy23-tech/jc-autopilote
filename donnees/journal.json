@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-18T13:53:07+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0052 « Pourquoi sommes-nous créés? » (31 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-18T13:53:44+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T13:54:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « REMERCIER CHAQUE JOUR ! » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T13:55:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT L'IMPUDICITÉ DÉTRUIT‑ELLE VOTRE VIE ? » écarté par la relecture : Le texte contient plusieurs erreurs de transcription (orthographe, ponctuation, syntaxe) et des phrases incomplètes ou incohérentes. Il ne respecte pas les exigences de sens complet et de clarté, et certaines formulations ne sont pas conformes à la charte éditoriale."
- },
- {
-  "t": "2026-12-18T13:57:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu es au-dessus de tout ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T13:57:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI L'OBÉISSANCE PRÉVAUT ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T14:02:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI J'AI DES PROBLÈMES DANS MON CŒUR ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:02:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ON DIT NON ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T14:04:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI PANICER SANS ARGENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:11:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LIBÉRER LA PUISSANCE FAMILIALE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:11:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUE TON CŒUR DOIT FAIRE ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:11:32+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T14:13:40+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0053 « COMMENT VALORISER SA FAMILLE ? » (24 s, 7 corrections écartées)"
- },
- {
-  "t": "2026-12-18T14:13:42+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 42 min · IA : openai/gpt-oss-20b ×22 (1 s), openai/gpt-oss-120b ×19 (2 s), gemini-flash-lite-latest ×11 (3 s), qwen/qwen3.8-27b ×4 (1 s)"
- },
- {
   "t": "2026-12-18T14:15:05+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0052 : montage refusé (contrôle algorithme : image figée 9 s sur 31 s)"
@@ -1498,5 +1428,75 @@
   "t": "2026-12-20T00:11:53+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » (25 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-20T00:12:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE TOUTES CES LIMITATIONS ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:12:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DIEU REGARDE TON COEUR ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:12:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:12:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:12:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU PANIQUES QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:12:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:12:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUE TON CÂUR DOIT FAIRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:12:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:13:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TES PROJETS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:13:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU TRISTE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:13:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU HONORLES TON DIEU ? » écarté par la relecture : Le texte extrait contient des phrases décousues, des erreurs de transcription majeures sur des termes bibliques ('Khabad' au lieu de 'kavod') et des ruptures syntaxiques qui empêchent d'avoir un sens pleinement clair et autonome pour un Reel de 30-60 secondes."
+ },
+ {
+  "t": "2026-12-20T00:13:30+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-20T00:13:30+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 8 min · IA : gemini-flash-lite-latest ×50 (1 s)"
+ },
+ {
+  "t": "2026-12-20T00:15:42+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » monté (25 s) et mis en ligne"
  }
 ]
