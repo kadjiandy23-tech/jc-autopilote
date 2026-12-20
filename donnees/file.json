@@ -5505,7 +5505,7 @@
  {
   "id": "JC-AUTO-0046",
   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus restaure l'âme brisée ✨",
   "commentaire": "Comment votre quotidien change-t-il quand vous laissez Jésus guérir vos peines? Suivez-nous pour plus de réflexions spirituelles.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -5514,7 +5514,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 96.3,
-  "v": 5,
+  "v": 6,
   "ouvre_question": false,
   "notation": {
    "moyenne": 7.1,
@@ -5534,7 +5534,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-20T00:01:04+00:00",
+  "statut_le": "2026-12-20T15:00:03+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0046_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@9f7641d82889f697cc8ab4b077609d69c77c785e/JC-AUTO-0046_apercu.mp4",
@@ -5685,7 +5685,9 @@
   "creneau": "2026-12-20T15:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-4304771516851009520",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-20T15:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0047",

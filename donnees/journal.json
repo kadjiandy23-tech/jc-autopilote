@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:36:41+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-19T00:36:50+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TU VALORISES DIEU AU QUOTIDIEN ? » écarté par la relecture : Le texte contient des formulations familières ou inadaptées ('en live') et des tournures orales décousues qui nuisent à la clarté exigée par la charte pour un Reel à fort impact."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T14:33:14+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0064 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0038 à 18:00"
+ },
+ {
+  "t": "2026-12-20T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]
