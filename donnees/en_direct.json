@@ -3,121 +3,16 @@
   "debut": "2026-12-20T17:00:12+00:00",
   "fin_prevue": "2026-12-20T22:30:12+00:00"
  },
- "travaux": [
-  {
-   "id": 50659352419,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-20T17:52:18Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/50659352419",
-   "etape": "Montage des vidéos",
-   "n": 8,
-   "total": 13,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:52:27Z",
-     "fin": "2026-12-20T17:52:28Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:52:28Z",
-     "fin": "2026-12-20T17:52:30Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:52:30Z",
-     "fin": "2026-12-20T17:52:44Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:52:44Z",
-     "fin": "2026-12-20T17:52:58Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:52:58Z",
-     "fin": "2026-12-20T17:53:45Z"
-    },
-    {
-     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:53:45Z",
-     "fin": "2026-12-20T17:53:45Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:53:45Z",
-     "fin": "2026-12-20T17:54:13Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-20T17:54:13Z",
-     "fin": "2026-12-20T17:59:08Z"
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-20T17:59:08Z",
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-20T17:59:08Z"
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 0,
   "programmees": 0,
   "pretes": 10,
-  "en_montage": 1,
+  "en_montage": 0,
   "conformes": 0,
   "besoin": 8
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-20T00:00:00+00:00",
- "maj": "2026-12-20T18:02:16+00:00"
+ "maj": "2026-12-20T18:03:18+00:00"
 }
