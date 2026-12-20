@@ -110,18 +110,14 @@
   }
  ],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 9,
   "en_montage": 2,
-  "conformes": 1,
-  "besoin": 9
+  "conformes": 0,
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0064",
-  "titre": "COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ?",
-  "creneau": "2026-12-20T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-20T00:00:00+00:00",
- "maj": "2026-12-20T17:59:43+00:00"
+ "maj": "2026-12-20T18:00:09+00:00"
 }
