@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:50:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT AVANCER DANS LA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:50:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
- },
- {
-  "t": "2026-12-19T00:52:25+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-19T00:52:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RENVERSER LES FORTERESSES ? » écarté (durée 46 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-19T00:53:02+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? » écarté par la relecture : Le texte contient une fin abrupte ('Lorsque Abel a amené une offrande qui lui a fait plaisir.'), une coupure au milieu d'une idée, et un 'Amen' superflu qui contrevient aux règles de la page. Le sens global est également décousu par les sauts de transcription."
@@ -1498,5 +1478,25 @@
   "t": "2026-12-20T23:30:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-20T23:31:15+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 21 Reels mesurés, médiane 456, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-20T23:31:17+00:00",
+  "niveau": "info",
+  "message": "Rapport hebdomadaire écrit et envoyé"
+ },
+ {
+  "t": "2026-12-20T23:31:17+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 352 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-20T23:31:17+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 93 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

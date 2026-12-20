@@ -193,5 +193,200 @@
    "4. Adopter la légende sous forme de question sur une situation vécue (moyenne de 0.19) et abandonner les mini-histoires qui atteignent une moyenne négative de -0.84.",
    "5. Appliquer un contrôle qualité strict pour éradiquer les 66 erreurs d'extraits trop courts ou mal retranscrits, en s'assurant d'avoir au moins 4 phrases fortes et percutantes dès l'introduction sans mots faibles."
   ]
+ },
+ {
+  "semaine_du": "2026-12-14",
+  "au": "2026-12-20",
+  "reels_publies": 25,
+  "vues_totales": 4877,
+  "meilleurs": [
+   {
+    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
+    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
+    "score": 1004,
+    "etiquettes": {
+     "theme": "argent",
+     "accroche": "question directe",
+     "duree": "courte (30-45 s)",
+     "legende": "question sur une situation vécue",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
+    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
+    "score": 893,
+    "etiquettes": {
+     "accroche": "émotion (phrase qui touche le cœur)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "mini-histoire",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+    "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+    "score": 745,
+    "etiquettes": {
+     "theme": "discipline",
+     "accroche": "phrase-choc du pasteur",
+     "duree": "courte (30-45 s)",
+     "legende": "mini-histoire",
+     "format_visuel": "plein écran"
+    }
+   }
+  ],
+  "gagnants": [],
+  "experiences": {
+   "theme": [
+    {
+     "option": "travail",
+     "essais": 1,
+     "moyenne": 0.49,
+     "statut": "en test"
+    },
+    {
+     "option": "argent",
+     "essais": 2,
+     "moyenne": 0.44,
+     "statut": "en test"
+    },
+    {
+     "option": "découragement",
+     "essais": 1,
+     "moyenne": 0.16,
+     "statut": "en test"
+    },
+    {
+     "option": "pardon",
+     "essais": 1,
+     "moyenne": -0.07,
+     "statut": "en test"
+    },
+    {
+     "option": "couple et pureté",
+     "essais": 1,
+     "moyenne": -0.1,
+     "statut": "en test"
+    },
+    {
+     "option": "identité en Christ",
+     "essais": 1,
+     "moyenne": -0.14,
+     "statut": "en test"
+    },
+    {
+     "option": "discipline",
+     "essais": 2,
+     "moyenne": -2.05,
+     "statut": "en test"
+    },
+    {
+     "option": "famille",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    },
+    {
+     "option": "peur",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    },
+    {
+     "option": "prière",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "accroche": [
+    {
+     "option": "question directe",
+     "essais": 3,
+     "moyenne": 0.36,
+     "statut": "mesuré"
+    },
+    {
+     "option": "émotion (phrase qui touche le cœur)",
+     "essais": 3,
+     "moyenne": 0.28,
+     "statut": "mesuré"
+    },
+    {
+     "option": "promesse (écoute jusqu'au bout)",
+     "essais": 1,
+     "moyenne": 0.11,
+     "statut": "en test"
+    },
+    {
+     "option": "phrase-choc du pasteur",
+     "essais": 3,
+     "moyenne": -1.41,
+     "statut": "mesuré"
+    }
+   ],
+   "duree": [
+    {
+     "option": "moyenne (45-60 s)",
+     "essais": 2,
+     "moyenne": 0.33,
+     "statut": "en test"
+    },
+    {
+     "option": "courte (30-45 s)",
+     "essais": 10,
+     "moyenne": -0.39,
+     "statut": "mesuré"
+    },
+    {
+     "option": "longue (60-80 s)",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "legende": [
+    {
+     "option": "question sur une situation vécue",
+     "essais": 5,
+     "moyenne": 0.19,
+     "statut": "mesuré"
+    },
+    {
+     "option": "affirmation forte",
+     "essais": 1,
+     "moyenne": -0.14,
+     "statut": "en test"
+    },
+    {
+     "option": "mini-histoire",
+     "essais": 5,
+     "moyenne": -0.57,
+     "statut": "mesuré"
+    }
+   ],
+   "format_visuel": [
+    {
+     "option": "cadre rouge",
+     "essais": 3,
+     "moyenne": 0.07,
+     "statut": "mesuré"
+    },
+    {
+     "option": "plein écran",
+     "essais": 13,
+     "moyenne": -0.38,
+     "statut": "mesuré"
+    }
+   ]
+  },
+  "decisions": [
+   "Thèmes : Concentrer les 5 prochains tournages sur le travail et l'argent (moyennes respectives de 0.49 et 0.44), en abandonnant temporairement la discipline (-2.05).",
+   "Angles : Privilégier systématiquement l'angle de la situation vécue, la légende 'question sur une situation vécue' affichant une moyenne positive de 0.19 face au -0.57 des mini-histoires.",
+   "Accroches : Utiliser exclusivement la 'question directe' (moyenne de 0.36 sur 3 essais) au détriment de la 'phrase-choc du pasteur' qui s'effondre à -1.41.",
+   "Durées : Allonger les formats pour viser la tranche moyenne de 45 à 60 secondes (moyenne à 0.33) et proscrire les extraits de moins de 20 secondes (responsables de 79 erreurs récentes).",
+   "Légendes et structure : Exiger un minimum de 4 phrases fortes par script et un lien explicite à Jésus dès le début, tout en évitant les mots de liaison faibles en attaque de phrase (source de 42 erreurs combinées)."
+  ]
  }
 ]

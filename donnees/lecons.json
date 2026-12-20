@@ -1,9 +1,15 @@
 {
  "date": "2026-12-20",
- "mediane_14j": 509,
+ "mediane_14j": 456,
  "gagnants": [],
  "experiences": {
   "theme": [
+   {
+    "option": "travail",
+    "essais": 1,
+    "moyenne": 0.49,
+    "statut": "en test"
+   },
    {
     "option": "argent",
     "essais": 2,
@@ -41,12 +47,6 @@
     "statut": "en test"
    },
    {
-    "option": "travail",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
-   },
-   {
     "option": "famille",
     "essais": 0,
     "moyenne": null,
@@ -68,9 +68,9 @@
   "accroche": [
    {
     "option": "question directe",
-    "essais": 2,
-    "moyenne": 0.3,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": 0.36,
+    "statut": "mesuré"
    },
    {
     "option": "émotion (phrase qui touche le cœur)",
@@ -100,8 +100,8 @@
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 8,
-    "moyenne": -0.4,
+    "essais": 10,
+    "moyenne": -0.39,
     "statut": "mesuré"
    },
    {
@@ -126,8 +126,8 @@
    },
    {
     "option": "mini-histoire",
-    "essais": 4,
-    "moyenne": -0.84,
+    "essais": 5,
+    "moyenne": -0.57,
     "statut": "mesuré"
    }
   ],
@@ -140,8 +140,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 9,
-    "moyenne": -0.4,
+    "essais": 13,
+    "moyenne": -0.38,
     "statut": "mesuré"
    }
   ]
@@ -150,7 +150,7 @@
   {
    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
-   "score": 987,
+   "score": 1004,
    "etiquettes": {
     "theme": "argent",
     "accroche": "question directe",
@@ -162,7 +162,7 @@
   {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 887,
+   "score": 893,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -173,7 +173,7 @@
   {
    "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
    "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
-   "score": 724,
+   "score": 745,
    "etiquettes": {
     "theme": "discipline",
     "accroche": "phrase-choc du pasteur",
@@ -185,7 +185,7 @@
   {
    "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
    "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
-   "score": 614,
+   "score": 743,
    "etiquettes": {
     "theme": "travail",
     "accroche": "question directe",
@@ -197,7 +197,7 @@
   {
    "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
    "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
-   "score": 599,
+   "score": 601,
    "etiquettes": {
     "theme": "découragement",
     "duree": "courte (30-45 s)",
@@ -208,22 +208,6 @@
  ],
  "moins_bons": [
   {
-   "titre": "Comment protéger nos enfants ?",
-   "legende": "Jésus nous montre le chemin de la protection familiale 🙏",
-   "score": 322,
-   "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "Pourquoi l'honneur compte?",
-   "legende": "Jésus nous guide vers l'honneur sincère ✝️",
-   "score": 306,
-   "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
    "titre": "Pourquoi l'honneur ne doit pas être compromis?",
    "legende": "L'honneur reflète l'amour de Jésus ❤️",
    "score": 199,
@@ -232,15 +216,34 @@
    }
   },
   {
+   "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
+   "legende": "Les soucis vous écrasent? Jésus vous donne vraie identité 🙏 #identité",
+   "score": 191,
+   "etiquettes": {
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "Pourquoi ne pas rester prisonnier ?",
+   "legende": "Jésus libère nos âmes 🌟",
+   "score": 168,
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   }
+  },
+  {
    "titre": "Mets Dieu au centre",
    "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 144,
+   "score": 148,
    "etiquettes": {}
   },
   {
    "titre": "Comment Dieu guide votre famille ?",
    "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
-   "score": 131,
+   "score": 135,
    "etiquettes": {
     "duree": "courte (30-45 s)",
     "format_visuel": "plein écran"
@@ -248,10 +251,10 @@
   }
  ],
  "conseils": [
-  "1. Miser en priorité sur le thème de l'argent ou du découragement, qui affichent respectivement 0.44 et 0.16 de moyenne, pour maximiser l'intérêt immédiat.",
-  "2. Privilégier systématiquement une durée moyenne de 45 à 60 secondes, seule option testée affichant un score positif de 0.33, contrairement aux formats trop courts.",
-  "3. Utiliser exclusivement l'accroche par 'question directe' ou 'émotion', ces options obtenant les meilleures moyennes (0.3 et 0.28), tout en proscrivant les phrases-chocs de pasteurs qui plombent les scores à -1.41.",
-  "4. Adopter la légende sous forme de question sur une situation vécue (moyenne de 0.19) et abandonner les mini-histoires qui atteignent une moyenne négative de -0.84.",
-  "5. Appliquer un contrôle qualité strict pour éradiquer les 66 erreurs d'extraits trop courts ou mal retranscrits, en s'assurant d'avoir au moins 4 phrases fortes et percutantes dès l'introduction sans mots faibles."
+  "Thèmes : Concentrer les 5 prochains tournages sur le travail et l'argent (moyennes respectives de 0.49 et 0.44), en abandonnant temporairement la discipline (-2.05).",
+  "Angles : Privilégier systématiquement l'angle de la situation vécue, la légende 'question sur une situation vécue' affichant une moyenne positive de 0.19 face au -0.57 des mini-histoires.",
+  "Accroches : Utiliser exclusivement la 'question directe' (moyenne de 0.36 sur 3 essais) au détriment de la 'phrase-choc du pasteur' qui s'effondre à -1.41.",
+  "Durées : Allonger les formats pour viser la tranche moyenne de 45 à 60 secondes (moyenne à 0.33) et proscrire les extraits de moins de 20 secondes (responsables de 79 erreurs récentes).",
+  "Légendes et structure : Exiger un minimum de 4 phrases fortes par script et un lien explicite à Jésus dès le début, tout en évitant les mots de liaison faibles en attaque de phrase (source de 42 erreurs combinées)."
  ]
 }
