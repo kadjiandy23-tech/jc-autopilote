@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:50:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « IL N'ÉCHOUE JAMAIS ! » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-19T00:50:08+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT BRISER LA PEUR DANS LE COUPLE ? » écarté par la relecture : Le texte extrait présente des incohérences syntaxiques et sémantiques importantes (« Comment cesser d'en vouloir à ma mère? Aujourd'hui j'ai peur d'envisager le remariage. car Elle a peur de se remettre dans le mariage ») qui nuisent au sens complet exigé par la charte. De plus, la transition vers la notion d'Amalek manque de clarté contextuelle dans cet extrait isolé pour un public de jeunes adultes non avertis."
@@ -1498,5 +1493,15 @@
   "t": "2026-12-20T18:03:18+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-20T23:06:56+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 352 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-20T23:07:02+00:00",
+  "niveau": "info",
+  "message": "Metricool : 21 Reels Facebook, 8 Reels Instagram, 2 vidéos de Sanogo nouvelles (dont 1 clips), 352 publications de 4 pages concurrentes, notre page : 21173 abonnés"
  }
 ]
