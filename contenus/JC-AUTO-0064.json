@@ -1,0 +1,130 @@
+{
+ "id": "JC-AUTO-0064",
+ "format": "extrait_avatar",
+ "titre": "COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   3639.42,
+   3645.1
+  ],
+  [
+   3292.1,
+   3298.83
+  ],
+  [
+   3299.09,
+   3301.39
+  ],
+  [
+   3301.85,
+   3305.25
+  ],
+  [
+   3305.73,
+   3310.55
+  ],
+  [
+   3310.55,
+   3314.8
+  ],
+  [
+   3315.37,
+   3324.76
+  ]
+ ],
+ "texte_ouverture": "Quand Dieu te révèle le *Rocher*",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "espoir",
+ "legende": "Jésus est ce Rocher qui étanche ta soif. 🕊️",
+ "commentaire": "Face aux épreuves du travail ou de la famille, quelle est ta véritable source d'appui ? Dis-le-nous en commentaire et abonne-toi pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "c'est ce même rocher que jacob a rencontré",
+   "C'est ce même rocher que Jacob a rencontré"
+  ],
+  [
+   "et le ciel, il a vu le ciel ouvert",
+   "et il a vu le ciel ouvert"
+  ],
+  [
+   "et les anges ont monté et descendent",
+   "et les anges montaient et descendaient"
+  ],
+  [
+   "sur le fils de dieu",
+   "sur le Fils de Dieu"
+  ],
+  [
+   "Lorsque Pierre a dit à Jésus a demandé, qui dites-vous que je suis ?",
+   "Lorsque Pierre a demandé à Jésus : « Qui dites‑vous que je suis ? »"
+  ],
+  [
+   "Qui C'est ce même rocher que Jacob a rencontré sur lequel il s'est couché. et il a vu le ciel ouvert et les anges montaient et descendaient sur le Fils de Dieu",
+   "C’est le même rocher que Jacob a rencontré, sur lequel il s’est couché, et il a vu le ciel ouvert, les anges qui montaient et descendaient sur le Fils de Dieu"
+  ],
+  [
+   "Lorsque nous voyons le rocher, nos soifs divers sont étanchés.",
+   "Lorsque nous voyons le rocher, nos diverses soifs sont étanchées."
+  ],
+  [
+   "Lorsque nous avons la révélation du rocher, aucune forme d'adversité de l'ennemi n'arrive à nous vaincre.",
+   "Lorsque nous avons la révélation du rocher, aucune forme d’adversité de l’ennemi ne peut nous vaincre."
+  ]
+ ],
+ "texte_final": "Lorsque Pierre a demandé à Jésus : « Qui dites‑vous que je suis ? » C’est le même rocher que Jacob a rencontré, sur lequel il s’est couché, et il a vu le ciel ouvert, les anges qui montaient et descendaient sur le Fils de Dieu Quand Dieu nous révèle le rocher, le ciel est ouvert. Lorsque nous voyons le rocher, nos diverses soifs sont étanchées. Lorsque nous avons la révélation du rocher, aucune forme d’adversité de l’ennemi ne peut nous vaincre. Merci, Seigneur, pour la révélation du Christ.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Lorsque Pierre a demandé à Jésus : « Qui dites‑vous que je suis ? » (14 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "37 s, 2.4 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 14 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.0,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
