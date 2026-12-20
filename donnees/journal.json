@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:49:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-19T00:50:00+00:00",
   "niveau": "info",
   "message": "Extrait « IL N'ÉCHOUE JAMAIS ! » écarté (durée 21 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T18:01:34+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » monté (26 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-20T18:03:02+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0066 : montage refusé (contrôle algorithme : image figée 9 s sur 25 s)"
  }
 ]

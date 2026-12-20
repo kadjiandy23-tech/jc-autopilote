@@ -8466,7 +8466,7 @@
  {
   "id": "JC-AUTO-0066",
   "titre": "MON TRAVAIL A-T-IL DU SENS ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Est-ce que tu te sens vide malgré ton travail ? Jésus donne un sens à ta vie. ✝️",
   "commentaire": "Le travail est important, mais sans Jésus, il manque l'essentiel. Qu'est-ce qui te motive chaque matin ? Dis-le-nous en commentaire et abonne-toi pour plus de force au quotidien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -8479,7 +8479,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2024.3,
-  "v": 1,
+  "v": 2,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.8,
@@ -8499,6 +8499,7 @@
     "Débit lent (1.6 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-20T17:59:07+00:00"
+  "statut_le": "2026-12-20T18:03:02+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 9 s sur 25 s"
  }
 ]
