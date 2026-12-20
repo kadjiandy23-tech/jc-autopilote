@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 3,
-  "programmees": 3,
+  "creneaux_restants": 2,
+  "programmees": 2,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 1,
-  "besoin": 11
+  "conformes": 0,
+  "besoin": 10
  },
  "prochaine": {
-  "id": "JC-AUTO-0062",
-  "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
-  "creneau": "2026-12-20T12:00:00+00:00"
+  "id": "JC-AUTO-0046",
+  "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+  "creneau": "2026-12-20T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-20T00:00:00+00:00",
- "maj": "2026-12-20T11:56:10+00:00"
+ "maj": "2026-12-20T12:00:12+00:00"
 }
