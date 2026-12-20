@@ -7541,7 +7541,7 @@
  {
   "id": "JC-AUTO-0061",
   "titre": "QU'EST-CE QUI PREND TON COEUR ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
   "commentaire": "Les occupations de la vie et les soucis peuvent étouffer notre marche avec Jésus. Quel fardeau choisis-tu de déposer à Ses pieds aujourd'hui ? Suivez la Page pour nourrir votre foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -7554,7 +7554,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1035.1,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.7,
@@ -7575,7 +7575,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-20T00:15:47+00:00",
+  "statut_le": "2026-12-20T09:00:03+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0061_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@b4fa0e1d9a4e37c47736de97379d76fb557d2266/JC-AUTO-0061_apercu.mp4",
@@ -7723,7 +7723,9 @@
    "le": "2026-12-20T00:15:42+00:00"
   },
   "prevision": -0.211,
-  "creneau": "2026-12-20T09:00:00+00:00"
+  "creneau": "2026-12-20T09:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-20T09:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0062",
