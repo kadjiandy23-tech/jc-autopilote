@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:48:46+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0056 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
- },
- {
   "t": "2026-12-19T00:49:01+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T17:59:07+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0066 « MON TRAVAIL A-T-IL DU SENS ? » (25 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-20T18:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0064 « COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
