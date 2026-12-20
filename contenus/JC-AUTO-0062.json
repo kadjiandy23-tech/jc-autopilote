@@ -1,0 +1,121 @@
+{
+ "id": "JC-AUTO-0062",
+ "format": "extrait_avatar",
+ "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
+ "source": "sources_externes/auto/ooUTkou2O0E.mp4",
+ "source_id": "ooUTkou2O0E",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   290.54,
+   295.06
+  ],
+  [
+   525.84,
+   528.24
+  ],
+  [
+   513.66,
+   518.84
+  ],
+  [
+   530.48,
+   539.8
+  ],
+  [
+   543.74,
+   550.0
+  ],
+  [
+   558.12,
+   561.32
+  ]
+ ],
+ "texte_ouverture": "Blessé par ton *père* ?",
+ "mots": "donnees/transcriptions/ooUTkou2O0E.json",
+ "ambiance": "espoir",
+ "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
+ "commentaire": "Nos parents terrestres ont des limites, mais notre Père céleste offre un amour parfait et une guérison totale en Jésus. Qu'est-ce qui pèse encore dans ton histoire aujourd'hui ? Suivez notre Page pour grandir ensemble dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "père Thérèse",
+   "père terreste"
+  ],
+  [
+   "qui nous lance Thérèse",
+   "qui nous l'a transmise"
+  ],
+  [
+   "c'est à toi qui appartient, au siècle des siècles, le reine.",
+   "c'est à toi qu'appartient, aux siècles des siècles, le règne."
+  ],
+  [
+   "père terreste",
+   "père terrestre"
+  ],
+  [
+   "car c'est à toi qu'elle partait au siècle siècle.",
+   "car c'est à toi qu'appartient le règne aux siècles des siècles."
+  ]
+ ],
+ "texte_final": "'est pourquoi il dit, car c'est à toi qu'appartient, aux siècles des siècles, le règne. veut dire que tu as une puissance que tu as dans ton père. tu es fâché à cause de ton père terrestre ça crée dans ta vie une limitation. Donc tu vas dire, seigneur, délivre-moi de la colère, délivre-moi de toutes ces choses, car c'est à toi qu'appartient le règne aux siècles des siècles. Donc tu veux dire que la paternité t'appartient. Délivre-moi de ce lien qui nous l'a transmise car l'enfantement t'appartient. Car l'enfantement appartient à mon père.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « 'est pourquoi il dit, car c'est à toi qu'appartient, aux siècles des siècles, le règne. » (15 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "1 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "31 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×3.07 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.2,
+  "faiblesses": [
+   "Première phrase longue (15 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

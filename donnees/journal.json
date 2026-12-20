@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:30:27+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T14:30:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT ADORER EN TOUTE HUMILITÉ ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-18T14:30:51+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T14:32:20+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2452228395585949 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-18T14:34:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES PRISONS DE LA VIE ? » écarté (durée 27 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:34:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CHANGER TON ATMOSPHÈRE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:34:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST‑CE QUE C’EST IMPORTANT POUR MOI ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:38:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VOIS TES PORTES FERMÉES ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:38:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT OBTENIR LA GRÂCE DE DIEU ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:38:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SURMONTER LE DÉCOURAGEMENT ? » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:40:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI AS-TU PEUR QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-18T14:40:41+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI ES-TU ENCORE BLOQUÉ PAR TON PASSÉ ? » écarté par la relecture : Le texte aborde la question des 'liens d'hérédité' et de 'blocages' liés au 'sang terrestre', ce qui frôle les thématiques de délivrance et de rupture de liens familiaux occultes, contraires aux règles éditoriales ('passages de délivrance, prophéties ou déclarations' interdits). De plus, la transcription originale est extrêmement hachée, incomplète et confuse."
@@ -1498,5 +1443,60 @@
   "t": "2026-12-20T00:29:20+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0061 « COMMENT CONNAÎTRE DIEU VRAIMENT ? » (29 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-20T00:31:30+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T00:32:47+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2452228395585949 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T00:32:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA PRISON DE LA TRISTESSE ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:33:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:33:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:34:07+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RESTER CALME DANS LA TEMPÊTE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:34:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:34:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est ton assurance ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:34:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:35:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LIMITES-TU DIEU DANS TA VIE ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:37:38+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » (31 s, 1 corrections écartées)"
  }
 ]
