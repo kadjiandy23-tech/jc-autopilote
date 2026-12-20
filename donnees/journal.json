@@ -1,105 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:18:02+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-18T14:19:03+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-18T14:19:08+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-18T14:19:10+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-18T14:19:12+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-18T14:19:12+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-18T14:19:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté par la relecture : L'extrait présente des incohérences de transcription et un enchaînement de phrases décousu qui nuit au sens complet exigé par la charte pour un Reel de qualité."
- },
- {
-  "t": "2026-12-18T14:22:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:22:07+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ? MAHDIENS ATTACHE VOTRE TRAVAIL ! » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:22:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu as peur de la trahison ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:22:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter le combat spirituel ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:22:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LE VOLEUR ? » écarté (durée 52 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:22:38+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté par la relecture : Le texte contient des erreurs de transcription grossières et une formulation ('fils de l'enfoir') inappropriée pour une page chrétienne, malgré la correction orthographique."
- },
- {
-  "t": "2026-12-18T14:24:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi ton entourage ne te soutient pas ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:24:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment surmonter le découragement ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:25:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » écarté (durée 44 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:25:59+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RESTER *FIXÉ* SUR JÉSUS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-18T14:28:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE FAIRE L'HONNEUR EN SURFACE ! » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-18T14:28:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VIVRE L'HONNEUR AVEC JÉSUS ? » écarté : phrase 4 commence par un mot faible"
- },
- {
-  "t": "2026-12-18T14:29:01+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-18T14:30:27+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1398,105 @@
   "t": "2026-12-20T00:15:50+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-20T00:21:36+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : D’OÙ VIENS CETTE FORCE CACHÉE QUI COMBAT TA RÉUSSITE ?"
+ },
+ {
+  "t": "2026-12-20T00:21:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:21:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DIEU VEUT TE VOIR VIVRE ! » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:21:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:21:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PROTÉGER LE FRUIT DE TON TRAVAIL ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:22:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PROJETS ÉCHOUENT ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:22:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS ? » écarté par la relecture : Le texte contient des allusions à une force maléfique sortant de la maison paternelle avec violence, ce qui se rapproche des thématiques de délivrance et de combat spirituel agressif non autorisées par la charte pour les Reels (interdiction des passages de délivrance et de guerre spirituelle agressive)."
+ },
+ {
+  "t": "2026-12-20T00:22:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi traverses-tu cette trahison ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:22:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « Es-tu prêt à porter ta croix avec Jésus ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:22:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA PAIX ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:22:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : Le texte original comporte des erreurs de transcription majeures qui altèrent le sens (injures ou non-sens comme 'fils de l'enfoir', 'destination fou', 'tu es tout noir'), et le passage fait référence à des notions approximatives par rapport au texte biblique sur la vision. Il nécessite une correction et un filtrage plus strict avant publication."
+ },
+ {
+  "t": "2026-12-20T00:25:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PRIÈRES RESTENT ÉGOÏSTES ? » écarté par la relecture : L'extrait démarre sur une phrase tronquée au milieu ('comment tu aimes Dieu et de comment...'), ce qui viole la règle du sens complet. De plus, plusieurs fautes de transcription créent des contresens absurdes ('commence par tuer', 'fais-moi ta porte') et la chute ('Dis merci à Dieu...') est une exhortation d'ambiance d'église sans conclusion forte en écho au thème de l'altruisme."
+ },
+ {
+  "t": "2026-12-20T00:25:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉBLOQUER TA DESTINÉE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-20T00:26:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « IL NE M'A JAMAIS LAISSÉ TOMBER ! » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:26:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE SOUVENIR DES BIENFAITS DE DIEU ? » écarté par la relecture : Le sujet aborde la notion de détection de \"victime d'abus très profonds\", ce qui touche à la psychologie traumatique, au découragement ou à des blessures profondes, mais sans développement suffisant sur Jésus et la foi au quotidien dans l'extrait fourni. De plus, la transition vers les psaumes de David est abrupte et manque d'un sens complètement ancré dans l'enseignement pratique attendu pour les jeunes adultes selon la ligne éditoriale."
+ },
+ {
+  "t": "2026-12-20T00:26:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TENIR DANS LES LARMES ? » écarté par la relecture : Le texte contient des annonces pratiques et locales (repas du Seigneur à 15 heures ici) ainsi que des phrases décousues et non reformulées issues d'une mauvaise transcription, ce qui ne respecte pas les critères d'un message court à sens universel et complet pour un Reel."
+ },
+ {
+  "t": "2026-12-20T00:27:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU EN TOUTE VÉRITÉ ? » écarté (durée 27 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:28:38+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-20T00:29:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE LA VRAIE VOIX ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-20T00:29:20+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0061 « COMMENT CONNAÎTRE DIEU VRAIMENT ? » (29 s, 1 corrections écartées)"
  }
 ]

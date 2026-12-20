@@ -1,48 +1,60 @@
 {
  "id": "JC-AUTO-0061",
  "format": "extrait_avatar",
- "titre": "QU'EST-CE QUI PREND TON COEUR ?",
- "source": "sources_externes/auto/fb_2452228395585949.mp4",
- "source_id": "fb_2452228395585949",
+ "titre": "COMMENT CONNAÎTRE DIEU VRAIMENT ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
  "structure": "paroles fortes",
  "segments": [
   [
-   1077.04,
-   1082.88
+   4912.45,
+   4915.77
   ],
   [
-   1035.06,
-   1040.58
+   1693.71,
+   1698.3
   ],
   [
-   1043.66,
-   1051.39
+   1699.0,
+   1702.14
   ],
   [
-   1051.73,
-   1057.32
+   1702.14,
+   1705.2
+  ],
+  [
+   1705.72,
+   1709.32
+  ],
+  [
+   1709.62,
+   1717.96
+  ],
+  [
+   1718.86,
+   1722.03
   ]
  ],
- "texte_ouverture": "Qu'est-ce qui prend ton *cœur* ?",
- "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "texte_ouverture": "Comment faire plaisir à *Dieu* ?",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
  "ambiance": "solennel",
- "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
- "commentaire": "Les occupations de la vie et les soucis peuvent étouffer notre marche avec Jésus. Quel fardeau choisis-tu de déposer à Ses pieds aujourd'hui ? Suivez la Page pour nourrir votre foi.",
+ "legende": "Apprends à connaître Jésus pour toucher son cœur aujourd'hui. 🙏",
+ "commentaire": "Connaître Dieu change notre manière de vivre et d'agir au quotidien. Qu'est-ce que tu fais aujourd'hui pour honorer Jésus ? Abonne-toi pour grandir dans ta foi.",
  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
  "corrections": [
   [
-   "La pote au poil décrit ici deux éléments",
-   "L'apôtre Paul décrit ici deux éléments"
+   "Tu ne peux pas faire véritablement plaisir à quelqu'un si tu ne le connais pas. Si tu ne le connais pas, tu ne feras pas souvent plaisir.",
+   "Tu ne peux pas faire véritablement plaisir à quelqu'un si tu ne le connais pas. Si tu ne le connais pas, tu ne feras pas souvent plaisir."
   ],
   [
-   "C'est pas forcément le péché.",
-   "Ce n'est pas forcément le péché."
+   "Mais lorsque Dieu est touché, quand tu fais monter des choses qui touchent son cœur. Amen. Lorsque Abel a amené nos francs qui lui a fait plaisir.",
+   "Mais lorsque Dieu est touché, quand tu fais monter des choses qui touchent son cœur. Lorsque Abel a amené une offrande qui lui a fait plaisir."
   ]
  ],
- "texte_final": "Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esprit qu'on est plus... au qui peuvent nous empêcher de servir efficacement le Seigneur. Il cite le fardeau et puis le péché.'est pas forcément le péché. Ce n'est pas forcément le péché. Mais c'est des choses qui prennent nos cœurs. Ce sont des choses qui prennent nos âmes. Souvent, ce sont les occupations de la vie. Souvent, ce sont les soucis. C'est un ensemble de choses qui empêchent les personnes de se déployer véritablement dans le royaume de Dieu.",
+ "texte_final": "Comment Dieu veut que tu sois dans les affaires que tu... Tu ne peux pas faire véritablement plaisir à quelqu'un si tu ne le connais pas. Si tu ne le connais pas, tu ne feras pas souvent plaisir. Même le jour où tu allais lui faire plaisir, ce serait un coup par hasard. Et tu ne sais pas vraiment qu'est-ce que tu as fait et puis ça a touché. Mais lorsque Dieu est touché, quand tu fais monter des choses qui touchent son cœur. Lorsque Abel a amené une offrande qui lui a fait plaisir.",
  "etiquettes": {
-  "theme": "travail",
-  "accroche": "promesse (écoute jusqu'au bout)",
+  "theme": "identité en Christ",
+  "accroche": "émotion (phrase qui touche le cœur)",
   "duree": "courte (30-45 s)",
   "legende": "affirmation forte",
   "format_visuel": "plein écran"
@@ -51,20 +63,20 @@
  "notation": {
   "notes": {
    "accroche": {
-    "note": 3,
-    "justification": "1re phrase : « Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esp » (19 mots)"
+    "note": 8,
+    "justification": "1re phrase : « Comment Dieu veut que tu sois dans les affaires que tu... » (11 mots)"
    },
    "clarté": {
-    "note": 10,
-    "justification": "9 phrases complètes ; fin nette"
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
    },
    "utilité concrète": {
-    "note": 3,
-    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
    },
    "émotion": {
-    "note": 4,
-    "justification": "1 mot(s) chargés d'émotion"
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
    },
    "Jésus au centre": {
     "note": 2,
@@ -72,27 +84,25 @@
    },
    "partageabilité": {
     "note": 9,
-    "justification": "7 phrase(s) courte(s) citable(s) ; sujet universel"
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
    },
    "rythme": {
-    "note": 6,
-    "justification": "25 s, 3.8 mots/s"
+    "note": 10,
+    "justification": "29 s, 3.3 mots/s"
    },
    "originalité": {
-    "note": 9,
-    "justification": "ressemblance max avec nos 20 derniers titres : 7 %"
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 22 %"
    },
    "pertinence niche": {
-    "note": 5,
-    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×3.07 chez les pages comparables"
    }
   },
-  "moyenne": 5.7,
+  "moyenne": 7.2,
   "faiblesses": [
-   "Première phrase longue (19 mots) : l'idée arrive tard.",
    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
-   "Aucune situation concrète de la vie active (argent, travail, famille…).",
-   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
   ],
   "corrections": [
    "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
