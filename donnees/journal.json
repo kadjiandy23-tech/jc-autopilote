@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT AVANCER DANS LA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
-  "t": "2026-12-19T00:50:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE POSITIONNER POUR L'AVENIR ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-19T00:50:56+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté : l'accroche (1re phrase) est plus faible que le reste"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-20T23:07:02+00:00",
   "niveau": "info",
   "message": "Metricool : 21 Reels Facebook, 8 Reels Instagram, 2 vidéos de Sanogo nouvelles (dont 1 clips), 352 publications de 4 pages concurrentes, notre page : 21173 abonnés"
+ },
+ {
+  "t": "2026-12-20T23:30:29+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
