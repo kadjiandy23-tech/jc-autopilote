@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:54:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:54:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS PORTER LES FARDEAUX DE LA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:54:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:55:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU FAIS TOUT CE TRAVAIL ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:55:08+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » (21 s, 14 corrections écartées)"
- },
- {
-  "t": "2026-12-19T00:55:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où mets-tu ta confiance ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:55:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LA GRÂCE AGIT VRAIMENT ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T00:55:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI PANIOUES-TU QUAND TES POCHES SONT VIDES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T00:55:47+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0060 « COMMENT DÉBLOQUER TA SITUATION ? » (39 s, 4 corrections écartées)"
- },
- {
-  "t": "2026-12-19T00:55:49+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 4 fiche(s) en 8 min · IA : gemini-flash-lite-latest ×51 (1 s)"
- },
- {
-  "t": "2026-12-19T00:57:32+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0054 « POURQUOI LE TRAVAIL SANS RÉSULTAT ? » monté (25 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T00:58:32+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0058 : montage refusé (contrôle algorithme : image figée 8 s sur 20 s)"
- },
- {
-  "t": "2026-12-19T01:00:06+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » monté (21 s) et mis en ligne"
- },
- {
-  "t": "2026-12-19T01:00:11+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0059 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0038 à 15:00"
- },
- {
-  "t": "2026-12-19T01:03:08+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0060 « COMMENT DÉBLOQUER TA SITUATION ? » monté (39 s) et mis en ligne"
- },
- {
   "t": "2026-12-19T02:28:46+00:00",
   "niveau": "info",
   "message": "Analyse du jour : 6 Reels mesurés, médiane 384, 0 gagnant(s)"
@@ -1495,8 +1420,83 @@
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  },
  {
+  "t": "2026-12-21T00:02:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-21T00:02:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est l (1 min)"
+ },
+ {
+  "t": "2026-12-21T00:02:36+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est la révélation de la vérité."
+ },
+ {
+  "t": "2026-12-21T00:02:39+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:02:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUAND LE DÉCOURAGEMENT T'ARRÊTE ! » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:02:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:05:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES PROJETS ÉCHOUENT ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:05:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-21T00:05:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu as peur de la persécution ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-21T00:05:39+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-21T00:05:46+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté par la relecture : Le texte contient des insultes ('fils de l'enfoir' / 'fils de l'enfer') et des tournures inadaptées à la charte de bienveillance et d'encouragement de la page Jeune Chrétien."
+ },
+ {
+  "t": "2026-12-21T00:06:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-21T00:06:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « ILS SE LÈVENT CONTRE TOI ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:06:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser Le découragement ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:07:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » écarté par la relecture : Le texte contient des annonces d'événements et des appels à se rendre sur une plateforme, ce qui s'apparente à de la promotion et ne respecte pas la règle sur les sujets de vie réelle axés uniquement sur Jésus et la foi au quotidien."
+ },
+ {
+  "t": "2026-12-21T00:07:41+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » (24 s, 3 corrections écartées)"
  }
 ]

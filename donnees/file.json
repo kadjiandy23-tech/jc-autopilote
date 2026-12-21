@@ -8505,5 +8505,44 @@
   },
   "statut_le": "2026-12-20T18:03:02+00:00",
   "erreur_montage": "contrôle algorithme : image figée 9 s sur 25 s"
+ },
+ {
+  "id": "JC-AUTO-0067",
+  "titre": "COMMENT SANCTIFIER MON ÂME ?",
+  "statut": "fiche",
+  "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
+  "commentaire": "La pureté ne vient pas de nos propres efforts mais de la transformation que Jésus opère en nous par sa Parole. Abonne-toi pour grandir dans la foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_2213261025966872",
+  "etiquettes": {
+   "theme": "prière",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 752.2,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.3,
+   "notes": {
+    "accroche": 3,
+    "clarté": 8,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 9,
+    "partageabilité": 7,
+    "rythme": 8,
+    "originalité": 9,
+    "pertinence niche": 7
+   },
+   "faiblesses": [
+    "Première phrase longue (33 mots) : l'idée arrive tard.",
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-21T00:07:41+00:00"
  }
 ]

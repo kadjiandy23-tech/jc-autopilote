@@ -1447,11 +1447,33 @@
     106.17
    ]
   ],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1722272766015607/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1722272766015607/",
+  "epuise": true
  },
  "fb_2213261025966872": {
   "titre": "Pourquoi tu stagnes ? Découvre ce qui freine ta destinée. | Orateur : Apôtre Mohammed SANOGO | MIEUX QUE 1000 AILLEURS",
-  "utilise": [],
+  "utilise": [
+   [
+    3493.62,
+    3504.82
+   ],
+   [
+    752.19,
+    756.59
+   ],
+   [
+    825.8,
+    828.78
+   ],
+   [
+    835.04,
+    837.5
+   ],
+   [
+    860.55,
+    863.56
+   ]
+  ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/2213261025966872/"
  },
  "fb_2508121986263112": {
@@ -1527,5 +1549,11 @@
    ]
   ],
   "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/2508121986263112/"
+ },
+ "fb_1725960208980196": {
+  "titre": "Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est la révélation de la vérité.",
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1725960208980196/",
+  "epuise": true
  }
 }
