@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT TRAVERSER LES PERSÉCUTIONS ? » écarté (durée 11 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-20T00:06:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE FACE AUX TRAHISONS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-20T00:06:47+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté (durée 26 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T14:03:32+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » monté (27 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-21T14:04:28+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0070 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0038 à 18:00"
  }
 ]
