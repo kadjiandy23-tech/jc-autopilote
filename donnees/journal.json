@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-19T04:46:48+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (14 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-19T06:34:10+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0059 « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » programmé à 15:00 (4/20 ce mois)"
- },
- {
   "t": "2026-12-19T07:00:45+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-21T00:13:40+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0068 « COMMENT HONORER DIEU COMME UN PÈRE ? » (23 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-21T00:13:42+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 11 min · IA : gemini-flash-lite-latest ×46 (2 s), openai/gpt-oss-20b ×2 (2 s), openai/gpt-oss-120b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-21T00:15:46+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » monté (24 s) et mis en ligne"
  }
 ]
