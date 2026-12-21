@@ -1,103 +1,123 @@
 {
  "id": "JC-AUTO-0067",
  "format": "extrait_avatar",
- "titre": "COMMENT SANCTIFIER MON ÂME ?",
- "source": "sources_externes/auto/fb_2213261025966872.mp4",
- "source_id": "fb_2213261025966872",
+ "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
  "structure": "paroles fortes",
  "segments": [
   [
-   3493.62,
-   3504.82
+   5824.34,
+   5834.34
   ],
   [
-   752.19,
-   756.59
+   804.48,
+   810.15
   ],
   [
-   825.8,
-   828.78
+   619.95,
+   625.27
   ],
   [
-   835.04,
-   837.5
+   689.31,
+   695.03
   ],
   [
-   860.55,
-   863.56
+   798.74,
+   801.37
+  ],
+  [
+   801.51,
+   803.94
+  ],
+  [
+   810.17,
+   813.46
   ]
  ],
- "texte_ouverture": "Comment purifier ton *âme* ?",
- "mots": "donnees/transcriptions/fb_2213261025966872.json",
- "ambiance": "solennel",
- "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
- "commentaire": "La pureté ne vient pas de nos propres efforts mais de la transformation que Jésus opère en nous par sa Parole. Abonne-toi pour grandir dans la foi.",
+ "texte_ouverture": "Quand la fatigue et le *découragement* prennent le dessus",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Jésus te donne la force de te relever et de garder ta paix 🕊️",
+ "commentaire": "Quel souvenir de la fidélité de Dieu t'encourage à avancer aujourd'hui ? Dis-le-nous en commentaire et abonne-toi pour plus de force au quotidien.",
  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
  "corrections": [
   [
-   "Sanctifie mon âme",
-   "Sanctifie mon âme"
+   "Celui qui relève, ceux qui sont fatigués, ceux qui sont brisés.",
+   "Celui qui relève ceux qui sont fatigués, ceux qui sont brisés."
   ],
   [
-   "'est pourquoi tu confesses devant lui, jusqu'à ce que tu sens que Jésus est ton propriétaire,",
-   "C'est pourquoi tu confesses devant lui, jusqu'à ce que tu sentes que Jésus est ton propriétaire,"
+   "Tu me demandes de nous souvenir des choses que tu as faites pour nous.",
+   "Tu nous demandes de nous souvenir des choses que tu as faites pour nous."
   ],
   [
-   "Sanctifie mon âme Sanctifie Seigneur, sanctifie-nous par ta parole Sanctifie Envoie ta parole qui brise en nous les faiblesses Envoie Sanctifie mon âme",
-   "Sanctifie mon âme. Sanctifie, Seigneur, sanctifie-nous par ta parole. Sanctifie. Envoie ta parole qui brise en nous les faiblesses. Envoie. Sanctifie mon âme."
+   "De se souvenir de ses biais faits.",
+   "De se souvenir de tes bienfaits."
+  ],
+  [
+   "Oh Seigneur, je n'oublie aucun de tes biais faits.",
+   "Oh Seigneur, je n'oublie aucun de tes bienfaits."
+  ],
+  [
+   "ok ? est Oh Seigneur",
+   "Seigneur"
+  ],
+  [
+   "papa. Tu nous demandes",
+   "Papa, tu nous demandes"
   ]
  ],
- "texte_final": "C'est pourquoi tu confesses devant lui, jusqu'à ce que tu sentes que Jésus est ton propriétaire, il est ton Seigneur et que ta vie a un sens, qu'il y a une raison d'exister. Sanctifie mon âme. Sanctifie, Seigneur, sanctifie-nous par ta parole. Sanctifie. Envoie ta parole qui brise en nous les faiblesses. Envoie. Sanctifie mon âme.",
+ "texte_final": "comment détecter qu'on a été victime d'abus très profonds parce que plus l'abus est profond, plus on oublie Seigneur je n'oublie aucun de tes bienfaits. Celui qui relève ceux qui sont fatigués, ceux qui sont brisés. Papa, tu nous demandes de nous souvenir des choses que tu as faites pour nous. Pour nous sauver, pour nous garder. Comme David parle à ton âme. De se souvenir de tes bienfaits. Je te suis reconnaissant.",
  "etiquettes": {
-  "theme": "prière",
+  "theme": "pardon",
   "accroche": "émotion (phrase qui touche le cœur)",
   "duree": "courte (30-45 s)",
-  "legende": "question sur une situation vécue",
+  "legende": "affirmation forte",
   "format_visuel": "plein écran"
  },
  "format_visuel": "plein écran",
  "notation": {
   "notes": {
    "accroche": {
-    "note": 3,
-    "justification": "1re phrase : « C'est pourquoi tu confesses devant lui, jusqu'à ce que tu sentes que Jésus est ton proprié » (33 mots)"
+    "note": 5,
+    "justification": "1re phrase : « comment détecter qu'on a été victime d'abus très profonds parce que plus l'abus est profon » (25 mots)"
    },
    "clarté": {
-    "note": 8,
-    "justification": "5 phrases complètes ; fin nette"
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
    },
    "utilité concrète": {
-    "note": 3,
-    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+    "note": 6,
+    "justification": "0 repère(s) de vie concrète, 3 verbe(s) d'action"
    },
    "émotion": {
-    "note": 3,
-    "justification": "0 mot(s) chargés d'émotion"
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
    },
    "Jésus au centre": {
-    "note": 9,
-    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
    },
    "partageabilité": {
     "note": 7,
-    "justification": "2 phrase(s) courte(s) citable(s)"
+    "justification": "4 phrase(s) courte(s) citable(s)"
    },
    "rythme": {
-    "note": 8,
-    "justification": "24 s, 2.3 mots/s"
+    "note": 10,
+    "justification": "35 s, 2.1 mots/s"
    },
    "originalité": {
     "note": 9,
-    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+    "justification": "ressemblance max avec nos 20 derniers titres : 5 %"
    },
    "pertinence niche": {
-    "note": 7,
-    "justification": "thème « prière » : ×0.97 chez les pages comparables"
+    "note": 10,
+    "justification": "thème « pardon » : ×1.91 chez les pages comparables"
    }
   },
-  "moyenne": 6.3,
+  "moyenne": 6.9,
   "faiblesses": [
-   "Première phrase longue (33 mots) : l'idée arrive tard.",
+   "Première phrase longue (25 mots) : l'idée arrive tard.",
    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
    "Aucune situation concrète de la vie active (argent, travail, famille…)."
   ],

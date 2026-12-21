@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-19T07:03:00+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-19T07:03:00+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-19T07:03:57+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (14 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-19T09:00:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0054 « POURQUOI CONNAÎTRE DIEU ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-19T12:00:05+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0056 « POURQUOI NOUS PORTONS DES FARDES ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-19T13:01:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-19T13:01:57+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-19T13:01:59+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-19T13:02:01+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-19T13:02:02+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-19T13:02:35+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-19T13:30:12+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (13:30)"
- },
- {
-  "t": "2026-12-19T13:31:46+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-19T13:31:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
   "t": "2026-12-19T13:31:53+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
@@ -1498,5 +1428,75 @@
   "t": "2026-12-21T00:18:12+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-21T00:19:37+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est la révélation de la vérité."
+ },
+ {
+  "t": "2026-12-21T00:19:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu demandes de l'argent à Dieu ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:19:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment laisser Dieu agir ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-21T00:19:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:19:57+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:20:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TA VIE ? » écarté par la relecture : Le texte contient une déclaration ('Mais dans le nom de Jésus.') qui tombe sous le coup des interdits de la charte ('pas de déclarations'). De plus, il y a des erreurs de transcription résiduelles au début qui nuisent au sens complet et à la fluidité exigés pour un Reel."
+ },
+ {
+  "t": "2026-12-21T00:20:30+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté par la relecture : Le texte aborde la 'force qui sort de la maison de ton père avec violence', ce qui touche aux notions de malédiction générationnelle ou de délivrance, explicitement interdites par la charte ('passages de délivrance, prophéties ou déclarations...')."
+ },
+ {
+  "t": "2026-12-21T00:20:38+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAversER LA TRAHISON SANS HAINE ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:20:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:21:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ COURS-TU VRAIMENT ? » écarté par la relecture : Le texte contient des erreurs majeures de transcription (notamment le terme 'enfoir' et des phrases incohérentes sur l'argent) qui déforment le message et violent la règle de correction des transcriptions sans changer le sens. De plus, la citation de Proverbes 29:18 est tronquée et incorrecte par rapport à la Louis Segond 1910."
+ },
+ {
+  "t": "2026-12-21T00:21:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-21T00:21:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment transformer la tristesse en bénédiction ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-21T00:22:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « ILS SE LÈVENT CONTRE TOI... MAIS JÉSUS VEILLE ! » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T00:22:30+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0067 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » (35 s, 2 corrections écartées)"
  }
 ]
