@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-19T17:51:44+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-19T17:51:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE IMAGE LE MONDE A DE L'ÉGLISE ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T17:52:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES LIMITATIONS ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-19T17:52:13+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-21T00:35:48+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0069 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 15:00"
+ },
+ {
+  "t": "2026-12-21T02:29:03+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 21 Reels mesurés, médiane 456, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-21T02:29:04+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 352 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-21T02:29:04+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 93 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

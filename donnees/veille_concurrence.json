@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20T23:31",
+ "date": "2026-12-21T02:29",
  "limites": [
   "Vues et rétention des concurrents : indisponibles (non publiques via Metricool).",
   "TikTok concurrents : indisponible (aucun connecteur). YouTube : indisponible sans clé API.",
@@ -538,8 +538,8 @@
   {
    "theme": "découragement",
    "perf_mediane_chez_les_autres": 2.15,
-   "notre_part_14j": "10 %",
-   "pourquoi": "sur-performe chez des pages comparables (×2.15, n=6)",
+   "notre_part_14j": "9 %",
+   "pourquoi": "sur-performe chez des pages comparables (×2.15, n=6) et nous l'avons peu traité",
    "angle_a_explorer": "Traiter ce sujet avec un extrait original de Sanogo, centré sur Jésus, avec une situation concrète de la vie active. Ne pas reprendre le texte ni la vidéo des autres.",
    "exemples_observes": [
     {

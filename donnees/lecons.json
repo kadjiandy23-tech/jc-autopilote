@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "mediane_14j": 456,
  "gagnants": [],
  "experiences": {
@@ -251,10 +251,10 @@
   }
  ],
  "conseils": [
-  "Thèmes : Concentrer les 5 prochains tournages sur le travail et l'argent (moyennes respectives de 0.49 et 0.44), en abandonnant temporairement la discipline (-2.05).",
-  "Angles : Privilégier systématiquement l'angle de la situation vécue, la légende 'question sur une situation vécue' affichant une moyenne positive de 0.19 face au -0.57 des mini-histoires.",
-  "Accroches : Utiliser exclusivement la 'question directe' (moyenne de 0.36 sur 3 essais) au détriment de la 'phrase-choc du pasteur' qui s'effondre à -1.41.",
-  "Durées : Allonger les formats pour viser la tranche moyenne de 45 à 60 secondes (moyenne à 0.33) et proscrire les extraits de moins de 20 secondes (responsables de 79 erreurs récentes).",
-  "Légendes et structure : Exiger un minimum de 4 phrases fortes par script et un lien explicite à Jésus dès le début, tout en évitant les mots de liaison faibles en attaque de phrase (source de 42 erreurs combinées)."
+  "Miser en priorité sur les thèmes 'travail' et 'argent' qui affichent les meilleures moyennes respectives de 0.49 et 0.44, en évitant la 'discipline' plombée à -2.05.",
+  "Utiliser systématiquement l'accroche par 'question directe' (moyenne de 0.36) pour capter l'attention dès la première seconde, et bannir la 'phrase-choc du pasteur' (moyenne de -1.41).",
+  "Standardiser la durée des vidéos sur le format moyen de 45 à 60 secondes (moyenne de 0.33) plutôt que le format court sous les 45 secondes qui affiche une moyenne négative de -0.39.",
+  "Rédiger les légendes sous forme de 'question sur une situation vécue' (moyenne de 0.19) pour stimuler l'interaction, en rejetant la mini-histoire textuelle trop lourde (-0.57).",
+  "Corriger rigoureusement les scripts pour intégrer au moins 4 phrases fortes sur le même sujet (pour contrer les 47 erreurs de volume relevées) et y inclure explicitement le lien à Jésus exigé par la charte."
  ]
 }
