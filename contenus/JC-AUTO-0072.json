@@ -1,0 +1,161 @@
+{
+ "id": "JC-AUTO-0072",
+ "format": "extrait_avatar",
+ "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   887.36,
+   892.23
+  ],
+  [
+   892.89,
+   895.09
+  ],
+  [
+   895.09,
+   898.09
+  ],
+  [
+   898.81,
+   901.01
+  ],
+  [
+   901.87,
+   903.91
+  ],
+  [
+   904.97,
+   907.19
+  ],
+  [
+   907.59,
+   910.39
+  ],
+  [
+   910.45,
+   916.09
+  ],
+  [
+   916.09,
+   921.78
+  ]
+ ],
+ "texte_ouverture": "Quand ton *âme* est abattue",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
+ "commentaire": "Quel bienfait de Dieu t'a le plus marqué récemment ? Abonne-toi à Jeune Chrétien pour nourrir ta foi au quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
+ "corrections": [
+  [
+   "toi ne se prends pas de main",
+   "Toi, ne t'inquiète pas de demain"
+  ],
+  [
+   "dans les souvenirs des matins",
+   "dans le souvenir de Ses bienfaits"
+  ],
+  [
+   "or donna ton âme à battu",
+   "ordonne à ton âme abattue"
+  ],
+  [
+   "de se souvenir de ses biais faits",
+   "de se souvenir de Ses bienfaits"
+  ],
+  [
+   "comme david ordonne à ton âme",
+   "comme David, ordonne à ton âme"
+  ],
+  [
+   "de se souvenir de tes biais faits",
+   "de se souvenir de Ses bienfaits"
+  ],
+  [
+   "oh seigneur, je n'oublie aucun de tes biais faits",
+   "Ô Seigneur, je n'oublie aucun de Tes bienfaits"
+  ],
+  [
+   "demain Mais",
+   "demain. Mais"
+  ],
+  [
+   "bienfaits dans le souvenir",
+   "bienfaits. Dans le souvenir"
+  ],
+  [
+   "Il y a",
+   "il y a"
+  ],
+  [
+   "bien. comme",
+   "bien. Comme"
+  ],
+  [
+   "bienfaits Je",
+   "bienfaits, je"
+  ],
+  [
+   "reconnaissant. Oh",
+   "reconnaissant."
+  ]
+ ],
+ "texte_final": "Toi, ne t'inquiète pas de demain. Mais dans le souvenir de Ses bienfaits ordonne à ton âme abattue de se souvenir de Ses bienfaits. Dans le souvenir de Ses bienfaits il y a le Dieu qui t'a fait du bien. Comme David, ordonne à ton âme de se souvenir de Ses bienfaits Ô Seigneur, je n'oublie aucun de Tes bienfaits, je te suis reconnaissant.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Toi, ne t'inquiète pas de demain. » (6 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "31 s, 2.1 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 17 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.6,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
