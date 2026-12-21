@@ -5101,7 +5101,7 @@
  {
   "id": "JC-AUTO-0043",
   "titre": "Tu honores Dieu de cœur ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
   "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
@@ -5113,7 +5113,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 27.6,
-  "v": 5,
+  "v": 6,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.0,
@@ -5133,7 +5133,7 @@
     "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-21T00:00:22+00:00",
+  "statut_le": "2026-12-21T00:35:48+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0043_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@420ea51ec3d393dbbd353ea737081e7255b14020/JC-AUTO-0043_apercu.mp4",
@@ -5280,8 +5280,7 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.569,
-  "creneau": "2026-12-21T15:00:00+00:00"
+  "prevision": 0.569
  },
  {
   "id": "JC-AUTO-0044",
@@ -8879,7 +8878,7 @@
  {
   "id": "JC-AUTO-0069",
   "titre": "COMMENT TU HONORER DIEU COMME TON PÈRE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "La valeur que tu donnes à Dieu en *Jésus* transforme ta vie. 🕊️",
   "commentaire": "Quelle place donnes-tu à Dieu dans ton quotidien ? Dis-le-nous en commentaire et abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -8892,7 +8891,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 586.1,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.1,
@@ -8911,7 +8910,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-21T00:35:43+00:00",
+  "statut_le": "2026-12-21T00:35:48+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0069_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2021898a590dce13773ef1e8b7b26f160d46772e/JC-AUTO-0069_apercu.mp4",
@@ -9057,6 +9056,8 @@
     }
    ],
    "le": "2026-12-21T00:35:43+00:00"
-  }
+  },
+  "prevision": -0.696,
+  "creneau": "2026-12-21T15:00:00+00:00"
  }
 ]
