@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-19T17:52:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T17:52:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI CONTRÔLE TA VIE ? » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T17:52:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 31 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-19T17:52:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu paniques quand tu n'as pas d'argent ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-19T17:53:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu te sens différent ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-19T17:53:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT L'HONNEUR CHANGE‑TU ? » écarté par la relecture : Le texte ne fait pas de lien explicite à Jésus, ce qui est obligatoire selon la charte de la page. De plus, certaines phrases restent incohérentes ou incomplètes, ce qui nuit au sens complet requis."
- },
- {
   "t": "2026-12-19T17:54:40+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-21T02:29:04+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 93 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-21T05:14:03+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-21T05:14:09+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-21T05:14:13+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-21T05:14:13+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-21T05:14:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-21T05:14:17+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
