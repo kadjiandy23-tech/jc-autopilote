@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:06:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T00:06:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BÂTIR SANS TOUT DÉTRUIRE ? » écarté : phrase 3 commence par un mot faible"
- },
- {
   "t": "2026-12-20T00:06:32+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAVERSER LES PERSÉCUTIONS ? » écarté (durée 11 s ou passage déjà utilisé)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-21T14:01:12+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » (27 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-21T14:01:14+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 28 min · IA : gemini-flash-lite-latest ×4 (5 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×2 (1 s)"
+ },
+ {
+  "t": "2026-12-21T14:03:32+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » monté (27 s) et mis en ligne"
  }
 ]
