@@ -1,0 +1,118 @@
+{
+ "id": "JC-AUTO-0069",
+ "format": "extrait_avatar",
+ "titre": "COMMENT TU HONORER DIEU COMME TON PÈRE ?",
+ "source": "sources_externes/auto/pK2lGTr-W2Y.mp4",
+ "source_id": "pK2lGTr-W2Y",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   586.13,
+   591.03
+  ],
+  [
+   636.89,
+   641.05
+  ],
+  [
+   673.07,
+   677.37
+  ],
+  [
+   769.31,
+   774.49
+  ],
+  [
+   776.87,
+   784.61
+  ]
+ ],
+ "texte_ouverture": "Comment tu honores *Dieu* comme ton Père ?",
+ "mots": "donnees/transcriptions/pK2lGTr-W2Y.json",
+ "ambiance": "solennel",
+ "legende": "La valeur que tu donnes à Dieu en *Jésus* transforme ta vie. 🕊️",
+ "commentaire": "Quelle place donnes-tu à Dieu dans ton quotidien ? Dis-le-nous en commentaire et abonne-toi pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "il faut comprendre que Khabad",
+   "il faut comprendre que le kavod"
+  ],
+  [
+   "Alors si tu ne le nonres pas comme Papa,",
+   "Alors si tu ne l'honores pas comme Papa,"
+  ],
+  [
+   "en fait un honneur",
+   "en fait cet honneur"
+  ],
+  [
+   "C'est si je suis le Seigneur, où est l'honneur qui met Dieu? il faut comprendre que le kavod sait quelle est la valeur que tu donnes à Dieu.",
+   "C'est si je suis le Seigneur, où est l'honneur qui m'est dû ? Il faut comprendre que le kavod sait quelle est la valeur que tu donnes à Dieu."
+  ],
+  [
+   "Alors si tu ne l'honores pas comme Papa, je vais dire quoi, c'est quoi ?",
+   "Alors si tu ne l'honores pas comme Papa, qu'est-ce que je vais dire ?"
+  ],
+  [
+   "Quand tu honores Dieu comme ton papa tu peux jouer les gens et il est là.",
+   "Quand tu honores Dieu comme ton papa, tu ne peux pas jouer avec Lui."
+  ]
+ ],
+ "texte_final": "C'est si je suis le Seigneur, où est l'honneur qui m'est dû ? Il faut comprendre que le kavod sait quelle est la valeur que tu donnes à Dieu. Alors si tu ne l'honores pas comme Papa, qu'est-ce que je vais dire ? Quand tu honores Dieu comme ton papa, tu ne peux pas jouer avec Lui. quand tu l'honores comme père quelqu'un qui honore Dieu comme son père en fait cet honneur attire dans ta vie ce que tu honores.",
+ "etiquettes": {
+  "theme": "pardon",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « C'est si je suis le Seigneur, où est l'honneur qui m'est dû ? » (13 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "26 s, 3.1 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « pardon » : ×1.91 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.1,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
