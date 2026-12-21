@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T07:02:58+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 28813 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
   "t": "2026-12-19T07:03:00+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T00:18:10+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0068 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
+ },
+ {
+  "t": "2026-12-21T00:18:12+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
