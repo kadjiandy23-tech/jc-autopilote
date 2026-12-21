@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:11:53+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » (25 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-20T00:12:02+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SORTIR DE TOUTES CES LIMITATIONS ? » écarté (durée 22 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T16:48:16+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » monté (22 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-21T16:48:39+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
