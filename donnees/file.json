@@ -9253,5 +9253,42 @@
   },
   "prevision": 0.326,
   "creneau": "2026-12-21T18:00:00+00:00"
+ },
+ {
+  "id": "JC-AUTO-0071",
+  "titre": "ARRÊTE DE PERDRE TON ARGENT !",
+  "statut": "fiche",
+  "legende": "Tu luttes avec l'argent ? Jésus offre la vraie abondance 🙏 #argent",
+  "commentaire": "Quel changement Jésus a-t-il opéré dans votre gestion financière ? Suivez la Page pour plus de vérité.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+  "source_id": "fb_1724227365820147",
+  "etiquettes": {
+   "theme": "argent",
+   "accroche": "promesse (écoute jusqu'au bout)",
+   "duree": "moyenne (45-60 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 74.6,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.4,
+   "notes": {
+    "accroche": 9,
+    "clarté": 10,
+    "utilité concrète": 7,
+    "émotion": 3,
+    "Jésus au centre": 9,
+    "partageabilité": 8,
+    "rythme": 6,
+    "originalité": 9,
+    "pertinence niche": 6
+   },
+   "faiblesses": [
+    "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
+   ]
+  },
+  "statut_le": "2026-12-21T16:46:08+00:00"
  }
 ]

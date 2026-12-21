@@ -1,0 +1,118 @@
+{
+ "id": "JC-AUTO-0071",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE PERDRE TON ARGENT !",
+ "source": "sources_externes/auto/fb_1724227365820147.mp4",
+ "source_id": "fb_1724227365820147",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   74.61,
+   77.19
+  ],
+  [
+   435.95,
+   439.98
+  ],
+  [
+   452.63,
+   455.17
+  ],
+  [
+   448.11,
+   450.35
+  ],
+  [
+   428.69,
+   431.29
+  ],
+  [
+   440.18,
+   447.91
+  ]
+ ],
+ "texte_ouverture": "*argent* : arrête de perdre",
+ "mots": "donnees/transcriptions/fb_1724227365820147.json",
+ "ambiance": "espoir",
+ "legende": "Tu luttes avec l'argent ? Jésus offre la vraie abondance 🙏 #argent",
+ "commentaire": "Quel changement Jésus a-t-il opéré dans votre gestion financière ? Suivez la Page pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "Tu n'as même pas encore de bénéfices.",
+   "Tu n'as même pas encore de bénéfices."
+  ],
+  [
+   "Tu prends l'argent.",
+   "Tu prends l'argent."
+  ],
+  [
+   "Je Je brille",
+   "Je brille"
+  ],
+  [
+   "Et toi même, Tu prends l'argent.",
+   "Et toi même, tu prends l'argent."
+  ],
+  [
+   "venu afin que les brebis aient la vie et qu'elle soit dans l'abondance.",
+   "venu afin que les brebis aient la vie et qu'elles soient dans l'abondance."
+  ]
+ ],
+ "texte_final": "De 7 ans, non, le premier taureau, qu'est-ce qu'il en a fait ? Je brille dans le nom de Jésus. Que Dieu ouvre tes yeux pour voir le taureau. que tu as vu 20 millions dans ton compte. Et toi même, tu prends l'argent. Pas les fins pour investissement. venu afin que les brebis aient la vie et qu'elles soient dans l'abondance. La mauvaise attitude, le caractère, la mauvaise manière de faire, la légèreté, la puissance qui vient de te faire prendre l'argent du fonds de commerce.",
+ "etiquettes": {
+  "theme": "argent",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « De 7 ans, non, le premier taureau, qu'est-ce qu'il en a fait ? » (13 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 7,
+    "justification": "2 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "7 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "22 s, 4.0 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 10 %"
+   },
+   "pertinence niche": {
+    "note": 6,
+    "justification": "thème « argent » : ×0.85 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.4,
+  "faiblesses": [
+   "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

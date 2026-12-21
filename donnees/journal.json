@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:06:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : La transcription comporte des erreurs majeures et incompréhensibles (ex: 'fils de l'enfoir', 'paris pour les evangeliser', 'destination fou', 'ordre du monde') qui déforment complètement le propos du pasteur. De plus, la citation biblique est approximative et non conforme à la Louis Segond 1910 ('quand il n'y a pas de vision, tu vas un peu au hasard' au lieu de Proverbes 29:18). Le texte nécessite une reprise plus rigoureuse."
- },
- {
-  "t": "2026-12-20T00:07:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-20T00:07:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « IL NE M'A JAMAIS LAISSÉ TOMBER » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:07:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » écarté (durée 42 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:08:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GARDER LES YEUX FIXÉS SUR JÉSUS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T00:08:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT AVANCER AVEC DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T00:09:49+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-20T00:10:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RENVERSER CE QUI TE BLOQUE ? » écarté (durée 44 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:10:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU AU QUOTIDIEN ? » écarté par la relecture : Le texte contient une injonction d'engagement interdite par la charte ('Donne un bon amen') et la première phrase est incomplète et coupée au milieu."
- },
- {
   "t": "2026-12-20T00:11:19+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1453,50 @@
   "t": "2026-12-21T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-21T16:45:28+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-21T16:45:34+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-21T16:45:36+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-21T16:45:37+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-21T16:45:39+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-21T16:45:40+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-21T16:45:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu demandes l'argent au lieu de demander à Dieu ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T16:45:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUAND L'ESPOIR DISPARAÎT... ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-21T16:46:08+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » (22 s, 3 corrections écartées)"
  }
 ]
