@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "mediane_14j": 456,
+ "mediane_14j": 1460,
  "gagnants": [],
  "experiences": {
   "theme": [
@@ -23,6 +23,12 @@
     "statut": "en test"
    },
    {
+    "option": "identité en Christ",
+    "essais": 3,
+    "moyenne": -0.06,
+    "statut": "mesuré"
+   },
+   {
     "option": "pardon",
     "essais": 1,
     "moyenne": -0.07,
@@ -32,12 +38,6 @@
     "option": "couple et pureté",
     "essais": 1,
     "moyenne": -0.1,
-    "statut": "en test"
-   },
-   {
-    "option": "identité en Christ",
-    "essais": 1,
-    "moyenne": -0.14,
     "statut": "en test"
    },
    {
@@ -68,14 +68,14 @@
   "accroche": [
    {
     "option": "question directe",
-    "essais": 3,
-    "moyenne": 0.36,
+    "essais": 4,
+    "moyenne": 0.27,
     "statut": "mesuré"
    },
    {
     "option": "émotion (phrase qui touche le cœur)",
-    "essais": 3,
-    "moyenne": 0.28,
+    "essais": 4,
+    "moyenne": 0.16,
     "statut": "mesuré"
    },
    {
@@ -94,14 +94,14 @@
   "duree": [
    {
     "option": "moyenne (45-60 s)",
-    "essais": 2,
-    "moyenne": 0.33,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": 0.22,
+    "statut": "mesuré"
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 10,
-    "moyenne": -0.39,
+    "essais": 12,
+    "moyenne": -0.35,
     "statut": "mesuré"
    },
    {
@@ -114,8 +114,8 @@
   "legende": [
    {
     "option": "question sur une situation vécue",
-    "essais": 5,
-    "moyenne": 0.19,
+    "essais": 7,
+    "moyenne": 0.11,
     "statut": "mesuré"
    },
    {
@@ -126,8 +126,8 @@
    },
    {
     "option": "mini-histoire",
-    "essais": 5,
-    "moyenne": -0.57,
+    "essais": 6,
+    "moyenne": -0.49,
     "statut": "mesuré"
    }
   ],
@@ -140,8 +140,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 13,
-    "moyenne": -0.38,
+    "essais": 17,
+    "moyenne": -0.31,
     "statut": "mesuré"
    }
   ]
@@ -150,7 +150,7 @@
   {
    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
-   "score": 1004,
+   "score": 2151,
    "etiquettes": {
     "theme": "argent",
     "accroche": "question directe",
@@ -162,7 +162,7 @@
   {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 893,
+   "score": 1891,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -173,7 +173,7 @@
   {
    "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
    "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
-   "score": 745,
+   "score": 1872,
    "etiquettes": {
     "theme": "discipline",
     "accroche": "phrase-choc du pasteur",
@@ -185,7 +185,7 @@
   {
    "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
    "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
-   "score": 743,
+   "score": 1758,
    "etiquettes": {
     "theme": "travail",
     "accroche": "question directe",
@@ -197,7 +197,7 @@
   {
    "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
    "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
-   "score": 601,
+   "score": 1623,
    "etiquettes": {
     "theme": "découragement",
     "duree": "courte (30-45 s)",
@@ -208,17 +208,9 @@
  ],
  "moins_bons": [
   {
-   "titre": "Pourquoi l'honneur ne doit pas être compromis?",
-   "legende": "L'honneur reflète l'amour de Jésus ❤️",
-   "score": 199,
-   "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
    "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
    "legende": "Les soucis vous écrasent? Jésus vous donne vraie identité 🙏 #identité",
-   "score": 191,
+   "score": 1204,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "courte (30-45 s)",
@@ -227,9 +219,21 @@
    }
   },
   {
-   "titre": "Pourquoi ne pas rester prisonnier ?",
-   "legende": "Jésus libère nos âmes 🌟",
-   "score": 168,
+   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
+   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
+   "score": 1169,
+   "etiquettes": {
+    "theme": "identité en Christ",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "affirmation forte",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+   "legende": "Jésus restaure l'âme brisée ✨",
+   "score": 1086,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -237,24 +241,27 @@
   {
    "titre": "Mets Dieu au centre",
    "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 148,
+   "score": 182,
    "etiquettes": {}
   },
   {
-   "titre": "Comment Dieu guide votre famille ?",
-   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
-   "score": 135,
+   "titre": "COMMENT SANCTIFIER MON ÂME ?",
+   "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
+   "score": 5,
    "etiquettes": {
+    "theme": "prière",
+    "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Miser en priorité sur les thèmes 'travail' et 'argent' qui affichent les meilleures moyennes respectives de 0.49 et 0.44, en évitant la 'discipline' plombée à -2.05.",
-  "Utiliser systématiquement l'accroche par 'question directe' (moyenne de 0.36) pour capter l'attention dès la première seconde, et bannir la 'phrase-choc du pasteur' (moyenne de -1.41).",
-  "Standardiser la durée des vidéos sur le format moyen de 45 à 60 secondes (moyenne de 0.33) plutôt que le format court sous les 45 secondes qui affiche une moyenne négative de -0.39.",
-  "Rédiger les légendes sous forme de 'question sur une situation vécue' (moyenne de 0.19) pour stimuler l'interaction, en rejetant la mini-histoire textuelle trop lourde (-0.57).",
-  "Corriger rigoureusement les scripts pour intégrer au moins 4 phrases fortes sur le même sujet (pour contrer les 47 erreurs de volume relevées) et y inclure explicitement le lien à Jésus exigé par la charte."
+  "Prioriser les thèmes pragmatiques et concrets (argent et travail) : avec des scores respectifs de +0.44 (top vidéo à 2 151 vues) et +0.49, les sujets ancrés dans le quotidien matériel surpassent nettement les concepts purement abstraits ou théologiques comme l'identité en Christ (-0.06) ou la discipline (-2.05).",
+  "Ouvrir impérativement par une question directe provocatrice : ce format d'accroche génère la meilleure rétention (+0.27 sur 4 essais, ex. 'POURQUOI L'ARGENT EST UN PIÈGE...', 'POURQUOI TU TE CACHES...'), tandis que la simple phrase-choc du pasteur sous-performe lourdement (-1.41 sur 3 essais).",
+  "Allonger le format vers 45-60 secondes et corriger la coupe : la tranche 45-60 s surperforme à +0.22 contre -0.35 pour les formats 30-45 s saturés (12 essais), tout en évitant le piège technique récurrent des 78 rejets pour extraits de moins de 20 s.",
+  "Rédiger des légendes basées sur une question vécue pour stimuler les commentaires : l'option 'question sur une situation vécue' affiche un delta positif de +0.11 (7 essais) face aux mini-histoires qui décrochent à -0.49, créant un levier algorithmique d'interaction directe sans posture professorale.",
+  "Structurer le montage avec un minimum de 4 phrases percutantes autonomes : éliminer les 37 rejets pour manque de substance textuelle et les ouvertures par mots faibles ('et', 'donc'), en testant systématiquement le cadre rouge (+0.07) pour maximiser le contraste visuel dans le flux mobile par rapport au plein écran standard (-0.31)."
  ]
 }

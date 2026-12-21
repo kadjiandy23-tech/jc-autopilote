@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:21:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:22:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS ÉCHOUENT ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:22:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE RESTE PAS ? » écarté par la relecture : Le texte contient des allusions à une force maléfique sortant de la maison paternelle avec violence, ce qui se rapproche des thématiques de délivrance et de combat spirituel agressif non autorisées par la charte pour les Reels (interdiction des passages de délivrance et de guerre spirituelle agressive)."
- },
- {
   "t": "2026-12-20T00:22:28+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi traverses-tu cette trahison ? » écarté (durée 13 s ou passage déjà utilisé)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-21T23:30:59+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-21T23:33:16+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 26 Reels mesurés, médiane 1460, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-21T23:33:17+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 331 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
+ },
+ {
+  "t": "2026-12-21T23:33:17+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 107 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
