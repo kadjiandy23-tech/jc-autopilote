@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:06:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T00:06:56+00:00",
   "niveau": "info",
   "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : La transcription comporte des erreurs majeures et incompréhensibles (ex: 'fils de l'enfoir', 'paris pour les evangeliser', 'destination fou', 'ordre du monde') qui déforment complètement le propos du pasteur. De plus, la citation biblique est approximative et non conforme à la Louis Segond 1910 ('quand il n'y a pas de vision, tu vas un peu au hasard' au lieu de Proverbes 29:18). Le texte nécessite une reprise plus rigoureuse."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T14:04:31+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-21T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
