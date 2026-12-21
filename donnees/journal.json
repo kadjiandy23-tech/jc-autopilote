@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:53:10+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0058 « Où est Jésus dans toute la Bible ? » (20 s, 3 corrections écartées)"
- },
- {
   "t": "2026-12-19T00:54:10+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T00:00:22+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.86) · 12h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note +1.06) · 15h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.57) · 18h00 JC-AUTO-0038 « Pourquoi le roi est votre guide? » (note +0.34)"
+ },
+ {
+  "t": "2026-12-21T00:00:25+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
