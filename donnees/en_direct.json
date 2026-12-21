@@ -122,16 +122,16 @@
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
-  "pretes": 6,
-  "en_montage": 2,
+  "pretes": 7,
+  "en_montage": 1,
   "conformes": 2,
   "besoin": 12
  },
  "prochaine": {
-  "id": "JC-AUTO-0065",
-  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "id": "JC-AUTO-0067",
+  "titre": "COMMENT SANCTIFIER MON ÂME ?",
   "creneau": "2026-12-21T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-21T00:00:24+00:00",
- "maj": "2026-12-21T00:13:59+00:00"
+ "maj": "2026-12-21T00:16:05+00:00"
 }
