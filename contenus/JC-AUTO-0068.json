@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0068",
+ "format": "extrait_avatar",
+ "titre": "COMMENT HONORER DIEU COMME UN PÈRE ?",
+ "source": "sources_externes/auto/pK2lGTr-W2Y.mp4",
+ "source_id": "pK2lGTr-W2Y",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   586.13,
+   591.03
+  ],
+  [
+   636.89,
+   641.05
+  ],
+  [
+   769.31,
+   774.49
+  ],
+  [
+   776.09,
+   784.61
+  ]
+ ],
+ "texte_ouverture": "Comment *honorer* ton Père ?",
+ "mots": "donnees/transcriptions/pK2lGTr-W2Y.json",
+ "ambiance": "espoir",
+ "legende": "Quelle est ta relation avec Dieu au quotidien ?",
+ "commentaire": "Dieu n'est pas seulement notre roi, il est aussi notre Père qui nous aime. Comment manifestes-tu ton amour pour Lui chaque jour ? Suis notre Page pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
+ "corrections": [
+  [
+   "Khabad",
+   "Le coeur"
+  ],
+  [
+   "tu peux jouer les gens",
+   "tu peux toucher les gens"
+  ],
+  [
+   "C'est si je suis le Seigneur, où est l'honneur qui met Dieu?",
+   "C'est si je suis le Seigneur, où est l'honneur qui m'est dû ?"
+  ],
+  [
+   "Le coeur sait quelle est la valeur que tu donnes à Dieu.",
+   "Le cœur sait quelle est la valeur que tu donnes à Dieu."
+  ],
+  [
+   "Quand tu honores Dieu comme ton papa tu peux toucher les gens et il est là.",
+   "Quand tu honores Dieu comme ton papa, tu peux toucher les gens, et il est là."
+  ],
+  [
+   "Dieu est ton père quand tu l'honores comme père quelqu'un qui honore Dieu comme son père en fait un honneur attire dans ta vie ce que tu honores.",
+   "Dieu est ton père quand tu l'honores comme père. Quelqu'un qui honore Dieu comme son père en fait un honneur. Ce que tu honores attire dans ta vie ce que tu honores."
+  ]
+ ],
+ "texte_final": "C'est si je suis le Seigneur, où est l'honneur qui m'est dû ? il faut comprendre que Le cœur sait quelle est la valeur que tu donnes à Dieu. Quand tu honores Dieu comme ton papa, tu peux toucher les gens, et il est là. Dieu est ton père quand tu l'honores comme père. Quelqu'un qui honore Dieu comme son père en fait un honneur. Ce que tu honores attire dans ta vie ce que tu honores.",
+ "etiquettes": {
+  "theme": "prière",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "moyenne (45-60 s)",
+  "format_visuel": "plein écran",
+  "legende": "question sur une situation vécue"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « C'est si je suis le Seigneur, où est l'honneur qui m'est dû ? » (13 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 10,
+    "justification": "4 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "23 s, 3.4 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 9 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « prière » : ×0.97 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.9,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
