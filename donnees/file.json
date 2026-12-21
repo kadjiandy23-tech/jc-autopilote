@@ -3502,7 +3502,7 @@
  {
   "id": "JC-AUTO-0032",
   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
   "commentaire": "Jésus nous appelle à porter du fruit et à manifester Sa gloire au quotidien. Suis notre Page pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -3515,7 +3515,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 40.1,
-  "v": 7,
+  "v": 8,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.2,
@@ -3535,7 +3535,7 @@
     "Débit très rapide (4.2 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-20T00:42:49+00:00",
+  "statut_le": "2026-12-21T00:00:22+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0032_v2_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@721483f5bea2916b1fca17dddf8dbefecef45853/JC-AUTO-0032_v2_apercu.mp4",
@@ -3682,7 +3682,8 @@
    ],
    "le": "2026-12-16T07:24:01+00:00"
   },
-  "prevision": 1.062
+  "prevision": 1.062,
+  "creneau": "2026-12-21T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0033",
@@ -4617,7 +4618,7 @@
  {
   "id": "JC-AUTO-0038",
   "titre": "Pourquoi le roi est votre guide?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Le Roi Jésus guide nos vies 🌟",
   "commentaire": "Vous sentez-vous guidé par la souveraineté de Jésus dans votre quotidien? Suivez la Page pour plus d'inspiration.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #spiritualité",
@@ -4626,7 +4627,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 4303.5,
-  "v": 6,
+  "v": 7,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.3,
@@ -4647,7 +4648,7 @@
     "Débit lent (1.0 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-20T14:33:14+00:00",
+  "statut_le": "2026-12-21T00:00:22+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0038_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@3ec8afb7a5abc83d230b525140fe4f3d76b6a14c/JC-AUTO-0038_apercu.mp4",
@@ -4794,7 +4795,8 @@
    ],
    "le": "2026-12-16T14:35:39+00:00"
   },
-  "prevision": 0.345
+  "prevision": 0.345,
+  "creneau": "2026-12-21T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0039",
@@ -5100,7 +5102,7 @@
  {
   "id": "JC-AUTO-0043",
   "titre": "Tu honores Dieu de cœur ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
   "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
@@ -5112,7 +5114,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 27.6,
-  "v": 4,
+  "v": 5,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.0,
@@ -5132,7 +5134,7 @@
     "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-20T00:15:47+00:00",
+  "statut_le": "2026-12-21T00:00:22+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0043_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@420ea51ec3d393dbbd353ea737081e7255b14020/JC-AUTO-0043_apercu.mp4",
@@ -5279,7 +5281,8 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.569
+  "prevision": 0.569,
+  "creneau": "2026-12-21T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0044",
@@ -8282,7 +8285,7 @@
  {
   "id": "JC-AUTO-0065",
   "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
   "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -8295,7 +8298,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 24.3,
-  "v": 2,
+  "v": 3,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -8314,7 +8317,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-20T18:01:34+00:00",
+  "statut_le": "2026-12-21T00:00:22+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0065_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@704a0d4435142546ac8f257f43bb19b6b62bd717/JC-AUTO-0065_apercu.mp4",
@@ -8461,7 +8464,8 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 0.862
+  "prevision": 0.862,
+  "creneau": "2026-12-21T09:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0066",
