@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:11:19+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-20T00:11:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 33 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T00:11:53+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » (25 s, 0 corrections écartées)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-21T16:46:08+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » (22 s, 3 corrections écartées)"
+ },
+ {
+  "t": "2026-12-21T16:46:10+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 0 min · IA : gemini-flash-lite-latest ×2 (5 s), openai/gpt-oss-120b ×1 (2 s), openai/gpt-oss-20b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-21T16:48:16+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » monté (22 s) et mis en ligne"
  }
 ]
