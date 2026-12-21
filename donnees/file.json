@@ -8506,7 +8506,7 @@
  {
   "id": "JC-AUTO-0067",
   "titre": "COMMENT SANCTIFIER MON ÂME ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
   "commentaire": "La pureté ne vient pas de nos propres efforts mais de la transformation que Jésus opère en nous par sa Parole. Abonne-toi pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -8519,7 +8519,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 752.2,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.3,
@@ -8540,7 +8540,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-21T00:16:03+00:00",
+  "statut_le": "2026-12-21T09:00:03+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0067_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@25f4107e90822d3564e15fa67297935c5eb8990f/JC-AUTO-0067_apercu.mp4",
@@ -8691,7 +8691,9 @@
   "creneau": "2026-12-21T09:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-2169730839234065326",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-21T09:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0068",

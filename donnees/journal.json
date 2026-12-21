@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T23:31:02+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
   "t": "2026-12-19T23:31:22+00:00",
   "niveau": "info",
   "message": "Analyse du jour : 17 Reels mesurés, médiane 509, 0 gagnant(s)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T07:02:31+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (13 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-21T09:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]
