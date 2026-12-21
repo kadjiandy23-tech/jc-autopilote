@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-19T17:49:43+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-19T17:49:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AVEC TON CŒUR ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-19T17:50:40+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-21T00:30:02+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » (26 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-21T00:30:04+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 10 min · IA : gemini-flash-lite-latest ×51 (2 s)"
+ },
+ {
+  "t": "2026-12-21T00:33:05+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0067 : montage refusé (nudité détectée vers 14 s (FEMALE_BREAST_EXPOSED 0.47) : vidéo écartée)"
  }
 ]
