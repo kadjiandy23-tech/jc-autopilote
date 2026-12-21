@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:12:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE TOUTES CES LIMITATIONS ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T00:12:10+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI DIEU REGARDE TON COEUR ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T16:48:39+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-21T18:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
