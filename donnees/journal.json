@@ -2,11 +2,6 @@
  {
   "t": "2026-12-20T00:21:40+00:00",
   "niveau": "info",
-  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:21:40+00:00",
-  "niveau": "info",
   "message": "Extrait « COMMENT DIEU VEUT TE VOIR VIVRE ! » écarté (durée 17 s ou passage déjà utilisé)"
  },
  {
@@ -1498,5 +1493,15 @@
   "t": "2026-12-21T22:12:15+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-21T23:07:03+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 331 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
+ },
+ {
+  "t": "2026-12-21T23:07:10+00:00",
+  "niveau": "info",
+  "message": "Metricool : 25 Reels Facebook, 10 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 331 publications de 4 pages concurrentes, notre page : 21169 abonnés"
  }
 ]
