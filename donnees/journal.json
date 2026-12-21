@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? » écarté (durée 26 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-20T00:21:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PROTÉGER LE FRUIT DE TON TRAVAIL ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T00:22:11+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TES PROJETS ÉCHOUENT ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T23:07:10+00:00",
   "niveau": "info",
   "message": "Metricool : 25 Reels Facebook, 10 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 331 publications de 4 pages concurrentes, notre page : 21169 abonnés"
+ },
+ {
+  "t": "2026-12-21T23:30:59+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
