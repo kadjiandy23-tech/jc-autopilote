@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T17:50:40+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-19T17:50:55+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT DIEU ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T00:33:05+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0067 : montage refusé (nudité détectée vers 14 s (FEMALE_BREAST_EXPOSED 0.47) : vidéo écartée)"
+ },
+ {
+  "t": "2026-12-21T00:35:43+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » monté (26 s) et mis en ligne"
  }
 ]
