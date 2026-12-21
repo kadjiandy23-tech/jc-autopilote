@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-19T23:31:22+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 17 Reels mesurés, médiane 509, 0 gagnant(s)"
- },
- {
   "t": "2026-12-19T23:31:23+00:00",
   "niveau": "info",
   "message": "Veille concurrentielle : 354 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T09:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-21T12:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0068 « COMMENT HONORER DIEU COMME UN PÈRE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
