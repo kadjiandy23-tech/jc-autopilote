@@ -5,14 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 12,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 8,
   "en_montage": 0,
   "conformes": 1,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
+ "prochaine": {
+  "id": "JC-AUTO-0032",
+  "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+  "creneau": "2026-12-22T09:00:00+00:00"
+ },
  "derniere_reparation": "2026-12-21T00:00:24+00:00",
- "maj": "2026-12-21T23:54:56+00:00"
+ "maj": "2026-12-22T00:00:08+00:00"
 }
