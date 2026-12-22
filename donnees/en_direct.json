@@ -3,7 +3,18 @@
   "debut": "2026-12-22T01:59:32+00:00",
   "fin_prevue": "2026-12-22T07:29:32+00:00"
  },
- "travaux": [],
+ "travaux": [
+  {
+   "id": 50995760888,
+   "nom": "Fabrication des vidéos",
+   "fichier": "production.yml",
+   "depuis": "2026-12-22T07:00:40Z",
+   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/50995760888",
+   "etape": "En attente de démarrage",
+   "n": 0,
+   "total": 1
+  }
+ ],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
@@ -18,5 +29,5 @@
   "creneau": "2026-12-22T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-21T00:00:24+00:00",
- "maj": "2026-12-22T06:56:31+00:00"
+ "maj": "2026-12-22T07:00:42+00:00"
 }
