@@ -5,11 +5,6 @@
   "message": "Extrait « Pourquoi traverses-tu cette trahison ? » écarté (durée 13 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-20T00:22:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « Es-tu prêt à porter ta croix avec Jésus ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-20T00:22:43+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI VOLE TA PAIX ? » écarté (durée 20 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-21T23:33:17+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 107 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-22T00:00:06+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 09h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note +0.95) · 12h00 JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » (note +1.49) · 15h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.90) · 18h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.52)"
  }
 ]
