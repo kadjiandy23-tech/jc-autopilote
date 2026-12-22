@@ -9822,7 +9822,7 @@
  {
   "id": "JC-AUTO-0074",
   "titre": "Pourquoi le manque d'honneur bloque ta bénédiction ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Honore Dieu, libère ta vie en Christ 🙏",
   "commentaire": "Quel respect accordes‑tu réellement à Dieu dans ton quotidien ? Découvre d’autres enseignements en suivant notre page.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -9832,7 +9832,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 5.4,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.3,
@@ -9853,7 +9853,7 @@
     "La dernière phrase ne semble pas terminée."
    ]
   },
-  "statut_le": "2026-12-22T14:24:26+00:00",
+  "statut_le": "2026-12-22T18:00:04+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0074_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@941918fddf54ef82677dd326f2118269d03a9c7a/JC-AUTO-0074_apercu.mp4",
@@ -10001,6 +10001,8 @@
    "le": "2026-12-22T14:23:56+00:00"
   },
   "prevision": -0.661,
-  "creneau": "2026-12-22T18:00:00+00:00"
+  "creneau": "2026-12-22T18:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-22T18:00:03+00:00"
  }
 ]
