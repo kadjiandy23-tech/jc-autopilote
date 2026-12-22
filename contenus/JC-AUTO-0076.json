@@ -1,0 +1,138 @@
+{
+ "id": "JC-AUTO-0076",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI PRIER ?",
+ "source": "sources_externes/auto/pyVQiyKvuQk.mp4",
+ "source_id": "pyVQiyKvuQk",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   887.49,
+   890.53
+  ],
+  [
+   891.31,
+   895.15
+  ],
+  [
+   904.49,
+   908.69
+  ],
+  [
+   977.93,
+   980.32
+  ],
+  [
+   980.54,
+   983.27
+  ],
+  [
+   1072.09,
+   1079.23
+  ]
+ ],
+ "texte_ouverture": "*prière* pourquoi tant d'effort ?",
+ "mots": "donnees/transcriptions/pyVQiyKvuQk.json",
+ "ambiance": "espoir",
+ "legende": "La prière change tout en Jésus ✨ #prière #foi",
+ "commentaire": "Réfléchissez : votre vie change-t-elle quand vous priez ? Suivez-nous pour plus.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
+ "corrections": [
+  [
+   "C'est pourquoi les gens qui ont beaucoup de temps de prière vont arriver.",
+   "C’est pourquoi les gens qui ont beaucoup de temps de prière vont arriver."
+  ],
+  [
+   "Parce que ceux qui ne prient pas avant d'arriver, n'ont pas l'onction.",
+   "Parce que ceux qui ne prient pas avant d’arriver n’ont pas l’onction."
+  ],
+  [
+   "celui qui prend le temps et qui prie, qui prie, qui prie, il ne s'éprie pas.",
+   "Celui qui prend le temps et qui prie, qui prie, qui prie, il ne s’épuisera pas."
+  ],
+  [
+   "Tu n'as même pas pris le temps de prier.",
+   "Tu n’as même pas pris le temps de prier."
+  ],
+  [
+   "Tu n'as même pas préparé comment tu vas le nourrir avec l'onction.",
+   "Tu n’as même pas préparé comment tu vas le nourrir avec l’onction."
+  ],
+  [
+   "Si vous voulez adorer Dieu et avoir beaucoup de puissance ou briser toutes vos prisons, cherchez l'approche royale.",
+   "Si vous voulez adorer Dieu, avoir beaucoup de puissance ou briser toutes vos prisons, cherchez l’approche royale."
+  ],
+  [
+   "C’est pourquoi les gens qui ont beaucoup de temps de prière vont arriver. l'option.",
+   "C’est pourquoi les gens qui ont beaucoup de temps de prière vont arriver à l'onction."
+  ],
+  [
+   "Parce que ceux qui ne prient pas avant d’arriver n’ont pas l’onction. pas ça en fait, l'onction.",
+   "Parce que ceux qui ne prient pas avant d’arriver n’ont pas l'onction. Ce n'est pas ça en fait, l'onction."
+  ],
+  [
+   "Celui qui prend le temps et qui prie, qui prie, qui prie, il ne s’épuisera pas. viens, Tu n’as même pas pris le temps de prier.",
+   "Celui qui prend le temps et qui prie, qui prie, qui prie, il ne s’épuisera pas. Tu viens, tu n’as même pas pris le temps de prier."
+  ]
+ ],
+ "texte_final": "C’est pourquoi les gens qui ont beaucoup de temps de prière vont arriver à l'onction. Parce que ceux qui ne prient pas avant d’arriver n’ont pas l'onction. Ce n'est pas ça en fait, l'onction. Celui qui prend le temps et qui prie, qui prie, qui prie, il ne s’épuisera pas. Tu viens, tu n’as même pas pris le temps de prier. Tu n’as même pas préparé comment tu vas le nourrir avec l’onction. Si vous voulez adorer Dieu, avoir beaucoup de puissance ou briser toutes vos prisons, cherchez l’approche royale.",
+ "etiquettes": {
+  "theme": "prière",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « C’est pourquoi les gens qui ont beaucoup de temps de prière vont arriver à l'onction. » (15 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "4 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "23 s, 3.9 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 6,
+    "justification": "thème « prière » : ×0.8 chez les pages comparables"
+   }
+  },
+  "moyenne": 5.9,
+  "faiblesses": [
+   "Première phrase longue (15 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (3.9 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
