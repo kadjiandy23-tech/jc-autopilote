@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:34:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T00:35:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU DIEU DANS TA VIE ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:37:38+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » (31 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-20T00:37:39+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 16 min · IA : gemini-flash-lite-latest ×48 (1 s), gemini-flash-latest ×5 (41 s), openai/gpt-oss-20b ×1 (0 s)"
- },
- {
-  "t": "2026-12-20T00:39:52+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0061 « COMMENT CONNAÎTRE DIEU VRAIMENT ? » monté (29 s) et mis en ligne"
- },
- {
-  "t": "2026-12-20T00:42:06+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » monté (31 s) et mis en ligne"
- },
- {
   "t": "2026-12-20T00:42:49+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0062 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0032 à 12:00"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-22T07:00:40+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-22T07:02:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-22T07:02:46+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-22T07:02:48+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-22T07:02:48+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-22T07:02:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-22T07:02:51+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
