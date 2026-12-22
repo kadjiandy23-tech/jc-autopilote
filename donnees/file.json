@@ -9633,7 +9633,7 @@
  {
   "id": "JC-AUTO-0073",
   "titre": "COMMENT CONNAÎTRE JÉSUS ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Tu cherches à connaître Jésus au quotidien ?",
   "commentaire": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité biblique.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
@@ -9646,7 +9646,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1191.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.7,
@@ -9667,7 +9667,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-22T14:21:17+00:00",
+  "statut_le": "2026-12-22T15:00:03+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0073_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@00f3634f184c6afc5352dd7aed447e183e75d101/JC-AUTO-0073_apercu.mp4",
@@ -9815,7 +9815,9 @@
    "le": "2026-12-22T14:20:54+00:00"
   },
   "prevision": 0.343,
-  "creneau": "2026-12-22T15:00:00+00:00"
+  "creneau": "2026-12-22T15:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-22T15:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0074",
