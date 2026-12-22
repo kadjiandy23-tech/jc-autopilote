@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 3,
-  "programmees": 3,
+  "creneaux_restants": 2,
+  "programmees": 2,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 1,
-  "besoin": 11
+  "conformes": 0,
+  "besoin": 10
  },
  "prochaine": {
-  "id": "JC-AUTO-0071",
-  "titre": "ARRÊTE DE PERDRE TON ARGENT !",
-  "creneau": "2026-12-22T12:00:00+00:00"
+  "id": "JC-AUTO-0065",
+  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "creneau": "2026-12-22T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-21T00:00:24+00:00",
- "maj": "2026-12-22T11:57:43+00:00"
+ "maj": "2026-12-22T12:00:20+00:00"
 }
