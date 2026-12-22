@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:34:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où est ton assurance ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-20T00:34:56+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-22T06:36:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » programmé à 12:00 (7/20 ce mois)"
+ },
+ {
+  "t": "2026-12-22T07:00:40+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
