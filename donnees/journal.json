@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:40:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T13:40:18+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu limites Dieu dans tes projets ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T13:40:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi porter le poids de tes fardeaux ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T13:40:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VOIS-TU TON PÈRE ? » écarté par la relecture : L'extrait mentionne les 'grandes délivrances', ce qui contredit l'interdit absolu concernant les passages de délivrance fixé dans la règle éditoriale."
- },
- {
-  "t": "2026-12-20T13:40:42+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-20T13:40:42+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×60 (2 s)"
- },
- {
-  "t": "2026-12-20T13:42:37+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0063 : montage refusé (contrôle algorithme : image figée 23 s sur 51 s)"
- },
- {
-  "t": "2026-12-20T13:43:33+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-20T14:12:18+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : JE CONSACRE TOUT POUR SA GLOIRE | Orateur : Pasteur MOHAMMED SANOGO | FLAMME MATINALE"
- },
- {
-  "t": "2026-12-20T14:12:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU DIEU AVEC TON ARGENT ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T14:12:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRIER SANS LIMITER SA FOI ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T14:12:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T14:12:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MON TRAVAIL EST FRUSTRÉ ? » écarté (durée 35 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T14:13:57+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TES ÉMOTIONS DÉTRUISENT TON *TRAVAIL* ? » écarté par la relecture : L'extrait ne respecte pas la règle du sens complet : le début est coupé au milieu d'une idée (« De 7 ans, non, le premier taureau... »), une phrase est tronquée (« Je Qui te fait... »), et la conclusion est confuse et altérée par des erreurs de transcription (« par le taureau qui craint un comportement »). Le message global n'est ni autonome ni fluide."
@@ -1498,5 +1433,70 @@
   "t": "2026-12-22T18:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0074 « Pourquoi le manque d'honneur bloque ta bénédiction ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-22T19:59:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-22T19:59:49+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-22T19:59:53+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-22T19:59:54+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-22T19:59:55+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-22T19:59:55+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-22T20:00:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T20:00:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-22T20:04:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON TRAVAIL ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T20:04:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T20:04:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVERSER LES TRAHISONS SANS TOUT CASSER ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T20:04:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU SEUL DANS TES BATAILLES ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T20:05:22+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0075 « QU'EST-CE QUI ATTAQUE VOS FINANCES ? » (33 s, 5 corrections écartées)"
  }
 ]

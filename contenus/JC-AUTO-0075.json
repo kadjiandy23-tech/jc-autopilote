@@ -1,0 +1,121 @@
+{
+ "id": "JC-AUTO-0075",
+ "format": "extrait_avatar",
+ "titre": "QU'EST-CE QUI ATTAQUE VOS FINANCES ?",
+ "source": "sources_externes/auto/fb_1709684770607740.mp4",
+ "source_id": "fb_1709684770607740",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   126.23,
+   132.09
+  ],
+  [
+   37.91,
+   44.59
+  ],
+  [
+   48.81,
+   56.14
+  ],
+  [
+   56.3,
+   63.07
+  ],
+  [
+   109.61,
+   116.31
+  ]
+ ],
+ "texte_ouverture": "Qu'est-ce qui attaque tes *finances* ?",
+ "mots": "donnees/transcriptions/fb_1709684770607740.json",
+ "ambiance": "solennel",
+ "legende": "Jésus te donne la vraie *richesse* en abondance 🕊️",
+ "commentaire": "As-tu l'impression que tes efforts financiers sont bloqués en route ? Jésus est venu te donner la vraie vie et l'abondance. Abonne-toi pour grandir chaque jour dans ta foi !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "Alors qu'est-ce qui empêche ce verset de se réaliser dans la vie de la plupart des croyants?",
+   "Alors qu'est-ce qui empêche ce verset de se réaliser dans la vie de la plupart des croyants ?"
+  ],
+  [
+   "L'esprit Madien c'est un démon qui vole la richesse, la bondance matérielle que Dieu veut te donner.",
+   "L'esprit Madien c'est un démon qui vole la richesse, l'abondance matérielle que Dieu veut te donner."
+  ],
+  [
+   "L'esprit du Seigneur est sur moi et ma moins pour dire le temps de la restauration est arrivé.",
+   "L'esprit du Seigneur est sur moi et m'oint pour dire le temps de la restauration est arrivé."
+  ],
+  [
+   "L'esprit du Seigneur est sur moi et m'oint pour dire le temps de la restauration est arrivé.",
+   "L'esprit du Seigneur est sur moi et m'oint pour dire que le temps de la restauration est arrivé."
+  ],
+  [
+   "Il dit, le voleur ne vient que, il vient que pour dérober, il vient que pour égorger, il vient que pour détruire.",
+   "Il dit : le voleur ne vient que pour dérober, pour égorger, pour détruire."
+  ],
+  [
+   "L'esprit Madien c'est un démon qui vole la richesse, l'abondance matérielle que Dieu veut te donner.",
+   "L'esprit malien c'est un démon qui vole la richesse, l'abondance matérielle que Dieu veut te donner."
+  ]
+ ],
+ "texte_final": "L'esprit du Seigneur est sur moi et m'oint pour dire que le temps de la restauration est arrivé. qu'est-ce qui empêche ce verset de se réaliser dans la vie de la plupart des croyants? C'est tout ce que Jésus met dans le même verset. Il dit : le voleur ne vient que pour dérober, pour égorger, pour détruire. Moi, Jésus est venu. Donc Jésus met en opposition la vie et l'abondance de Dieu en opposition avec le travail de Satan. C'est ce qu'on appelle les trois voleurs. L'esprit malien c'est un démon qui vole la richesse, l'abondance matérielle que Dieu veut te donner.",
+ "etiquettes": {
+  "theme": "argent",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « L'esprit du Seigneur est sur moi et m'oint pour dire que le temps de la restauration est a » (18 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 7,
+    "justification": "2 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 3 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "33 s, 3.1 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 6,
+    "justification": "thème « argent » : ×0.8 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.2,
+  "faiblesses": [
+   "Première phrase longue (18 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
