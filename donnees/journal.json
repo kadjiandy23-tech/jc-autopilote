@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:38:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MA VIE N'A PAS DE SENS ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T13:38:17+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0063 « OÙ TROUVER UN *ABRI* QUand TOUT S'EFFONDRE ? » (51 s, 2 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-22T14:23:56+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0074 « Pourquoi le manque d'honneur bloque ta bénédiction ? » monté (30 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-22T14:24:26+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0074 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 18:00"
  }
 ]
