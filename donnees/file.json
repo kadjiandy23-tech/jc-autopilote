@@ -10047,7 +10047,7 @@
  {
   "id": "JC-AUTO-0076",
   "titre": "POURQUOI PRIER ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "La prière change tout en Jésus ✨ #prière #foi",
   "commentaire": "Réfléchissez : votre vie change-t-elle quand vous priez ? Suivez-nous pour plus.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
@@ -10060,7 +10060,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 887.5,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.9,
@@ -10081,6 +10081,7 @@
     "Débit très rapide (3.9 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-22T20:15:31+00:00"
+  "statut_le": "2026-12-22T20:19:41+00:00",
+  "erreur_montage": "nudité détectée vers 4 s (FEMALE_BREAST_EXPOSED 0.48) : vidéo écartée"
  }
 ]

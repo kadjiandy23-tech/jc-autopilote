@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T14:30:59+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0063 « COMMENT VOIR LA GLOIRE DE DIEU ? » monté (34 s) et mis en ligne"
- },
- {
   "t": "2026-12-20T14:32:53+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0064 « COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ? » monté (37 s) et mis en ligne"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-22T20:17:32+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0075 : montage refusé (contrôle algorithme : image figée 12 s sur 33 s)"
+ },
+ {
+  "t": "2026-12-22T20:19:41+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0076 : montage refusé (nudité détectée vers 4 s (FEMALE_BREAST_EXPOSED 0.48) : vidéo écartée)"
  }
 ]
