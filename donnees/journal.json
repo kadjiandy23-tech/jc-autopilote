@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI ES-TU SI FATIGUÉ DE TES COMBATS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
-  "t": "2026-12-20T13:37:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T13:38:09+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI MA VIE N'A PAS DE SENS ? » écarté (durée 19 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-22T14:20:54+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0073 « COMMENT CONNAÎTRE JÉSUS ? » monté (31 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-22T14:21:17+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0073 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 15:00"
  }
 ]

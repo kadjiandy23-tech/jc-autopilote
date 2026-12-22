@@ -8286,7 +8286,7 @@
  {
   "id": "JC-AUTO-0065",
   "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
   "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -8299,7 +8299,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 24.3,
-  "v": 5,
+  "v": 6,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -8318,7 +8318,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-22T00:00:06+00:00",
+  "statut_le": "2026-12-22T14:21:17+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0065_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@704a0d4435142546ac8f257f43bb19b6b62bd717/JC-AUTO-0065_apercu.mp4",
@@ -8465,8 +8465,7 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 0.895,
-  "creneau": "2026-12-22T15:00:00+00:00"
+  "prevision": 0.895
  },
  {
   "id": "JC-AUTO-0066",
@@ -9635,7 +9634,7 @@
  {
   "id": "JC-AUTO-0073",
   "titre": "COMMENT CONNAÎTRE JÉSUS ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Tu cherches à connaître Jésus au quotidien ?",
   "commentaire": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité biblique.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
@@ -9648,7 +9647,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1191.8,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.7,
@@ -9669,7 +9668,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-22T14:20:54+00:00",
+  "statut_le": "2026-12-22T14:21:17+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0073_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@00f3634f184c6afc5352dd7aed447e183e75d101/JC-AUTO-0073_apercu.mp4",
@@ -9815,7 +9814,9 @@
     }
    ],
    "le": "2026-12-22T14:20:54+00:00"
-  }
+  },
+  "prevision": 0.343,
+  "creneau": "2026-12-22T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0074",
