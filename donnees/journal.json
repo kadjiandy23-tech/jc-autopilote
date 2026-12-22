@@ -1,110 +1,5 @@
 [
  {
-  "t": "2026-12-20T02:09:42+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 79 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-20T04:36:58+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-20T04:37:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : QUI S'ATTAQUE À TON ÂME POUR VOLER TA JOIE ? (2 min)"
- },
- {
-  "t": "2026-12-20T04:37:43+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : QUI S'ATTAQUE À TON ÂME POUR VOLER TA JOIE ?"
- },
- {
-  "t": "2026-12-20T04:38:15+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-20T06:36:00+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0046 « COMMENT TROUVER LA PAIX EN DIEU? » programmé à 15:00 (5/20 ce mois)"
- },
- {
-  "t": "2026-12-20T07:00:15+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
-  "t": "2026-12-20T07:01:43+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-20T07:01:48+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-20T07:02:52+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : Pourquoi tu stagnes ? Découvre ce qui freine ta destinée. | Orateur : Apôtre Moh (154 min)"
- },
- {
-  "t": "2026-12-20T07:33:31+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : Pourquoi tu stagnes ? Découvre ce qui freine ta destinée. | Orateur : Apôtre Mohammed SANOGO | MIEUX QUE 1000 AILLEURS"
- },
- {
-  "t": "2026-12-20T07:34:35+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-20T09:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0061 « QU'EST-CE QUI PREND TON COEUR ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-20T12:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0062 « COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-20T13:09:09+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-20T13:09:15+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-20T13:09:15+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-20T13:09:52+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : JE CONSACRE TOUT POUR SA GLOIRE | Orateur : Pasteur MOHAMMED SANOGO | FLAMME MAT (109 min)"
- },
- {
-  "t": "2026-12-20T13:31:00+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (13:30)"
- },
- {
-  "t": "2026-12-20T13:31:43+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : JE CONSACRE TOUT POUR SA GLOIRE | Orateur : Pasteur MOHAMMED SANOGO | FLAMME MATINALE"
- },
- {
-  "t": "2026-12-20T13:31:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T13:32:04+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? ! » écarté (durée 14 s ou passage déjà utilisé)"
@@ -1498,5 +1393,110 @@
   "t": "2026-12-22T13:30:32+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (13:30)"
+ },
+ {
+  "t": "2026-12-22T13:32:38+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-22T13:32:39+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-22T13:32:42+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-22T13:32:43+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-22T13:32:46+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-22T13:32:46+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-22T13:33:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T13:33:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:04:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PERDRE TON ARGENT ! » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T14:04:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PERDRE TES FIANCÉES ! » écarté : 20 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T14:04:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser une trahison ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:05:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:05:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-22T14:05:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-22T14:05:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI VEILLE SUR TOI DANS LA TOURMENTE ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:05:59+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU ES FATIGUÉ ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:06:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « VENEZ EN FAMILLE ! » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-22T14:07:31+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-22T14:09:15+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-22T14:09:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VAINCRE LES FORTERESSES DE LA PENSÉE ? » écarté (durée 37 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-22T14:09:59+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0073 « COMMENT CONNAÎTRE JÉSUS ? » (31 s, 0 corrections écartées)"
  }
 ]

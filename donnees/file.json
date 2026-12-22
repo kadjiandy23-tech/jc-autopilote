@@ -9631,5 +9631,44 @@
    "le": "2026-12-21T22:11:48+00:00"
   },
   "prevision": 0.514
+ },
+ {
+  "id": "JC-AUTO-0073",
+  "titre": "COMMENT CONNAÎTRE JÉSUS ?",
+  "statut": "fiche",
+  "legende": "Tu cherches à connaître Jésus au quotidien ?",
+  "commentaire": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité biblique.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
+  "source_id": "fb_1181715817770862",
+  "etiquettes": {
+   "theme": "prière",
+   "accroche": "émotion (phrase qui touche le cœur)",
+   "duree": "courte (30-45 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 1191.8,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.7,
+   "notes": {
+    "accroche": 3,
+    "clarté": 10,
+    "utilité concrète": 6,
+    "émotion": 6,
+    "Jésus au centre": 9,
+    "partageabilité": 10,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 6
+   },
+   "faiblesses": [
+    "Première phrase longue (18 mots) : l'idée arrive tard.",
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-22T14:09:59+00:00"
  }
 ]

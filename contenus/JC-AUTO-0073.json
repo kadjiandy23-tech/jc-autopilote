@@ -1,0 +1,122 @@
+{
+ "id": "JC-AUTO-0073",
+ "format": "extrait_avatar",
+ "titre": "COMMENT CONNAÎTRE JÉSUS ?",
+ "source": "sources_externes/auto/fb_1181715817770862.mp4",
+ "source_id": "fb_1181715817770862",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1191.83,
+   1199.33
+  ],
+  [
+   1812.11,
+   1816.61
+  ],
+  [
+   1780.47,
+   1783.23
+  ],
+  [
+   1769.91,
+   1779.86
+  ],
+  [
+   1761.69,
+   1767.55
+  ]
+ ],
+ "texte_ouverture": "Comment *connaître* Jésus ?",
+ "mots": "donnees/transcriptions/fb_1181715817770862.json",
+ "ambiance": "espoir",
+ "legende": "Tu cherches à connaître Jésus au quotidien ?",
+ "commentaire": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité biblique.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
+ "corrections": [
+  [
+   "Seigneur, apprends-nous à te connaître. Papa, donne-nous la soif de te connaître.",
+   "Seigneur, apprends‑nous à Te connaître. Père, donne‑nous la soif de Te connaître."
+  ],
+  [
+   "Prions pour ce sujet. Prions pour connaître Christ.",
+   "Prions pour ce sujet. Prions pour connaître le Christ."
+  ],
+  [
+   "Allez Lui, viens avec mon papa. Apprends‑moi à te connaître. J’ai soif de te connaître. Je veux te connaître.",
+   "Allez‑Lui, viens avec mon père. Apprends‑moi à Te connaître. J’ai soif de Te connaître. Je veux Te connaître."
+  ],
+  [
+   "Les hommes qui savent, les personnes qui donnent l'adoration, ça a touché le cœur de Dieu.",
+   "Les hommes qui savent, les personnes qui offrent l'adoration, ont touché le cœur de Dieu."
+  ],
+  [
+   "combien on l'aime, combien on le nomme, combien on est content de lui appartenir comment on l'aime papa.",
+   "combien on l’aime, combien on le nomme, combien on est content de lui appartenir, comment on l’aime, Papa."
+  ],
+  [
+   "Allez‑Lui, viens avec mon père.",
+   "Allez‑Lui, viens avec mon Père."
+  ]
+ ],
+ "texte_final": "combien on l’aime, combien on le nomme, combien on est content de lui appartenir, comment on l’aime, Papa. Seigneur, apprends‑nous à Te connaître. Père, donne‑nous la soif de Te connaître. Prions pour ce sujet. Prions pour connaître le Christ. Allez‑Lui, viens avec mon Père. Apprends‑moi à Te connaître. J’ai soif de Te connaître. Je veux Te connaître. Les hommes qui savent, les personnes qui offrent l'adoration, ont touché le cœur de Dieu. Ils amènent Dieu à s'élever.",
+ "etiquettes": {
+  "theme": "prière",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « combien on l’aime, combien on le nomme, combien on est content de lui appartenir, comment  » (18 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "11 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "0 repère(s) de vie concrète, 4 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 10,
+    "justification": "6 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "31 s, 2.5 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 10 %"
+   },
+   "pertinence niche": {
+    "note": 6,
+    "justification": "thème « prière » : ×0.8 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.7,
+  "faiblesses": [
+   "Première phrase longue (18 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
