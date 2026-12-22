@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-20T00:22:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI VOLE TA PAIX ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:22:51+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où cours-tu sans vision ? » écarté par la relecture : Le texte original comporte des erreurs de transcription majeures qui altèrent le sens (injures ou non-sens comme 'fils de l'enfoir', 'destination fou', 'tu es tout noir'), et le passage fait référence à des notions approximatives par rapport au texte biblique sur la vision. Il nécessite une correction et un filtrage plus strict avant publication."
- },
- {
-  "t": "2026-12-20T00:25:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PRIÈRES RESTENT ÉGOÏSTES ? » écarté par la relecture : L'extrait démarre sur une phrase tronquée au milieu ('comment tu aimes Dieu et de comment...'), ce qui viole la règle du sens complet. De plus, plusieurs fautes de transcription créent des contresens absurdes ('commence par tuer', 'fais-moi ta porte') et la chute ('Dis merci à Dieu...') est une exhortation d'ambiance d'église sans conclusion forte en écho au thème de l'altruisme."
- },
- {
-  "t": "2026-12-20T00:25:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉBLOQUER TA DESTINÉE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-20T00:26:00+00:00",
-  "niveau": "info",
-  "message": "Extrait « IL NE M'A JAMAIS LAISSÉ TOMBER ! » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T00:26:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE SOUVENIR DES BIENFAITS DE DIEU ? » écarté par la relecture : Le sujet aborde la notion de détection de \"victime d'abus très profonds\", ce qui touche à la psychologie traumatique, au découragement ou à des blessures profondes, mais sans développement suffisant sur Jésus et la foi au quotidien dans l'extrait fourni. De plus, la transition vers les psaumes de David est abrupte et manque d'un sens complètement ancré dans l'enseignement pratique attendu pour les jeunes adultes selon la ligne éditoriale."
- },
- {
   "t": "2026-12-20T00:26:57+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TENIR DANS LES LARMES ? » écarté par la relecture : Le texte contient des annonces pratiques et locales (repas du Seigneur à 15 heures ici) ainsi que des phrases décousues et non reformulées issues d'une mauvaise transcription, ce qui ne respecte pas les critères d'un message court à sens universel et complet pour un Reel."
@@ -1498,5 +1468,35 @@
   "t": "2026-12-22T00:05:26+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-22T00:12:34+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-22T00:12:40+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-22T00:12:42+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-22T00:12:43+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-22T00:12:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-22T00:12:46+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
