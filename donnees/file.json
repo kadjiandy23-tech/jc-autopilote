@@ -10008,7 +10008,7 @@
  {
   "id": "JC-AUTO-0075",
   "titre": "QU'EST-CE QUI ATTAQUE VOS FINANCES ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus te donne la vraie *richesse* en abondance 🕊️",
   "commentaire": "As-tu l'impression que tes efforts financiers sont bloqués en route ? Jésus est venu te donner la vraie vie et l'abondance. Abonne-toi pour grandir chaque jour dans ta foi !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -10021,7 +10021,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 37.9,
-  "v": 1,
+  "v": 2,
   "ouvre_question": false,
   "notation": {
    "moyenne": 7.2,
@@ -10041,7 +10041,8 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-22T20:05:22+00:00"
+  "statut_le": "2026-12-22T20:17:32+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 12 s sur 33 s"
  },
  {
   "id": "JC-AUTO-0076",
