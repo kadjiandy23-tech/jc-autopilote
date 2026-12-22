@@ -9635,7 +9635,7 @@
  {
   "id": "JC-AUTO-0073",
   "titre": "COMMENT CONNAÎTRE JÉSUS ?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Tu cherches à connaître Jésus au quotidien ?",
   "commentaire": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité biblique.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #prière",
@@ -9648,7 +9648,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1191.8,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.7,
@@ -9669,7 +9669,153 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-22T14:09:59+00:00"
+  "statut_le": "2026-12-22T14:20:54+00:00",
+  "images_ambigues": 0,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0073_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@00f3634f184c6afc5352dd7aed447e183e75d101/JC-AUTO-0073_apercu.mp4",
+  "duree": 30.6,
+  "algorithme": {
+   "score": 94,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "moyen",
+     "detail": "2.9 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -16 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "moyen",
+     "detail": "8 s d'image figée sur 31 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 106/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "ok",
+     "detail": "31 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Comment *connaître* Jésus ? »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "COMMENT CONNAÎTRE JÉSUS ?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Quelle est ta plus grande soif spirituelle ? Réfléchis et suis-nous pour plus de vérité bi"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "ok",
+     "detail": "contrôle nudité passé"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "ok",
+     "detail": "15.4 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "3 changement(s) de plan, soit 5.9/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « combien on l’aime,… » · fin « …Dieu à s'élever. »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « prière » 0 fois dans les 4 vidéos précédentes",
+     "info": true
+    }
+   ],
+   "le": "2026-12-22T14:20:54+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0074",

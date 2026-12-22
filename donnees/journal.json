@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:36:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS TA VIE ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-20T13:37:22+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-20T13:37:44+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI ES-TU SI FATIGUÉ DE TES COMBATS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-22T14:18:34+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0074 « Pourquoi le manque d'honneur bloque ta bénédiction ? » (30 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-22T14:18:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 46 min · IA : gemini-flash-lite-latest ×22 (5 s), openai/gpt-oss-120b ×19 (1 s), qwen/qwen3.8-27b ×11 (1 s), openai/gpt-oss-20b ×7 (1 s)"
+ },
+ {
+  "t": "2026-12-22T14:20:54+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0073 « COMMENT CONNAÎTRE JÉSUS ? » monté (31 s) et mis en ligne"
  }
 ]
