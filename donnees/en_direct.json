@@ -112,16 +112,16 @@
  "stock": {
   "creneaux_restants": 2,
   "programmees": 2,
-  "pretes": 8,
-  "en_montage": 2,
+  "pretes": 9,
+  "en_montage": 1,
   "conformes": 2,
   "besoin": 10
  },
  "prochaine": {
-  "id": "JC-AUTO-0065",
-  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "id": "JC-AUTO-0073",
+  "titre": "COMMENT CONNAÎTRE JÉSUS ?",
   "creneau": "2026-12-22T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-21T00:00:24+00:00",
- "maj": "2026-12-22T14:19:13+00:00"
+ "maj": "2026-12-22T14:21:19+00:00"
 }
