@@ -1,15 +1,9 @@
 {
  "date": "2026-12-22",
- "mediane_14j": 1460,
+ "mediane_14j": 1458,
  "gagnants": [],
  "experiences": {
   "theme": [
-   {
-    "option": "travail",
-    "essais": 1,
-    "moyenne": 0.49,
-    "statut": "en test"
-   },
    {
     "option": "argent",
     "essais": 2,
@@ -17,16 +11,16 @@
     "statut": "en test"
    },
    {
+    "option": "travail",
+    "essais": 2,
+    "moyenne": 0.28,
+    "statut": "en test"
+   },
+   {
     "option": "découragement",
     "essais": 1,
     "moyenne": 0.16,
     "statut": "en test"
-   },
-   {
-    "option": "identité en Christ",
-    "essais": 3,
-    "moyenne": -0.06,
-    "statut": "mesuré"
    },
    {
     "option": "pardon",
@@ -39,6 +33,12 @@
     "essais": 1,
     "moyenne": -0.1,
     "statut": "en test"
+   },
+   {
+    "option": "identité en Christ",
+    "essais": 4,
+    "moyenne": -0.1,
+    "statut": "mesuré"
    },
    {
     "option": "discipline",
@@ -73,16 +73,16 @@
     "statut": "mesuré"
    },
    {
-    "option": "émotion (phrase qui touche le cœur)",
-    "essais": 4,
-    "moyenne": 0.16,
-    "statut": "mesuré"
+    "option": "promesse (écoute jusqu'au bout)",
+    "essais": 2,
+    "moyenne": 0.09,
+    "statut": "en test"
    },
    {
-    "option": "promesse (écoute jusqu'au bout)",
-    "essais": 1,
-    "moyenne": 0.11,
-    "statut": "en test"
+    "option": "émotion (phrase qui touche le cœur)",
+    "essais": 5,
+    "moyenne": 0.09,
+    "statut": "mesuré"
    },
    {
     "option": "phrase-choc du pasteur",
@@ -100,8 +100,8 @@
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 12,
-    "moyenne": -0.35,
+    "essais": 14,
+    "moyenne": -0.31,
     "statut": "mesuré"
    },
    {
@@ -120,9 +120,9 @@
    },
    {
     "option": "affirmation forte",
-    "essais": 1,
-    "moyenne": -0.14,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": -0.09,
+    "statut": "mesuré"
    },
    {
     "option": "mini-histoire",
@@ -140,8 +140,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 17,
-    "moyenne": -0.31,
+    "essais": 21,
+    "moyenne": -0.27,
     "statut": "mesuré"
    }
   ]
@@ -150,7 +150,7 @@
   {
    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
-   "score": 2151,
+   "score": 2160,
    "etiquettes": {
     "theme": "argent",
     "accroche": "question directe",
@@ -162,7 +162,7 @@
   {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 1891,
+   "score": 1895,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -173,7 +173,7 @@
   {
    "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
    "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
-   "score": 1872,
+   "score": 1890,
    "etiquettes": {
     "theme": "discipline",
     "accroche": "phrase-choc du pasteur",
@@ -185,7 +185,7 @@
   {
    "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
    "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
-   "score": 1758,
+   "score": 1821,
    "etiquettes": {
     "theme": "travail",
     "accroche": "question directe",
@@ -197,7 +197,7 @@
   {
    "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
    "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
-   "score": 1623,
+   "score": 1627,
    "etiquettes": {
     "theme": "découragement",
     "duree": "courte (30-45 s)",
@@ -208,46 +208,28 @@
  ],
  "moins_bons": [
   {
-   "titre": "POURQUOI NOUS PORTONS DES FARDES ?",
-   "legende": "Les soucis vous écrasent? Jésus vous donne vraie identité 🙏 #identité",
-   "score": 1204,
+   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+   "legende": "Jésus restaure l'âme brisée ✨",
+   "score": 1109,
    "etiquettes": {
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
-    "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
-   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
-   "score": 1169,
+   "titre": "QU'EST-CE QUI MANQUE À TA VISION ?",
+   "legende": "Jésus éclaire ta vision, même quand tout semble perdu 🙏 #vision",
+   "score": 1058,
    "etiquettes": {
-    "theme": "identité en Christ",
-    "accroche": "émotion (phrase qui touche le cœur)",
+    "accroche": "question directe",
     "duree": "courte (30-45 s)",
     "legende": "affirmation forte",
     "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
-   "legende": "Jésus restaure l'âme brisée ✨",
-   "score": 1086,
-   "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "Mets Dieu au centre",
-   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 182,
-   "etiquettes": {}
-  },
-  {
    "titre": "COMMENT SANCTIFIER MON ÂME ?",
    "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
-   "score": 5,
+   "score": 891,
    "etiquettes": {
     "theme": "prière",
     "accroche": "émotion (phrase qui touche le cœur)",
@@ -255,13 +237,31 @@
     "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
+  },
+  {
+   "titre": "COMMENT HONORER DIEU COMME UN PÈRE ?",
+   "legende": "Quelle est ta relation avec Dieu au quotidien ?",
+   "score": 882,
+   "etiquettes": {
+    "theme": "prière",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "moyenne (45-60 s)",
+    "format_visuel": "plein écran",
+    "legende": "question sur une situation vécue"
+   }
+  },
+  {
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "score": 184,
+   "etiquettes": {}
   }
  ],
  "conseils": [
-  "Prioriser le thème \"argent\" qui a la meilleure moyenne (+0.44) et le meilleur score (2151) ; créez au moins 2 nouveaux extraits autour de ce sujet avec une accroche \"question directe\" qui a la moyenne la plus haute (+0.27) et une durée courte (30‑45 s) qui, malgré une moyenne négative (-0.35), reste la plus testée (12 essais).",
-  "Utiliser l'accroche \"émotion (phrase qui touche le cœur)\" qui a une moyenne positive (+0.16) et a déjà prouvé son efficacité (score moyen 1872 sur les meilleurs posts). Combinez‑la avec le format visuel \"plein écran\" (17 essais) et une légende de type \"question sur une situation vécue\" (+0.11) pour maximiser l'engagement dès la première seconde.",
-  "Éviter les formats longs (60‑80 s) qui n'ont aucun essai et les formats courts qui affichent une moyenne négative lorsqu'ils sont associés à des thèmes faibles (ex. \"discipline\" avec -2.05). Concentrez‑vous sur des durées moyennes (45‑60 s) qui affichent une moyenne positive (+0.22) et testez‑les surtout avec les thèmes à forte performance comme \"travail\" (+0.49).",
-  "Renforcer les légendes \"mini‑histoire\" qui, malgré une moyenne négative (-0.49), apparaissent dans 3 des 5 meilleurs posts, indiquant un potentiel de storytelling efficace lorsqu'elles sont couplées à une accroche forte. Ajoutez au moins 4 phrases percutantes dans chaque mini‑histoire pour corriger l'erreur récurrente de \"trop peu de phrases\".",
-  "Corriger les erreurs de fabrication avant publication : assurez‑vous que chaque extrait dure >20 s, contient au moins 4 phrases fortes, évite les mots de liaison faibles en début de phrase, et passe une relecture stricte pour éliminer les fautes de transcription. Un contrôle qualité systématique réduira les 72× erreurs de longueur et les 35× problèmes de contenu, augmentant ainsi le taux de partage estimé de +12 % selon les données de performance."
+  "Miser en priorité sur le thème de l'argent et du travail, qui affichent respectivement les meilleures moyennes (+0.44 et +0.28), en abandonnant temporairement les sujets trop abstraits comme la discipline (-2.05).",
+  "Utiliser exclusivement l'accroche par « question directe » (moyenne de +0.27 sur 4 essais) pour capter l'attention dès la première seconde, en évitant les phrases-chocs de pasteur qui plombent la rétention (-1.41).",
+  "Augmenter systématiquement la durée des extraits entre 45 et 60 secondes (moyenne +0.22) pour laisser le temps au message de s'installer, les formats de 30 à 45 secondes sous-performant à -0.31.",
+  "Rédiger les légendes sous forme de « question sur une situation vécue » (+0.11) plutôt que des mini-histoires (-0.49) pour maximiser l'identification et l'interaction textuelle dans le fil d'actualité.",
+  "Respecter strictement le quota de fabrication en intégrant au moins 4 phrases fortes sur le même sujet et en bannissant les mots faibles en début de phrase (et, donc, mais, alors) pour corriger les 31 erreurs de structure récentes."
  ]
 }
