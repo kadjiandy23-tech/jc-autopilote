@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T14:32:53+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0064 « COMMENT VAINCRE TOUTE ADVERSITÉ AU QUOTIDIEN ? » monté (37 s) et mis en ligne"
- },
- {
   "t": "2026-12-20T14:33:14+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0064 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0038 à 18:00"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-22T20:19:41+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0076 : montage refusé (nudité détectée vers 4 s (FEMALE_BREAST_EXPOSED 0.48) : vidéo écartée)"
+ },
+ {
+  "t": "2026-12-22T20:20:09+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
