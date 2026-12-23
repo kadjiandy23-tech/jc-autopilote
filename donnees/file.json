@@ -10643,7 +10643,7 @@
  {
   "id": "JC-AUTO-0080",
   "titre": "Pourquoi la foi inspire nos actes?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "La foi de l'Abel nous guide vers Jésus ✝️",
   "commentaire": "Quelles actions quotidiennes reflètent votre foi? Suivez notre page pour découvrir comment vivre chaque jour avec Jésus.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -10652,7 +10652,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 26.3,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.1,
@@ -10673,6 +10673,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-23T14:18:50+00:00"
+  "statut_le": "2026-12-23T14:25:12+00:00",
+  "erreur_montage": "nudité détectée vers 36 s (FEMALE_BREAST_EXPOSED 0.49) : vidéo écartée"
  }
 ]
