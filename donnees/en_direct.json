@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-23T00:05:39Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/51204434048",
-   "etape": "Installation du montage vidéo",
-   "n": 2,
+   "etape": "Recherche de nouvelles prédications",
+   "n": 6,
    "total": 13,
    "etapes": [
     {
@@ -30,37 +30,37 @@
     },
     {
      "nom": "Installation du montage vidéo",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-23T00:12:49Z",
-     "fin": null
+     "fin": "2026-12-23T00:13:02Z"
     },
     {
      "nom": "Installation de l'IA",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-23T00:13:02Z",
+     "fin": "2026-12-23T00:13:16Z"
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-23T00:13:16Z",
+     "fin": "2026-12-23T00:13:52Z"
     },
     {
      "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-23T00:13:52Z",
+     "fin": "2026-12-23T00:13:53Z"
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-23T00:13:53Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-23T00:12:49Z"
+   "etape_depuis": "2026-12-23T00:13:53Z"
   }
  ],
  "stock": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-23T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-23T00:00:26+00:00",
- "maj": "2026-12-23T00:12:58+00:00"
+ "maj": "2026-12-23T00:14:01+00:00"
 }
