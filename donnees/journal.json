@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-20T17:54:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI DEMANDES-TU DE L'ARGENT À DIEU ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-20T17:54:33+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 17 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T00:00:24+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.60) · 12h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.76) · 15h00 JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » (note +0.56) · 18h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.51)"
+ },
+ {
+  "t": "2026-12-23T00:00:27+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
