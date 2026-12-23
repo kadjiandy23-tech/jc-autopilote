@@ -1,0 +1,126 @@
+{
+ "id": "JC-AUTO-0080",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi la foi inspire nos actes?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   26.29,
+   33.51
+  ],
+  [
+   82.76,
+   90.51
+  ],
+  [
+   56.53,
+   67.72
+  ],
+  [
+   68.36,
+   70.4
+  ],
+  [
+   71.4,
+   77.18
+  ],
+  [
+   78.16,
+   81.76
+  ]
+ ],
+ "texte_ouverture": "Actes inspirés",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "espoir",
+ "legende": "La foi de l'Abel nous guide vers Jésus ✝️",
+ "commentaire": "Quelles actions quotidiennes reflètent votre foi? Suivez notre page pour découvrir comment vivre chaque jour avec Jésus.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "retra",
+   "réma"
+  ],
+  [
+   "cayet",
+   "Cayet"
+  ],
+  [
+   "pourquoi l'océan dit ceci, ce peuple monore d'élève met son cœur et éloigné de moi",
+   "pourquoi l'océan dit ceci, ce peuple monarque d’élèves met son cœur éloigné de moi"
+  ],
+  [
+   "Cayet croyaient en Dieu",
+   "Ils croyaient en Dieu"
+  ],
+  [
+   "Ce sont donc des actes, ce sont donc des actes qui sont profondement induits par la valeur que tu donnes à Dieu en toi",
+   "Ce sont donc des actes profondément induits par la valeur que tu donnes à Dieu en toi"
+  ],
+  [
+   "C'est pourquoi ça n'a pas besoin de réma",
+   "C’est pourquoi cela n’a pas besoin de rémission"
+  ],
+  [
+   "Mais quand on dit que Abel a fait une offre par la foi, quelle est cette foi-là?",
+   "Mais quand on dit qu’Abel a fait une offrande par la foi, quelle est cette foi‑là?"
+  ]
+ ],
+ "texte_final": "pourquoi l'océan dit ceci, ce peuple monarque d’élèves met son cœur éloigné de moi C'est une foi qui a été provoquée par le grand respect qu'il avait pour Dieu. Donc, eux deux croyaient en Dieu. Ils croyaient en Dieu Amen. Ce sont donc des actes profondément induits par la valeur que tu donnes à Dieu en toi Amen. C’est pourquoi cela n’a pas besoin de rémission Donc, Dieu n'a pas donné une révélation à Abel ou Cayet ils se sont levés volontairement. Mais quand on dit qu’Abel a fait une offrande par la foi, quelle est cette foi‑là?",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 5,
+    "justification": "1re phrase : « pourquoi l'océan dit ceci, ce peuple monarque d’élèves met son cœur éloigné de moi C'est u » (29 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "2 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "38 s, 2.6 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 5 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.1,
+  "faiblesses": [
+   "Première phrase longue (29 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

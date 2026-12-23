@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-21T05:14:13+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-21T05:14:13+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-21T05:14:17+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-21T05:14:17+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-21T05:15:12+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (13 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-21T06:35:00+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0067 « Comment sanctifier mon âme ? » programmé à 09:00 (6/20 ce mois)"
- },
- {
-  "t": "2026-12-21T07:00:20+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
-  "t": "2026-12-21T07:02:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-21T07:02:12+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
   "t": "2026-12-21T07:02:14+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
@@ -1498,5 +1453,50 @@
   "t": "2026-12-23T14:12:33+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0079 « Pourquoi protéger nos enfants? » (37 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-23T14:13:02+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:14:25+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:14:50+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2508121986263112 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:14:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment recevoir la gloire de Jésus ? » écarté par la relecture : Le texte commence par une phrase incomplète ('comment on porte cette gloire') qui ne se comprend pas seule et ne constitue pas un début de message clair. De plus, la présence de 'Alléluia', 'Louange à Dieu' et 'Amen' répétés suggère un contexte de louange/délivrance ou de réaction émotionnelle qui ne forme pas un message de vie réelle structuré (argent, travail, famille, etc.) tel que demandé par la charte pour un Reel autonome. Le passage biblique est correct mais l'ensemble manque de cohérence narrative pour un format Reel de 30-60s visant un sujet de vie quotidienne."
+ },
+ {
+  "t": "2026-12-23T14:15:29+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:16:40+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ne peux‑tu pas servir Jésus ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T14:18:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la pauvreté persiste-t-elle ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T14:18:50+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:18:50+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0080 « Pourquoi la foi inspire nos actes? » (38 s, 1 corrections écartées)"
  }
 ]
