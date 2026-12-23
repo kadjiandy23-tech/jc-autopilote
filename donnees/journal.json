@@ -1,23 +1,8 @@
 [
  {
-  "t": "2026-12-21T00:19:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu demandes de l'argent à Dieu ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:19:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment laisser Dieu agir ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-21T00:19:57+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:19:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 23 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-21T00:20:22+00:00",
@@ -1498,5 +1483,20 @@
   "t": "2026-12-23T00:22:20+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-23T03:31:21+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 29 Reels mesurés, médiane 1458, 0 gagnant(s)"
+ },
+ {
+  "t": "2026-12-23T03:31:22+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 334 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
+ },
+ {
+  "t": "2026-12-23T03:31:22+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 121 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

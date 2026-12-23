@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "mediane_14j": 1458,
  "gagnants": [],
  "experiences": {
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème de l'argent et du travail, qui affichent respectivement les meilleures moyennes (+0.44 et +0.28), en abandonnant temporairement les sujets trop abstraits comme la discipline (-2.05).",
-  "Utiliser exclusivement l'accroche par « question directe » (moyenne de +0.27 sur 4 essais) pour capter l'attention dès la première seconde, en évitant les phrases-chocs de pasteur qui plombent la rétention (-1.41).",
-  "Augmenter systématiquement la durée des extraits entre 45 et 60 secondes (moyenne +0.22) pour laisser le temps au message de s'installer, les formats de 30 à 45 secondes sous-performant à -0.31.",
-  "Rédiger les légendes sous forme de « question sur une situation vécue » (+0.11) plutôt que des mini-histoires (-0.49) pour maximiser l'identification et l'interaction textuelle dans le fil d'actualité.",
-  "Respecter strictement le quota de fabrication en intégrant au moins 4 phrases fortes sur le même sujet et en bannissant les mots faibles en début de phrase (et, donc, mais, alors) pour corriger les 31 erreurs de structure récentes."
+  "Miser en priorité sur les thèmes 'argent' et 'travail' pour les prochains extraits, car ils affichent respectivement les meilleures moyennes (0.44 et 0.28) face à des sujets plus abstraits comme la discipline (-2.05).",
+  "Privilégier systématiquement l'accroche par 'question directe' (moyenne de 0.27) pour les 3 premières secondes, en abandonnant les phrases-chocs de pasteurs qui détruisent la rétention (moyenne de -1.41).",
+  "Allonger la durée des extraits à un format moyen de 45-60 secondes, qui surperforme (moyenne de 0.22) par rapport au format court 30-45 secondes (moyenne de -0.31).",
+  "Utiliser exclusivement la légende de type 'question sur une situation vécue' (moyenne de 0.11), qui surclasse les mini-histoires (moyenne de -0.49).",
+  "Exiger un minimum de 4 phrases fortes et percutantes par extrait pour corriger l'erreur récurrente signalée 37 fois, garantissant ainsi un rythme suffisant pour maintenir l'audience au-dessus de la médiane de 1458 vues."
  ]
 }
