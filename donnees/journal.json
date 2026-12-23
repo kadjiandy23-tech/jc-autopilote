@@ -1,95 +1,5 @@
 [
  {
-  "t": "2026-12-21T09:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-21T12:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0068 « COMMENT HONORER DIEU COMME UN PÈRE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-21T13:31:02+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (13:30)"
- },
- {
-  "t": "2026-12-21T13:32:42+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-21T13:32:51+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-21T13:32:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-21T13:32:55+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-21T13:32:57+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-21T13:32:57+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-21T13:33:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu limites Dieu à ton salaire ? » écarté (durée 12 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T13:46:42+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-21T13:46:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TON *TRAVAIL* ? » écarté par la relecture : Le texte contient des répétitions inutiles, des phrases incomplètes et un manque de clarté qui empêchent d’avoir un sens complet. Il ne respecte pas la règle d’un message clair et cohérent, et il est difficile de relier explicitement le message à Jésus. Par conséquent, il ne respecte pas la charte éditoriale."
- },
- {
-  "t": "2026-12-21T14:01:04+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-21T14:01:12+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » (27 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-21T14:01:14+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 28 min · IA : gemini-flash-lite-latest ×4 (5 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×2 (1 s)"
- },
- {
-  "t": "2026-12-21T14:03:32+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » monté (27 s) et mis en ligne"
- },
- {
-  "t": "2026-12-21T14:04:28+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0070 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0038 à 18:00"
- },
- {
-  "t": "2026-12-21T14:04:31+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-21T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
@@ -1495,8 +1405,98 @@
   "message": "JC-AUTO-0080 : montage refusé (nudité détectée vers 36 s (FEMALE_BREAST_EXPOSED 0.49) : vidéo écartée)"
  },
  {
+  "t": "2026-12-23T14:44:57+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-23T14:44:58+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-23T14:45:02+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-23T14:45:03+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-23T14:45:04+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-23T14:45:04+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-23T14:53:19+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1724227365820147 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
   "t": "2026-12-23T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0079 « Pourquoi protéger nos enfants? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-23T15:01:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT MAHDIENS ATTACQUE TON TRAVAIL? » écarté par la relecture : Le texte contient plusieurs incohérences de sens, des phrases incomplètes et des références ambiguës (ex. \"Mahdiens\") qui ne respectent pas la charte de contenu clair, complet et sans propos potentiellement problématiques. Il ne constitue donc pas un extrait conforme aux règles éditoriales."
+ },
+ {
+  "t": "2026-12-23T15:03:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi *différent*? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T15:11:34+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la provision de Dieu dépend‑elle de ta vision ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T15:13:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi *gloire*? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T15:14:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE *travail*? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T15:14:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi la sanctification compte-t-elle? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T15:15:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T15:16:00+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T15:16:31+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T15:17:00+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2508121986263112 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T15:18:01+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » (39 s, 0 corrections écartées)"
  }
 ]

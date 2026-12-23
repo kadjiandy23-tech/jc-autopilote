@@ -1,0 +1,117 @@
+{
+ "id": "JC-AUTO-0081",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi la gloire nous appartient ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2841.14,
+   2844.28
+  ],
+  [
+   2820.42,
+   2834.55
+  ],
+  [
+   2836.33,
+   2841.14
+  ],
+  [
+   2844.28,
+   2854.21
+  ],
+  [
+   2854.49,
+   2861.38
+  ]
+ ],
+ "texte_ouverture": "Gloire divine",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "espoir",
+ "legende": "La grâce de Jésus nous rend glorieux ✨",
+ "commentaire": "Comment la grâce de Jésus transforme-t-elle votre quotidien ? Suivez notre page pour découvrir plus de témoignages inspirants.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #grâce",
+ "corrections": [
+  [
+   "loire à dieu",
+   "louer à Dieu"
+  ],
+  [
+   "redemption en jésus christ",
+   "rédemption en Jésus-Christ"
+  ],
+  [
+   "La A toi l'honneur",
+   "Là, à toi l'honneur"
+  ],
+  [
+   "Alléluiav",
+   "Alléluia"
+  ],
+  [
+   "louer à Dieu Amen.",
+   "Louons Dieu, Amen."
+  ],
+  [
+   "C'est-à-dire, on rentre dans la gloire par la miséricorde de Dieu au travers de Jésus.",
+   "C’est-à-dire, on entre dans la gloire par la miséricorde de Dieu à travers Jésus."
+  ]
+ ],
+ "texte_final": "comment on porte cette gloire. Là, à toi l'honneur la gloire. Quelqu'un acclame Jésus. Alléluia Louons Dieu, Amen. Amen. Amen. Et au travers de plusieurs images, l'esprit du Seigneur a voulu nous faire comprendre Bible dit que tout le monde a péché et tout le monde a été privé de la gloire de Dieu, mais nous sommes gratuitement justifiés par sa grâce par le moindre de la rédemption en Jésus-Christ C’est-à-dire, on entre dans la gloire par la miséricorde de Dieu à travers Jésus.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « comment on porte cette gloire. » (5 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 4 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "39 s, 2.2 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.0,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
