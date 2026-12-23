@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:28:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE AUJOURD'HUI ? » écarté (durée 33 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-21T00:28:31+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SORTIR DE LA PRISON DE LA SOUFRANCE ? » écarté (durée 14 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T07:02:21+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-23T09:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0077 « QU'EST-CE QUI PREND TON CŒUR ? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]

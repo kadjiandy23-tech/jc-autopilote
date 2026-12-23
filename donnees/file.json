@@ -10089,7 +10089,7 @@
  {
   "id": "JC-AUTO-0077",
   "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
   "commentaire": "Quels sont les fardeaux ou les soucis du quotidien qui pèsent le plus sur votre marche avec Jésus aujourd'hui ? Prenez un moment pour déposer cela entre Ses mains. Suivez notre Page Jeune Chrétien pour grandir ensemble dans la foi !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
@@ -10102,7 +10102,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1035.1,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.8,
@@ -10123,7 +10123,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-23T00:12:55+00:00",
+  "statut_le": "2026-12-23T09:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0077_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@900cce2f319b7a9ed65650f3b239f49ef44d513d/JC-AUTO-0077_apercu.mp4",
@@ -10274,7 +10274,9 @@
   "creneau": "2026-12-23T09:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=7343156641742012912",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-23T09:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0078",
