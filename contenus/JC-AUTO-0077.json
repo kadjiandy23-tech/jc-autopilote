@@ -1,50 +1,49 @@
 {
  "id": "JC-AUTO-0077",
  "format": "extrait_avatar",
- "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
- "source": "sources_externes/auto/fb_2452228395585949.mp4",
- "source_id": "fb_2452228395585949",
+ "titre": "Pourquoi la *sanctification* est votre arme secrète ?",
+ "source": "sources_externes/auto/fb_2213261025966872.mp4",
+ "source_id": "fb_2213261025966872",
  "structure": "paroles fortes",
  "segments": [
   [
-   1077.04,
-   1082.88
+   3493.62,
+   3504.82
   ],
   [
-   1035.06,
-   1040.58
+   721.73,
+   724.05
   ],
   [
-   1044.84,
-   1051.39
+   724.99,
+   730.85
   ],
   [
-   1051.73,
-   1057.32
+   731.67,
+   735.59
   ]
  ],
- "texte_ouverture": "Qu'est-ce qui prend ton *cœur* ?",
- "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "texte_ouverture": "Pourquoi la *sanctification* est votre arme secrète ?",
+ "mots": "donnees/transcriptions/fb_2213261025966872.json",
  "ambiance": "solennel",
- "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
- "commentaire": "Quels sont les fardeaux ou les soucis du quotidien qui pèsent le plus sur votre marche avec Jésus aujourd'hui ? Prenez un moment pour déposer cela entre Ses mains. Suivez notre Page Jeune Chrétien pour grandir ensemble dans la foi !",
- "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
+ "legende": "La parole de Jésus vous purifie et vous fortifie. ✝️",
+ "commentaire": "Qu’est‑ce que la sanctification signifie pour vous ? Suivez la Page pour plus de vérité en Jésus.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #sanctification",
  "corrections": [
   [
-   "La pote au poil décrit ici deux éléments",
-   "L'apôtre Paul décrit ici deux éléments"
+   "'est pourquoi tu confesses devant lui, jusqu'à ce que tu sens que Jésus est ton propriétaire, il est ton Seigneur et que ta vie a un sens, qu'il y a une raison d'exister.",
+   "C’est pourquoi tu confesses devant lui, jusqu’à ce que tu sentes que Jésus est ton propriétaire, il est ton Seigneur et que ta vie a un sens, qu’il y a une raison d’exister."
   ],
   [
-   "C'est pas forcément le péché.",
-   "Ce n'est pas forcément le péché."
+   "Ton sang me purifie de tout Ton sang me prédispose à deux fois Ton sang nous recouvre mon Dieu Et ton sang nous protège, Seigneur, mon Dieu Ton",
+   "Ton sang me purifie de tout. Ton sang me prédispose à deux fois. Ton sang nous recouvre, mon Dieu. Et ton sang nous protège, Seigneur, mon Dieu."
   ]
  ],
- "texte_final": "Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esprit qu'on est plus... au qui peuvent nous empêcher de servir efficacement le Seigneur. Il cite le fardeau et puis le péché. Ce n'est pas forcément le péché. Mais c'est des choses qui prennent nos cœurs. Ce sont des choses qui prennent nos âmes. Souvent, ce sont les occupations de la vie. Souvent, ce sont les soucis. C'est un ensemble de choses qui empêchent les personnes de se déployer véritablement dans le royaume de Dieu.",
+ "texte_final": "C’est pourquoi tu confesses devant lui, jusqu’à ce que tu sentes que Jésus est ton propriétaire, il est ton Seigneur et que ta vie a un sens, qu’il y a une raison d’exister. Ton sang me purifie de tout. Ton sang me prédispose à deux fois. Ton sang nous recouvre, mon Dieu. Et ton sang nous protège, Seigneur, mon Dieu.",
  "etiquettes": {
-  "theme": "découragement",
-  "accroche": "promesse (écoute jusqu'au bout)",
+  "accroche": "question directe",
   "duree": "moyenne (45-60 s)",
-  "legende": "affirmation forte",
+  "legende": "mini-histoire",
   "format_visuel": "plein écran"
  },
  "format_visuel": "plein écran",
@@ -52,47 +51,46 @@
   "notes": {
    "accroche": {
     "note": 3,
-    "justification": "1re phrase : « Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esp » (19 mots)"
+    "justification": "1re phrase : « C’est pourquoi tu confesses devant lui, jusqu’à ce que tu sentes que Jésus est ton proprié » (33 mots)"
    },
    "clarté": {
-    "note": 10,
-    "justification": "9 phrases complètes ; fin nette"
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
    },
    "utilité concrète": {
     "note": 3,
     "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
    },
    "émotion": {
-    "note": 4,
-    "justification": "1 mot(s) chargés d'émotion"
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
    },
    "Jésus au centre": {
-    "note": 2,
-    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
    },
    "partageabilité": {
-    "note": 9,
-    "justification": "7 phrase(s) courte(s) citable(s) ; sujet universel"
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
    },
    "rythme": {
-    "note": 6,
-    "justification": "24 s, 3.8 mots/s"
+    "note": 8,
+    "justification": "23 s, 2.6 mots/s"
    },
    "originalité": {
-    "note": 8,
-    "justification": "ressemblance max avec nos 20 derniers titres : 15 %"
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 6 %"
    },
    "pertinence niche": {
-    "note": 7,
-    "justification": "thème « découragement » : ×1.0 chez les pages comparables"
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
    }
   },
-  "moyenne": 5.8,
+  "moyenne": 6.1,
   "faiblesses": [
-   "Première phrase longue (19 mots) : l'idée arrive tard.",
+   "Première phrase longue (33 mots) : l'idée arrive tard.",
    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
-   "Aucune situation concrète de la vie active (argent, travail, famille…).",
-   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
   ],
   "corrections": [
    "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
