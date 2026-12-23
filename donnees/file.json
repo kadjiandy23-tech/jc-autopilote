@@ -9453,7 +9453,7 @@
  {
   "id": "JC-AUTO-0072",
   "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
   "commentaire": "Quel bienfait de Dieu t'a le plus marqué récemment ? Abonne-toi à Jeune Chrétien pour nourrir ta foi au quotidien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -9462,7 +9462,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 887.4,
-  "v": 3,
+  "v": 4,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.6,
@@ -9482,7 +9482,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-23T00:00:24+00:00",
+  "statut_le": "2026-12-23T14:22:42+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0072_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@9add67b5bdef61cd629a757fa06f4ad5c9d1b64f/JC-AUTO-0072_apercu.mp4",
@@ -9629,8 +9629,7 @@
    ],
    "le": "2026-12-21T22:11:48+00:00"
   },
-  "prevision": 0.556,
-  "creneau": "2026-12-23T15:00:00+00:00"
+  "prevision": 0.556
  },
  {
   "id": "JC-AUTO-0073",
@@ -10462,7 +10461,7 @@
  {
   "id": "JC-AUTO-0079",
   "titre": "Pourquoi protéger nos enfants?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus nous appelle à défendre les faibles 🌿",
   "commentaire": "Comment pouvons-nous créer un environnement sûr pour nos enfants? Suivez notre page pour des conseils pratiques et une communauté de soutien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -10471,7 +10470,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2581.1,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.2,
@@ -10491,7 +10490,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-23T14:21:57+00:00",
+  "statut_le": "2026-12-23T14:22:42+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0079_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@4ff6e820f455c584e817331dfc1b2c4193ff0e8e/JC-AUTO-0079_apercu.mp4",
@@ -10637,7 +10636,9 @@
     }
    ],
    "le": "2026-12-23T14:21:57+00:00"
-  }
+  },
+  "prevision": 0.538,
+  "creneau": "2026-12-23T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0080",

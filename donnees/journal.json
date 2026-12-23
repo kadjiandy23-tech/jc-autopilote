@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T07:02:16+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-21T07:02:17+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T14:21:57+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0079 « Pourquoi protéger nos enfants? » monté (37 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-23T14:22:42+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0079 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0072 à 15:00"
  }
 ]
