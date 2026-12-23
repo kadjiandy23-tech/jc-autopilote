@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-21T07:02:14+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-21T07:02:14+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
   "t": "2026-12-21T07:02:16+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
@@ -1498,5 +1488,15 @@
   "t": "2026-12-23T14:18:50+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0080 « Pourquoi la foi inspire nos actes? » (38 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-23T14:18:52+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 2 fiche(s) en 47 min · IA : openai/gpt-oss-20b ×18 (1 s), openai/gpt-oss-120b ×12 (1 s), qwen/qwen3.8-27b ×11 (1 s), gemini-flash-lite-latest ×9 (3 s)"
+ },
+ {
+  "t": "2026-12-23T14:21:57+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0079 « Pourquoi protéger nos enfants? » monté (37 s) et mis en ligne"
  }
 ]
