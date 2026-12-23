@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T16:45:37+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
   "t": "2026-12-21T16:45:39+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T15:20:39+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-23T18:00:04+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
