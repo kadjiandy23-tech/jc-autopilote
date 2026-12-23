@@ -8,14 +8,14 @@
    "envoye_le": "2026-12-14T16:57:09+00:00",
    "stats": {
     "vues": 107,
-    "partages": 1,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 4,
     "abonnes": 0,
     "retention": 0.09962640099626402
    },
-   "score": 184,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 154,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -1.09
   },
@@ -32,14 +32,14 @@
    "envoye_le": "2026-12-15T08:00:05+00:00",
    "stats": {
     "vues": 416,
-    "partages": 33,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 27,
     "abonnes": 0,
     "retention": 0.27450980392156865
    },
-   "score": 1895,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 905,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.73
   },
@@ -57,14 +57,14 @@
    "envoye_le": "2026-12-15T12:00:03+00:00",
    "stats": {
     "vues": 210,
-    "partages": 35,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 12,
     "abonnes": 0,
     "retention": 0.17467248908296945
    },
-   "score": 1424,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 374,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.07
   },
@@ -82,14 +82,14 @@
    "envoye_le": "2026-12-15T15:00:02+00:00",
    "stats": {
     "vues": 281,
-    "partages": 33,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 12,
     "abonnes": 0,
     "retention": 0.22598870056497175
    },
-   "score": 1542,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 552,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.22
   },
@@ -107,14 +107,14 @@
    "envoye_le": "2026-12-15T18:00:03+00:00",
    "stats": {
     "vues": 265,
-    "partages": 32,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 10,
     "abonnes": 0,
     "retention": 0.22580645161290322
    },
-   "score": 1474,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 514,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.07
   },
@@ -131,15 +131,15 @@
    "creneau": "2026-12-16T09:00:00+00:00",
    "envoye_le": "2026-12-16T09:00:03+00:00",
    "stats": {
-    "vues": 314,
-    "partages": 37,
+    "vues": 317,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 16,
     "abonnes": 0,
     "retention": 0.35398230088495575
    },
-   "score": 1890,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 787,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -4.16
   },
@@ -155,15 +155,15 @@
    "creneau": "2026-12-16T12:00:00+00:00",
    "envoye_le": "2026-12-16T12:00:03+00:00",
    "stats": {
-    "vues": 283,
-    "partages": 32,
+    "vues": 284,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 13,
     "abonnes": 0,
     "retention": 0.24193548387096772
    },
-   "score": 1530,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 572,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.11
   },
@@ -180,15 +180,15 @@
    "creneau": "2026-12-18T18:00:00+00:00",
    "envoye_le": "2026-12-18T18:00:03+00:00",
    "stats": {
-    "vues": 308,
-    "partages": 33,
+    "vues": 313,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 19,
     "abonnes": 0,
     "retention": 0.4048582995951417
    },
-   "score": 1821,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 844,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.49
   },
@@ -201,15 +201,15 @@
    "creneau": "2026-12-16T15:00:00+00:00",
    "envoye_le": "2026-12-16T15:00:04+00:00",
    "stats": {
-    "vues": 284,
-    "partages": 33,
+    "vues": 285,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 12,
     "abonnes": 0,
     "retention": 0.23255813953488372
    },
-   "score": 1550,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 562,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.11
   },
@@ -223,14 +223,14 @@
    "envoye_le": "2026-12-17T09:00:02+00:00",
    "stats": {
     "vues": 140,
-    "partages": 42,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 6,
     "abonnes": 0,
     "retention": 0.102880658436214
    },
-   "score": 1464,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 204,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.94
   },
@@ -247,15 +247,15 @@
    "creneau": "2026-12-17T12:00:00+00:00",
    "envoye_le": "2026-12-17T12:00:02+00:00",
    "stats": {
-    "vues": 408,
-    "partages": 38,
+    "vues": 410,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 14,
     "abonnes": 0,
     "retention": 0.3663003663003663
    },
-   "score": 2160,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 1025,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.66
   },
@@ -273,14 +273,14 @@
    "envoye_le": "2026-12-17T15:00:02+00:00",
    "stats": {
     "vues": 275,
-    "partages": 33,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 10,
     "abonnes": 0,
     "retention": 0.16597510373443983
    },
-   "score": 1458,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 468,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.14
   },
@@ -296,15 +296,15 @@
    "creneau": "2026-12-16T18:00:00+00:00",
    "envoye_le": "2026-12-16T18:00:03+00:00",
    "stats": {
-    "vues": 303,
-    "partages": 34,
+    "vues": 304,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 9,
     "abonnes": 0,
     "retention": 0.24316109422492402
    },
-   "score": 1627,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 609,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.16
   },
@@ -321,15 +321,15 @@
    "creneau": "2026-12-17T18:00:00+00:00",
    "envoye_le": "2026-12-17T18:00:03+00:00",
    "stats": {
-    "vues": 249,
-    "partages": 33,
+    "vues": 250,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 6,
     "abonnes": 0,
     "retention": 0.2183406113537118
    },
-   "score": 1467,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 479,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.1
   },
@@ -344,14 +344,14 @@
    "envoye_le": "2026-12-18T12:00:02+00:00",
    "stats": {
     "vues": 82,
-    "partages": 42,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 2,
     "abonnes": 0,
     "retention": 0.19230769230769232
    },
-   "score": 1407,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 147,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -1.21
   },
@@ -365,14 +365,14 @@
    "envoye_le": "2026-12-18T09:00:03+00:00",
    "stats": {
     "vues": 191,
-    "partages": 34,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 9,
     "abonnes": 0,
     "retention": 0.14403292181069957
    },
-   "score": 1330,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 310,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.4
   },
@@ -385,15 +385,15 @@
    "creneau": "2026-12-18T15:00:00+00:00",
    "envoye_le": "2026-12-18T15:00:02+00:00",
    "stats": {
-    "vues": 197,
-    "partages": 32,
+    "vues": 198,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 4,
     "abonnes": 0,
     "retention": 0.18633540372670807
    },
-   "score": 1308,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 350,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.28
   },
@@ -406,15 +406,15 @@
    "creneau": "2026-12-19T18:00:00+00:00",
    "envoye_le": "2026-12-19T18:00:02+00:00",
    "stats": {
-    "vues": 218,
-    "partages": 31,
+    "vues": 220,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 3,
     "abonnes": 0,
     "retention": 0.1111111111111111
    },
-   "score": 1248,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 321,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.16
   },
@@ -430,15 +430,15 @@
    "creneau": "2026-12-19T09:00:00+00:00",
    "envoye_le": "2026-12-19T09:00:03+00:00",
    "stats": {
-    "vues": 247,
-    "partages": 32,
+    "vues": 249,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 8,
     "abonnes": 0,
     "retention": 0.17241379310344826
    },
-   "score": 1385,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 429,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.06
   },
@@ -454,15 +454,15 @@
    "creneau": "2026-12-19T12:00:00+00:00",
    "envoye_le": "2026-12-19T12:00:04+00:00",
    "stats": {
-    "vues": 124,
-    "partages": 33,
+    "vues": 125,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 5,
     "abonnes": 0,
     "retention": 0.18987341772151897
    },
-   "score": 1213,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 225,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.19
   },
@@ -479,15 +479,15 @@
    "creneau": "2026-12-19T15:00:00+00:00",
    "envoye_le": "2026-12-19T15:00:02+00:00",
    "stats": {
-    "vues": 227,
-    "partages": 33,
+    "vues": 229,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 5,
     "abonnes": 0,
     "retention": 0.28846153846153844
    },
-   "score": 1489,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 503,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.02
   },
@@ -500,15 +500,15 @@
    "creneau": "2026-12-20T15:00:00+00:00",
    "envoye_le": "2026-12-20T15:00:02+00:00",
    "stats": {
-    "vues": 91,
-    "partages": 32,
+    "vues": 93,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 2,
     "abonnes": 0,
     "retention": 0.1529051987767584
    },
-   "score": 1109,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 152,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.27
   },
@@ -525,15 +525,15 @@
    "creneau": "2026-12-20T09:00:00+00:00",
    "envoye_le": "2026-12-20T09:00:02+00:00",
    "stats": {
-    "vues": 257,
-    "partages": 34,
-    "commentaires": 0,
+    "vues": 260,
+    "partages": 0,
+    "commentaires": 1,
     "reactions": 10,
     "abonnes": 0,
     "retention": 0.2834008097165992
    },
-   "score": 1578,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 570,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.08
   },
@@ -551,14 +551,14 @@
    "envoye_le": "2026-12-20T12:00:02+00:00",
    "stats": {
     "vues": 58,
-    "partages": 36,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 6,
     "abonnes": 0,
     "retention": 0.12944983818770228
    },
-   "score": 1174,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 94,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": -0.22
   },
@@ -571,15 +571,15 @@
    "creneau": "2026-12-20T18:00:00+00:00",
    "envoye_le": "2026-12-20T18:00:02+00:00",
    "stats": {
-    "vues": 263,
-    "partages": 32,
+    "vues": 269,
+    "partages": 0,
     "commentaires": 0,
-    "reactions": 10,
+    "reactions": 11,
     "abonnes": 0,
     "retention": 0.2459016393442623
    },
-   "score": 1492,
-   "mesure_le": "2026-12-23T03:31+00:00",
+   "score": 545,
+   "mesure_le": "2026-12-23T23:30+00:00",
    "appris": true,
    "score_relatif": 0.02
   },
@@ -596,15 +596,17 @@
    "creneau": "2026-12-21T09:00:00+00:00",
    "envoye_le": "2026-12-21T09:00:03+00:00",
    "stats": {
-    "vues": 80,
-    "partages": 23,
+    "vues": 91,
+    "partages": 0,
     "commentaires": 1,
     "reactions": 9,
     "abonnes": 0,
     "retention": 0.3333333333333333
    },
-   "score": 891,
-   "mesure_le": "2026-12-23T03:31+00:00"
+   "score": 226,
+   "mesure_le": "2026-12-23T23:30+00:00",
+   "appris": true,
+   "score_relatif": -0.68
   },
   "JC-AUTO-0068": {
    "titre": "COMMENT HONORER DIEU COMME UN PÈRE ?",
@@ -619,15 +621,17 @@
    "creneau": "2026-12-21T12:00:00+00:00",
    "envoye_le": "2026-12-21T12:00:02+00:00",
    "stats": {
-    "vues": 105,
-    "partages": 22,
+    "vues": 113,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 6,
     "abonnes": 0,
-    "retention": 0.2643171806167401
+    "retention": 0.30837004405286345
    },
-   "score": 882,
-   "mesure_le": "2026-12-23T03:31+00:00"
+   "score": 258,
+   "mesure_le": "2026-12-23T23:30+00:00",
+   "appris": true,
+   "score_relatif": -0.55
   },
   "JC-AUTO-0069": {
    "titre": "COMMENT TU HONORER DIEU COMME TON PÈRE ?",
@@ -642,15 +646,17 @@
    "creneau": "2026-12-21T15:00:00+00:00",
    "envoye_le": "2026-12-21T15:00:03+00:00",
    "stats": {
-    "vues": 234,
-    "partages": 23,
+    "vues": 260,
+    "partages": 0,
     "commentaires": 0,
-    "reactions": 13,
+    "reactions": 14,
     "abonnes": 0,
-    "retention": 0.3041825095057034
+    "retention": 0.34220532319391633
    },
-   "score": 1222,
-   "mesure_le": "2026-12-23T03:31+00:00"
+   "score": 630,
+   "mesure_le": "2026-12-23T23:30+00:00",
+   "appris": true,
+   "score_relatif": 0.34
   },
   "JC-AUTO-0070": {
    "titre": "QU'EST-CE QUI MANQUE À TA VISION ?",
@@ -664,15 +670,129 @@
    "creneau": "2026-12-21T18:00:00+00:00",
    "envoye_le": "2026-12-21T18:00:02+00:00",
    "stats": {
-    "vues": 208,
-    "partages": 22,
+    "vues": 221,
+    "partages": 0,
     "commentaires": 0,
     "reactions": 4,
     "abonnes": 0,
     "retention": 0.2230483271375465
    },
-   "score": 1058,
-   "mesure_le": "2026-12-23T03:31+00:00"
+   "score": 422,
+   "mesure_le": "2026-12-23T23:30+00:00",
+   "appris": true,
+   "score_relatif": -0.06
+  },
+  "JC-AUTO-0032": {
+   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+   "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
+   "etiquettes": {
+    "theme": "peur",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-22T09:00:00+00:00",
+   "envoye_le": "2026-12-22T09:00:02+00:00",
+   "stats": {
+    "vues": 663,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 32,
+    "abonnes": 0,
+    "retention": 0.3980099502487562
+   },
+   "score": 1751,
+   "mesure_le": "2026-12-23T23:30+00:00"
+  },
+  "JC-AUTO-0071": {
+   "titre": "ARRÊTE DE PERDRE TON ARGENT !",
+   "legende": "Tu luttes avec l'argent ? Jésus offre la vraie abondance 🙏 #argent",
+   "etiquettes": {
+    "theme": "argent",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-22T12:00:00+00:00",
+   "envoye_le": "2026-12-22T12:00:02+00:00",
+   "stats": {
+    "vues": 102,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 3,
+    "abonnes": 0,
+    "retention": 0.2304147465437788
+   },
+   "score": 204,
+   "mesure_le": "2026-12-23T23:30+00:00"
+  },
+  "JC-AUTO-0073": {
+   "titre": "COMMENT CONNAÎTRE JÉSUS ?",
+   "legende": "Tu cherches à connaître Jésus au quotidien ?",
+   "etiquettes": {
+    "theme": "prière",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-22T15:00:00+00:00",
+   "envoye_le": "2026-12-22T15:00:03+00:00",
+   "stats": {
+    "vues": 201,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.13071895424836602
+   },
+   "score": 315,
+   "mesure_le": "2026-12-23T23:30+00:00"
+  },
+  "JC-AUTO-0074": {
+   "titre": "Pourquoi le manque d'honneur bloque ta bénédiction ?",
+   "legende": "Honore Dieu, libère ta vie en Christ 🙏",
+   "etiquettes": {
+    "duree": "courte (30-45 s)",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-22T18:00:00+00:00",
+   "envoye_le": "2026-12-22T18:00:03+00:00",
+   "stats": {
+    "vues": 179,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.3010033444816054
+   },
+   "score": 404,
+   "mesure_le": "2026-12-23T23:30+00:00"
+  },
+  "JC-AUTO-0077": {
+   "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+   "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
+   "etiquettes": {
+    "theme": "découragement",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "affirmation forte",
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-23T09:00:00+00:00",
+   "envoye_le": "2026-12-23T09:00:03+00:00",
+   "stats": {
+    "vues": 260,
+    "partages": 0,
+    "commentaires": 1,
+    "reactions": 10,
+    "abonnes": 0,
+    "retention": 0.2978723404255319
+   },
+   "score": 585,
+   "mesure_le": "2026-12-23T23:30+00:00"
   }
  },
  "abonnes": []

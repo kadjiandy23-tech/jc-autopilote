@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-21T22:09:34+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » (31 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-21T22:09:36+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 22 min · IA : gemini-flash-latest ×13 (48 s), openai/gpt-oss-20b ×2 (1 s), openai/gpt-oss-120b ×1 (2 s)"
- },
- {
-  "t": "2026-12-21T22:11:48+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » monté (31 s) et mis en ligne"
- },
- {
   "t": "2026-12-21T22:12:15+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-23T23:30:33+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-23T23:30:59+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 34 Reels mesurés, médiane 448, 1 gagnant(s)"
+ },
+ {
+  "t": "2026-12-23T23:31:00+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 340 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-23T23:31:00+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 135 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

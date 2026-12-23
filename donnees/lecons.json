@@ -1,7 +1,14 @@
 {
  "date": "2026-12-23",
- "mediane_14j": 1458,
- "gagnants": [],
+ "mediane_14j": 448,
+ "gagnants": [
+  {
+   "id": "JC-AUTO-0032",
+   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+   "theme": "peur",
+   "score": 1751
+  }
+ ],
  "experiences": {
   "theme": [
    {
@@ -24,8 +31,8 @@
    },
    {
     "option": "pardon",
-    "essais": 1,
-    "moyenne": -0.07,
+    "essais": 2,
+    "moyenne": 0.13,
     "statut": "en test"
    },
    {
@@ -39,6 +46,12 @@
     "essais": 4,
     "moyenne": -0.1,
     "statut": "mesuré"
+   },
+   {
+    "option": "prière",
+    "essais": 2,
+    "moyenne": -0.62,
+    "statut": "en test"
    },
    {
     "option": "discipline",
@@ -57,19 +70,13 @@
     "essais": 0,
     "moyenne": null,
     "statut": "en test"
-   },
-   {
-    "option": "prière",
-    "essais": 0,
-    "moyenne": null,
-    "statut": "en test"
    }
   ],
   "accroche": [
    {
     "option": "question directe",
-    "essais": 4,
-    "moyenne": 0.27,
+    "essais": 5,
+    "moyenne": 0.21,
     "statut": "mesuré"
    },
    {
@@ -80,8 +87,8 @@
    },
    {
     "option": "émotion (phrase qui touche le cœur)",
-    "essais": 5,
-    "moyenne": 0.09,
+    "essais": 8,
+    "moyenne": -0.06,
     "statut": "mesuré"
    },
    {
@@ -94,14 +101,14 @@
   "duree": [
    {
     "option": "moyenne (45-60 s)",
-    "essais": 3,
-    "moyenne": 0.22,
+    "essais": 4,
+    "moyenne": 0.03,
     "statut": "mesuré"
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 14,
-    "moyenne": -0.31,
+    "essais": 17,
+    "moyenne": -0.28,
     "statut": "mesuré"
    },
    {
@@ -113,15 +120,15 @@
   ],
   "legende": [
    {
-    "option": "question sur une situation vécue",
-    "essais": 7,
-    "moyenne": 0.11,
+    "option": "affirmation forte",
+    "essais": 5,
+    "moyenne": 0.0,
     "statut": "mesuré"
    },
    {
-    "option": "affirmation forte",
-    "essais": 3,
-    "moyenne": -0.09,
+    "option": "question sur une situation vécue",
+    "essais": 9,
+    "moyenne": -0.05,
     "statut": "mesuré"
    },
    {
@@ -140,7 +147,7 @@
    },
    {
     "option": "plein écran",
-    "essais": 21,
+    "essais": 25,
     "moyenne": -0.27,
     "statut": "mesuré"
    }
@@ -148,9 +155,21 @@
  },
  "meilleurs": [
   {
+   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+   "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
+   "score": 1751,
+   "etiquettes": {
+    "theme": "peur",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "question sur une situation vécue",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
-   "score": 2160,
+   "score": 1025,
    "etiquettes": {
     "theme": "argent",
     "accroche": "question directe",
@@ -162,7 +181,7 @@
   {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 1895,
+   "score": 905,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -171,21 +190,9 @@
    }
   },
   {
-   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
-   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
-   "score": 1890,
-   "etiquettes": {
-    "theme": "discipline",
-    "accroche": "phrase-choc du pasteur",
-    "duree": "courte (30-45 s)",
-    "legende": "mini-histoire",
-    "format_visuel": "plein écran"
-   }
-  },
-  {
    "titre": "PRÉPARE-TOI À DES POSTES ÉLEVÉS !",
    "legende": "Travail, ambition et persécution : Jésus te guide 🌟 #travail #Jésus",
-   "score": 1821,
+   "score": 844,
    "etiquettes": {
     "theme": "travail",
     "accroche": "question directe",
@@ -195,11 +202,12 @@
    }
   },
   {
-   "titre": "COMMENT TRAVERSER LE DÉCOURAGEMENT ?",
-   "legende": "Jésus est la force dans nos moments de faiblesse. #foi #Jésus",
-   "score": 1627,
+   "titre": "POURQUOI TU RESTES DANS LA GALÈRE ?",
+   "legende": "Jésus est la Parole. Lis la Bible pour sortir de la galère. 📖",
+   "score": 787,
    "etiquettes": {
-    "theme": "découragement",
+    "theme": "discipline",
+    "accroche": "phrase-choc du pasteur",
     "duree": "courte (30-45 s)",
     "legende": "mini-histoire",
     "format_visuel": "plein écran"
@@ -208,60 +216,58 @@
  ],
  "moins_bons": [
   {
-   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
-   "legende": "Jésus restaure l'âme brisée ✨",
-   "score": 1109,
+   "titre": "ARRÊTE DE PERDRE TON ARGENT !",
+   "legende": "Tu luttes avec l'argent ? Jésus offre la vraie abondance 🙏 #argent",
+   "score": 204,
    "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "QU'EST-CE QUI MANQUE À TA VISION ?",
-   "legende": "Jésus éclaire ta vision, même quand tout semble perdu 🙏 #vision",
-   "score": 1058,
-   "etiquettes": {
-    "accroche": "question directe",
-    "duree": "courte (30-45 s)",
-    "legende": "affirmation forte",
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "COMMENT SANCTIFIER MON ÂME ?",
-   "legende": "As-tu l'impression de lutter seul contre tes faiblesses ?",
-   "score": 891,
-   "etiquettes": {
-    "theme": "prière",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
+    "theme": "argent",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
     "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "COMMENT HONORER DIEU COMME UN PÈRE ?",
-   "legende": "Quelle est ta relation avec Dieu au quotidien ?",
-   "score": 882,
+   "titre": "Mets Dieu au centre",
+   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
+   "score": 154,
+   "etiquettes": {}
+  },
+  {
+   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
+   "legende": "Jésus restaure l'âme brisée ✨",
+   "score": 152,
    "etiquettes": {
-    "theme": "prière",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "moyenne (45-60 s)",
-    "format_visuel": "plein écran",
-    "legende": "question sur une situation vécue"
+    "format_visuel": "plein écran"
    }
   },
   {
-   "titre": "Mets Dieu au centre",
-   "legende": "Quand les problèmes t'étouffent, replace Jésus au centre de ta prière. Il ne te laissera jamais seul 🙏",
-   "score": 184,
-   "etiquettes": {}
+   "titre": "Comment Dieu guide votre famille ?",
+   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
+   "score": 147,
+   "etiquettes": {
+    "duree": "courte (30-45 s)",
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
+   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
+   "score": 94,
+   "etiquettes": {
+    "theme": "identité en Christ",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "affirmation forte",
+    "format_visuel": "plein écran"
+   }
   }
  ],
  "conseils": [
-  "Miser en priorité sur les thèmes 'argent' et 'travail' pour les prochains extraits, car ils affichent respectivement les meilleures moyennes (0.44 et 0.28) face à des sujets plus abstraits comme la discipline (-2.05).",
-  "Privilégier systématiquement l'accroche par 'question directe' (moyenne de 0.27) pour les 3 premières secondes, en abandonnant les phrases-chocs de pasteurs qui détruisent la rétention (moyenne de -1.41).",
-  "Allonger la durée des extraits à un format moyen de 45-60 secondes, qui surperforme (moyenne de 0.22) par rapport au format court 30-45 secondes (moyenne de -0.31).",
-  "Utiliser exclusivement la légende de type 'question sur une situation vécue' (moyenne de 0.11), qui surclasse les mini-histoires (moyenne de -0.49).",
-  "Exiger un minimum de 4 phrases fortes et percutantes par extrait pour corriger l'erreur récurrente signalée 37 fois, garantissant ainsi un rythme suffisant pour maintenir l'audience au-dessus de la médiane de 1458 vues."
+  "1. Exploiter en priorité le thème de l'argent et du travail qui surperforment (moyennes respectives de 0.44 et 0.28), délaissant la discipline (-2.05) et la prière (-0.62) qui plombent l'algorithme.",
+  "2. Privilégier les accroches par 'question directe' (moyenne de 0.21 sur 5 essais) et bannir définitivement la 'phrase-choc du pasteur' qui s'écroule à -1.41 de moyenne.",
+  "3. Maintenir une durée moyenne de 45 à 60 secondes (moyenne à 0.03) au détriment des formats courts 30-45 s qui affichent un déficit de -0.28.",
+  "4. Utiliser le format visuel 'cadre rouge' qui obtient une moyenne positive de 0.07 face au format 'plein écran' en retrait à -0.27.",
+  "5. Corriger d'urgence les erreurs de fabrication en garantissant un minimum de 4 phrases fortes et en éliminant les 56 extraits trop courts (<20s) pour stabiliser l'engagement au-dessus de la médiane de 448."
  ]
 }
