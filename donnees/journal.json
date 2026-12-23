@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:00:25+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-21T00:02:17+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-21T00:02:23+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est l (1 min)"
- },
- {
-  "t": "2026-12-21T00:02:36+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : Veillée de clôture des 40 Jours de jeûne et de prières Ce qu'il te faut, c'est la révélation de la vérité."
- },
- {
-  "t": "2026-12-21T00:02:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU DEMANDES L'ARGENT AU LIEU DE DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:02:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUAND LE DÉCOURAGEMENT T'ARRÊTE ! » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:02:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:05:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES PROJETS ÉCHOUENT ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:05:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-21T00:05:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu as peur de la persécution ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:05:39+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (00:05)"
- },
- {
-  "t": "2026-12-21T00:05:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté par la relecture : Le texte contient des insultes ('fils de l'enfoir' / 'fils de l'enfer') et des tournures inadaptées à la charte de bienveillance et d'encouragement de la page Jeune Chrétien."
- },
- {
-  "t": "2026-12-21T00:06:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-21T00:06:52+00:00",
   "niveau": "info",
   "message": "Extrait « ILS SE LÈVENT CONTRE TOI ? » écarté (durée 15 s ou passage déjà utilisé)"
@@ -1498,5 +1433,70 @@
   "t": "2026-12-23T00:09:45+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0077 « QU'EST-CE QUI PREND TON CŒUR ? » (24 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-23T00:09:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « Comment sortir de la prison de tes limitations ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T00:10:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES EFFORTS POUR DIEU NE MARCHENT PAS ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-23T00:10:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUAND DIEU EST AVEC TOI... ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T00:10:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT OBTENIR LA GRÂCE DE DIEU ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T00:10:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES SITUATIONS NE CHANGEANT PAS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T00:10:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST TA CONSCIENCE DANS LA PRIÈRE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T00:10:43+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T00:10:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T00:10:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU SI TRISTE ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T00:11:13+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU VOIS DIEU ? » écarté par la relecture : Le texte présente des erreurs de transcription majeures (« paix » au lieu de « père », « met Dieu » au lieu de « m'est dû ») qui altèrent le sens théologique initial. De plus, la mention des « grandes délivrances » frôle les passages de délivrance encadrés par les règles strictes. Il nécessite une révision plus approfondie pour garantir un message clair et centré sur Jésus."
+ },
+ {
+  "t": "2026-12-23T00:11:14+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-23T00:11:14+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×58 (3 s)"
+ },
+ {
+  "t": "2026-12-23T00:12:32+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0077 « QU'EST-CE QUI PREND TON CŒUR ? » monté (24 s) et mis en ligne"
  }
 ]
