@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:22:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « ILS SE LÈVENT CONTRE TOI... MAIS JÉSUS VEILLE ! » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-21T00:22:30+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0067 « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » (35 s, 2 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T06:36:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0077 « QU'EST-CE QUI PREND TON CŒUR ? » programmé à 09:00 (8/20 ce mois)"
+ },
+ {
+  "t": "2026-12-23T07:00:10+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
