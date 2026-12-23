@@ -1,90 +1,5 @@
 [
  {
-  "t": "2026-12-21T16:45:39+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-21T16:45:40+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-21T16:45:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tu demandes l'argent au lieu de demander à Dieu ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T16:45:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUAND L'ESPOIR DISPARAÎT... ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T16:46:08+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » (22 s, 3 corrections écartées)"
- },
- {
-  "t": "2026-12-21T16:46:10+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 0 min · IA : gemini-flash-lite-latest ×2 (5 s), openai/gpt-oss-120b ×1 (2 s), openai/gpt-oss-20b ×1 (1 s)"
- },
- {
-  "t": "2026-12-21T16:48:16+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » monté (22 s) et mis en ligne"
- },
- {
-  "t": "2026-12-21T16:48:39+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-21T18:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0070 « QU'EST-CE QUI MANQUE À TA VISION ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-21T21:47:28+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-21T21:47:35+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-21T21:47:37+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-21T21:47:38+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-21T21:47:40+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-21T21:47:40+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-21T21:51:19+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES RELATIONS N'ABOUTISSENT JAMAIS ? » écarté : 16 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-21T21:53:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « CE CARACTÈRE QUI DÉTRUIT TOUT » écarté par la relecture : Le segment ne respecte pas les critères de complétude et d'intégrité de la charte : la première phrase est coupée au début (« Qui t'amène... » au lieu d'une phrase complète) et la fin est brutalement tronquée en plein milieu d'une idée ou d'une prière (« Mais dans le nom de Jésus. »). De plus, le passage touche à une thématique de combat spirituel/délivrance (« Madian », « puissance qui te fait faire », formule d'autorité) plutôt qu'à un enseignement pratique et autonome centré sur la vie quotidienne."
- },
- {
   "t": "2026-12-21T22:01:38+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SURMONTER UNE TRAHISON ? » écarté : 13 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1413,90 @@
   "t": "2026-12-23T18:00:04+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-23T19:41:01+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-23T19:41:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-23T19:41:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-23T19:41:09+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-23T19:41:10+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-23T19:41:11+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-23T19:42:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON CARACTÈRE DÉTRUIT TOUT ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T19:55:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « EST-CE QUE LE MARIAGE EST MENACÉ ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:22:47+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi es-tu encore paralysé par la peur ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T20:23:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU N'AVANCES PAS ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:23:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:25:15+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST TON *PROCHAIN* AUJOURD'HUI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T20:25:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAverser LE découragement ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:26:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER AVEC JÉSUS ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:26:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI BLOQUE TON AVENIR ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T20:27:38+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T20:28:12+00:00",
+  "niveau": "erreur",
+  "message": "Production interrompue avant la fin (le passage suivant rattrapera le stock)"
  }
 ]
