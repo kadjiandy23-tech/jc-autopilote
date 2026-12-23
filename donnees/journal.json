@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T22:08:33+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-21T22:09:34+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » (31 s, 0 corrections écartées)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T23:05:56+00:00",
   "niveau": "info",
   "message": "Metricool : 33 Reels Facebook, 12 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 340 publications de 4 pages concurrentes, notre page : 21169 abonnés"
+ },
+ {
+  "t": "2026-12-23T23:30:33+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
