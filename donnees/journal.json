@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:19:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:20:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TA VIE ? » écarté par la relecture : Le texte contient une déclaration ('Mais dans le nom de Jésus.') qui tombe sous le coup des interdits de la charte ('pas de déclarations'). De plus, il y a des erreurs de transcription résiduelles au début qui nuisent au sens complet et à la fluidité exigés pour un Reel."
- },
- {
-  "t": "2026-12-21T00:20:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté par la relecture : Le texte aborde la 'force qui sort de la maison de ton père avec violence', ce qui touche aux notions de malédiction générationnelle ou de délivrance, explicitement interdites par la charte ('passages de délivrance, prophéties ou déclarations...')."
- },
- {
-  "t": "2026-12-21T00:20:38+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAversER LA TRAHISON SANS HAINE ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:20:54+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:21:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ COURS-TU VRAIMENT ? » écarté par la relecture : Le texte contient des erreurs majeures de transcription (notamment le terme 'enfoir' et des phrases incohérentes sur l'argent) qui déforment le message et violent la règle de correction des transcriptions sans changer le sens. De plus, la citation de Proverbes 29:18 est tronquée et incorrecte par rapport à la Louis Segond 1910."
- },
- {
   "t": "2026-12-21T00:21:27+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tu ignores ton prochain ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-23T03:31:22+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 121 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-23T05:40:37+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-23T05:40:42+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-23T05:40:45+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-23T05:40:46+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-23T05:40:47+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-23T05:40:48+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
