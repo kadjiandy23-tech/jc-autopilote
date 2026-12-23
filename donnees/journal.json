@@ -1,90 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:28:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ EST LA PLACE DE JÉSUS DANS TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:28:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA PAIX AU COEUR DES ÉPREUVES ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:29:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PENSER AUX AUTRES DANS LA PRIÈRE ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:29:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE CE QUE TON CŒUR HONORE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-21T00:29:23+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-21T00:29:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TES PROJETS ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:29:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU TRISTE ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-21T00:30:02+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » (26 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-21T00:30:04+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 10 min · IA : gemini-flash-lite-latest ×51 (2 s)"
- },
- {
-  "t": "2026-12-21T00:33:05+00:00",
-  "niveau": "erreur",
-  "message": "JC-AUTO-0067 : montage refusé (nudité détectée vers 14 s (FEMALE_BREAST_EXPOSED 0.47) : vidéo écartée)"
- },
- {
-  "t": "2026-12-21T00:35:43+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0069 « COMMENT TU HONORER DIEU COMME TON PÈRE ? » monté (26 s) et mis en ligne"
- },
- {
-  "t": "2026-12-21T00:35:48+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0069 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 15:00"
- },
- {
-  "t": "2026-12-21T02:29:03+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 21 Reels mesurés, médiane 456, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-21T02:29:04+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 352 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
- },
- {
-  "t": "2026-12-21T02:29:04+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 93 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-21T05:14:03+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-21T05:14:09+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
   "t": "2026-12-21T05:14:13+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
@@ -1498,5 +1413,90 @@
   "t": "2026-12-23T13:30:28+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (13:30)"
+ },
+ {
+  "t": "2026-12-23T13:32:13+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-23T13:32:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-23T13:32:19+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-23T13:32:20+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-23T13:32:21+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-23T13:32:21+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-23T13:32:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TE LAISSES-TU GUIDER PAR LA COLÈRE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T13:32:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T14:07:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T14:07:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU EFFRAYÉ PAR LA PERSÉCUTION ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T14:07:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA PAIX ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T14:07:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI CHERCHER L'ARGENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T14:09:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI EST TON VOISIN ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-23T14:10:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « EST-CE QUE LA PEUR TE DOMINE ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T14:11:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON PASSÉ TE BLOQUE ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-23T14:12:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T14:12:33+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0079 « Pourquoi protéger nos enfants? » (37 s, 0 corrections écartées)"
  }
 ]

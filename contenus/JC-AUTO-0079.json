@@ -1,0 +1,141 @@
+{
+ "id": "JC-AUTO-0079",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi protéger nos enfants?",
+ "source": "sources_externes/auto/fb_1103843232675465.mp4",
+ "source_id": "fb_1103843232675465",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2581.05,
+   2584.81
+  ],
+  [
+   3005.54,
+   3008.31
+  ],
+  [
+   3009.41,
+   3018.68
+  ],
+  [
+   3019.14,
+   3022.76
+  ],
+  [
+   3023.0,
+   3032.87
+  ],
+  [
+   3032.87,
+   3037.73
+  ],
+  [
+   3037.73,
+   3040.48
+  ]
+ ],
+ "texte_ouverture": "Ensemble, agissons",
+ "mots": "donnees/transcriptions/fb_1103843232675465.json",
+ "ambiance": "solennel",
+ "legende": "Jésus nous appelle à défendre les faibles 🌿",
+ "commentaire": "Comment pouvons-nous créer un environnement sûr pour nos enfants? Suivez notre page pour des conseils pratiques et une communauté de soutien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "maripole",
+   "microphone"
+  ],
+  [
+   "attouchements",
+   "abus"
+  ],
+  [
+   "la petite",
+   "une jeune fille"
+  ],
+  [
+   "la prise est allée porter plainte",
+   "la tante a porté plainte"
+  ],
+  [
+   "on t'entend toujours pas très bien",
+   "nous ne pouvons pas entendre"
+  ],
+  [
+   "allô ?",
+   ""
+  ],
+  [
+   "c'est ça ?",
+   "est-ce que tu comprends"
+  ],
+  [
+   "Alors, avant qu'on le change du micro-Maripole, tu connais avec toi, est-ce que tu comprends On veut monter un peu son son, le son du microphone Donc, sa tante s'est rendu compte en fait qu'il y avait des choses qui ne se passaient pas très bien.",
+   "Alors, avant qu'on ne change le micro, tu sais avec toi, est-ce que tu comprends? On veut monter un peu le son du microphone. Donc, sa tante s'est rendu compte qu'il y avait des choses qui ne se passaient pas très bien."
+  ],
+  [
+   "Donc, en parlant avec une jeune fille une jeune fille a avoué qu'elle avait subi des abus de la part de son père. nous ne pouvons pas entendre",
+   "En parlant avec une jeune fille, cette jeune fille a avoué qu'elle avait subi des abus de la part de son père. Nous ne pouvons pas entendre."
+  ],
+  [
+   "Donc, une jeune fille a avoué à sa tante qu'elle avait subi des abus de la part de son père. Donc, sa tante, la tante a porté plainte",
+   "Donc, une jeune fille a avoué à sa tante qu'elle avait subi des abus de la part de son père. Sa tante a porté plainte."
+  ]
+ ],
+ "texte_final": "comment honorer son père dans des belles circonstances. Amen, gloire à Dieu. Amen. Alors, avant qu'on ne change le micro, tu sais avec toi, est-ce que tu comprends? On veut monter un peu le son du microphone. Donc, sa tante s'est rendu compte qu'il y avait des choses qui ne se passaient pas très bien. En parlant avec une jeune fille, cette jeune fille a avoué qu'elle avait subi des abus de la part de son père. Nous ne pouvons pas entendre. Donc, une jeune fille a avoué à sa tante qu'elle avait subi des abus de la part de son père. Sa tante a porté plainte.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « comment honorer son père dans des belles circonstances. » (8 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "37 s, 2.9 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 27 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.2,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

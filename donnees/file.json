@@ -10458,5 +10458,39 @@
   "creneau": "2026-12-23T12:00:00+00:00",
   "instagram": "non (test 1/jour)",
   "envoye_le": "2026-12-23T12:00:02+00:00"
+ },
+ {
+  "id": "JC-AUTO-0079",
+  "titre": "Pourquoi protéger nos enfants?",
+  "statut": "fiche",
+  "legende": "Jésus nous appelle à défendre les faibles 🌿",
+  "commentaire": "Comment pouvons-nous créer un environnement sûr pour nos enfants? Suivez notre page pour des conseils pratiques et une communauté de soutien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "fb_1103843232675465",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 2581.1,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.2,
+   "notes": {
+    "accroche": 8,
+    "clarté": 10,
+    "utilité concrète": 4,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 10,
+    "originalité": 7,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-23T14:12:33+00:00"
  }
 ]
