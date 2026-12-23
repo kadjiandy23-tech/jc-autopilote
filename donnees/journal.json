@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:06:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « ILS SE LÈVENT CONTRE TOI ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-21T00:07:35+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » écarté par la relecture : Le texte contient des annonces d'événements et des appels à se rendre sur une plateforme, ce qui s'apparente à de la promotion et ne respecte pas la règle sur les sujets de vie réelle axés uniquement sur Jésus et la foi au quotidien."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T00:12:55+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0077 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 09:00"
+ },
+ {
+  "t": "2026-12-23T00:12:58+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
  }
 ]
