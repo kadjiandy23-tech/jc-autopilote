@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 3,
-  "programmees": 3,
+  "creneaux_restants": 2,
+  "programmees": 2,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 1,
-  "besoin": 11
+  "conformes": 0,
+  "besoin": 10
  },
  "prochaine": {
-  "id": "JC-AUTO-0078",
-  "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
-  "creneau": "2026-12-23T12:00:00+00:00"
+  "id": "JC-AUTO-0072",
+  "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
+  "creneau": "2026-12-23T15:00:00+00:00"
  },
  "derniere_reparation": "2026-12-23T00:00:26+00:00",
- "maj": "2026-12-23T11:54:51+00:00"
+ "maj": "2026-12-23T12:00:14+00:00"
 }
