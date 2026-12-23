@@ -1,0 +1,103 @@
+{
+ "id": "JC-AUTO-0077",
+ "format": "extrait_avatar",
+ "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+ "source": "sources_externes/auto/fb_2452228395585949.mp4",
+ "source_id": "fb_2452228395585949",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1077.04,
+   1082.88
+  ],
+  [
+   1035.06,
+   1040.58
+  ],
+  [
+   1044.84,
+   1051.39
+  ],
+  [
+   1051.73,
+   1057.32
+  ]
+ ],
+ "texte_ouverture": "Qu'est-ce qui prend ton *cœur* ?",
+ "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "ambiance": "solennel",
+ "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
+ "commentaire": "Quels sont les fardeaux ou les soucis du quotidien qui pèsent le plus sur votre marche avec Jésus aujourd'hui ? Prenez un moment pour déposer cela entre Ses mains. Suivez notre Page Jeune Chrétien pour grandir ensemble dans la foi !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #vie",
+ "corrections": [
+  [
+   "La pote au poil décrit ici deux éléments",
+   "L'apôtre Paul décrit ici deux éléments"
+  ],
+  [
+   "C'est pas forcément le péché.",
+   "Ce n'est pas forcément le péché."
+  ]
+ ],
+ "texte_final": "Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esprit qu'on est plus... au qui peuvent nous empêcher de servir efficacement le Seigneur. Il cite le fardeau et puis le péché. Ce n'est pas forcément le péché. Mais c'est des choses qui prennent nos cœurs. Ce sont des choses qui prennent nos âmes. Souvent, ce sont les occupations de la vie. Souvent, ce sont les soucis. C'est un ensemble de choses qui empêchent les personnes de se déployer véritablement dans le royaume de Dieu.",
+ "etiquettes": {
+  "theme": "découragement",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « Est-ce que les fardeaux du monde, les soucis de ce monde nous ont tellement embrassé l'esp » (19 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "7 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "24 s, 3.8 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 15 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « découragement » : ×1.0 chez les pages comparables"
+   }
+  },
+  "moyenne": 5.8,
+  "faiblesses": [
+   "Première phrase longue (19 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…).",
+   "Débit très rapide (3.8 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
