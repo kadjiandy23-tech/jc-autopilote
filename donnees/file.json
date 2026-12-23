@@ -10461,7 +10461,7 @@
  {
   "id": "JC-AUTO-0079",
   "titre": "Pourquoi protéger nos enfants?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus nous appelle à défendre les faibles 🌿",
   "commentaire": "Comment pouvons-nous créer un environnement sûr pour nos enfants? Suivez notre page pour des conseils pratiques et une communauté de soutien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -10470,7 +10470,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2581.1,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.2,
@@ -10490,7 +10490,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-23T14:22:42+00:00",
+  "statut_le": "2026-12-23T15:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0079_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@4ff6e820f455c584e817331dfc1b2c4193ff0e8e/JC-AUTO-0079_apercu.mp4",
@@ -10638,7 +10638,9 @@
    "le": "2026-12-23T14:21:57+00:00"
   },
   "prevision": 0.538,
-  "creneau": "2026-12-23T15:00:00+00:00"
+  "creneau": "2026-12-23T15:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-23T15:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0080",
