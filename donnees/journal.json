@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:28:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DE LA PRISON DE LA SOUFRANCE ? » écarté (durée 14 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-21T00:28:40+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI DONNER NE SUFFIT PAS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-23T09:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0077 « QU'EST-CE QUI PREND TON CŒUR ? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-23T12:00:02+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0078 « ARRÊTE DE TOLÉRER L'ABUS! » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
