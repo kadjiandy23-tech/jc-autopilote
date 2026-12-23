@@ -1,0 +1,136 @@
+{
+ "id": "JC-AUTO-0078",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
+ "source": "sources_externes/auto/fb_1103843232675465.mp4",
+ "source_id": "fb_1103843232675465",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2740.59,
+   2744.53
+  ],
+  [
+   3082.34,
+   3088.35
+  ],
+  [
+   3088.77,
+   3090.83
+  ],
+  [
+   3090.83,
+   3104.09
+  ],
+  [
+   3104.59,
+   3116.98
+  ]
+ ],
+ "texte_ouverture": "Abus parental",
+ "mots": "donnees/transcriptions/fb_1103843232675465.json",
+ "ambiance": "espoir",
+ "legende": "Jésus guérit les cœurs brisés 💔",
+ "commentaire": "Comment réagir face à la souffrance d'un enfant abusé ? Trouvez réconfort et soutien en Christ. Suivez-nous pour plus d'espoir.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "porter plainte.",
+   "Porter plainte."
+  ],
+  [
+   "ce qui a valu au papa la prison",
+   "Ce qui a valu au père la prison"
+  ],
+  [
+   "là -même",
+   "là‑même"
+  ],
+  [
+   "c'est de répondre à sa propre fille.",
+   "c’est de répondre à sa propre fille."
+  ],
+  [
+   "c’est à cause de la fille.",
+   "c’est à cause de la fille."
+  ],
+  [
+   "si vous êtes une fille, vous passez par une chose par un",
+   "si vous êtes une fille, vous passez par une chose après l’autre"
+  ],
+  [
+   "je vous assure, ça crée un véritable désordre émotionnel",
+   "je vous assure, cela crée un véritable désordre émotionnel"
+  ],
+  [
+   "c’est terrible de vivre ce genre de situation.",
+   "c’est terrible de vivre ce genre de situation."
+  ],
+  [
+   "mais je crois dans la grâce de dieu",
+   "mais je crois dans la grâce de Dieu"
+  ],
+  [
+   "vous tous et toutes, qu'êtes victimes",
+   "vous tous et toutes, qui êtes victimes"
+  ],
+  [
+   "que dieu dans sa grâce vienne vous guérir ça.",
+   "que Dieu, dans Sa grâce, vienne vous guérir."
+  ],
+  [
+   "j'élève la voix pour chacun d'entre vous.",
+   "J’élève la voix pour chacun d’entre vous."
+  ]
+ ],
+ "texte_final": "comment est-ce qu'on arrive à nourrir dans ce type de situation? Porter plainte. Ce qui a valu au père la prison et maintenant, là‑même maintenant, c’est de répondre à sa propre fille. Parce que c’est à cause de la fille. et je n'imagine pas l'étape psychologique, émotionnelle, si vous êtes une fille, vous passez par une chose après l’autre je vous assure, cela crée un véritable désordre émotionnel c’est terrible de vivre ce genre de situation. mais je crois dans la grâce de Dieu que aujourd'hui, vous tous et toutes, qui êtes victimes de ce type d'abus, lorsque l'abus vient des parents, comment ? que Dieu, dans Sa grâce, vienne vous guérir. J’élève la voix pour chacun d’entre vous.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « comment est-ce qu'on arrive à nourrir dans ce type de situation? » (11 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "4 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "38 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 18 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.9,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

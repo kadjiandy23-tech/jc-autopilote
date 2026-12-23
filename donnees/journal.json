@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-21T00:13:42+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 2 fiche(s) en 11 min · IA : gemini-flash-lite-latest ×46 (2 s), openai/gpt-oss-20b ×2 (2 s), openai/gpt-oss-120b ×1 (1 s)"
- },
- {
-  "t": "2026-12-21T00:15:46+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0067 « COMMENT SANCTIFIER MON ÂME ? » monté (24 s) et mis en ligne"
- },
- {
   "t": "2026-12-21T00:16:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0067 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 09:00"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-23T00:16:13+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0077 « Pourquoi la *sanctification* est votre arme secrète ? » (23 s, 4 corrections écartées)"
+ },
+ {
+  "t": "2026-12-23T00:16:37+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-23T00:17:40+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0078 « ARRÊTE DE TOLÉRER L'ABUS! » (38 s, 1 corrections écartées)"
  }
 ]
