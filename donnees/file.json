@@ -11122,7 +11122,7 @@
  {
   "id": "JC-AUTO-0085",
   "titre": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus restaure les cœurs brisés ✨",
   "commentaire": "Quel pas décisif pouvez‑vous faire aujourd’hui pour libérer votre cœur des blessures d’enfance ? Suivez-nous pour d’autres encouragements bibliques.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -11131,7 +11131,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1570.0,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.2,
@@ -11150,7 +11150,7 @@
     "Première phrase longue (20 mots) : l'idée arrive tard."
    ]
   },
-  "statut_le": "2026-12-24T01:33:09+00:00",
+  "statut_le": "2026-12-24T12:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0085_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@25c61c7dcc451a53b1618042db66e826bd75485f/JC-AUTO-0085_apercu.mp4",
@@ -11301,6 +11301,8 @@
   "creneau": "2026-12-24T12:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-8967700308790459293",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-24T12:00:02+00:00"
  }
 ]
