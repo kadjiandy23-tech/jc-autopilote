@@ -3,125 +3,20 @@
   "debut": "2026-12-24T14:26:33+00:00",
   "fin_prevue": "2026-12-24T19:56:33+00:00"
  },
- "travaux": [
-  {
-   "id": 51607153043,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-24T14:42:41Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/51607153043",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 7,
-   "total": 13,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:42:49Z",
-     "fin": "2026-12-24T14:42:50Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:42:50Z",
-     "fin": "2026-12-24T14:42:52Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:42:52Z",
-     "fin": "2026-12-24T14:43:07Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:43:07Z",
-     "fin": "2026-12-24T14:43:19Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:43:19Z",
-     "fin": "2026-12-24T14:44:45Z"
-    },
-    {
-     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:44:45Z",
-     "fin": "2026-12-24T14:44:46Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T14:44:46Z",
-     "fin": "2026-12-24T14:44:56Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-24T14:44:56Z",
-     "fin": null
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-24T14:44:56Z"
-  }
- ],
+ "travaux": [],
  "stock": {
-  "creneaux_restants": 2,
-  "programmees": 2,
+  "creneaux_restants": 1,
+  "programmees": 1,
   "pretes": 8,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 10
+  "besoin": 9
  },
  "prochaine": {
-  "id": "JC-AUTO-0072",
-  "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
-  "creneau": "2026-12-24T15:00:00+00:00"
+  "id": "JC-AUTO-0038",
+  "titre": "Pourquoi le roi est votre guide?",
+  "creneau": "2026-12-24T18:00:00+00:00"
  },
  "derniere_reparation": "2026-12-24T01:22:44+00:00",
- "maj": "2026-12-24T14:50:18+00:00"
+ "maj": "2026-12-24T15:57:48+00:00"
 }

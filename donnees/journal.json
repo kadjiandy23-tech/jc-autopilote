@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:32:21+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-23T13:32:36+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TE LAISSES-TU GUIDER PAR LA COLÈRE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T15:57:36+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-24T15:57:48+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (9 vidéo(s) en stock)"
  }
 ]
