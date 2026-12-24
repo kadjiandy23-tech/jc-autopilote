@@ -122,16 +122,16 @@
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
-  "pretes": 6,
-  "en_montage": 2,
+  "pretes": 7,
+  "en_montage": 1,
   "conformes": 2,
   "besoin": 12
  },
  "prochaine": {
-  "id": "JC-AUTO-0065",
-  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "id": "JC-AUTO-0082",
+  "titre": "Pourquoi Jésus guérit-il les maladies?",
   "creneau": "2026-12-24T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-24T00:00:34+00:00",
- "maj": "2026-12-24T00:17:19+00:00"
+ "maj": "2026-12-24T00:21:29+00:00"
 }
