@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-23T19:41:01+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-23T19:41:05+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T19:59:21+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » monté (26 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-24T20:01:45+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » monté (22 s) et mis en ligne"
  }
 ]
