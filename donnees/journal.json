@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI TOUT S'ARRÊTE-T-IL ? » écarté (durée 24 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-23T00:02:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
- },
- {
   "t": "2026-12-23T00:03:02+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAverser la trahison sans haine ? » écarté (durée 16 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T06:35:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0085 « COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ? » programmé à 12:00 (9/20 ce mois)"
+ },
+ {
+  "t": "2026-12-24T07:00:09+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
