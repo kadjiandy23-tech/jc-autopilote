@@ -1,0 +1,118 @@
+{
+ "id": "JC-AUTO-0088",
+ "format": "extrait_avatar",
+ "titre": "COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   352.56,
+   357.72
+  ],
+  [
+   483.82,
+   489.88
+  ],
+  [
+   494.94,
+   498.27
+  ],
+  [
+   498.33,
+   500.82
+  ],
+  [
+   512.62,
+   517.38
+  ]
+ ],
+ "texte_ouverture": "La puissance de l'*honneur* caché",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "Quand tu donnes de la valeur à ce qui compte vraiment pour Jésus. 🕊️",
+ "commentaire": "L'honneur n'est pas qu'une parole, c'est un état de cœur qui transforme notre relation avec Jésus au quotidien. Qu'en penses-tu ? Abonne-toi pour plus de sagesse.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Donc c'est l'ingrédient honneur qui est mis dans nos actes spirituels",
+   "Donc c'est l'ingrédient honneur qui est mis dans nos actes spirituels"
+  ],
+  [
+   "c'est l'ingrédient",
+   "C'est l'ingrédient"
+  ],
+  [
+   "Elle amène",
+   "elle amène"
+  ],
+  [
+   "en un jour-là",
+   "en un seul jour"
+  ],
+  [
+   "que tu valorises",
+   "que vous valorisez"
+  ]
+ ],
+ "texte_final": "C'est l'ingrédient honneur qui est mis dans nos actes spirituels elle amène Dieu à prendre des alliances, à faire des promesses, à vous ouvrir des portes, à poser des actes. en un seul jour votre vie peut totalement basculer. Parce que, dans une situation donnée, vous savez où nourrir Dieu. Mais déjà, il faut avoir un cœur qui valorise ce que vous valorisez et qui sait honorer Dieu.",
+ "etiquettes": {
+  "theme": "couple et pureté",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « C'est l'ingrédient honneur qui est mis dans nos actes spirituels elle amène Dieu à prendre » (30 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "2 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "22 s, 3.1 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 8,
+    "justification": "thème « couple et pureté » : ×1.29 chez les pages comparables"
+   }
+  },
+  "moyenne": 5.8,
+  "faiblesses": [
+   "Première phrase longue (30 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
