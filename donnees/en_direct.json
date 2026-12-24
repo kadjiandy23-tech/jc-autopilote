@@ -5,18 +5,14 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 8,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 9
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0038",
-  "titre": "Pourquoi le roi est votre guide?",
-  "creneau": "2026-12-24T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-24T01:22:44+00:00",
- "maj": "2026-12-24T16:33:43+00:00"
+ "maj": "2026-12-24T19:13:03+00:00"
 }
