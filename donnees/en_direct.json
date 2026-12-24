@@ -3,112 +3,7 @@
   "debut": "2026-12-24T03:27:30+00:00",
   "fin_prevue": "2026-12-24T08:57:30+00:00"
  },
- "travaux": [
-  {
-   "id": 51519979733,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-24T05:42:20Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/51519979733",
-   "etape": "Préparation",
-   "n": 4,
-   "total": 13,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T05:42:30Z",
-     "fin": "2026-12-24T05:42:31Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T05:42:31Z",
-     "fin": "2026-12-24T05:42:33Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T05:42:33Z",
-     "fin": "2026-12-24T05:42:48Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T05:42:48Z",
-     "fin": "2026-12-24T05:43:03Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-24T05:43:03Z",
-     "fin": null
-    },
-    {
-     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-24T05:43:03Z"
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
@@ -123,5 +18,5 @@
   "creneau": "2026-12-24T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-24T01:22:44+00:00",
- "maj": "2026-12-24T05:43:45+00:00"
+ "maj": "2026-12-24T05:44:49+00:00"
 }

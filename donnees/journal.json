@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-23T00:02:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON TRAVAIL ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-23T00:02:34+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TES PROJETS TOMBENT ? » écarté par la relecture : Le texte évoque 'une force qui sort de la maison de ton père avec violence', ce qui s'apparente à des notions de délivrance ou de combat spirituel familial, potentiellement proche des passages de délivrance et de superstition qui nécessitent une vigilance absolue selon les règles de la page. De plus, la transcription contient des fautes importantes et la fin est abrupte, ne formant pas un message centré clairement sur Jésus ou un encouragement pratique pour la vie quotidienne."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T05:44:06+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-24T05:44:49+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
