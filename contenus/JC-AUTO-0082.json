@@ -1,0 +1,156 @@
+{
+ "id": "JC-AUTO-0082",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi Jésus guérit-il les maladies?",
+ "source": "sources_externes/auto/fb_28902133222822058.mp4",
+ "source_id": "fb_28902133222822058",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2296.77,
+   2298.97
+  ],
+  [
+   6603.11,
+   6614.96
+  ],
+  [
+   6615.14,
+   6622.34
+  ],
+  [
+   6622.58,
+   6624.6
+  ],
+  [
+   6625.24,
+   6628.2
+  ],
+  [
+   6629.02,
+   6633.86
+  ],
+  [
+   6634.52,
+   6637.14
+  ],
+  [
+   6637.24,
+   6645.21
+  ]
+ ],
+ "texte_ouverture": "Maladie et foi",
+ "mots": "donnees/transcriptions/fb_28902133222822058.json",
+ "ambiance": "espoir",
+ "legende": "Quand Jésus guérit, la vie change 🌿",
+ "commentaire": "Vous avez déjà vu un miracle de guérison? Partagez votre expérience et suivez notre Page pour plus d'inspiration chrétienne.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #santé",
+ "corrections": [
+  [
+   "casin de prostat",
+   "cas de prostate"
+  ],
+  [
+   "casin quelconque",
+   "cas quelconque"
+  ],
+  [
+   "ne marquez pas la matinale amin de miracle",
+   "ne marchez pas vers la matinée à la recherche de miracles"
+  ],
+  [
+   "j'avais tellement de miracle",
+   "j'avais vu tellement de miracles"
+  ],
+  [
+   "on était dans quel village? je crois, tanda",
+   "on était dans un village, je crois, Tanda"
+  ],
+  [
+   "il a fait un pipi normal",
+   "il a uriné normalement"
+  ],
+  [
+   "pour la première fois depuis combien d'années",
+   "pour la première fois depuis des années"
+  ],
+  [
+   "tout était restauré, guérit",
+   "tout était restauré, il fut guéri"
+  ],
+  [
+   "jésus christ est le dieu puissant, il est le dieu vivant",
+   "Jésus-Christ est le Dieu puissant, le Dieu vivant"
+  ],
+  [
+   "Comment est-ce qu'on élève Jésus?",
+   "Comment est‑ce qu’on élève Jésus?"
+  ],
+  [
+   "En tout cas, tous ceux qui sont malades, si vous connaissez quelqu'un qui souffre d'un cas de prostate qui souffre d'un cas quelconque ne marchez pas vers la matinée à la recherche de miracles Jésus guérit.",
+   "En tout cas, tous ceux qui sont malades, si vous connaissez quelqu'un qui souffre d'un cas de prostate ou d'un quelconque problème, ne marchez pas vers la matinée à la recherche de miracles, Jésus guérit."
+  ],
+  [
+   "j'avais vu tellement de miracles Je me souviens d'un homme, on était dans un village, je crois, Tanda Le monsieur ne pouvait plus urner.",
+   "J'avais vu tellement de miracles. Je me souviens d'un homme, on était dans un village, je crois, à Tanda. Le monsieur ne pouvait plus uriner."
+  ],
+  [
+   "Il avait un truc de prostat, il souffrait.",
+   "Il avait un problème de prostate, il souffrait."
+  ],
+  [
+   "Et puis, au arrivée au petit matin, il est parti. il a uriné normalement pour la première fois depuis des années tout était restauré, il fut guéri Jésus-Christ est le Dieu puissant, le Dieu vivant Et je t'attends la matinale de miracle et ça manquait aussi nos trois cultes, nos quatre cultes du dimanche.",
+   "Et puis, au petit matin, il est parti. Il a uriné normalement pour la première fois depuis des années. Tout était restauré, il fut guéri. Jésus-Christ est le Dieu puissant, le Dieu vivant. Et je t'attends la matinée de miracle et ça manquait aussi nos trois cultes, nos quatre cultes du dimanche."
+  ]
+ ],
+ "texte_final": "Comment est‑ce qu’on élève Jésus? En tout cas, tous ceux qui sont malades, si vous connaissez quelqu'un qui souffre d'un cas de prostate ou d'un quelconque problème, ne marchez pas vers la matinée à la recherche de miracles, Jésus guérit. J'avais vu tellement de miracles. Je me souviens d'un homme, on était dans un village, je crois, à Tanda. Le monsieur ne pouvait plus uriner. Il avait un problème de prostate, il souffrait. Et puis, au petit matin, il est parti. Il a uriné normalement pour la première fois depuis des années. Tout était restauré, il fut guéri. Jésus-Christ est le Dieu puissant, le Dieu vivant. Et je t'attends la matinée de miracle et ça manquait aussi nos trois cultes, nos quatre cultes du dimanche.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « Comment est‑ce qu’on élève Jésus? » (5 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "11 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 4 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "9 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "42 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 29 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.9,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

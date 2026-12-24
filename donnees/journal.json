@@ -1,115 +1,5 @@
 [
  {
-  "t": "2026-12-21T23:30:59+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
-  "t": "2026-12-21T23:33:16+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 26 Reels mesurés, médiane 1460, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-21T23:33:17+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 331 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
- },
- {
-  "t": "2026-12-21T23:33:17+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 107 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-22T00:00:06+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 09h00 JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » (note +0.95) · 12h00 JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » (note +1.49) · 15h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.90) · 18h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.52)"
- },
- {
-  "t": "2026-12-22T00:05:26+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (00:05)"
- },
- {
-  "t": "2026-12-22T00:12:34+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-22T00:12:40+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-22T00:12:42+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-22T00:12:43+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-22T00:12:45+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-22T00:12:46+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-22T00:13:52+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-22T04:05:21+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 26 Reels mesurés, médiane 1460, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-22T04:05:21+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 331 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
- },
- {
-  "t": "2026-12-22T04:05:21+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 107 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-22T06:19:56+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-22T06:20:02+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-22T06:20:04+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-22T06:20:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-22T06:20:07+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-22T06:20:07+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
   "t": "2026-12-22T06:20:24+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
@@ -1495,8 +1385,118 @@
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  },
  {
+  "t": "2026-12-24T00:02:16+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-24T00:02:17+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-24T00:02:21+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-24T00:02:22+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-24T00:02:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-24T00:02:23+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-24T00:02:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T00:02:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté par la relecture : Le texte aborde un sujet de malédiction générationnelle ou occulte (« force qui sort de la maison de ton père avec violence ») qui s'apparente à des thèmes de délivrance ou de combat spirituel excessif non cadrés, et la transcription présente des incohérences de sens malgré les corrections."
+ },
+ {
+  "t": "2026-12-24T00:03:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUAND L'ESPOIR DISPARAÎT... ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:03:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:03:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU EFFRAYÉ PAR LA PERSÉCUTION ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:03:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT POUVOIR PARDONNER UNE TRAHISON ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T00:03:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU AS PERDU TA JOIE ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:03:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:03:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAITER SON PROCHAIN ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T00:04:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI VEILLE SUR TOI ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:04:21+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RETROUVER LA FORCE ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:05:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:05:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-24T00:05:50+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-24T00:08:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:08:39+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:08:40+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0082 « Pourquoi Jésus guérit-il les maladies? » (42 s, 1 corrections écartées)"
  }
 ]
