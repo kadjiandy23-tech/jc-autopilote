@@ -2,17 +2,12 @@
  {
   "t": "2026-12-22T23:30:40+00:00",
   "niveau": "info",
-  "message": "Analyse du jour : 29 Reels mesurés, médiane 1458, 0 gagnant(s)"
- },
- {
-  "t": "2026-12-22T23:30:40+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 334 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
- },
- {
-  "t": "2026-12-22T23:30:40+00:00",
-  "niveau": "info",
   "message": "Quotas du mois : Make ≈ 121 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-22T23:30:40+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 29 Reels mesurés, médiane 1458, 0 gagnant(s)"
  },
  {
   "t": "2026-12-23T00:00:24+00:00",
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T01:32:23+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0085 « COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ? » monté (36 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-24T01:33:09+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0085 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 12:00"
  }
 ]
