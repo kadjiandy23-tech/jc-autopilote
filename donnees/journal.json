@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T23:07:10+00:00",
-  "niveau": "info",
-  "message": "Metricool : 25 Reels Facebook, 10 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 331 publications de 4 pages concurrentes, notre page : 21169 abonnés"
- },
- {
   "t": "2026-12-21T23:30:59+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T00:00:35+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-24T00:05:50+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (00:05)"
  }
 ]
