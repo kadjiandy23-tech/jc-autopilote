@@ -10866,7 +10866,7 @@
  {
   "id": "JC-AUTO-0082",
   "titre": "Pourquoi Jésus guérit-il les maladies?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Quand Jésus guérit, la vie change 🌿",
   "commentaire": "Vous avez déjà vu un miracle de guérison? Partagez votre expérience et suivez notre Page pour plus d'inspiration chrétienne.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #santé",
@@ -10875,7 +10875,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2296.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.9,
@@ -10892,7 +10892,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-24T00:21:27+00:00",
+  "statut_le": "2026-12-24T09:00:03+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0082_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@187bfeb14c87b579d4921428795420b9dc20243a/JC-AUTO-0082_apercu.mp4",
@@ -11040,7 +11040,9 @@
    "le": "2026-12-24T00:20:49+00:00"
   },
   "prevision": 0.472,
-  "creneau": "2026-12-24T09:00:00+00:00"
+  "creneau": "2026-12-24T09:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-24T09:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0083",
