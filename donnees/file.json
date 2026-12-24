@@ -4620,7 +4620,7 @@
  {
   "id": "JC-AUTO-0038",
   "titre": "Pourquoi le roi est votre guide?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Le Roi Jésus guide nos vies 🌟",
   "commentaire": "Vous sentez-vous guidé par la souveraineté de Jésus dans votre quotidien? Suivez la Page pour plus d'inspiration.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #spiritualité",
@@ -4629,7 +4629,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 4303.5,
-  "v": 9,
+  "v": 10,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.3,
@@ -4650,7 +4650,7 @@
     "Débit lent (1.0 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-24T00:00:31+00:00",
+  "statut_le": "2026-12-24T19:12:54+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0038_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@3ec8afb7a5abc83d230b525140fe4f3d76b6a14c/JC-AUTO-0038_apercu.mp4",
@@ -4798,7 +4798,9 @@
    "le": "2026-12-16T14:35:39+00:00"
   },
   "prevision": 0.459,
-  "creneau": "2026-12-24T18:00:00+00:00"
+  "creneau": "2026-12-24T18:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-24T19:12:53+00:00"
  },
  {
   "id": "JC-AUTO-0039",
