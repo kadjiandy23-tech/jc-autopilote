@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-22T06:20:24+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-22T06:36:00+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » programmé à 12:00 (7/20 ce mois)"
- },
- {
-  "t": "2026-12-22T07:00:40+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
-  "t": "2026-12-22T07:02:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-22T07:02:46+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-22T07:02:48+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-22T07:02:48+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-22T07:02:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 14977 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-22T07:02:51+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-22T07:03:53+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-22T09:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0032 « COMMENT ÊTRE RICHE POUR DIEU ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
   "t": "2026-12-22T12:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0071 « ARRÊTE DE PERDRE TON ARGENT ! » envoyé à Make pour publication Facebook + Instagram"
@@ -1498,5 +1443,60 @@
   "t": "2026-12-24T00:08:40+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0082 « Pourquoi Jésus guérit-il les maladies? » (42 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-24T00:10:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS ÊTRE AVEUGLÉ ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:10:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI A UN SENS SANS JÉSUS ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:11:51+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:12:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 40 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:12:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SORTIR DE LA PRISON DE LA SOUFRANCE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:12:32+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI L'OBÉISSANCE PRÉVAUT ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:16:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour -YjNaOI9yuc (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:16:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE PORTER JÉSUS SUR TES DOUES ! » écarté par la relecture : Le texte contient des erreurs de transcription importantes (mention du pasteur lui-même dans la prière de manière incohérente), des répétitions d'« Amen » à retirer, et la formulation initiale est confuse. De plus, les règles exigent un sens complet et rigoureux, ce qui n'est pas totalement atteint dans cette transcription brute."
+ },
+ {
+  "t": "2026-12-24T00:16:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TROUVER LA FORCE DANS LA FAIBLESSE ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:16:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PENSER AUX AUTRES DANS LA *PRIÈRE* ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:17:08+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0083 « COMMENT HONORER DIEU DANS SON COEUR ? » (20 s, 1 corrections écartées)"
  }
 ]

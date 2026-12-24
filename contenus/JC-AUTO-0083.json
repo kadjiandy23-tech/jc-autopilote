@@ -1,0 +1,102 @@
+{
+ "id": "JC-AUTO-0083",
+ "format": "extrait_avatar",
+ "titre": "COMMENT HONORER DIEU DANS SON COEUR ?",
+ "source": "sources_externes/auto/Yl_6b4twsuo.mp4",
+ "source_id": "Yl_6b4twsuo",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   480.98,
+   491.44
+  ],
+  [
+   451.84,
+   455.62
+  ],
+  [
+   304.29,
+   306.83
+  ],
+  [
+   441.12,
+   444.38
+  ]
+ ],
+ "texte_ouverture": "Qu'est-ce que ton *cœur* doit faire ?",
+ "mots": "donnees/transcriptions/Yl_6b4twsuo.json",
+ "ambiance": "solennel",
+ "legende": "L'honneur commence dans le cœur avec Jésus ✝️",
+ "commentaire": "La conscience de la présence de Jésus change totalement notre manière de vivre au quotidien. Qu'est-ce qui montre ton attachement à Lui aujourd'hui ? Suivez la Page pour plus de partages.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "qu'est-ce que ton cœur doit faire ?",
+   "Qu'est-ce que ton cœur doit faire ?"
+  ],
+  [
+   "me prises",
+   "méprises"
+  ]
+ ],
+ "texte_final": "Est-ce que tu sais que juste cette conscience que le Dieu qui a fait les cieux et la terre est présent, ça va te donner une forme d'assurance que tu ne manqueras de rien. tes actes et résultats révèlent ce que tu honores ou méprises Qu'est-ce que ton cœur doit faire ? C'est être conscient. Alors, la première loi dit, tout se passe dans le cœur.",
+ "etiquettes": {
+  "theme": "pardon",
+  "accroche": "question directe",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « Est-ce que tu sais que juste cette conscience que le Dieu qui a fait les cieux et la terre » (34 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "20 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 15 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.2,
+  "faiblesses": [
+   "Première phrase longue (34 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
