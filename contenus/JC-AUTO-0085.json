@@ -1,0 +1,122 @@
+{
+ "id": "JC-AUTO-0085",
+ "format": "extrait_avatar",
+ "titre": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?",
+ "source": "sources_externes/auto/fb_1463360635369374.mp4",
+ "source_id": "fb_1463360635369374",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1604.69,
+   1609.67
+  ],
+  [
+   1598.58,
+   1602.37
+  ],
+  [
+   1569.95,
+   1585.02
+  ],
+  [
+   1585.88,
+   1598.2
+  ]
+ ],
+ "texte_ouverture": "Guérir les blessures",
+ "mots": "donnees/transcriptions/fb_1463360635369374.json",
+ "ambiance": "espoir",
+ "legende": "Jésus restaure les cœurs brisés ✨",
+ "commentaire": "Quel pas décisif pouvez‑vous faire aujourd’hui pour libérer votre cœur des blessures d’enfance ? Suivez-nous pour d’autres encouragements bibliques.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "genubile",
+   "génuflexion"
+  ],
+  [
+   "en tout cas, en grande majorité d'abus conscients ou oubliés de l'enfance",
+   "en grande majorité d'abus conscients ou oubliés de l'enfance"
+  ],
+  [
+   "dieu va te montrer, on va prendre le chemin avec le saint -esprit",
+   "Dieu va te montrer, nous allons prendre le chemin avec le Saint‑Esprit"
+  ],
+  [
+   "qui te combat aujourd'hui",
+   "qui te combat aujourd'hui"
+  ],
+  [
+   "et comment est -ce que tu vas traiter ce sujet?",
+   "Et comment vas‑tu traiter ce sujet ?"
+  ],
+  [
+   "ton dieu veut te parler, pas seulement te parler",
+   "Ton Dieu veut te parler, pas seulement t’entendre"
+  ],
+  [
+   "Comment cesser d'en vouloir à ma mère, qui savait que mon père abusait de moi et n'a rien fait?",
+   "Comment cesser d’en vouloir à ma mère, qui savait que mon père abusait de moi et n’a rien fait ?"
+  ],
+  [
+   "Comment Ton Dieu veut te parler, pas seulement t’entendre mais intervenir et te bénir.",
+   "Comment ton Dieu veut te parler, pas seulement t’entendre, mais intervenir et te bénir."
+  ],
+  [
+   "qui passent la génuflexion et qui ont des difficultés à entrer dans le mariage, à conserver une relation, cela vient d'abus, en grande majorité d'abus conscients ou oubliés de l'enfance Dieu va te montrer, nous allons prendre le chemin avec le Saint‑Esprit pour aller découvrir ce qui a été caché dans ton histoire qui te combat aujourd'hui",
+   "qui passent la génuflexion et qui ont des difficultés à entrer dans le mariage, à conserver une relation : cela vient d’abus, en grande majorité d’abus conscients ou oubliés de l’enfance. Dieu va te montrer, nous allons prendre le chemin avec le Saint‑Esprit pour découvrir ce qui a été caché dans ton histoire et qui te combat aujourd'hui"
+  ]
+ ],
+ "texte_final": "Comment cesser d’en vouloir à ma mère, qui savait que mon père abusait de moi et n’a rien fait ? Comment ton Dieu veut te parler, pas seulement t’entendre, mais intervenir et te bénir. qui passent la génuflexion et qui ont des difficultés à entrer dans le mariage, à conserver une relation : cela vient d’abus, en grande majorité d’abus conscients ou oubliés de l’enfance. Dieu va te montrer, nous allons prendre le chemin avec le Saint‑Esprit pour découvrir ce qui a été caché dans ton histoire et qui te combat aujourd'hui Et comment vas‑tu traiter ce sujet ?",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Comment cesser d’en vouloir à ma mère, qui savait que mon père abusait de moi et n’a rien  » (20 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "4 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 7,
+    "justification": "2 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "36 s, 2.7 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 13 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.2,
+  "faiblesses": [
+   "Première phrase longue (20 mots) : l'idée arrive tard."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

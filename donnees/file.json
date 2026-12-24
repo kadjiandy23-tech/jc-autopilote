@@ -11117,5 +11117,38 @@
   },
   "statut_le": "2026-12-24T00:49:27+00:00",
   "erreur_montage": "contrôle algorithme : image figée 8 s sur 31 s"
+ },
+ {
+  "id": "JC-AUTO-0085",
+  "titre": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?",
+  "statut": "fiche",
+  "legende": "Jésus restaure les cœurs brisés ✨",
+  "commentaire": "Quel pas décisif pouvez‑vous faire aujourd’hui pour libérer votre cœur des blessures d’enfance ? Suivez-nous pour d’autres encouragements bibliques.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "fb_1463360635369374",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 1570.0,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.2,
+   "notes": {
+    "accroche": 8,
+    "clarté": 8,
+    "utilité concrète": 7,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 4,
+    "rythme": 10,
+    "originalité": 8,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Première phrase longue (20 mots) : l'idée arrive tard."
+   ]
+  },
+  "statut_le": "2026-12-24T01:30:00+00:00"
  }
 ]
