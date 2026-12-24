@@ -3,112 +3,7 @@
   "debut": "2026-12-23T21:57:37+00:00",
   "fin_prevue": "2026-12-24T03:27:37+00:00"
  },
- "travaux": [
-  {
-   "id": 51469678016,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-24T00:05:50Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/51469678016",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 7,
-   "total": 13,
-   "etapes": [
-    {
-     "nom": "Préparation de la machine",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:22:22Z",
-     "fin": "2026-12-24T00:22:24Z"
-    },
-    {
-     "nom": "Installation des outils",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:22:24Z",
-     "fin": "2026-12-24T00:22:28Z"
-    },
-    {
-     "nom": "Installation du montage vidéo",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:22:28Z",
-     "fin": "2026-12-24T00:22:49Z"
-    },
-    {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:22:49Z",
-     "fin": "2026-12-24T00:23:05Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:23:05Z",
-     "fin": "2026-12-24T00:24:10Z"
-    },
-    {
-     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:24:10Z",
-     "fin": "2026-12-24T00:24:10Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-24T00:24:10Z",
-     "fin": "2026-12-24T00:24:27Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
-     "debut": "2026-12-24T00:24:27Z",
-     "fin": null
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "etape_depuis": "2026-12-24T00:24:27Z"
-  }
- ],
+ "travaux": [],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
@@ -122,6 +17,6 @@
   "titre": "Pourquoi Jésus guérit-il les maladies?",
   "creneau": "2026-12-24T09:00:00+00:00"
  },
- "derniere_reparation": "2026-12-24T00:00:34+00:00",
- "maj": "2026-12-24T00:40:15+00:00"
+ "derniere_reparation": "2026-12-24T00:42:20+00:00",
+ "maj": "2026-12-24T00:42:21+00:00"
 }
