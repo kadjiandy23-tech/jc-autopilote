@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-23T19:55:54+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST-CE QUE LE MARIAGE EST MENACÉ ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T20:22:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi es-tu encore paralysé par la peur ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-23T20:23:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU N'AVANCES PAS ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-23T20:23:02+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-24T23:30:17+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-24T23:30:39+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 37 Reels mesurés, médiane 432, 1 gagnant(s)"
+ },
+ {
+  "t": "2026-12-24T23:30:39+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 343 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 4 opportunité(s)."
+ },
+ {
+  "t": "2026-12-24T23:30:39+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
