@@ -11121,7 +11121,7 @@
  {
   "id": "JC-AUTO-0085",
   "titre": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Jésus restaure les cœurs brisés ✨",
   "commentaire": "Quel pas décisif pouvez‑vous faire aujourd’hui pour libérer votre cœur des blessures d’enfance ? Suivez-nous pour d’autres encouragements bibliques.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -11130,7 +11130,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1570.0,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.2,
@@ -11149,6 +11149,152 @@
     "Première phrase longue (20 mots) : l'idée arrive tard."
    ]
   },
-  "statut_le": "2026-12-24T01:30:00+00:00"
+  "statut_le": "2026-12-24T01:32:23+00:00",
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0085_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@25c61c7dcc451a53b1618042db66e826bd75485f/JC-AUTO-0085_apercu.mp4",
+  "duree": 36.1,
+  "algorithme": {
+   "score": 97,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "ok",
+     "detail": "4.2 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -15 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 36 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 89/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "ok",
+     "detail": "36 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Guérir les blessures »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "Quel pas décisif pouvez‑vous faire aujourd’hui pour libérer votre cœur des blessures d’enf"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "ok",
+     "detail": "15.5 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "2 changement(s) de plan, soit 3.3/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « Comment cesser d’en… » · fin « …ce sujet ? »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « None » 0 fois dans les 4 vidéos précédentes",
+     "info": true
+    }
+   ],
+   "le": "2026-12-24T01:32:23+00:00"
+  }
  }
 ]

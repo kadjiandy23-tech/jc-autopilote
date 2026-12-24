@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-22T23:08:13+00:00",
-  "niveau": "info",
-  "message": "Metricool : 29 Reels Facebook, 10 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 334 publications de 4 pages concurrentes, notre page : 21169 abonnés"
- },
- {
-  "t": "2026-12-22T23:30:15+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
   "t": "2026-12-22T23:30:40+00:00",
   "niveau": "info",
   "message": "Analyse du jour : 29 Reels mesurés, médiane 1458, 0 gagnant(s)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-24T01:30:00+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0085 « COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ? » (36 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-24T01:30:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 5 min · IA : gemini-flash-lite-latest ×7 (1 s), openai/gpt-oss-120b ×5 (1 s), openai/gpt-oss-20b ×2 (0 s)"
+ },
+ {
+  "t": "2026-12-24T01:32:23+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0085 « COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ? » monté (36 s) et mis en ligne"
  }
 ]
