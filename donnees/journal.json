@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-23T15:17:00+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2508121986263112 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-23T15:18:01+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » (39 s, 0 corrections écartées)"
- },
- {
-  "t": "2026-12-23T15:18:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 33 min · IA : openai/gpt-oss-20b ×16 (1 s), openai/gpt-oss-120b ×8 (0 s), qwen/qwen3.8-27b ×6 (1 s)"
- },
- {
-  "t": "2026-12-23T15:20:20+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » monté (39 s) et mis en ligne"
- },
- {
-  "t": "2026-12-23T15:20:36+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0081 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 18:00"
- },
- {
-  "t": "2026-12-23T15:20:39+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-23T18:00:04+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0081 « Pourquoi la gloire nous appartient ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
   "t": "2026-12-23T19:41:01+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1463,40 @@
   "t": "2026-12-24T19:56:02+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » (24 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-24T19:56:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T19:56:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T19:56:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU TRISTE POUR LES HOMMES ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T19:56:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi honorer Dieu comme papa ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T19:56:36+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 3/4 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-24T19:56:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 3 fiche(s) en 18 min · IA : gemini-flash-lite-latest ×58 (2 s), openai/gpt-oss-20b ×6 (1 s), openai/gpt-oss-120b ×3 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-24T19:59:21+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » monté (26 s) et mis en ligne"
  }
 ]
