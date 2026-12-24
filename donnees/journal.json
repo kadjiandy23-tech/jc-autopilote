@@ -1,90 +1,5 @@
 [
  {
-  "t": "2026-12-22T19:59:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-22T19:59:54+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-22T19:59:55+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-22T19:59:55+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-22T20:00:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-22T20:00:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-22T20:04:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON TRAVAIL ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-22T20:04:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-22T20:04:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LES TRAHISONS SANS TOUT CASSER ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-22T20:04:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU SEUL DANS TES BATAILLES ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-22T20:05:22+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0075 « QU'EST-CE QUI ATTAQUE VOS FINANCES ? » (33 s, 5 corrections écartées)"
- },
- {
-  "t": "2026-12-22T20:05:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-22T20:06:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU ES TOUJOURS SEUL FACE À TES PROBLÈMES ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-22T20:07:20+00:00",
-  "niveau": "info",
-  "message": "Extrait « DIEU EST-IL DE TON CÔTÉ ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-22T20:08:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRÉPARER SON CŒUR ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-22T20:08:45+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-22T20:08:46+00:00",
-  "niveau": "alerte",
-  "message": "Extrait « Pourquoi rester silencieux? » abandonné : too many values to unpack (expected 2)"
- },
- {
   "t": "2026-12-22T20:09:15+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi rêver ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1413,90 @@
   "t": "2026-12-24T00:42:21+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-24T00:44:35+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-24T00:44:38+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-24T00:44:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-24T00:44:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-24T00:44:42+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-24T00:44:42+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-24T00:44:46+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:44:56+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:45:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVERSER LES TRAHISONS ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:45:10+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA *JOIE* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T00:45:20+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DIEU UTILISE TON VOISIN ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T00:46:20+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:46:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi ton passé bloque ton couple ? » écarté par la relecture : Le texte aborde des sujets de traumatismes profonds liés à des abus sexuels intrafamiliaux, ce qui nécessite une prudence extrême et ne correspond pas au format court et motivant attendu pour un Reel généraliste de jeunes adultes, risquant de heurter ou d'entrer dans des dynamiques de guérison intérieure poussées non adaptées au format."
+ },
+ {
+  "t": "2026-12-24T00:47:20+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2213261025966872 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:47:52+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:48:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-24T00:48:12+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0084 « Pourquoi nous sommes créés? » (31 s, 0 corrections écartées)"
  }
 ]
