@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "mediane_14j": 448,
  "gagnants": [
   {
@@ -264,10 +264,10 @@
   }
  ],
  "conseils": [
-  "1. Exploiter en priorité le thème de l'argent et du travail qui surperforment (moyennes respectives de 0.44 et 0.28), délaissant la discipline (-2.05) et la prière (-0.62) qui plombent l'algorithme.",
-  "2. Privilégier les accroches par 'question directe' (moyenne de 0.21 sur 5 essais) et bannir définitivement la 'phrase-choc du pasteur' qui s'écroule à -1.41 de moyenne.",
-  "3. Maintenir une durée moyenne de 45 à 60 secondes (moyenne à 0.03) au détriment des formats courts 30-45 s qui affichent un déficit de -0.28.",
-  "4. Utiliser le format visuel 'cadre rouge' qui obtient une moyenne positive de 0.07 face au format 'plein écran' en retrait à -0.27.",
-  "5. Corriger d'urgence les erreurs de fabrication en garantissant un minimum de 4 phrases fortes et en éliminant les 56 extraits trop courts (<20s) pour stabiliser l'engagement au-dessus de la médiane de 448."
+  "Miser en priorité sur le thème de l'argent et du travail : l'option 'argent' affiche la meilleure moyenne de test (+0.44) et porte le top post à 1751 engagements.",
+  "Utiliser exclusivement l'accroche par 'question directe' : elle génère la moyenne la plus haute (+0.21 sur 5 essais), surpassant nettement la phrase-choc du pasteur (-1.41).",
+  "Fixer la durée des extraits entre 45 et 60 secondes : le format moyen affiche une performance positive (+0.03), contrairement au format court (<45s) qui chute à -0.28.",
+  "Adopter le format visuel 'cadre rouge' : il surperforme positivement (+0.07 de moyenne) par rapport au plein écran standard (-0.27) pour stopper l'utilisateurs dans son flux.",
+  "Rédiger des légendes basées sur une 'question sur une situation vécue' (meilleure conversion textuelle) et bannir les mini-histoires qui plombent l'engagement (-0.49)."
  ]
 }
