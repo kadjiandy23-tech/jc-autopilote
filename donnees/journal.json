@@ -5,11 +5,6 @@
   "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
  },
  {
-  "t": "2026-12-23T13:32:21+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
   "t": "2026-12-23T13:32:36+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TE LAISSES-TU GUIDER PAR LA COLÈRE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T15:26:36+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 42 min · IA : gemini-flash-lite-latest ×29 (2 s), openai/gpt-oss-20b ×14 (1 s), qwen/qwen3.8-27b ×11 (1 s), openai/gpt-oss-120b ×10 (1 s)"
+ },
+ {
+  "t": "2026-12-24T15:57:36+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
