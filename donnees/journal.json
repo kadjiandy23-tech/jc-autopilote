@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-21T23:07:03+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 331 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
- },
- {
   "t": "2026-12-21T23:07:10+00:00",
   "niveau": "info",
   "message": "Metricool : 25 Reels Facebook, 10 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 331 publications de 4 pages concurrentes, notre page : 21169 abonnés"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T00:00:31+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.64) · 12h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.64) · 15h00 JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » (note +0.56) · 18h00 JC-AUTO-0038 « Pourquoi le roi est votre guide? » (note +0.46)"
+ },
+ {
+  "t": "2026-12-24T00:00:35+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
