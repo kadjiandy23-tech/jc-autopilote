@@ -1,0 +1,105 @@
+{
+ "id": "JC-AUTO-0086",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI ÇA NE RESTE PAS DANS TA MAIN ?",
+ "source": "sources_externes/auto/fb_1724227365820147.mp4",
+ "source_id": "fb_1724227365820147",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   41.05,
+   48.58
+  ],
+  [
+   48.95,
+   52.11
+  ],
+  [
+   145.71,
+   152.4
+  ],
+  [
+   152.44,
+   155.17
+  ]
+ ],
+ "texte_ouverture": "La cause de tes dettes et *problèmes*",
+ "mots": "donnees/transcriptions/fb_1724227365820147.json",
+ "ambiance": "solennel",
+ "legende": "Jésus brise les cycles de blocage financier. argent",
+ "commentaire": "Quelle est la situation financière que tu confies à Jésus aujourd'hui ? Dis-le-nous en commentaire et abonne-toi pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
+ "corrections": [
+  [
+   "La cause profonde de l'argent qui reste pas dans ta main.",
+   "La cause profonde de l'argent qui ne reste pas dans ta main."
+  ],
+  [
+   "ne vient pas du monsieur qui est rentré et qui t'aise croqué",
+   "ne vient pas du monsieur qui est rentré et qui t'a fait croquer"
+  ],
+  [
+   "La manière dont ton mari se comporte, toute ta femme.",
+   "La manière dont ton mari se comporte, toute femme."
+  ]
+ ],
+ "texte_final": "La cause profonde de l'argent qui ne reste pas dans ta main. Des entreprises qui montent et qui tombent. Ça ne vient pas de la crise économique. ne vient pas du monsieur qui est rentré et qui t'a fait croquer veut dire, il y a une force qui sort de la maison de ton père avec violence et qui détruit tout ce que tu entreprends. La manière dont ton mari se comporte, toute femme.",
+ "etiquettes": {
+  "theme": "découragement",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « La cause profonde de l'argent qui ne reste pas dans ta main. » (12 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "5 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 6,
+    "justification": "20 s, 3.7 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 9,
+    "justification": "thème « découragement » : ×1.43 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.6,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

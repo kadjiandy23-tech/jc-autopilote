@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-23T00:05:39+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (00:05)"
- },
- {
-  "t": "2026-12-23T00:06:00+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-23T00:07:19+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-23T00:07:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LES FORTERESSES DANS SA VIE ? » écarté (durée 37 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T00:07:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T00:08:15+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI A UN SENS SANS JÉSUS ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T00:08:15+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA PAIX AU MILIEU DE LA TEMPÊTE ? » écarté (durée 27 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T00:09:09+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-23T00:09:36+00:00",
   "niveau": "info",
   "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 33 s ou passage déjà utilisé)"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-24T13:30:33+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (13:30)"
+ },
+ {
+  "t": "2026-12-24T13:32:57+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-24T13:33:02+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-24T13:33:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-24T13:33:06+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-24T13:33:07+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-24T13:33:07+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-24T13:33:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON TRAVAIL ? » écarté par la relecture : L'extrait contient des déclarations interdites par la charte (\"dans le nom de Jésus\"), des formulations encore floues après correction (« finir avec le taureau »), et le sens global reste incomplet ou décousu pour un public de jeunes adultes sur Facebook."
+ },
+ {
+  "t": "2026-12-24T13:34:06+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0086 « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » (20 s, 4 corrections écartées)"
  }
 ]
