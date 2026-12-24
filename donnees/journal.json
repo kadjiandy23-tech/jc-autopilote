@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-23T15:03:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi *différent*? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-23T15:11:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la provision de Dieu dépend‑elle de ta vision ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-23T15:13:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi *gloire*? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T15:14:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE *travail*? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-23T15:14:54+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la sanctification compte-t-elle? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-23T15:15:28+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-23T15:16:00+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-23T15:16:31+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1181715817770862 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-23T15:17:00+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2508121986263112 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-24T19:47:13+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » (22 s, 8 corrections écartées)"
+ },
+ {
+  "t": "2026-12-24T19:47:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI CONTRÔLE VRAIMENT TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T19:47:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUI PEUT ÊTRE CONTRE TOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T19:47:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LA SAINTETÉ NE SUFFIT PAS ? » écarté par la relecture : Le texte corrigé contient des contradictions théologiques non conformes à la doctrine chrétienne classique enseignée (affirmant que la sainteté n'honore pas Dieu ou n'attire pas Sa gloire de manière ambiguë), et les phrases manquent de cohérence globale pour former un message clair centré sur Jésus selon les exigences de la charte."
+ },
+ {
+  "t": "2026-12-24T19:47:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU AVEC SON COEUR ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-24T19:48:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU BLOQUÉ DANS TA VIE ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-24T19:48:09+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi l'intimité est la clé du mariage? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-24T19:55:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUE TON CŒUR DOIT FAIRE ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-24T19:56:02+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » (24 s, 2 corrections écartées)"
  }
 ]
