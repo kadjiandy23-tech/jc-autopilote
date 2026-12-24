@@ -5,11 +5,6 @@
   "message": "Quotas du mois : Make ≈ 121 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  },
  {
-  "t": "2026-12-22T23:30:40+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 29 Reels mesurés, médiane 1458, 0 gagnant(s)"
- },
- {
   "t": "2026-12-23T00:00:24+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.60) · 12h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.76) · 15h00 JC-AUTO-0072 « COMMENT RELEVER TON ÂME ABATTUE ? » (note +0.56) · 18h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.51)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T01:33:09+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0085 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0018 à 12:00"
+ },
+ {
+  "t": "2026-12-24T01:33:12+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
