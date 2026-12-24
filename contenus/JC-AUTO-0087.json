@@ -1,0 +1,128 @@
+{
+ "id": "JC-AUTO-0087",
+ "format": "extrait_avatar",
+ "titre": "COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ?",
+ "source": "sources_externes/auto/fb_2452228395585949.mp4",
+ "source_id": "fb_2452228395585949",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   1096.22,
+   1099.38
+  ],
+  [
+   646.75,
+   650.87
+  ],
+  [
+   616.21,
+   625.47
+  ],
+  [
+   626.61,
+   630.29
+  ],
+  [
+   634.19,
+   639.89
+  ]
+ ],
+ "texte_ouverture": "La vérité qui *libère* ta vie",
+ "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "ambiance": "espoir",
+ "legende": "Jésus brise toutes tes chaînes par sa vérité 🕊️",
+ "commentaire": "Quelle habitude ou situation pèse sur ton quotidien aujourd'hui ? Viens déposer cela dans la présence de Jésus. Abonne-toi à la Page pour grandir dans ta foi chaque jour.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Donc, la parole de Dieu est une puissance",
+   "La parole de Dieu est une puissance"
+  ],
+  [
+   "si vous demeuriez dans ma parole,",
+   "Si vous demeurez dans ma parole,"
+  ],
+  [
+   "et la vérité vous rendralliez.",
+   "et la vérité vous affranchira."
+  ],
+  [
+   "Comment se joue Dieu délivre sa maison ?",
+   "Comment Dieu délivre sa maison ?"
+  ],
+  [
+   "Élève-là que la parole de Dieu vient briser les chaînes.",
+   "C'est là que la parole de Dieu vient briser les chaînes."
+  ],
+  [
+   "la parole de Dieu",
+   "La parole de Dieu"
+  ],
+  [
+   "cette pensée-là d'être délivrée",
+   "cette pensée-là d'être délivré"
+  ],
+  [
+   "la parole a pour effet ceci.",
+   "La parole a pour effet ceci."
+  ],
+  [
+   "Il dit dans l'idée de Jean chapitre 8, verset 30.",
+   "Il est dit dans Jean chapitre 8, verset 32."
+  ]
+ ],
+ "texte_final": "Comment Dieu délivre sa maison ? C'est là que La parole de Dieu vient briser les chaînes. La parole de Dieu est une puissance lorsqu'on peut prendre le corps de Christ avec cette pensée-là d'être délivré d'être sanctifiée par la parole. La parole a pour effet ceci. Il est dit dans Jean chapitre 8, verset 32. Si vous demeurez dans ma parole, vous connaitrez la vérité et la vérité vous affranchira.",
+ "etiquettes": {
+  "theme": "peur",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « Comment Dieu délivre sa maison ? » (6 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "1 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "26 s, 2.7 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 20 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.2,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

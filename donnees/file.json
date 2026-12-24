@@ -11347,5 +11347,40 @@
   },
   "statut_le": "2026-12-24T13:43:51+00:00",
   "erreur_montage": "contrôle algorithme : image figée 6 s sur 20 s"
+ },
+ {
+  "id": "JC-AUTO-0087",
+  "titre": "COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ?",
+  "statut": "fiche",
+  "legende": "Jésus brise toutes tes chaînes par sa vérité 🕊️",
+  "commentaire": "Quelle habitude ou situation pèse sur ton quotidien aujourd'hui ? Viens déposer cela dans la présence de Jésus. Abonne-toi à la Page pour grandir dans ta foi chaque jour.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_2452228395585949",
+  "etiquettes": {
+   "theme": "peur",
+   "accroche": "promesse (écoute jusqu'au bout)",
+   "duree": "courte (30-45 s)",
+   "legende": "affirmation forte",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 616.2,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.2,
+   "notes": {
+    "accroche": 10,
+    "clarté": 9,
+    "utilité concrète": 4,
+    "émotion": 3,
+    "Jésus au centre": 9,
+    "partageabilité": 7,
+    "rythme": 10,
+    "originalité": 8,
+    "pertinence niche": 5
+   },
+   "faiblesses": []
+  },
+  "statut_le": "2026-12-24T19:46:42+00:00"
  }
 ]
