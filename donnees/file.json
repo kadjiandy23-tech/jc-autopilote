@@ -11046,7 +11046,7 @@
  {
   "id": "JC-AUTO-0083",
   "titre": "COMMENT HONORER DIEU DANS SON COEUR ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "L'honneur commence dans le cœur avec Jésus ✝️",
   "commentaire": "La conscience de la présence de Jésus change totalement notre manière de vivre au quotidien. Qu'est-ce qui montre ton attachement à Lui aujourd'hui ? Suivez la Page pour plus de partages.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -11059,7 +11059,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 304.3,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 5.2,
@@ -11080,6 +11080,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-24T00:17:08+00:00"
+  "statut_le": "2026-12-24T00:22:06+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 12 s sur 20 s"
  }
 ]
