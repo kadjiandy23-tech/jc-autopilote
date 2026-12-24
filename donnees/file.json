@@ -11308,7 +11308,7 @@
  {
   "id": "JC-AUTO-0086",
   "titre": "POURQUOI ÇA NE RESTE PAS DANS TA MAIN ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Jésus brise les cycles de blocage financier. argent",
   "commentaire": "Quelle est la situation financière que tu confies à Jésus aujourd'hui ? Dis-le-nous en commentaire et abonne-toi pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -11321,7 +11321,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 41.0,
-  "v": 1,
+  "v": 2,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.6,
@@ -11341,6 +11341,7 @@
     "Débit très rapide (3.7 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-24T13:34:06+00:00"
+  "statut_le": "2026-12-24T13:43:51+00:00",
+  "erreur_montage": "contrôle algorithme : image figée 6 s sur 20 s"
  }
 ]
