@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-24T15:05:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « Comment vaincre les adversités ? » écarté par la relecture : Le texte viole la règle absolue d'interdiction des déclarations prophétiques ou de bénédictions directes (« Tu es béni au nom de Jésus »). De plus, la première phrase est grammaticalement incorrecte et incohérente telle quelle (« comme Nous élevons... »), ce qui nuit au sens complet exigé par la charte."
- },
- {
   "t": "2026-12-24T15:06:26+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT JÉSUS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-25T23:06:46+00:00",
   "niveau": "info",
   "message": "Metricool : 41 Reels Facebook, 13 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 355 publications de 4 pages concurrentes (textes abrégés dans le fichier), notre page : 21168 abonnés"
+ },
+ {
+  "t": "2026-12-25T23:30:21+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
