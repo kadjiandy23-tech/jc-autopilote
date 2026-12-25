@@ -1695,7 +1695,7 @@
  {
   "id": "JC-AUTO-0018",
   "titre": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Quand le découragement s'installe, tourne les yeux vers Jésus.",
   "commentaire": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton appui sûr. Suis Jeune Chrétien pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -1708,8 +1708,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 242.4,
-  "v": 11,
-  "statut_le": "2026-12-25T00:00:18+00:00",
+  "v": 12,
+  "statut_le": "2026-12-25T18:00:03+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_v2_compresse.mp4",
   "duree": 29.7,
@@ -1831,7 +1831,9 @@
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
-  "creneau": "2026-12-25T18:00:00+00:00"
+  "creneau": "2026-12-25T18:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-25T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0019",
