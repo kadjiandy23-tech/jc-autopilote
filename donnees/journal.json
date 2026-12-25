@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-24T00:24:23+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-24T00:24:25+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
   "t": "2026-12-24T00:24:26+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-25T00:24:49+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0090 « COMMENT HONORER DIEU AU QUOTIDIEN ? » (29 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-25T00:24:51+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×25 (3 s), openai/gpt-oss-120b ×12 (1 s), openai/gpt-oss-20b ×3 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-25T00:26:53+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0090 « COMMENT HONORER DIEU AU QUOTIDIEN ? » monté (29 s) et mis en ligne"
  }
 ]
