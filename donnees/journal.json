@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-24T00:24:27+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-24T00:24:40+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T00:24:47+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI L'ARGENT NE RESTE PAS ? » écarté par la relecture : Le texte évoque une 'force qui sort de la maison de ton père avec violence', ce qui touche à des thématiques de malédiction générationnelle ou de délivrance/occultisme, explicitement interdites par la charte éditoriale ('interdits : passages de délivrance, prophéties ou déclarations'). De plus, les erreurs de transcription non corrigées rendent une partie du message confuse."
- },
- {
   "t": "2026-12-24T00:25:03+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT VA TON ESPRIR FACE AU DÉSERT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-25T00:27:34+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-25T03:18:23+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 37 Reels mesurés, médiane 432, 1 gagnant(s)"
+ },
+ {
+  "t": "2026-12-25T03:18:24+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 343 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 4 opportunité(s)."
+ },
+ {
+  "t": "2026-12-25T03:18:24+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

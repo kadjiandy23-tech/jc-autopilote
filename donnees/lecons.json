@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "mediane_14j": 432,
  "gagnants": [
   {
@@ -262,10 +262,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème de la 'peur' (moyenne de 1.46) pour le prochain sujet, en abandonnant temporairement la discipline (-2.05) et la prière (-0.49).",
-  "Utiliser exclusivement l'accroche de type 'promesse (écoute jusqu'au bout)' qui surperforme avec une moyenne de 0.28, et bannir la 'phrase-choc du pasteur' (moyenne de -1.41).",
-  "Fixer la durée des extraits entre 45 et 60 secondes (moyenne 0.18) pour capitaliser sur le format moyen et éviter la fuite des formats courts (-0.25 sur 19 essais).",
-  "Rédiger des légendes sous forme de 'question sur une situation vécue' (moyenne 0.02) pour ancrer le lecteur, en évitant les mini-histoires (-0.49).",
-  "Corriger immédiatement les erreurs de fabrication en garantissant au moins 4 phrases fortes sur le même sujet, pour éradiquer les 42 occurrences d'échec par manque de densité."
+  "Miser en priorité sur le thème de la 'peur' et du 'travail' pour les prochains scripts, le premier affichant la plus forte moyenne (1.46) et le second confirmant un intérêt mesuré (0.28).",
+  "Utiliser systématiquement l'accroche de type 'promesse (écoute jusqu'au bout)', qui surperforme avec une moyenne positive de 0.28 sur 4 essais.",
+  "Fixer la durée des vidéos entre 45 et 60 secondes, format qui obtient une moyenne positive de 0.18, contrairement aux formats courts de 30-45 s qui chutent à -0.25.",
+  "Rédiger les légendes sous forme de 'question sur une situation vécue', seule option de légende affichant un score positif (0.02 sur 12 essais).",
+  "Imposer un contrôle strict à la fabrication pour éliminer les 43 erreurs de structure (minimum 4 phrases fortes requises) et bannir les démarrages de phrases par des connecteurs faibles."
  ]
 }
