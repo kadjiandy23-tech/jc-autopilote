@@ -1,0 +1,148 @@
+{
+ "id": "JC-AUTO-0091",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE TE COMPARER AUX AUTRES !",
+ "source": "sources_externes/auto/fb_28902133222822058.mp4",
+ "source_id": "fb_28902133222822058",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   5682.4,
+   5685.07
+  ],
+  [
+   5685.97,
+   5692.47
+  ],
+  [
+   5692.97,
+   5695.25
+  ],
+  [
+   5695.61,
+   5698.67
+  ],
+  [
+   5699.17,
+   5702.67
+  ],
+  [
+   5703.13,
+   5705.79
+  ],
+  [
+   5706.59,
+   5712.56
+  ]
+ ],
+ "texte_ouverture": "Identité en Christ",
+ "mots": "donnees/transcriptions/fb_28902133222822058.json",
+ "ambiance": "espoir",
+ "legende": "Vous êtes choisis par Jésus avant votre naissance 🌟",
+ "commentaire": "Comment vivez‑vous votre identité unique en Christ ? Suivez‑nous pour plus d’inspiration quotidienne.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+ "corrections": [
+  [
+   "retourne -toi! retourne -toi!",
+   "Retourne‑toi! Retourne‑toi!"
+  ],
+  [
+   "quand vous êtes choisi avant votre naissance, vous êtes différent.",
+   "Quand vous êtes choisis avant votre naissance, vous êtes différents."
+  ],
+  [
+   "vous ne pouvez pas être là ou sous les autres.",
+   "Vous ne pouvez pas être sous les autres."
+  ],
+  [
+   "quand vous voulez les copines, vous êtes pas la naïsa.",
+   "Quand vous cherchez à plaire aux copines, vous n'êtes pas naïf."
+  ],
+  [
+   "quand tu veux faire comme tes copines, ça ne match pas avec toi.",
+   "Quand tu veux faire comme tes copines, cela ne correspond pas à ton appel."
+  ],
+  [
+   "parce qu'on te connaissait avant que tu ne nailles ça.",
+   "Parce qu'Il vous connaissait avant que vous ne naissiez."
+  ],
+  [
+   "rien de ce qu'a t'a rendu sans rappel à la carte.",
+   "Rien de ce que le monde vous offre ne vous rappelle votre vraie valeur."
+  ],
+  [
+   "il dit, la nuit devient lumière autour de moi.",
+   "Il dit : la nuit devient lumière autour de moi."
+  ],
+  [
+   "Quand vous êtes choisis avant votre naissance, vous êtes différents.",
+   "Quand vous êtes choisies avant votre naissance, vous êtes différentes."
+  ],
+  [
+   "Quand vous cherchez à plaire aux copines, vous n'êtes pas naïf.",
+   "Quand vous cherchez à plaire aux copines, vous n'êtes pas naïfs."
+  ],
+  [
+   "Quand tu veux faire comme tes copines, cela ne correspond pas à ton appel.",
+   "Quand vous voulez faire comme vos copines, cela ne correspond pas à votre appel."
+  ]
+ ],
+ "texte_final": "Retourne‑toi! Retourne‑toi! Quand vous êtes choisies avant votre naissance, vous êtes différentes. Vous ne pouvez pas être sous les autres. Quand vous cherchez à plaire aux copines, vous n'êtes pas naïfs. Quand vous voulez faire comme vos copines, cela ne correspond pas à votre appel. Parce qu'Il vous connaissait avant que vous ne naissiez. Rien de ce que le monde vous offre ne vous rappelle votre vraie valeur. Il dit : la nuit devient lumière autour de moi. Attends, attends.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 4,
+    "justification": "1re phrase : « Quand vous êtes choisies avant votre naissance, vous êtes différentes. » (10 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "7 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "27 s, 3.0 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 8 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 5.9,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Le passage commence au milieu d'une phrase (« Quand vous êtes choisies avant votre nai ») : coupe mal placée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Démarrer au début d'une phrase complète."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

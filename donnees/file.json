@@ -12095,5 +12095,41 @@
   },
   "prevision": 0.117,
   "creneau": "2026-12-25T15:00:00+00:00"
+ },
+ {
+  "id": "JC-AUTO-0091",
+  "titre": "ARRÊTE DE TE COMPARER AUX AUTRES !",
+  "statut": "fiche",
+  "legende": "Vous êtes choisis par Jésus avant votre naissance 🌟",
+  "commentaire": "Comment vivez‑vous votre identité unique en Christ ? Suivez‑nous pour plus d’inspiration quotidienne.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+  "source_id": "fb_28902133222822058",
+  "etiquettes": {
+   "duree": "courte (30-45 s)",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 5682.4,
+  "v": 1,
+  "ouvre_question": false,
+  "notation": {
+   "moyenne": 5.9,
+   "notes": {
+    "accroche": 4,
+    "clarté": 9,
+    "utilité concrète": 4,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+    "Le passage commence au milieu d'une phrase (« Quand vous êtes choisies avant votre nai ») : coupe mal placée.",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-25T14:46:24+00:00"
  }
 ]
