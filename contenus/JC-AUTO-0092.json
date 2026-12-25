@@ -1,0 +1,101 @@
+{
+ "id": "JC-AUTO-0092",
+ "format": "extrait_avatar",
+ "titre": "COMMENT TON CŒUR HONOR-T-IL DIEU ?",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   537.54,
+   543.05
+  ],
+  [
+   543.15,
+   545.53
+  ],
+  [
+   545.79,
+   552.28
+  ],
+  [
+   576.2,
+   580.18
+  ],
+  [
+   590.96,
+   595.08
+  ]
+ ],
+ "texte_ouverture": "L'honneur est un *état de cœur* invisible",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "L'honneur envers Dieu se voit dans tes actions pour les autres avec Jésus 🕊️",
+ "commentaire": "Comment manifestes-tu l'honneur dans ta vie quotidienne au travers de tes actes ? Suis notre Page pour grandir dans ta foi en Christ !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #discipline",
+ "corrections": [
+  [
+   "Donc, peu importe les six constants, c'est déjà un état de cœur que tu as.",
+   "Donc, peu importe les circonstances, c'est déjà un état de cœur que tu as."
+  ]
+ ],
+ "texte_final": "C'est que l'honneur, c'est un état de cœur. Donc, peu importe les circonstances, c'est déjà un état de cœur que tu as. Donc, dans l'épreuve, c'est le même état de cœur qui va se manifester. Et ce que je comprends encore, c'est que, si c'est dans l'épreuve, la valeur de l'honneur, un peu dit, devient plus grande. C'est le fait de répondre aux besoins de l'honoré. Celui qui ouvre, ok. Tu as détecté le besoin. Et puis, tu poses l'acte.",
+ "etiquettes": {
+  "theme": "discipline",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "moyenne (45-60 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « C'est que l'honneur, c'est un état de cœur. » (8 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "8 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "6 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "22 s, 3.6 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 22 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « discipline » : ×3.28 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.6,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
