@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-24T13:33:05+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
   "t": "2026-12-24T13:33:06+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-25T14:57:41+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-25T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0090 « COMMENT HONORER DIEU AU QUOTIDIEN ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
