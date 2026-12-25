@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-24T00:25:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VA TON ESPRIR FACE AU DÉSERT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T00:25:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T00:25:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LES TRAHISONS ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T00:25:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où est passée ta joie ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T00:25:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-24T00:25:43+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAITES-TU TON PROCHAIN ? » écarté par la relecture : L'extrait contient une référence à un 'futur prophétisé', ce qui frôle les déclarations prophétiques et pose un problème de clarté sur la vie réelle selon les règles strictes de la page. De plus, la transcription contient des formulations décousues et fautives qui nuisent au sens complet exigé pour un Reel."
@@ -1498,5 +1473,30 @@
   "t": "2026-12-25T03:18:24+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-25T05:33:12+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-25T05:33:16+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-25T05:33:19+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-25T05:33:29+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : TA VIE N'EST PAS TERMINÉE (1 min)"
+ },
+ {
+  "t": "2026-12-25T05:33:43+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : TA VIE N'EST PAS TERMINÉE"
  }
 ]
