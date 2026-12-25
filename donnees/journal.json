@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-24T00:27:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T00:27:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI T'EMPÊCHE DE L'AVANCER ? » écarté par la relecture : La transcription originale contient une déclaration interdite par la charte ('Dans le nom de Jésus de Nazareth...') et un mélange incohérent de plusieurs extraits sans sens complet unifié."
- },
- {
-  "t": "2026-12-24T00:27:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GARDER LES YEUX FIXÉS SUR JÉSUS ? » écarté par la relecture : Le texte contient des annonces pratiques locales (« le repas du Seigneur se prendra tout à l'heure à 15 heures ici ») et un passage décousu avec des incohérences de transcription, ce qui ne constitue pas un message complet, universel et structuré pour la vie réelle exigé par la charte."
- },
- {
-  "t": "2026-12-24T00:27:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT AVANCER AVEC JÉSUS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T00:29:11+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-24T00:29:34+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT JÉSUS ? » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-24T00:29:34+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU AU QUOTIDIEN ? » écarté (durée 23 s ou passage déjà utilisé)"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-25T07:00:25+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-25T07:02:44+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-25T07:02:47+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-25T07:02:49+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-25T07:02:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-25T07:02:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-25T07:02:51+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
