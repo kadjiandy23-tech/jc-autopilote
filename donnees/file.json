@@ -1695,7 +1695,7 @@
  {
   "id": "JC-AUTO-0018",
   "titre": "COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Quand le découragement s'installe, tourne les yeux vers Jésus.",
   "commentaire": "Où fixes-tu ton regard quand la souffrance et le doute te submergent ? Jésus reste ton appui sûr. Suis Jeune Chrétien pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #découragement",
@@ -1708,8 +1708,8 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 242.4,
-  "v": 10,
-  "statut_le": "2026-12-24T01:33:09+00:00",
+  "v": 11,
+  "statut_le": "2026-12-25T00:00:18+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0018_v2_compresse.mp4",
   "duree": 29.7,
@@ -1830,7 +1830,8 @@
   "prevision": 0.917,
   "note": "15/12 : collision de numéro (deux fiches 0018) ; l'entrée est alignée sur la vidéo réellement en ligne",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b0f75dcc96ff77123030f182be550cb1114a183/JC-AUTO-0018_v2_apercu.mp4",
-  "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
+  "reserve": "sans question au début : passe après les vidéos qui commencent par une question",
+  "creneau": "2026-12-25T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0019",
@@ -8288,7 +8289,7 @@
  {
   "id": "JC-AUTO-0065",
   "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
   "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -8301,7 +8302,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 24.3,
-  "v": 10,
+  "v": 11,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -8320,7 +8321,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-24T00:21:27+00:00",
+  "statut_le": "2026-12-25T00:00:18+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0065_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@704a0d4435142546ac8f257f43bb19b6b62bd717/JC-AUTO-0065_apercu.mp4",
@@ -8467,7 +8468,8 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 0.987
+  "prevision": 0.987,
+  "creneau": "2026-12-25T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0066",
@@ -11351,7 +11353,7 @@
  {
   "id": "JC-AUTO-0087",
   "titre": "COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus brise toutes tes chaînes par sa vérité 🕊️",
   "commentaire": "Quelle habitude ou situation pèse sur ton quotidien aujourd'hui ? Viens déposer cela dans la présence de Jésus. Abonne-toi à la Page pour grandir dans ta foi chaque jour.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -11364,7 +11366,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 616.2,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.2,
@@ -11381,7 +11383,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-24T19:59:21+00:00",
+  "statut_le": "2026-12-25T00:00:18+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0087_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@9c284fdde6dbbac64c42484510b4321d2598e632/JC-AUTO-0087_apercu.mp4",
@@ -11528,7 +11530,8 @@
    ],
    "le": "2026-12-24T19:59:21+00:00"
   },
-  "prevision": 2.398
+  "prevision": 2.398,
+  "creneau": "2026-12-25T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0088",
@@ -11719,7 +11722,7 @@
  {
   "id": "JC-AUTO-0089",
   "titre": "COMMENT HONORER DIEU DANS SA VIE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Ton cœur est-il vraiment tourné vers Jésus dans le secret ? 🙏",
   "commentaire": "L'honorer de tout son cœur, c'est ce que Jésus attend de nous au quotidien. Qu'en penses-tu ? Abonne-toi pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -11732,7 +11735,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 104.5,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.3,
@@ -11751,7 +11754,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-24T20:03:51+00:00",
+  "statut_le": "2026-12-25T00:00:18+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0089_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f08bbc736db05b147a61792693094b4cdc475fa3/JC-AUTO-0089_apercu.mp4",
@@ -11898,6 +11901,7 @@
    ],
    "le": "2026-12-24T20:03:51+00:00"
   },
-  "prevision": 0.175
+  "prevision": 0.175,
+  "creneau": "2026-12-25T09:00:00+00:00"
  }
 ]

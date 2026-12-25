@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-23T20:23:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-23T20:25:15+00:00",
   "niveau": "info",
   "message": "Extrait « QUI EST TON *PROCHAIN* AUJOURD'HUI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-24T23:30:39+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-25T00:00:18+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 09h00 JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » (note +0.17) · 12h00 JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » (note +2.40) · 15h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.99) · 18h00 JC-AUTO-0018 « COMMENT RECONNAÎTRE CE QUI VOLE TA JOIE ? » (note +0.92)"
  }
 ]
