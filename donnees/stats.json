@@ -15,7 +15,7 @@
     "retention": 0.09962640099626402
    },
    "score": 155,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -1.09
   },
@@ -39,7 +39,7 @@
     "retention": 0.27450980392156865
    },
    "score": 905,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.73
   },
@@ -64,7 +64,7 @@
     "retention": 0.17467248908296945
    },
    "score": 374,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.07
   },
@@ -89,7 +89,7 @@
     "retention": 0.22598870056497175
    },
    "score": 552,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.22
   },
@@ -114,7 +114,7 @@
     "retention": 0.22580645161290322
    },
    "score": 514,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.07
   },
@@ -139,7 +139,7 @@
     "retention": 0.35398230088495575
    },
    "score": 789,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -4.16
   },
@@ -163,7 +163,7 @@
     "retention": 0.24193548387096772
    },
    "score": 574,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.11
   },
@@ -188,7 +188,7 @@
     "retention": 0.4048582995951417
    },
    "score": 849,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.49
   },
@@ -209,7 +209,7 @@
     "retention": 0.23255813953488372
    },
    "score": 564,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.11
   },
@@ -230,7 +230,7 @@
     "retention": 0.102880658436214
    },
    "score": 204,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.94
   },
@@ -255,7 +255,7 @@
     "retention": 0.3663003663003663
    },
    "score": 1025,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.66
   },
@@ -280,7 +280,7 @@
     "retention": 0.16597510373443983
    },
    "score": 469,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.14
   },
@@ -304,7 +304,7 @@
     "retention": 0.24316109422492402
    },
    "score": 609,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.16
   },
@@ -321,15 +321,15 @@
    "creneau": "2026-12-17T18:00:00+00:00",
    "envoye_le": "2026-12-17T18:00:03+00:00",
    "stats": {
-    "vues": 252,
+    "vues": 254,
     "partages": 0,
     "commentaires": 1,
     "reactions": 6,
     "abonnes": 0,
     "retention": 0.2183406113537118
    },
-   "score": 483,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 487,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.1
   },
@@ -351,7 +351,7 @@
     "retention": 0.15384615384615385
    },
    "score": 138,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -1.21
   },
@@ -372,7 +372,7 @@
     "retention": 0.14403292181069957
    },
    "score": 310,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.4
   },
@@ -393,7 +393,7 @@
     "retention": 0.18633540372670807
    },
    "score": 350,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.28
   },
@@ -414,7 +414,7 @@
     "retention": 0.1111111111111111
    },
    "score": 321,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.16
   },
@@ -438,7 +438,7 @@
     "retention": 0.17241379310344826
    },
    "score": 432,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.06
   },
@@ -462,7 +462,7 @@
     "retention": 0.18987341772151897
    },
    "score": 227,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.19
   },
@@ -479,15 +479,15 @@
    "creneau": "2026-12-19T15:00:00+00:00",
    "envoye_le": "2026-12-19T15:00:02+00:00",
    "stats": {
-    "vues": 229,
+    "vues": 230,
     "partages": 0,
     "commentaires": 1,
     "reactions": 5,
     "abonnes": 0,
     "retention": 0.28846153846153844
    },
-   "score": 503,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 505,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.02
   },
@@ -508,7 +508,7 @@
     "retention": 0.1529051987767584
    },
    "score": 152,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.27
   },
@@ -525,15 +525,15 @@
    "creneau": "2026-12-20T09:00:00+00:00",
    "envoye_le": "2026-12-20T09:00:02+00:00",
    "stats": {
-    "vues": 514,
+    "vues": 540,
     "partages": 0,
     "commentaires": 1,
     "reactions": 22,
     "abonnes": 0,
     "retention": 0.2834008097165992
    },
-   "score": 1124,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 1179,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.08
   },
@@ -558,7 +558,7 @@
     "retention": 0.12944983818770228
    },
    "score": 94,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.22
   },
@@ -571,15 +571,15 @@
    "creneau": "2026-12-20T18:00:00+00:00",
    "envoye_le": "2026-12-20T18:00:02+00:00",
    "stats": {
-    "vues": 270,
+    "vues": 271,
     "partages": 0,
     "commentaires": 0,
     "reactions": 11,
     "abonnes": 0,
     "retention": 0.2459016393442623
    },
-   "score": 547,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 549,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.02
   },
@@ -596,15 +596,15 @@
    "creneau": "2026-12-21T09:00:00+00:00",
    "envoye_le": "2026-12-21T09:00:03+00:00",
    "stats": {
-    "vues": 95,
+    "vues": 97,
     "partages": 0,
     "commentaires": 1,
     "reactions": 9,
     "abonnes": 0,
     "retention": 0.375
    },
-   "score": 252,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 256,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.68
   },
@@ -621,15 +621,15 @@
    "creneau": "2026-12-21T12:00:00+00:00",
    "envoye_le": "2026-12-21T12:00:02+00:00",
    "stats": {
-    "vues": 113,
+    "vues": 116,
     "partages": 0,
     "commentaires": 0,
     "reactions": 6,
     "abonnes": 0,
     "retention": 0.30837004405286345
    },
-   "score": 258,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 265,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.55
   },
@@ -646,15 +646,15 @@
    "creneau": "2026-12-21T15:00:00+00:00",
    "envoye_le": "2026-12-21T15:00:03+00:00",
    "stats": {
-    "vues": 262,
+    "vues": 265,
     "partages": 0,
     "commentaires": 0,
     "reactions": 14,
     "abonnes": 0,
     "retention": 0.34220532319391633
    },
-   "score": 635,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 642,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.34
   },
@@ -670,15 +670,15 @@
    "creneau": "2026-12-21T18:00:00+00:00",
    "envoye_le": "2026-12-21T18:00:02+00:00",
    "stats": {
-    "vues": 223,
+    "vues": 227,
     "partages": 0,
     "commentaires": 0,
     "reactions": 4,
     "abonnes": 0,
     "retention": 0.2230483271375465
    },
-   "score": 426,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 434,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.06
   },
@@ -695,15 +695,15 @@
    "creneau": "2026-12-22T09:00:00+00:00",
    "envoye_le": "2026-12-22T09:00:02+00:00",
    "stats": {
-    "vues": 703,
+    "vues": 724,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 32,
+    "reactions": 34,
     "abonnes": 0,
     "retention": 0.3980099502487562
    },
-   "score": 1854,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 1911,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 1.45
   },
@@ -720,15 +720,15 @@
    "creneau": "2026-12-22T12:00:00+00:00",
    "envoye_le": "2026-12-22T12:00:02+00:00",
    "stats": {
-    "vues": 117,
+    "vues": 124,
     "partages": 0,
     "commentaires": 1,
     "reactions": 4,
     "abonnes": 0,
     "retention": 0.2764976958525346
    },
-   "score": 255,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 270,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.53
   },
@@ -745,15 +745,15 @@
    "creneau": "2026-12-22T15:00:00+00:00",
    "envoye_le": "2026-12-22T15:00:03+00:00",
    "stats": {
-    "vues": 217,
+    "vues": 222,
     "partages": 0,
     "commentaires": 0,
     "reactions": 11,
     "abonnes": 0,
     "retention": 0.13071895424836602
    },
-   "score": 341,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 349,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": -0.24
   },
@@ -767,15 +767,15 @@
    "creneau": "2026-12-22T18:00:00+00:00",
    "envoye_le": "2026-12-22T18:00:03+00:00",
    "stats": {
-    "vues": 235,
+    "vues": 240,
     "partages": 0,
     "commentaires": 0,
     "reactions": 13,
     "abonnes": 0,
-    "retention": 0.3010033444816054
+    "retention": 0.26755852842809363
    },
-   "score": 531,
-   "mesure_le": "2026-12-25T03:18+00:00",
+   "score": 510,
+   "mesure_le": "2026-12-25T23:30+00:00",
    "appris": true,
    "score_relatif": 0.21
   },
@@ -792,15 +792,17 @@
    "creneau": "2026-12-23T09:00:00+00:00",
    "envoye_le": "2026-12-23T09:00:03+00:00",
    "stats": {
-    "vues": 514,
+    "vues": 540,
     "partages": 0,
     "commentaires": 1,
     "reactions": 22,
     "abonnes": 0,
     "retention": 0.2978723404255319
    },
-   "score": 1153,
-   "mesure_le": "2026-12-25T03:18+00:00"
+   "score": 1210,
+   "mesure_le": "2026-12-25T23:30+00:00",
+   "appris": true,
+   "score_relatif": 1.17
   },
   "JC-AUTO-0078": {
    "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
@@ -811,15 +813,17 @@
    "creneau": "2026-12-23T12:00:00+00:00",
    "envoye_le": "2026-12-23T12:00:02+00:00",
    "stats": {
-    "vues": 54,
+    "vues": 65,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 1,
+    "reactions": 2,
     "abonnes": 0,
-    "retention": 0.3723404255319149
+    "retention": 0.3191489361702127
    },
-   "score": 135,
-   "mesure_le": "2026-12-25T03:18+00:00"
+   "score": 150,
+   "mesure_le": "2026-12-25T23:30+00:00",
+   "appris": true,
+   "score_relatif": -0.91
   },
   "JC-AUTO-0079": {
    "titre": "Pourquoi protéger nos enfants?",
@@ -830,15 +834,17 @@
    "creneau": "2026-12-23T15:00:00+00:00",
    "envoye_le": "2026-12-23T15:00:03+00:00",
    "stats": {
-    "vues": 35,
+    "vues": 51,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 0,
+    "reactions": 1,
     "abonnes": 0,
-    "retention": 0.16260162601626016
+    "retention": 0.13550135501355015
    },
-   "score": 58,
-   "mesure_le": "2026-12-25T03:18+00:00"
+   "score": 80,
+   "mesure_le": "2026-12-25T23:30+00:00",
+   "appris": true,
+   "score_relatif": -1.53
   },
   "JC-AUTO-0081": {
    "titre": "Pourquoi la gloire nous appartient ?",
@@ -849,15 +855,93 @@
    "creneau": "2026-12-23T18:00:00+00:00",
    "envoye_le": "2026-12-23T18:00:03+00:00",
    "stats": {
-    "vues": 152,
+    "vues": 210,
     "partages": 0,
     "commentaires": 0,
-    "reactions": 2,
+    "reactions": 4,
     "abonnes": 0,
-    "retention": 0.10282776349614396
+    "retention": 0.12853470437017994
    },
-   "score": 217,
-   "mesure_le": "2026-12-25T03:18+00:00"
+   "score": 322,
+   "mesure_le": "2026-12-25T23:30+00:00",
+   "appris": true,
+   "score_relatif": -0.15
+  },
+  "JC-AUTO-0038": {
+   "titre": "Pourquoi le roi est votre guide?",
+   "legende": "Le Roi Jésus guide nos vies 🌟",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-24T18:00:00+00:00",
+   "envoye_le": "2026-12-24T19:12:53+00:00",
+   "stats": {
+    "vues": 149,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 7,
+    "abonnes": 0,
+    "retention": 0.11904761904761904
+   },
+   "score": 227,
+   "mesure_le": "2026-12-25T23:30+00:00"
+  },
+  "JC-AUTO-0072": {
+   "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
+   "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-24T15:00:00+00:00",
+   "envoye_le": "2026-12-24T15:57:35+00:00",
+   "stats": {
+    "vues": 38,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 5,
+    "abonnes": 0,
+    "retention": 0.16339869281045752
+   },
+   "score": 68,
+   "mesure_le": "2026-12-25T23:30+00:00"
+  },
+  "JC-AUTO-0082": {
+   "titre": "Pourquoi Jésus guérit-il les maladies?",
+   "legende": "Quand Jésus guérit, la vie change 🌿",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-24T09:00:00+00:00",
+   "envoye_le": "2026-12-24T09:00:02+00:00",
+   "stats": {
+    "vues": 222,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 9,
+    "abonnes": 0,
+    "retention": 0.14423076923076922
+   },
+   "score": 359,
+   "mesure_le": "2026-12-25T23:30+00:00"
+  },
+  "JC-AUTO-0085": {
+   "titre": "COMMENT SURMONTER LES TRAUMATISMES D'ENFANCE ?",
+   "legende": "Jésus restaure les cœurs brisés ✨",
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   },
+   "creneau": "2026-12-24T12:00:00+00:00",
+   "envoye_le": "2026-12-24T12:00:02+00:00",
+   "stats": {
+    "vues": 194,
+    "partages": 0,
+    "commentaires": 0,
+    "reactions": 7,
+    "abonnes": 0,
+    "retention": 0.16620498614958448
+   },
+   "score": 330,
+   "mesure_le": "2026-12-25T23:30+00:00"
   }
  },
  "abonnes": []

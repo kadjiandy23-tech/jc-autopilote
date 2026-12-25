@@ -1,12 +1,24 @@
 {
  "date": "2026-12-25",
- "mediane_14j": 432,
+ "mediane_14j": 374,
  "gagnants": [
+  {
+   "id": "JC-AUTO-0061",
+   "titre": "QU'EST-CE QUI PREND TON COEUR ?",
+   "theme": "travail",
+   "score": 1179
+  },
   {
    "id": "JC-AUTO-0032",
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "theme": "peur",
-   "score": 1854
+   "score": 1911
+  },
+  {
+   "id": "JC-AUTO-0077",
+   "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+   "theme": "découragement",
+   "score": 1210
   }
  ],
  "experiences": {
@@ -18,15 +30,15 @@
     "statut": "en test"
    },
    {
-    "option": "travail",
+    "option": "découragement",
     "essais": 2,
-    "moyenne": 0.28,
+    "moyenne": 0.67,
     "statut": "en test"
    },
    {
-    "option": "découragement",
-    "essais": 1,
-    "moyenne": 0.16,
+    "option": "travail",
+    "essais": 2,
+    "moyenne": 0.28,
     "statut": "en test"
    },
    {
@@ -75,8 +87,8 @@
   "accroche": [
    {
     "option": "promesse (écoute jusqu'au bout)",
-    "essais": 4,
-    "moyenne": 0.28,
+    "essais": 5,
+    "moyenne": 0.46,
     "statut": "mesuré"
    },
    {
@@ -101,8 +113,8 @@
   "duree": [
    {
     "option": "moyenne (45-60 s)",
-    "essais": 6,
-    "moyenne": 0.18,
+    "essais": 7,
+    "moyenne": 0.32,
     "statut": "mesuré"
    },
    {
@@ -120,15 +132,15 @@
   ],
   "legende": [
    {
-    "option": "question sur une situation vécue",
-    "essais": 12,
-    "moyenne": 0.02,
+    "option": "affirmation forte",
+    "essais": 6,
+    "moyenne": 0.2,
     "statut": "mesuré"
    },
    {
-    "option": "affirmation forte",
-    "essais": 5,
-    "moyenne": 0.0,
+    "option": "question sur une situation vécue",
+    "essais": 12,
+    "moyenne": 0.02,
     "statut": "mesuré"
    },
    {
@@ -147,8 +159,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 29,
-    "moyenne": -0.2,
+    "essais": 33,
+    "moyenne": -0.22,
     "statut": "mesuré"
    }
   ]
@@ -157,7 +169,7 @@
   {
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
-   "score": 1854,
+   "score": 1911,
    "etiquettes": {
     "theme": "peur",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -169,7 +181,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
-   "score": 1153,
+   "score": 1210,
    "etiquettes": {
     "theme": "découragement",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -181,7 +193,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
-   "score": 1124,
+   "score": 1179,
    "etiquettes": {
     "theme": "travail",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -216,9 +228,9 @@
  ],
  "moins_bons": [
   {
-   "titre": "COMMENT TROUVER LA PAIX EN DIEU?",
-   "legende": "Jésus restaure l'âme brisée ✨",
-   "score": 152,
+   "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
+   "legende": "Jésus guérit les cœurs brisés 💔",
+   "score": 150,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -229,14 +241,6 @@
    "score": 138,
    "etiquettes": {
     "duree": "courte (30-45 s)",
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
-   "legende": "Jésus guérit les cœurs brisés 💔",
-   "score": 135,
-   "etiquettes": {
     "format_visuel": "plein écran"
    }
   },
@@ -255,17 +259,25 @@
   {
    "titre": "Pourquoi protéger nos enfants?",
    "legende": "Jésus nous appelle à défendre les faibles 🌿",
-   "score": 58,
+   "score": 80,
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
+   "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
+   "score": 68,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème de la 'peur' et du 'travail' pour les prochains scripts, le premier affichant la plus forte moyenne (1.46) et le second confirmant un intérêt mesuré (0.28).",
-  "Utiliser systématiquement l'accroche de type 'promesse (écoute jusqu'au bout)', qui surperforme avec une moyenne positive de 0.28 sur 4 essais.",
-  "Fixer la durée des vidéos entre 45 et 60 secondes, format qui obtient une moyenne positive de 0.18, contrairement aux formats courts de 30-45 s qui chutent à -0.25.",
-  "Rédiger les légendes sous forme de 'question sur une situation vécue', seule option de légende affichant un score positif (0.02 sur 12 essais).",
-  "Imposer un contrôle strict à la fabrication pour éliminer les 43 erreurs de structure (minimum 4 phrases fortes requises) et bannir les démarrages de phrases par des connecteurs faibles."
+  "Thèmes : Privilégier les sujets liés à la peur et au découragement, qui affichent respectivement des moyennes de 1.46 et 0.67, en abandonnant temporairement les thèmes sous-performants comme la discipline (-2.05).",
+  "Accroches : Utiliser prioritairement l'accroche par promesse ('écoute jusqu'au bout'), qui surperforme avec une moyenne de 0.46 sur 5 essais, en évitant les phrases-chocs de pasteur (-1.41).",
+  "Durées : Valider des formats de durée moyenne (45 à 60 secondes), qui affichent une moyenne positive de 0.32, contrairement aux formats courts (30-45 s) qui peinent à (-0.25).",
+  "Légendes : Employer des affirmations fortes (moyenne 0.2) ou des questions sur une situation vécue, tout en éliminant les mini-histoires qui sous-performent à -0.49.",
+  "Qualité de production : Corriger les erreurs récurrentes en bannissant les extraits de moins de 20 secondes (94 occurrences) et les phrases débutant par des connecteurs faibles (et, donc, mais, alors)."
  ]
 }

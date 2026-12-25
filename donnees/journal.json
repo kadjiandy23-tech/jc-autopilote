@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-24T15:06:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT JÉSUS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:06:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT VIVRE SANS JÉSUS ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:08:26+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-24T15:08:39+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2452228395585949 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-25T23:30:21+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-25T23:30:43+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 41 Reels mesurés, médiane 374, 3 gagnant(s)"
+ },
+ {
+  "t": "2026-12-25T23:30:43+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 355 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-25T23:30:43+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 163 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
