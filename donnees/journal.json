@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT TRAITES-TU TON PROCHAIN ? » écarté par la relecture : L'extrait contient une référence à un 'futur prophétisé', ce qui frôle les déclarations prophétiques et pose un problème de clarté sur la vie réelle selon les règles strictes de la page. De plus, la transcription contient des formulations décousues et fautives qui nuisent au sens complet exigé pour un Reel."
  },
  {
-  "t": "2026-12-24T00:25:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « DIEU REGARDE-T-IL TON ARGENT OU TON CŒUR ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-24T00:26:21+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAverser LES MOMENTS DE FATIGUE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-25T05:33:43+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : TA VIE N'EST PAS TERMINÉE"
+ },
+ {
+  "t": "2026-12-25T05:34:46+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
