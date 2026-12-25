@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-24T15:05:01+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-24T15:05:02+00:00",
   "niveau": "info",
   "message": "Extrait « ARRÊTE DE TE COMPARER ! » écarté par la relecture : Le texte souffre de graves erreurs de transcription qui rendent le sens incohérent (ex: 'naïsa', 'sans rappel à la carte', 'là ou sous les autres'). De plus, la structure narrative est fragmentée et confuse, ne formant pas un message clair et complet tel que requis par la charte (sens complet, message clair). La phrase 'rien de ce qui t'a rendu sans rappel à la carte' est inintelligible et ne peut être corrigée sans inventer du sens, ce qui est interdit."
@@ -1498,5 +1493,15 @@
   "t": "2026-12-25T20:19:49+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-25T23:06:38+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 355 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-25T23:06:46+00:00",
+  "niveau": "info",
+  "message": "Metricool : 41 Reels Facebook, 13 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 355 publications de 4 pages concurrentes (textes abrégés dans le fichier), notre page : 21168 abonnés"
  }
 ]
