@@ -11542,7 +11542,7 @@
  {
   "id": "JC-AUTO-0088",
   "titre": "COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Quand tu donnes de la valeur à ce qui compte vraiment pour Jésus. 🕊️",
   "commentaire": "L'honneur n'est pas qu'une parole, c'est un état de cœur qui transforme notre relation avec Jésus au quotidien. Qu'en penses-tu ? Abonne-toi pour plus de sagesse.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -11555,7 +11555,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 352.6,
-  "v": 3,
+  "v": 4,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.8,
@@ -11576,7 +11576,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-26T00:00:11+00:00",
+  "statut_le": "2026-12-26T14:16:32+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0088_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@c2e47bfb93da0e3002987f48a824b3b9f62938df/JC-AUTO-0088_apercu.mp4",
@@ -11724,7 +11724,6 @@
    "le": "2026-12-24T20:01:45+00:00"
   },
   "prevision": 0.478,
-  "creneau": "2026-12-26T15:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=8678555021967903255",
   "stories": "programme"
@@ -13033,7 +13032,7 @@
  {
   "id": "JC-AUTO-0096",
   "titre": "ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU !",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Place Jésus au centre de ton cœur ❤️",
   "commentaire": "Quel poids accordes‑tu à Dieu dans tes décisions quotidiennes ? Réfléchis et rejoins-nous pour grandir ensemble dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -13042,7 +13041,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.1,
@@ -13063,7 +13062,7 @@
     "Débit très rapide (3.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T14:16:03+00:00",
+  "statut_le": "2026-12-26T14:16:32+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0096_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@737d45b731e17cf0f9feb5ac54989281ae053f15/JC-AUTO-0096_apercu.mp4",
@@ -13209,6 +13208,8 @@
     }
    ],
    "le": "2026-12-26T14:16:03+00:00"
-  }
+  },
+  "prevision": -0.219,
+  "creneau": "2026-12-26T15:00:00+00:00"
  }
 ]
