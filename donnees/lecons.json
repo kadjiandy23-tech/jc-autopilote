@@ -1,24 +1,24 @@
 {
  "date": "2026-12-26",
- "mediane_14j": 374,
+ "mediane_14j": 372,
  "gagnants": [
   {
    "id": "JC-AUTO-0061",
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "theme": "travail",
-   "score": 1179
+   "score": 1205
   },
   {
    "id": "JC-AUTO-0032",
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "theme": "peur",
-   "score": 1911
+   "score": 1931
   },
   {
    "id": "JC-AUTO-0077",
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "theme": "découragement",
-   "score": 1210
+   "score": 1237
   }
  ],
  "experiences": {
@@ -159,8 +159,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 33,
-    "moyenne": -0.22,
+    "essais": 37,
+    "moyenne": -0.24,
     "statut": "mesuré"
    }
   ]
@@ -169,7 +169,7 @@
   {
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
-   "score": 1911,
+   "score": 1931,
    "etiquettes": {
     "theme": "peur",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -181,7 +181,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
-   "score": 1210,
+   "score": 1237,
    "etiquettes": {
     "theme": "découragement",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -193,7 +193,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
-   "score": 1179,
+   "score": 1205,
    "etiquettes": {
     "theme": "travail",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -217,7 +217,7 @@
   {
    "titre": "POURQUOI TU TE CACHES POUR PÉCHER ?",
    "legende": "Tu fermes la porte en pensant être seul. Mais Jésus te voit avec amour : Sa présence te donne la force de rester pur. ✨",
-   "score": 905,
+   "score": 907,
    "etiquettes": {
     "accroche": "émotion (phrase qui touche le cœur)",
     "duree": "moyenne (45-60 s)",
@@ -228,19 +228,14 @@
  ],
  "moins_bons": [
   {
-   "titre": "ARRÊTE DE TOLÉRER L'ABUS!",
-   "legende": "Jésus guérit les cœurs brisés 💔",
-   "score": 150,
+   "titre": "COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ?",
+   "legende": "Jésus brise toutes tes chaînes par sa vérité 🕊️",
+   "score": 136,
    "etiquettes": {
-    "format_visuel": "plein écran"
-   }
-  },
-  {
-   "titre": "Comment Dieu guide votre famille ?",
-   "legende": "Confiez votre foyer à Jésus, le maître de votre maison 🙏",
-   "score": 138,
-   "etiquettes": {
+    "theme": "peur",
+    "accroche": "promesse (écoute jusqu'au bout)",
     "duree": "courte (30-45 s)",
+    "legende": "affirmation forte",
     "format_visuel": "plein écran"
    }
   },
@@ -259,7 +254,7 @@
   {
    "titre": "Pourquoi protéger nos enfants?",
    "legende": "Jésus nous appelle à défendre les faibles 🌿",
-   "score": 80,
+   "score": 83,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -267,17 +262,29 @@
   {
    "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
    "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
-   "score": 68,
+   "score": 76,
    "etiquettes": {
+    "format_visuel": "plein écran"
+   }
+  },
+  {
+   "titre": "COMMENT HONORER DIEU DANS SA VIE ?",
+   "legende": "Ton cœur est-il vraiment tourné vers Jésus dans le secret ? 🙏",
+   "score": 64,
+   "etiquettes": {
+    "theme": "couple et pureté",
+    "accroche": "promesse (écoute jusqu'au bout)",
+    "duree": "moyenne (45-60 s)",
+    "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Miser en priorité sur les thèmes de la peur et du découragement (moyennes respectives de 1.46 et 0.67), en évitant les sujets de discipline ou de prière qui affichent des scores négatifs (-2.05 et -0.49).",
-  "Utiliser systématiquement l'accroche de type 'promesse (écoute jusqu'au bout)', qui obtient la meilleure moyenne (+0.46), et proscrire la 'phrase-choc du pasteur' responsable d'une chute moyenne de -1.41.",
-  "Maintenir une durée moyenne (45-60 s) validée par une performance positive (+0.32), tout en éliminant les formats courts (<45 s) qui sous-performent à -0.25 en moyenne.",
-  "Associer les légendes de type 'affirmation forte' (+0.2) ou 'question sur une situation vécue' (+0.02) pour stimuler l'engagement, en abandonnant les mini-histoires (-0.49).",
-  "Corriger immédiatement les erreurs de fabrication en garantissant une longueur minimale de 20 secondes par extrait et en rédigeant au moins 4 phrases fortes par sujet pour éviter les 30 rejets de fabrication enregistrés."
+  "Prioriser le thème de la « peur » et du « découragement » pour les prochains scripts, sachant que la peur affiche la meilleure moyenne actuelle (1.46).",
+  "Utiliser systématiquement l'accroche de type « promesse (écoute jusqu'au bout) », qui obtient la meilleure performance mesurée (moyenne de 0.46).",
+  "Fixer la durée des vidéos sur un format moyen de 45 à 60 secondes, seule tranche de durée affichant une performance positive (+0.32 en moyenne).",
+  "Employer une légende sous forme d'« affirmation forte » (moyenne de 0.20) plutôt qu'une mini-histoire qui sous-performe (-0.49).",
+  "Éliminer strictement les extraits de moins de 20 secondes et structurer au moins 4 phrases fortes consécutives pour contrer les 141 erreurs cumulées de fabrication."
  ]
 }

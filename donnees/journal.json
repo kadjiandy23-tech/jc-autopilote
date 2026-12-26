@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-25T14:39:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-25T14:39:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUAND MAHDIENS ATTAQUE‑TU ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-25T14:41:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PARDONNER UNE TRAHISON ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
   "t": "2026-12-25T14:41:41+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 44 s ou passage déjà utilisé)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-26T23:30:13+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-26T23:30:39+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 45 Reels mesurés, médiane 372, 3 gagnant(s)"
+ },
+ {
+  "t": "2026-12-26T23:30:40+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 354 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-26T23:30:40+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 177 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
