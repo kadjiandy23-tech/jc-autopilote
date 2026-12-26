@@ -1,110 +1,5 @@
 [
  {
-  "t": "2026-12-25T00:27:32+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0090 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 15:00"
- },
- {
-  "t": "2026-12-25T00:27:34+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-25T03:18:23+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 37 Reels mesurés, médiane 432, 1 gagnant(s)"
- },
- {
-  "t": "2026-12-25T03:18:24+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 343 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 4 opportunité(s)."
- },
- {
-  "t": "2026-12-25T03:18:24+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-25T05:33:12+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-25T05:33:16+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-25T05:33:19+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-25T05:33:29+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : TA VIE N'EST PAS TERMINÉE (1 min)"
- },
- {
-  "t": "2026-12-25T05:33:43+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : TA VIE N'EST PAS TERMINÉE"
- },
- {
-  "t": "2026-12-25T05:34:46+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-25T06:35:00+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » programmé à 12:00 (10/20 ce mois)"
- },
- {
-  "t": "2026-12-25T07:00:25+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
-  "t": "2026-12-25T07:02:44+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-25T07:02:47+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-25T07:02:49+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-25T07:02:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-25T07:02:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-25T07:02:51+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-25T07:03:36+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-25T09:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
   "t": "2026-12-25T12:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » envoyé à Make pour publication Facebook + Instagram"
@@ -1498,5 +1393,110 @@
   "t": "2026-12-26T13:47:37+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-26T14:01:30+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-26T14:01:35+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-26T14:01:37+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-26T14:01:38+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-26T14:01:38+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-26T14:01:39+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-26T14:01:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T14:01:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T14:02:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVERSER LA TRAHISON ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T14:02:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ EST PASSÉE TA *VISION* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T14:02:57+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T14:03:48+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2213261025966872 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T14:03:49+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi préparer son cœur pour l'année ? » écarté par la relecture : Le texte ne forme pas un message complet et clair ; il contient des phrases incohérentes, des appels promotionnels (« rendez‑vous sur notre plateforme dédiée ») et des références vagues qui ne respectent pas la charte d’un Reel centré sur un enseignement concret et lié à Jésus."
+ },
+ {
+  "t": "2026-12-26T14:04:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI persévérer quand tout semble perdu ? » écarté par la relecture : Le texte est incohérent et fragmenté. Il mélange des annonces logistiques (repas du Seigneur à 15h), des références à des plateformes externes ('mieux que mille ailleurs', 'autres canaux') et des prières coupées en plein milieu de phrases ('Parce que je suis en train de pleurer Je'). Il ne forme pas un message clair ni un sens complet, et ne respecte pas la règle de ne jamais couper une phrase. De plus, il ne relie pas explicitement le message à Jésus dans un contexte de vie réelle motivant, mais reste dans l'organisation d'événement et des fragments de louange."
+ },
+ {
+  "t": "2026-12-26T14:05:52+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T14:06:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECONNAÎTRE CE QUI T'ÉLOIGNE DE DIEU ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T14:06:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI A DU SENS SANS JÉSUS ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T14:08:03+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T14:08:24+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUE LE MONDE VOIT DE L'ÉGLISE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T14:08:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T14:12:34+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0096 « ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU ! » (41 s, 1 corrections écartées)"
  }
 ]
