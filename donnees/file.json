@@ -12476,7 +12476,7 @@
  {
   "id": "JC-AUTO-0093",
   "titre": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus connaît la douleur des trahisons, confie-lui tes relations 🤝",
   "commentaire": "La trahison fait mal, mais Jésus transforme nos épreuves en force. Comment réagis-tu face à une déception ? Suis la Page pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -12489,7 +12489,7 @@
    "legende": "affirmation forte"
   },
   "debut_passage": 2.5,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.3,
@@ -12508,7 +12508,7 @@
     "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T00:25:15+00:00",
+  "statut_le": "2026-12-26T09:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0093_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@abaf983050d41714a4e098b413e4d2703b3eb387/JC-AUTO-0093_apercu.mp4",
@@ -12656,7 +12656,9 @@
    "le": "2026-12-26T00:25:07+00:00"
   },
   "prevision": -0.071,
-  "creneau": "2026-12-26T09:00:00+00:00"
+  "creneau": "2026-12-26T09:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-26T09:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0094",

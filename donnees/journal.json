@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-25T00:06:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TE LAISSER ABATTRE PAR LA TRAHISON ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-25T00:06:36+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 24 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-26T07:03:29+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-26T09:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0093 « COMMENT GÉRER LES TRAHISONS DE LA VIE ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
