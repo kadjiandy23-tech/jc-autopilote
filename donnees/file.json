@@ -12106,7 +12106,7 @@
  {
   "id": "JC-AUTO-0091",
   "titre": "ARRÊTE DE TE COMPARER AUX AUTRES !",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Vous êtes choisis par Jésus avant votre naissance 🌟",
   "commentaire": "Comment vivez‑vous votre identité unique en Christ ? Suivez‑nous pour plus d’inspiration quotidienne.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
@@ -12116,7 +12116,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 5682.4,
-  "v": 3,
+  "v": 4,
   "ouvre_question": false,
   "notation": {
    "moyenne": 5.9,
@@ -12137,7 +12137,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-26T00:00:11+00:00",
+  "statut_le": "2026-12-26T18:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0091_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@1eebd21ffbeaa35c282fd3b6aae1c040d8150854/JC-AUTO-0091_apercu.mp4",
@@ -12285,7 +12285,9 @@
    "le": "2026-12-25T14:56:52+00:00"
   },
   "prevision": 0.272,
-  "creneau": "2026-12-26T18:00:00+00:00"
+  "creneau": "2026-12-26T18:00:00+00:00",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-26T18:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0092",
