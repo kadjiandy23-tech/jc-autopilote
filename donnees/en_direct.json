@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-26T18:15:06Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/51988275992",
-   "etape": "Installation du montage vidéo",
-   "n": 2,
+   "etape": "Préparation",
+   "n": 4,
    "total": 13,
    "etapes": [
     {
@@ -30,23 +30,23 @@
     },
     {
      "nom": "Installation du montage vidéo",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-26T18:15:20Z",
-     "fin": null
+     "fin": "2026-12-26T18:15:43Z"
     },
     {
      "nom": "Installation de l'IA",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-26T18:15:43Z",
+     "fin": "2026-12-26T18:15:59Z"
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-26T18:15:59Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-26T18:15:20Z"
+   "etape_depuis": "2026-12-26T18:15:59Z"
   }
  ],
  "stock": {
@@ -119,5 +119,5 @@
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-26T00:00:13+00:00",
- "maj": "2026-12-26T18:15:34+00:00"
+ "maj": "2026-12-26T18:16:37+00:00"
 }
