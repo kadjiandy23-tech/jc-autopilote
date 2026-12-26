@@ -12475,7 +12475,7 @@
  {
   "id": "JC-AUTO-0093",
   "titre": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?",
-  "statut": "fiche",
+  "statut": "montee",
   "legende": "Jésus connaît la douleur des trahisons, confie-lui tes relations 🤝",
   "commentaire": "La trahison fait mal, mais Jésus transforme nos épreuves en force. Comment réagis-tu face à une déception ? Suis la Page pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -12488,7 +12488,7 @@
    "legende": "affirmation forte"
   },
   "debut_passage": 2.5,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.3,
@@ -12507,7 +12507,153 @@
     "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T00:14:24+00:00"
+  "statut_le": "2026-12-26T00:25:07+00:00",
+  "images_ambigues": 2,
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0093_compresse.mp4",
+  "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@abaf983050d41714a4e098b413e4d2703b3eb387/JC-AUTO-0093_apercu.mp4",
+  "duree": 34.5,
+  "algorithme": {
+   "score": 97,
+   "criteres": [
+    {
+     "groupe": "Qualité",
+     "critere": "Format vertical 1080 × 1920",
+     "etat": "ok",
+     "detail": "1080 × 1920"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Image nette (≥ 3 Mbit/s)",
+     "etat": "ok",
+     "detail": "4.2 Mbit/s"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Son clair et assez fort",
+     "etat": "ok",
+     "detail": "volume moyen -15 dB"
+    },
+    {
+     "groupe": "Qualité",
+     "critere": "Pas de bandes noires",
+     "etat": "ok",
+     "detail": "hauteur utile 1920 px"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "L'image bouge tout le temps",
+     "etat": "ok",
+     "detail": "0 s d'image figée sur 35 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "1re image lisible (ni blanche ni noire)",
+     "etat": "ok",
+     "detail": "luminosité 96/255"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Courte et dense (25 à 45 s idéal)",
+     "etat": "ok",
+     "detail": "35 s"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Accroche écrite dès la 1re image",
+     "etat": "ok",
+     "detail": "« Pourquoi la *trahison* fait si mal »"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Titre qui accroche (question, « Comment… », « Arrête… »)",
+     "etat": "ok",
+     "detail": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?"
+    },
+    {
+     "groupe": "Rétention",
+     "critere": "Pas d'écran de fin (invitation à s'abonner à l'écran)",
+     "etat": "ok",
+     "detail": "format « paroles fortes »"
+    },
+    {
+     "groupe": "Message",
+     "critere": "Jésus au centre du message",
+     "etat": "ok",
+     "detail": "Jésus / Christ nommé"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucun lien dans la légende",
+     "etat": "ok",
+     "detail": "aucun lien"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Pas d'appât à l'engagement",
+     "etat": "ok",
+     "detail": "rien de suspect"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Contenu transformé + crédit au pasteur",
+     "etat": "ok",
+     "detail": "montage Jeune Chrétien + crédit Sanogo"
+    },
+    {
+     "groupe": "Recherche",
+     "critere": "Hashtags précis (3 à 6)",
+     "etat": "ok",
+     "detail": "5 hashtag(s)"
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "1er commentaire = vraie question",
+     "etat": "ok",
+     "detail": "La trahison fait mal, mais Jésus transforme nos épreuves en force. Comment réagis-tu face "
+    },
+    {
+     "groupe": "Partages & commentaires",
+     "critere": "Invite à partager à quelqu'un",
+     "etat": "ok",
+     "detail": "oui"
+    },
+    {
+     "groupe": "Pénalités évitées",
+     "critere": "Aucune image pouvant être signalée",
+     "etat": "moyen",
+     "detail": "contrôle nudité passé (2 image(s) ambiguë(s))"
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Sous-titres lisibles (≤ 17 caractères/s)",
+     "etat": "moyen",
+     "detail": "19.6 caractères par seconde de parole",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Rythme visuel (changements de plan)",
+     "etat": "ok",
+     "detail": "4 changement(s) de plan, soit 7.0/min (prédication filmée : souvent peu)",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Début et fin cohérents (phrase entière)",
+     "etat": "ok",
+     "detail": "début « J'ai fait confiance… » · fin « …coeur de Dieu. »",
+     "info": true
+    },
+    {
+     "groupe": "Mesures objectives",
+     "critere": "Pas de lassitude (thème et prédication variés)",
+     "etat": "ok",
+     "detail": "thème « travail » 0 fois dans les 4 vidéos précédentes",
+     "info": true
+    }
+   ],
+   "le": "2026-12-26T00:25:07+00:00"
+  }
  },
  {
   "id": "JC-AUTO-0094",
