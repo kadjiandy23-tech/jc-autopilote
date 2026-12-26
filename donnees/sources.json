@@ -275,6 +275,22 @@
    [
     177.29,
     186.41
+   ],
+   [
+    605.06,
+    607.18
+   ],
+   [
+    856.23,
+    870.97
+   ],
+   [
+    632.3,
+    634.4
+   ],
+   [
+    815.11,
+    818.19
    ]
   ]
  },
@@ -2139,36 +2155,13 @@
  "fb_1729455575297326": {
   "titre": "TA VIE N'EST PAS TERMINÉE",
   "utilise": [],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1729455575297326/"
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1729455575297326/",
+  "epuise": true
  },
  "fb_1731561528420064": {
   "titre": "TU AS CHASSÉ LA PERSONNE QUE DIEU T'AVAIT ENVOYÉE",
-  "utilise": [
-   [
-    18.45,
-    24.21
-   ],
-   [
-    2.49,
-    9.83
-   ],
-   [
-    24.21,
-    28.26
-   ],
-   [
-    28.26,
-    34.76
-   ],
-   [
-    34.96,
-    40.27
-   ],
-   [
-    45.79,
-    51.35
-   ]
-  ],
-  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1731561528420064/"
+  "utilise": [],
+  "url": "https://www.facebook.com/PasteurMohammedSanogo/posts/1731561528420064/",
+  "epuise": true
  }
 }

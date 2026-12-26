@@ -2,7 +2,7 @@
 {
 "start": 0.0,
 "end": 2.82,
-"text": "Est-ce que toi tu vas te donner une deuxième chance à Pierre ?",
+"text": "Est-ce que toi, tu vas te donner une deuxième chance à Pierre ?",
 "words": [
 {
 "w": "Est",
@@ -20,23 +20,23 @@
 "e": 0.4
 },
 {
-"w": "toi",
+"w": "toi,",
 "s": 0.4,
 "e": 0.64
 },
 {
 "w": "tu",
-"s": 0.64,
+"s": 0.84,
 "e": 0.88
 },
 {
 "w": "vas",
 "s": 0.88,
-"e": 0.98
+"e": 1.0
 },
 {
 "w": "te",
-"s": 0.98,
+"s": 1.0,
 "e": 1.12
 },
 {
@@ -57,11 +57,11 @@
 {
 "w": "chance",
 "s": 1.62,
-"e": 2.06
+"e": 2.04
 },
 {
 "w": "à",
-"s": 2.06,
+"s": 2.04,
 "e": 2.3
 },
 {
@@ -78,27 +78,27 @@
 },
 {
 "start": 2.82,
-"end": 6.36,
-"text": "Si Jésus avait ton coeur, il n'aurait pas pu travailler avec Pierre",
+"end": 6.38,
+"text": "Si, Jésus avait ton coeur, il n'aurait pas pu travailler Pierre,",
 "words": [
 {
-"w": "Si",
+"w": "Si,",
 "s": 2.82,
 "e": 3.08
 },
 {
 "w": "Jésus",
-"s": 3.08,
+"s": 3.36,
 "e": 3.78
 },
 {
 "w": "avait",
 "s": 3.78,
-"e": 4.22
+"e": 4.2
 },
 {
 "w": "ton",
-"s": 4.22,
+"s": 4.2,
 "e": 4.68
 },
 {
@@ -108,17 +108,17 @@
 },
 {
 "w": "il",
-"s": 5.22,
+"s": 5.2,
 "e": 5.24
 },
 {
 "w": "n",
 "s": 5.24,
-"e": 5.34
+"e": 5.36
 },
 {
 "w": "'aurait",
-"s": 5.34,
+"s": 5.36,
 "e": 5.4
 },
 {
@@ -129,33 +129,28 @@
 {
 "w": "pu",
 "s": 5.54,
-"e": 5.64
+"e": 5.66
 },
 {
 "w": "travailler",
-"s": 5.64,
-"e": 5.86
+"s": 5.66,
+"e": 5.84
 },
 {
-"w": "avec",
-"s": 5.86,
-"e": 6.14
-},
-{
-"w": "Pierre",
-"s": 6.14,
-"e": 6.36
+"w": "Pierre,",
+"s": 5.84,
+"e": 6.38
 }
 ]
 },
 {
-"start": 6.36,
-"end": 9.78,
-"text": "parce que toi tu ne peux pas travailler avec quelqu'un qui t'a réunir trois fois.",
+"start": 6.56,
+"end": 9.76,
+"text": "parce que toi tu ne peux pas travailler quelqu'un qui t'a régné le trois fois,",
 "words": [
 {
 "w": "parce",
-"s": 6.36,
+"s": 6.56,
 "e": 6.68
 },
 {
@@ -171,11 +166,11 @@
 {
 "w": "tu",
 "s": 7.24,
-"e": 7.46
+"e": 7.44
 },
 {
 "w": "ne",
-"s": 7.46,
+"s": 7.44,
 "e": 7.56
 },
 {
@@ -191,31 +186,26 @@
 {
 "w": "travailler",
 "s": 7.68,
-"e": 7.9
-},
-{
-"w": "avec",
-"s": 7.9,
-"e": 8.16
+"e": 7.92
 },
 {
 "w": "quelqu",
-"s": 8.16,
-"e": 8.34
+"s": 7.92,
+"e": 8.32
 },
 {
 "w": "'un",
-"s": 8.34,
-"e": 8.6
+"s": 8.32,
+"e": 8.62
 },
 {
 "w": "qui",
-"s": 8.6,
-"e": 8.78
+"s": 8.62,
+"e": 8.8
 },
 {
 "w": "t",
-"s": 8.78,
+"s": 8.8,
 "e": 8.96
 },
 {
@@ -224,40 +214,45 @@
 "e": 8.96
 },
 {
-"w": "réunir",
+"w": "régné",
 "s": 8.96,
-"e": 9.3
+"e": 9.28
+},
+{
+"w": "le",
+"s": 9.28,
+"e": 9.42
 },
 {
 "w": "trois",
-"s": 9.3,
-"e": 9.5
+"s": 9.42,
+"e": 9.52
 },
 {
-"w": "fois.",
-"s": 9.5,
-"e": 9.78
+"w": "fois,",
+"s": 9.52,
+"e": 9.76
 }
 ]
 },
 {
-"start": 9.96,
-"end": 13.88,
-"text": "Quelqu'un qui a dit en public que lui depuis que tu es né, t'as jamais vu, il te connaît pas.",
+"start": 9.92,
+"end": 13.86,
+"text": "quelqu'un qui a dit en public que lui, depuis que tu es né, t'as jamais vu, il te connaît pas.",
 "words": [
 {
-"w": "Quelqu",
-"s": 9.96,
-"e": 10.1
+"w": "quelqu",
+"s": 9.92,
+"e": 10.04
 },
 {
 "w": "'un",
-"s": 10.1,
-"e": 10.12
+"s": 10.04,
+"e": 10.14
 },
 {
 "w": "qui",
-"s": 10.12,
+"s": 10.14,
 "e": 10.24
 },
 {
@@ -283,21 +278,21 @@
 {
 "w": "que",
 "s": 10.86,
-"e": 11.44
+"e": 11.42
 },
 {
-"w": "lui",
-"s": 11.44,
+"w": "lui,",
+"s": 11.42,
 "e": 11.56
 },
 {
 "w": "depuis",
-"s": 11.56,
-"e": 11.88
+"s": 11.66,
+"e": 11.86
 },
 {
 "w": "que",
-"s": 11.88,
+"s": 11.86,
 "e": 12.06
 },
 {
@@ -323,11 +318,11 @@
 {
 "w": "'as",
 "s": 12.54,
-"e": 12.56
+"e": 12.58
 },
 {
 "w": "jamais",
-"s": 12.56,
+"s": 12.58,
 "e": 12.72
 },
 {
@@ -353,18 +348,18 @@
 {
 "w": "pas.",
 "s": 13.64,
-"e": 13.88
+"e": 13.86
 }
 ]
 },
 {
-"start": 14.04,
-"end": 18.24,
-"text": "Si c'est toi, tu as dit mon frère, quand serpent a mordu, même ved était.",
+"start": 14.06,
+"end": 18.22,
+"text": "Si c'est toi, tu as dit mon frère, quand Serpent a mordu, même ved était.",
 "words": [
 {
 "w": "Si",
-"s": 14.04,
+"s": 14.06,
 "e": 14.18
 },
 {
@@ -375,21 +370,21 @@
 {
 "w": "'est",
 "s": 14.32,
-"e": 14.32
+"e": 14.38
 },
 {
 "w": "toi,",
-"s": 14.32,
+"s": 14.38,
 "e": 14.64
 },
 {
 "w": "tu",
-"s": 14.9,
-"e": 15.08
+"s": 14.92,
+"e": 15.06
 },
 {
 "w": "as",
-"s": 15.08,
+"s": 15.06,
 "e": 15.12
 },
 {
@@ -413,13 +408,13 @@
 "e": 16.0
 },
 {
-"w": "serpent",
+"w": "Serpent",
 "s": 16.0,
-"e": 16.44
+"e": 16.48
 },
 {
 "w": "a",
-"s": 16.44,
+"s": 16.48,
 "e": 16.66
 },
 {
@@ -429,7 +424,7 @@
 },
 {
 "w": "même",
-"s": 17.44,
+"s": 17.46,
 "e": 17.68
 },
 {
@@ -440,33 +435,38 @@
 {
 "w": "était.",
 "s": 17.94,
-"e": 18.24
+"e": 18.22
 }
 ]
 },
 {
-"start": 18.48,
-"end": 24.16,
-"text": "J'ai fait confiance hier devant tout le monde à la justice, tu m'as vendu ?",
+"start": 18.5,
+"end": 24.18,
+"text": "Je t'ai fait confiance hier devant tout le monde à la justice, tu m'as vendu ?",
 "words": [
 {
-"w": "J",
-"s": 18.48,
+"w": "Je",
+"s": 18.5,
 "e": 18.58
 },
 {
-"w": "'ai",
+"w": "t",
 "s": 18.58,
-"e": 18.62
+"e": 18.74
+},
+{
+"w": "'ai",
+"s": 18.74,
+"e": 18.74
 },
 {
 "w": "fait",
-"s": 18.62,
-"e": 18.82
+"s": 18.74,
+"e": 18.86
 },
 {
 "w": "confiance",
-"s": 18.82,
+"s": 18.86,
 "e": 19.18
 },
 {
@@ -477,11 +477,11 @@
 {
 "w": "devant",
 "s": 19.62,
-"e": 20.34
+"e": 20.36
 },
 {
 "w": "tout",
-"s": 20.34,
+"s": 20.36,
 "e": 20.68
 },
 {
@@ -492,11 +492,11 @@
 {
 "w": "monde",
 "s": 20.86,
-"e": 21.22
+"e": 21.2
 },
 {
 "w": "à",
-"s": 21.22,
+"s": 21.2,
 "e": 21.6
 },
 {
@@ -532,28 +532,28 @@
 {
 "w": "?",
 "s": 23.72,
-"e": 24.16
+"e": 24.18
 }
 ]
 },
 {
-"start": 24.16,
+"start": 24.18,
 "end": 28.26,
-"text": "Jésus, Dieu, Dieu lui a confié l'église, ça c'est le coeur de Dieu.",
+"text": "Jésus, Dieu, Dieu lui a confié l'Église, ça c'est le coeur de Dieu.",
 "words": [
 {
 "w": "Jésus,",
-"s": 24.16,
-"e": 24.92
+"s": 24.18,
+"e": 24.9
 },
 {
 "w": "Dieu,",
-"s": 25.24,
+"s": 25.28,
 "e": 25.48
 },
 {
 "w": "Dieu",
-"s": 25.68,
+"s": 25.66,
 "e": 25.88
 },
 {
@@ -574,11 +574,11 @@
 {
 "w": "l",
 "s": 26.76,
-"e": 26.86
+"e": 26.88
 },
 {
-"w": "'église,",
-"s": 26.86,
+"w": "'Église,",
+"s": 26.88,
 "e": 27.14
 },
 {
@@ -631,11 +631,11 @@
 {
 "w": "y",
 "s": 28.7,
-"e": 28.82
+"e": 28.8
 },
 {
 "w": "a",
-"s": 28.82,
+"s": 28.8,
 "e": 28.82
 },
 {
@@ -651,21 +651,21 @@
 {
 "w": "que",
 "s": 29.32,
-"e": 29.58
+"e": 29.56
 },
 {
 "w": "tu",
-"s": 29.58,
+"s": 29.56,
 "e": 29.94
 },
 {
 "w": "amènes",
 "s": 29.94,
-"e": 30.16
+"e": 30.18
 },
 {
 "w": "dans",
-"s": 30.16,
+"s": 30.18,
 "e": 30.32
 },
 {
@@ -701,18 +701,18 @@
 ]
 },
 {
-"start": 32.82,
+"start": 32.8,
 "end": 34.76,
 "text": "mais Dieu les amène pour que tu les fasses grandir.",
 "words": [
 {
 "w": "mais",
-"s": 32.82,
-"e": 32.92
+"s": 32.8,
+"e": 32.9
 },
 {
 "w": "Dieu",
-"s": 32.92,
+"s": 32.9,
 "e": 33.08
 },
 {
@@ -758,13 +758,13 @@
 ]
 },
 {
-"start": 34.96,
+"start": 34.98,
 "end": 37.78,
-"text": "Le jour où tu les chasses dans ta vie, tu n'es pas dans la volonté de Dieu",
+"text": "Le jour où tu les chasses dans ta vie, tu n'es pas dans la volonté de Dieu,",
 "words": [
 {
 "w": "Le",
-"s": 34.96,
+"s": 34.98,
 "e": 35.1
 },
 {
@@ -785,11 +785,11 @@
 {
 "w": "les",
 "s": 35.7,
-"e": 35.86
+"e": 35.84
 },
 {
 "w": "chasses",
-"s": 35.86,
+"s": 35.84,
 "e": 36.08
 },
 {
@@ -848,25 +848,25 @@
 "e": 37.64
 },
 {
-"w": "Dieu",
+"w": "Dieu,",
 "s": 37.64,
 "e": 37.78
 }
 ]
 },
 {
-"start": 37.78,
+"start": 38.32,
 "end": 40.22,
 "text": "et ça va te faire énormément manquer dans ton futur.",
 "words": [
 {
 "w": "et",
-"s": 37.78,
-"e": 38.34
+"s": 38.32,
+"e": 38.36
 },
 {
 "w": "ça",
-"s": 38.34,
+"s": 38.36,
 "e": 38.5
 },
 {
@@ -913,8 +913,8 @@
 },
 {
 "start": 40.62,
-"end": 45.7,
-"text": "Beaucoup de dieux ne grandissent pas parce que des gens ont chassé le meilleur collaborateur.",
+"end": 45.68,
+"text": "Beaucoup de dieux ne grandissent pas, parce que des gens ont chassé le meilleur collaborateur.",
 "words": [
 {
 "w": "Beaucoup",
@@ -939,26 +939,26 @@
 {
 "w": "grandissent",
 "s": 41.72,
-"e": 42.1
+"e": 42.08
 },
 {
-"w": "pas",
-"s": 42.1,
-"e": 42.32
+"w": "pas,",
+"s": 42.08,
+"e": 42.34
 },
 {
 "w": "parce",
-"s": 42.32,
+"s": 42.46,
 "e": 42.64
 },
 {
 "w": "que",
 "s": 42.64,
-"e": 42.78
+"e": 42.8
 },
 {
 "w": "des",
-"s": 42.78,
+"s": 42.8,
 "e": 42.88
 },
 {
@@ -984,12 +984,12 @@
 {
 "w": "meilleur",
 "s": 44.72,
-"e": 44.98
+"e": 44.96
 },
 {
 "w": "collaborateur.",
-"s": 44.98,
-"e": 45.7
+"s": 44.96,
+"e": 45.68
 }
 ]
 },
@@ -1010,12 +1010,12 @@
 },
 {
 "w": "il",
-"s": 46.52,
-"e": 46.6
+"s": 46.54,
+"e": 46.62
 },
 {
 "w": "y",
-"s": 46.6,
+"s": 46.62,
 "e": 46.64
 },
 {
@@ -1031,21 +1031,21 @@
 {
 "w": "gens",
 "s": 46.72,
-"e": 46.82
+"e": 46.84
 },
 {
 "w": "qui",
-"s": 46.82,
+"s": 46.84,
 "e": 46.94
 },
 {
 "w": "ne",
 "s": 46.94,
-"e": 47.02
+"e": 47.0
 },
 {
 "w": "sont",
-"s": 47.02,
+"s": 47.0,
 "e": 47.02
 },
 {
@@ -1056,7 +1056,7 @@
 {
 "w": "bien,",
 "s": 47.16,
-"e": 47.4
+"e": 47.38
 },
 {
 "w": "ce",
@@ -1081,11 +1081,11 @@
 {
 "w": "le",
 "s": 47.96,
-"e": 48.08
+"e": 48.1
 },
 {
 "w": "coeur",
-"s": 48.08,
+"s": 48.1,
 "e": 48.22
 },
 {
@@ -1101,13 +1101,13 @@
 ]
 },
 {
-"start": 48.84,
+"start": 48.86,
 "end": 51.3,
 "text": "mais des gens qui sont tellement bien, qui n'ont pas aussi le coeur de Dieu.",
 "words": [
 {
 "w": "mais",
-"s": 48.84,
+"s": 48.86,
 "e": 48.98
 },
 {
@@ -1133,12 +1133,12 @@
 {
 "w": "tellement",
 "s": 49.34,
-"e": 49.54
+"e": 49.56
 },
 {
 "w": "bien,",
-"s": 49.54,
-"e": 49.96
+"s": 49.56,
+"e": 49.94
 },
 {
 "w": "qui",
@@ -1153,11 +1153,11 @@
 {
 "w": "'ont",
 "s": 50.48,
-"e": 50.5
+"e": 50.52
 },
 {
 "w": "pas",
-"s": 50.5,
+"s": 50.52,
 "e": 50.64
 },
 {
@@ -1189,27 +1189,27 @@
 },
 {
 "start": 51.46,
-"end": 55.3,
-"text": "Ils n'aiment pas avoir le coeur selon Dieu, c'est un grand problème dans nos vies.",
+"end": 55.28,
+"text": "Vous n'avez pas avoir le coeur selon Dieu, c'est un grand problème dans nos vies.",
 "words": [
 {
-"w": "Ils",
+"w": "Vous",
 "s": 51.46,
-"e": 51.54
+"e": 51.56
 },
 {
 "w": "n",
-"s": 51.54,
+"s": 51.56,
+"e": 51.56
+},
+{
+"w": "'avez",
+"s": 51.56,
 "e": 51.58
 },
 {
-"w": "'aiment",
-"s": 51.58,
-"e": 51.6
-},
-{
 "w": "pas",
-"s": 51.6,
+"s": 51.58,
 "e": 51.72
 },
 {
@@ -1230,16 +1230,16 @@
 {
 "w": "selon",
 "s": 52.28,
-"e": 52.66
+"e": 52.64
 },
 {
 "w": "Dieu,",
-"s": 52.66,
+"s": 52.64,
 "e": 53.02
 },
 {
 "w": "c",
-"s": 53.24,
+"s": 53.22,
 "e": 53.36
 },
 {
@@ -1255,11 +1255,11 @@
 {
 "w": "grand",
 "s": 53.62,
-"e": 54.14
+"e": 54.12
 },
 {
 "w": "problème",
-"s": 54.14,
+"s": 54.12,
 "e": 54.72
 },
 {
@@ -1275,18 +1275,18 @@
 {
 "w": "vies.",
 "s": 55.08,
-"e": 55.3
+"e": 55.28
 }
 ]
 },
 {
-"start": 55.3,
+"start": 55.28,
 "end": 60.8,
 "text": "On perd beaucoup de temps, on perd des relations, ça détruit beaucoup de choses.",
 "words": [
 {
 "w": "On",
-"s": 55.3,
+"s": 55.28,
 "e": 55.6
 },
 {
@@ -1311,7 +1311,7 @@
 },
 {
 "w": "on",
-"s": 57.36,
+"s": 57.38,
 "e": 57.42
 },
 {
@@ -1327,11 +1327,11 @@
 {
 "w": "relations,",
 "s": 58.38,
-"e": 58.96
+"e": 58.94
 },
 {
 "w": "ça",
-"s": 59.12,
+"s": 59.14,
 "e": 59.36
 },
 {
@@ -1342,11 +1342,11 @@
 {
 "w": "beaucoup",
 "s": 59.82,
-"e": 60.32
+"e": 60.3
 },
 {
 "w": "de",
-"s": 60.32,
+"s": 60.3,
 "e": 60.48
 },
 {
@@ -1359,7 +1359,7 @@
 {
 "start": 61.0,
 "end": 65.18,
-"text": "On a de grands retards dans nos vies parce qu'on chasse les pieds.",
+"text": "On a de grands retards dans nos vies, parce qu'on chasse les pieds.",
 "words": [
 {
 "w": "On",
@@ -1384,11 +1384,11 @@
 {
 "w": "retards",
 "s": 62.1,
-"e": 62.8
+"e": 62.78
 },
 {
 "w": "dans",
-"s": 62.8,
+"s": 62.78,
 "e": 63.04
 },
 {
@@ -1397,13 +1397,13 @@
 "e": 63.22
 },
 {
-"w": "vies",
+"w": "vies,",
 "s": 63.22,
-"e": 63.52
+"e": 63.54
 },
 {
 "w": "parce",
-"s": 63.52,
+"s": 63.64,
 "e": 63.78
 },
 {
@@ -1471,19 +1471,19 @@
 {
 "w": "'équipe",
 "s": 66.22,
-"e": 66.44
+"e": 66.42
 },
 {
 "w": "encore.",
-"s": 66.44,
+"s": 66.42,
 "e": 66.66
 }
 ]
 },
 {
 "start": 66.96,
-"end": 68.42,
-"text": "Eh, les gens ne savent pas pourquoi.",
+"end": 68.38,
+"text": "Eh, les gens savent pas pourquoi.",
 "words": [
 {
 "w": "Eh,",
@@ -1492,7 +1492,7 @@
 },
 {
 "w": "les",
-"s": 67.42,
+"s": 67.4,
 "e": 67.56
 },
 {
@@ -1501,24 +1501,19 @@
 "e": 67.68
 },
 {
-"w": "ne",
-"s": 67.68,
-"e": 67.76
-},
-{
 "w": "savent",
-"s": 67.76,
-"e": 67.88
+"s": 67.68,
+"e": 67.9
 },
 {
 "w": "pas",
-"s": 67.88,
-"e": 68.0
+"s": 67.9,
+"e": 68.02
 },
 {
 "w": "pourquoi.",
-"s": 68.0,
-"e": 68.42
+"s": 68.02,
+"e": 68.38
 }
 ]
 }
