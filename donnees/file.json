@@ -1390,7 +1390,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": -1.464,
+  "prevision": -1.486,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -1527,7 +1527,7 @@
    ],
    "le": "2026-12-15T18:56:42+00:00"
   },
-  "prevision": -2.245,
+  "prevision": -2.267,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -5288,7 +5288,7 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.552
+  "prevision": 0.53
  },
  {
   "id": "JC-AUTO-0044",
@@ -6760,7 +6760,7 @@
    ],
    "le": "2026-12-19T00:42:12+00:00"
   },
-  "prevision": -0.341
+  "prevision": -0.363
  },
  {
   "id": "JC-AUTO-0056",
@@ -7129,7 +7129,7 @@
    ],
    "le": "2026-12-19T00:46:32+00:00"
   },
-  "prevision": -0.621
+  "prevision": -0.643
  },
  {
   "id": "JC-AUTO-0058",
@@ -7546,7 +7546,7 @@
    ],
    "le": "2026-12-19T01:03:08+00:00"
   },
-  "prevision": -0.337
+  "prevision": -0.359
  },
  {
   "id": "JC-AUTO-0061",
@@ -8470,7 +8470,7 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 1.649
+  "prevision": 1.627
  },
  {
   "id": "JC-AUTO-0066",
@@ -11723,7 +11723,7 @@
    ],
    "le": "2026-12-24T20:01:45+00:00"
   },
-  "prevision": 0.478,
+  "prevision": 0.456,
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=8678555021967903255",
   "stories": "programme"
@@ -12472,7 +12472,7 @@
    ],
    "le": "2026-12-25T20:19:15+00:00"
   },
-  "prevision": -3.161
+  "prevision": -3.183
  },
  {
   "id": "JC-AUTO-0093",
@@ -13029,7 +13029,7 @@
    ],
    "le": "2026-12-26T13:46:36+00:00"
   },
-  "prevision": 0.011
+  "prevision": -0.012
  },
  {
   "id": "JC-AUTO-0096",
