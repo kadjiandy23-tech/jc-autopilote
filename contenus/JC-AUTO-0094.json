@@ -1,0 +1,142 @@
+{
+ "id": "JC-AUTO-0094",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE FIXER LE PRIX À TOI-MÊME !",
+ "source": "sources_externes/auto/1C6s_T3Jsw4.mp4",
+ "source_id": "1C6s_T3Jsw4",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   733.95,
+   736.37
+  ],
+  [
+   119.33,
+   123.72
+  ],
+  [
+   90.87,
+   98.66
+  ],
+  [
+   99.68,
+   108.34
+  ],
+  [
+   108.34,
+   113.98
+  ],
+  [
+   114.1,
+   119.0
+  ],
+  [
+   124.08,
+   131.03
+  ]
+ ],
+ "texte_ouverture": "Fixe-t-on le prix de notre foi ?",
+ "mots": "donnees/transcriptions/1C6s_T3Jsw4.json",
+ "ambiance": "solennel",
+ "legende": "Évalue ta valeur réelle en Jésus 🙏",
+ "commentaire": "Quelle importance donnes-tu à Dieu dans ta vie ? Partage ton expérience !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "cayet",
+   "Caïet"
+  ],
+  [
+   "cabade",
+   "cabadé"
+  ],
+  [
+   "timao",
+   "timao"
+  ],
+  [
+   "Abel croyaient en Dieu",
+   "Abel croyait en Dieu"
+  ],
+  [
+   "Caïet",
+   "Caïn"
+  ],
+  [
+   "cabadé",
+   "kabod"
+  ],
+  [
+   "C'est encore plus, c'est plus petitment",
+   "C'est encore plus, c'est précisément"
+  ],
+  [
+   "t'entends dire",
+   "entends par là"
+  ],
+  [
+   "j'ai t'aime plus que tout",
+   "je t'aime plus que tout"
+  ],
+  [
+   "en life",
+   "dans la vie"
+  ]
+ ],
+ "texte_final": "comment il aime les pauvres et comment il nomme l'attention. dit quelle est l'importance, quelle est la considération que tu donnes à Dieu dans ton cœur. Abel croyait en Dieu Mais Caïn donnait plus de valeur à lui et à sa famille qu'à Dieu. Et Abel donnait plus de valeur parce que le mot kabod comme je l'ai expliqué précédemment dans la version dans le grec, c'est le mot timao C'est encore plus, c'est précisément on va dire fixer le prix. Fixer le prix. Donc quand je te dis, on va dire au nord Dieu, ça fait du Dieu, entends par là valorise. Et ça, c'est pas la bouche, c'est pas, oh tu sais, je t'aime plus que tout je t'aime plus que tout Non, tu vas voir ça dans la vie Tu vas voir ça dans la vie",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « comment il aime les pauvres et comment il nomme l'attention. » (10 mots)"
+   },
+   "clarté": {
+    "note": 6,
+    "justification": "7 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "2 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "41 s, 3.4 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 9 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.4,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "La dernière phrase ne semble pas terminée."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
