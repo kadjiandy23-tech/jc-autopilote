@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-25T14:38:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MES PROJETS ÉCHOUENT TOUJOURS ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-25T14:39:12+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté (durée 21 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-26T23:08:42+00:00",
   "niveau": "info",
   "message": "Metricool : 45 Reels Facebook, 14 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips ; 20 mises à jour de chiffres), 354 publications de 4 pages concurrentes, notre page : 21166 abonnés"
+ },
+ {
+  "t": "2026-12-26T23:30:13+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
