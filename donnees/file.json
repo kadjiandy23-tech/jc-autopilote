@@ -13032,7 +13032,7 @@
  {
   "id": "JC-AUTO-0096",
   "titre": "ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU !",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Place Jésus au centre de ton cœur ❤️",
   "commentaire": "Quel poids accordes‑tu à Dieu dans tes décisions quotidiennes ? Réfléchis et rejoins-nous pour grandir ensemble dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -13041,7 +13041,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 90.9,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.1,
@@ -13062,7 +13062,7 @@
     "Débit très rapide (3.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T14:16:32+00:00",
+  "statut_le": "2026-12-26T15:00:03+00:00",
   "images_ambigues": 1,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0096_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@737d45b731e17cf0f9feb5ac54989281ae053f15/JC-AUTO-0096_apercu.mp4",
@@ -13210,6 +13210,8 @@
    "le": "2026-12-26T14:16:03+00:00"
   },
   "prevision": -0.219,
-  "creneau": "2026-12-26T15:00:00+00:00"
+  "creneau": "2026-12-26T15:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-26T15:00:02+00:00"
  }
 ]
