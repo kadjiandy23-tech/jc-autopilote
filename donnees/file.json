@@ -5109,7 +5109,7 @@
  {
   "id": "JC-AUTO-0043",
   "titre": "Tu honores Dieu de cœur ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
   "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
@@ -5121,7 +5121,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 27.6,
-  "v": 11,
+  "v": 12,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.0,
@@ -5141,7 +5141,7 @@
     "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T00:00:11+00:00",
+  "statut_le": "2026-12-26T00:25:15+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0043_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@420ea51ec3d393dbbd353ea737081e7255b14020/JC-AUTO-0043_apercu.mp4",
@@ -5288,8 +5288,7 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.552,
-  "creneau": "2026-12-26T09:00:00+00:00"
+  "prevision": 0.552
  },
  {
   "id": "JC-AUTO-0044",
@@ -12475,7 +12474,7 @@
  {
   "id": "JC-AUTO-0093",
   "titre": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus connaît la douleur des trahisons, confie-lui tes relations 🤝",
   "commentaire": "La trahison fait mal, mais Jésus transforme nos épreuves en force. Comment réagis-tu face à une déception ? Suis la Page pour grandir dans ta foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
@@ -12488,7 +12487,7 @@
    "legende": "affirmation forte"
   },
   "debut_passage": 2.5,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.3,
@@ -12507,7 +12506,7 @@
     "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-26T00:25:07+00:00",
+  "statut_le": "2026-12-26T00:25:15+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0093_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@abaf983050d41714a4e098b413e4d2703b3eb387/JC-AUTO-0093_apercu.mp4",
@@ -12653,7 +12652,9 @@
     }
    ],
    "le": "2026-12-26T00:25:07+00:00"
-  }
+  },
+  "prevision": -0.071,
+  "creneau": "2026-12-26T09:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0094",
