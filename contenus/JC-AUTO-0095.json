@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0095",
+ "format": "extrait_avatar",
+ "titre": "COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ?",
+ "source": "sources_externes/auto/ooUTkou2O0E.mp4",
+ "source_id": "ooUTkou2O0E",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   71.79,
+   81.53
+  ],
+  [
+   82.37,
+   84.43
+  ],
+  [
+   102.13,
+   106.95
+  ],
+  [
+   344.31,
+   346.51
+  ],
+  [
+   348.89,
+   354.06
+  ],
+  [
+   354.46,
+   357.35
+  ]
+ ],
+ "texte_ouverture": "COMMENT SORTIR DES *LIMITATIONS* DE TA FAMILLE ?",
+ "mots": "donnees/transcriptions/ooUTkou2O0E.json",
+ "ambiance": "solennel",
+ "legende": "Jésus est au-dessus de ton histoire et de tes origines familiales. 🌍",
+ "commentaire": "Tes origines ne dictent pas ton avenir en Jésus. Quelle limitation décides-tu de confier à Dieu aujourd'hui ? Abonne-toi à Jeune Chrétien pour grandir dans la foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Quand je viens de telle village et que dans telle village on est comme ceci, on est comme cela,",
+   "Quand je viens de tel village et que dans tel village on est comme ceci, on est comme cela,"
+  ],
+  [
+   "fausses",
+   "forces"
+  ],
+  [
+   "reine",
+   "règne"
+  ]
+ ],
+ "texte_final": "Quand je viens de tel village et que dans tel village on est comme ceci, on est comme cela, je suis limité donc par les puissances qui tiennent les origines. Il y a des puissances qui tiennent les nations. mais que tu la donnes à ton créateur qui est illimité au-dessus de toutes ces forces Tu l'attaches, mais tu lui donnes trop de pouvoir. Tu dis, moi je suis délivré de cet hôtel, parce que cet hôtel ne règne pas. Le roi c'est toi, le roi c'est mon Dieu.",
+ "etiquettes": {
+  "theme": "famille",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 5,
+    "justification": "1re phrase : « Quand je viens de tel village et que dans tel village on est comme ceci, on est comme cela » (30 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "2 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "27 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 11 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « famille » : ×1.11 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.0,
+  "faiblesses": [
+   "Première phrase longue (30 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
