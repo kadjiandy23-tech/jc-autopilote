@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-24T15:10:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI CONTRÔLE TA *PEUR* ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T15:10:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi tes portes se ferment ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:10:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi la gloire ne vient pas à ceux qui se cachent ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:10:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi dire NON à la peur ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:17:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LA JOIE DANS LA SOUFFRANCE ? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T15:17:38+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE LA PRÉSENCE DE DIEU ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T15:17:38+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST-IL AU MILIEU DE NOUS? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:25:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU VAS VIVRE DANS LA PEUR ? » écarté : phrase 5 commence par un mot faible"
- },
- {
-  "t": "2026-12-24T15:25:58+00:00",
-  "niveau": "info",
-  "message": "Extrait « ARRÊTE DE RENONCER ! » écarté : phrase 3 commence par un mot faible"
- },
- {
-  "t": "2026-12-24T15:26:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VALORISES DIEU DANS TA VIE ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T15:26:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITES-TU LA GRÂCE DE DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T15:26:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BRISER LES LIMITATIONS DE TA FAMILLE ? » écarté par la relecture : La transcription contient trop d'erreurs phonétiques et de phrases incohérentes (« la joie m'a partenée », « jamais mon siège consistant ») qui altèrent le sens complet exigé par la charte pour un Reel de 30 à 60 secondes."
- },
- {
-  "t": "2026-12-24T15:26:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « D'OÙ VIENT TA VRAIE JOIE ? » écarté : phrase 6 commence par un mot faible"
- },
- {
-  "t": "2026-12-24T15:26:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VOIS DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T15:26:35+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MA VIE EST BLOQUÉE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-24T15:26:35+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
@@ -1495,8 +1420,83 @@
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  },
  {
+  "t": "2026-12-26T00:01:52+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-26T00:01:56+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-26T00:02:05+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : TU AS CHASSÉ LA PERSONNE QUE DIEU T'AVAIT ENVOYÉE (1 min)"
+ },
+ {
+  "t": "2026-12-26T00:02:33+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : TU AS CHASSÉ LA PERSONNE QUE DIEU T'AVAIT ENVOYÉE"
+ },
+ {
+  "t": "2026-12-26T00:02:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT GÉRER TA COLÈRE AU TRAVAIL ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-26T00:02:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:03:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:03:03+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS PERDRE LE FRUIT DE TON TRAVAIL ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
   "t": "2026-12-26T00:05:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
+ },
+ {
+  "t": "2026-12-26T00:12:33+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1708587957384088 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-26T00:12:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 33 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:12:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:13:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RESTER FERME QUAND TOUT S'EFFONDRE ? » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:13:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » écarté (durée 24 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:14:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » écarté : trop de retouches nécessaires (choix faible)"
+ },
+ {
+  "t": "2026-12-26T00:14:24+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0093 « COMMENT GÉRER LES TRAHISONS DE LA VIE ? » (35 s, 0 corrections écartées)"
  }
 ]

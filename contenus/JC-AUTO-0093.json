@@ -1,0 +1,130 @@
+{
+ "id": "JC-AUTO-0093",
+ "format": "extrait_avatar",
+ "titre": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?",
+ "source": "sources_externes/auto/fb_1731561528420064.mp4",
+ "source_id": "fb_1731561528420064",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   18.45,
+   24.21
+  ],
+  [
+   2.49,
+   9.83
+  ],
+  [
+   24.21,
+   28.26
+  ],
+  [
+   28.26,
+   34.76
+  ],
+  [
+   34.96,
+   40.27
+  ],
+  [
+   45.79,
+   51.35
+  ]
+ ],
+ "texte_ouverture": "Pourquoi la *trahison* fait si mal",
+ "mots": "donnees/transcriptions/fb_1731561528420064.json",
+ "ambiance": "solennel",
+ "legende": "Jésus connaît la douleur des trahisons, confie-lui tes relations 🤝",
+ "commentaire": "La trahison fait mal, mais Jésus transforme nos épreuves en force. Comment réagis-tu face à une déception ? Suis la Page pour grandir dans ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #travail",
+ "corrections": [
+  [
+   "Si Jésus avait ton coeur, il n'aurait pas pu travailler avec Pierre",
+   "Si Jésus avait ton cœur, il n'aurait pas pu travailler avec Pierre"
+  ],
+  [
+   "J'ai fait confiance hier devant tout le monde à la justice, tu m'as vendu ?",
+   "J'ai fait confiance hier devant tout le monde, tu m'as vendu ?"
+  ],
+  [
+   "Il y a des personnes que tu amènes dans ta vie, qui sont très maladroites,",
+   "Il y a des personnes que tu amènes dans ta vie qui sont très maladroites,"
+  ],
+  [
+   "Le jour où tu les chasses dans ta vie, tu n'es pas dans la volonté de Dieu",
+   "Le jour où tu les chasses de ta vie, tu n'es pas dans la volonté de Dieu"
+  ],
+  [
+   "Donc oui, il y a des gens qui ne sont pas bien, ce n'est pas le coeur de Dieu,",
+   "Donc oui, il y a des gens qui ne sont pas bien, ce n'est pas le cœur de Dieu,"
+  ],
+  [
+   "J'ai fait confiance hier devant tout le monde, tu m'as vendu ? Jésus, ?",
+   "J'ai fait confiance hier devant tout le monde, tu m'as vendu ? Jésus !"
+  ],
+  [
+   "qui t'a réunir trois fois",
+   "qui t'a renié trois fois"
+  ],
+  [
+   "Dieu, Dieu lui a confié l'église",
+   "Dieu lui a confié l'église"
+  ]
+ ],
+ "texte_final": "J'ai fait confiance hier devant tout le monde, tu m'as vendu ? Jésus ! Si Jésus avait ton cœur, il n'aurait pas pu travailler avec Pierre parce que toi tu ne peux pas travailler avec quelqu'un qui t'a renié trois fois Dieu lui a confié l'église ça c'est le coeur de Dieu. Il y a des personnes que tu amènes dans ta vie qui sont très maladroites, mais Dieu les amène pour que tu les fasses grandir. Le jour où tu les chasses de ta vie, tu n'es pas dans la volonté de Dieu et ça va te faire énormément manquer dans ton futur. Donc oui, il y a des gens qui ne sont pas bien, ce n'est pas le cœur de Dieu, mais des gens qui sont tellement bien, qui n'ont pas aussi le coeur de Dieu.",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran",
+  "legende": "affirmation forte"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « J'ai fait confiance hier devant tout le monde, tu m'as vendu ? » (12 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "1 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "35 s, 4.0 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 13 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.3,
+  "faiblesses": [
+   "Débit très rapide (4.0 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
