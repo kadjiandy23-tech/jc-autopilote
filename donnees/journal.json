@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU... ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
-  "t": "2026-12-24T15:09:52+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-24T15:10:08+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI CONTRÔLE TA *PEUR* ? » écarté (durée 19 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-26T00:00:11+00:00",
   "niveau": "info",
   "message": "Plan du jour : 09h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.55) · 12h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +1.65) · 15h00 JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » (note +0.48) · 18h00 JC-AUTO-0091 « ARRÊTE DE TE COMPARER AUX AUTRES ! » (note +0.27)"
+ },
+ {
+  "t": "2026-12-26T00:00:14+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
