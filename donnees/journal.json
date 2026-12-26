@@ -1,38 +1,8 @@
 [
  {
-  "t": "2026-12-24T23:02:49+00:00",
-  "niveau": "alerte",
-  "message": "Veille de publication arrêtée : relancée par le contrôle du soir"
- },
- {
-  "t": "2026-12-24T23:08:43+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 343 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 4 opportunité(s)."
- },
- {
-  "t": "2026-12-24T23:08:54+00:00",
-  "niveau": "info",
-  "message": "Metricool : 37 Reels Facebook, 12 Reels Instagram, 2 vidéos de Sanogo nouvelles (dont 2 clips), 343 publications de 4 pages concurrentes, notre page : 21168 abonnés"
- },
- {
-  "t": "2026-12-24T23:30:17+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
-  "t": "2026-12-24T23:30:39+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 37 Reels mesurés, médiane 432, 1 gagnant(s)"
- },
- {
   "t": "2026-12-24T23:30:39+00:00",
   "niveau": "info",
   "message": "Veille concurrentielle : 343 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 4 opportunité(s)."
- },
- {
-  "t": "2026-12-24T23:30:39+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 149 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  },
  {
   "t": "2026-12-25T00:00:18+00:00",
@@ -1498,5 +1468,35 @@
   "t": "2026-12-26T03:15:30+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 163 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-26T05:29:47+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-26T05:29:51+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-26T05:29:53+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-26T05:29:54+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-26T05:29:54+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-26T05:29:55+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
