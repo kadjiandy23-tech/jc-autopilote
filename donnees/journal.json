@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-24T19:48:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU BLOQUÉ DANS TA VIE ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T19:48:09+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'intimité est la clé du mariage? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T19:55:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUE TON CŒUR DOIT FAIRE ? » écarté : trop de retouches nécessaires (choix faible)"
- },
- {
-  "t": "2026-12-24T19:56:02+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » (24 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-24T19:56:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T19:56:20+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T19:56:27+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU TRISTE POUR LES HOMMES ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-24T19:56:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi honorer Dieu comme papa ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-24T19:56:36+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 3/4 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-24T19:56:36+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 3 fiche(s) en 18 min · IA : gemini-flash-lite-latest ×58 (2 s), openai/gpt-oss-20b ×6 (1 s), openai/gpt-oss-120b ×3 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
- },
- {
-  "t": "2026-12-24T19:59:21+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0087 « COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ? » monté (26 s) et mis en ligne"
- },
- {
   "t": "2026-12-24T20:01:45+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » monté (22 s) et mis en ligne"
@@ -1498,5 +1443,60 @@
   "t": "2026-12-26T00:42:16+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0093 « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » (22 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-26T00:42:17+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI PAYEZ‑VOUS LA FACTURE AU CÂBLE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T00:43:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 28 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:43:37+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER POUR LES AUTRES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T00:43:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est ton assurance ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-26T00:43:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:44:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TES FINANCES ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:44:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ES-TU LIMITÉ PAR TON HISTOIRE ? » écarté par la relecture : Le texte extrait manque de clarté, contient des redondances incohérentes (« Une limitation de source est une limitation, c'est-à-dire que les limitations de source sont des limitations ») et ne forme pas un message complet ou suffisamment édifiant pour la vie quotidienne selon les critères de la charte."
+ },
+ {
+  "t": "2026-12-26T00:44:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 26 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T00:44:32+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-26T00:44:32+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 14 min · IA : gemini-flash-lite-latest ×54 (2 s), openai/gpt-oss-120b ×3 (2 s), openai/gpt-oss-20b ×3 (1 s), qwen/qwen3.8-27b ×3 (0 s)"
+ },
+ {
+  "t": "2026-12-26T00:46:21+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0093 « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » monté (22 s) et mis en ligne"
  }
 ]
