@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 4,
-  "programmees": 4,
+  "creneaux_restants": 3,
+  "programmees": 3,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 2,
-  "besoin": 12
+  "conformes": 1,
+  "besoin": 11
  },
  "prochaine": {
-  "id": "JC-AUTO-0093",
-  "titre": "COMMENT GÉRER LES TRAHISONS DE LA VIE ?",
-  "creneau": "2026-12-26T09:00:00+00:00"
+  "id": "JC-AUTO-0094",
+  "titre": "ARRÊTE DE FIXER LE PRIX À TOI-MÊME !",
+  "creneau": "2026-12-26T12:00:00+00:00"
  },
  "derniere_reparation": "2026-12-26T00:00:13+00:00",
- "maj": "2026-12-26T08:58:48+00:00"
+ "maj": "2026-12-26T09:00:11+00:00"
 }
