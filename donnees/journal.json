@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-25T00:24:20+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI LIMITER DIEU DANS TA VIE ? » écarté par la relecture : Le texte contient des allusions ambigües et confuses ('coucher à ce moment de disant...') dues à une mauvaise transcription qui altère le sens, et l'exemple donné manque de clarté doctrinale pour un public de jeunes chrétiens, ne respectant pas pleinement l'exigence d'un message limpide et centré sur Jésus."
- },
- {
-  "t": "2026-12-25T00:24:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU TRISTE ? » écarté (durée 46 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-25T00:24:49+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0090 « COMMENT HONORER DIEU AU QUOTIDIEN ? » (29 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-25T00:24:51+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×25 (3 s), openai/gpt-oss-120b ×12 (1 s), openai/gpt-oss-20b ×3 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
- },
- {
   "t": "2026-12-25T00:26:53+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0090 « COMMENT HONORER DIEU AU QUOTIDIEN ? » monté (29 s) et mis en ligne"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-26T13:44:58+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0095 « COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ? » (27 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-26T13:45:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU COMME ROI ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-26T13:45:12+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-26T13:45:12+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 12 min · IA : gemini-flash-lite-latest ×47 (2 s), openai/gpt-oss-20b ×10 (0 s), openai/gpt-oss-120b ×5 (2 s), qwen/qwen3.8-27b ×3 (0 s)"
+ },
+ {
+  "t": "2026-12-26T13:46:36+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0095 « COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ? » monté (27 s) et mis en ligne"
  }
 ]
