@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-24T20:01:45+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » monté (22 s) et mis en ligne"
- },
- {
-  "t": "2026-12-24T20:03:51+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0089 « COMMENT HONORER DIEU DANS SA VIE ? » monté (24 s) et mis en ligne"
- },
- {
-  "t": "2026-12-24T20:04:31+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-24T23:02:49+00:00",
   "niveau": "alerte",
   "message": "Veille de publication arrêtée : relancée par le contrôle du soir"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-26T00:46:21+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0093 « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » monté (22 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-26T03:15:29+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 41 Reels mesurés, médiane 374, 3 gagnant(s)"
+ },
+ {
+  "t": "2026-12-26T03:15:30+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 355 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-26T03:15:30+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 163 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

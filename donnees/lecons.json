@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "mediane_14j": 374,
  "gagnants": [
   {
@@ -274,10 +274,10 @@
   }
  ],
  "conseils": [
-  "Thèmes : Privilégier les sujets liés à la peur et au découragement, qui affichent respectivement des moyennes de 1.46 et 0.67, en abandonnant temporairement les thèmes sous-performants comme la discipline (-2.05).",
-  "Accroches : Utiliser prioritairement l'accroche par promesse ('écoute jusqu'au bout'), qui surperforme avec une moyenne de 0.46 sur 5 essais, en évitant les phrases-chocs de pasteur (-1.41).",
-  "Durées : Valider des formats de durée moyenne (45 à 60 secondes), qui affichent une moyenne positive de 0.32, contrairement aux formats courts (30-45 s) qui peinent à (-0.25).",
-  "Légendes : Employer des affirmations fortes (moyenne 0.2) ou des questions sur une situation vécue, tout en éliminant les mini-histoires qui sous-performent à -0.49.",
-  "Qualité de production : Corriger les erreurs récurrentes en bannissant les extraits de moins de 20 secondes (94 occurrences) et les phrases débutant par des connecteurs faibles (et, donc, mais, alors)."
+  "Miser en priorité sur les thèmes de la peur et du découragement (moyennes respectives de 1.46 et 0.67), en évitant les sujets de discipline ou de prière qui affichent des scores négatifs (-2.05 et -0.49).",
+  "Utiliser systématiquement l'accroche de type 'promesse (écoute jusqu'au bout)', qui obtient la meilleure moyenne (+0.46), et proscrire la 'phrase-choc du pasteur' responsable d'une chute moyenne de -1.41.",
+  "Maintenir une durée moyenne (45-60 s) validée par une performance positive (+0.32), tout en éliminant les formats courts (<45 s) qui sous-performent à -0.25 en moyenne.",
+  "Associer les légendes de type 'affirmation forte' (+0.2) ou 'question sur une situation vécue' (+0.02) pour stimuler l'engagement, en abandonnant les mini-histoires (-0.49).",
+  "Corriger immédiatement les erreurs de fabrication en garantissant une longueur minimale de 20 secondes par extrait et en rédigeant au moins 4 phrases fortes par sujet pour éviter les 30 rejets de fabrication enregistrés."
  ]
 }
