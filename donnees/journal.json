@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:03:48+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2213261025966872 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-26T14:03:49+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi préparer son cœur pour l'année ? » écarté par la relecture : Le texte ne forme pas un message complet et clair ; il contient des phrases incohérentes, des appels promotionnels (« rendez‑vous sur notre plateforme dédiée ») et des références vagues qui ne respectent pas la charte d’un Reel centré sur un enseignement concret et lié à Jésus."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T02:49:47+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 177 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-27T03:21:44+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
