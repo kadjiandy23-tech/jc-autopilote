@@ -13407,7 +13407,7 @@
  {
   "id": "JC-AUTO-0098",
   "titre": "COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus équipe nos cœurs pour avancer avec foi. foi",
   "commentaire": "Comment te prépares-tu pour cette nouvelle saison avec Jésus ? Suis notre Page pour grandir dans ta foi au quotidien.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -13420,7 +13420,7 @@
    "legende": "mini-histoire"
   },
   "debut_passage": 117.3,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.8,
@@ -13437,7 +13437,7 @@
    },
    "faiblesses": []
   },
-  "statut_le": "2026-12-27T05:42:37+00:00",
+  "statut_le": "2026-12-27T12:00:03+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0098_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@7260f1165d44e37ca14eba1750c114e2f67e27cb/JC-AUTO-0098_apercu.mp4",
@@ -13588,6 +13588,8 @@
   "creneau": "2026-12-27T12:00:00+00:00",
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=7434561212757918380",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "envoye_le": "2026-12-27T12:00:02+00:00"
  }
 ]
