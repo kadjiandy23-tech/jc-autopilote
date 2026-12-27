@@ -1,140 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:03:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi préparer son cœur pour l'année ? » écarté par la relecture : Le texte ne forme pas un message complet et clair ; il contient des phrases incohérentes, des appels promotionnels (« rendez‑vous sur notre plateforme dédiée ») et des références vagues qui ne respectent pas la charte d’un Reel centré sur un enseignement concret et lié à Jésus."
- },
- {
-  "t": "2026-12-26T14:04:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI persévérer quand tout semble perdu ? » écarté par la relecture : Le texte est incohérent et fragmenté. Il mélange des annonces logistiques (repas du Seigneur à 15h), des références à des plateformes externes ('mieux que mille ailleurs', 'autres canaux') et des prières coupées en plein milieu de phrases ('Parce que je suis en train de pleurer Je'). Il ne forme pas un message clair ni un sens complet, et ne respecte pas la règle de ne jamais couper une phrase. De plus, il ne relie pas explicitement le message à Jésus dans un contexte de vie réelle motivant, mais reste dans l'organisation d'événement et des fragments de louange."
- },
- {
-  "t": "2026-12-26T14:05:52+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-26T14:06:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RECONNAÎTRE CE QUI T'ÉLOIGNE DE DIEU ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T14:06:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI A DU SENS SANS JÉSUS ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T14:08:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-26T14:08:24+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUE LE MONDE VOIT DE L'ÉGLISE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T14:08:36+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour 1C6s_T3Jsw4 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-26T14:12:34+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0096 « ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU ! » (41 s, 1 corrections écartées)"
- },
- {
-  "t": "2026-12-26T14:12:36+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 11 min · IA : gemini-flash-lite-latest ×12 (3 s), openai/gpt-oss-20b ×11 (0 s), qwen/qwen3.8-27b ×6 (1 s), openai/gpt-oss-120b ×5 (1 s)"
- },
- {
-  "t": "2026-12-26T14:16:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0096 « ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU ! » monté (41 s) et mis en ligne"
- },
- {
-  "t": "2026-12-26T14:16:32+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0096 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0088 à 15:00"
- },
- {
-  "t": "2026-12-26T14:16:35+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-26T15:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0096 « ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU ! » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
- },
- {
-  "t": "2026-12-26T18:00:03+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0091 « ARRÊTE DE TE COMPARER AUX AUTRES ! » envoyé à Make pour publication Facebook + Instagram"
- },
- {
-  "t": "2026-12-26T18:17:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-26T18:17:45+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-26T18:17:48+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-26T18:17:48+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-26T18:17:49+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-26T18:17:50+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-26T18:18:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON TRAVAIL ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T18:18:04+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ÇA NE MARCHE PAS DANS TON COUPLE ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T18:18:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS SE LAISSER VOLER SON ESPOIR ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T18:18:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PROFITE PAS ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T18:18:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAverser LES TRAHISONS ? » écarté (durée 24 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T18:18:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI VOLE TA *VIE* ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-26T18:18:44+00:00",
   "niveau": "info",
   "message": "Extrait « OÙ VAS-TU AVEC TA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1363,140 @@
   "t": "2026-12-27T03:21:44+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-27T03:23:13+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-27T03:23:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-27T03:23:21+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-27T03:23:22+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-27T03:23:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-27T03:23:23+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-27T03:23:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TON *TRAVAIL* ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:23:36+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:23:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA *VIE* ? » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:24:12+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR SA SAISON ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:24:41+00:00",
+  "niveau": "info",
+  "message": "Extrait « MON DIEU EST AVEC MOI ! » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:25:35+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-27T03:26:28+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-27T03:26:48+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT JÉSUS ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:27:05+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUE SERAIT TA VIE SANS JÉSUS ? » écarté (durée 34 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:28:03+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-27T03:28:18+00:00",
+  "niveau": "info",
+  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:28:26+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU FAIS TOUT ÇA POUR DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-27T03:28:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI DONNES-TU TA GLOIRE AUX HOMMES ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:28:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:28:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT DÉBLOquer SA SITUATION ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:28:58+00:00",
+  "niveau": "info",
+  "message": "Extrait « OÙ COMMENCE LE VRAI RESPECT DE DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-27T03:29:06+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SON TRAVAIL ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-27T03:29:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:29:25+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU HONORERAS DIEU ?  » écarté (durée 16 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T03:29:25+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-27T03:29:26+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×30 (1 s)"
  }
 ]
