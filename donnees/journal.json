@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-26T18:39:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MA VIE EST-ELLE BLOQUÉE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-26T18:39:04+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T04:12:45+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×30 (4 s)"
+ },
+ {
+  "t": "2026-12-27T04:13:31+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
  }
 ]
