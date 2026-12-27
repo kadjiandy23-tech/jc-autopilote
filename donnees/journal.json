@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:07:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-27T00:08:26+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T04:50:13+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×22 (2 s), openai/gpt-oss-120b ×9 (1 s), openai/gpt-oss-20b ×5 (1 s)"
+ },
+ {
+  "t": "2026-12-27T04:50:46+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
  }
 ]
