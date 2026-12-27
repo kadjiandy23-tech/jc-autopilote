@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:16:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T00:17:07+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUI BLOQUE TON *AVENIR* ? » écarté (durée 15 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T05:41:53+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » monté (20 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-27T05:42:37+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0098 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 12:00"
  }
 ]
