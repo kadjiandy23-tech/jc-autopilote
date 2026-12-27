@@ -1,18 +1,8 @@
 [
  {
-  "t": "2026-12-27T00:16:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU COMBATTU ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T00:16:26+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TES FINANCES SONT ATTAQUÉES ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T00:16:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 18 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-27T00:17:07+00:00",
@@ -1498,5 +1488,15 @@
   "t": "2026-12-27T05:40:34+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » (20 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-27T05:40:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 1 min · IA : gemini-flash-lite-latest ×4 (2 s), openai/gpt-oss-120b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-27T05:41:53+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » monté (20 s) et mis en ligne"
  }
 ]
