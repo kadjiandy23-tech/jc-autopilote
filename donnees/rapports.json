@@ -388,5 +388,220 @@
    "Durées : Allonger les formats pour viser la tranche moyenne de 45 à 60 secondes (moyenne à 0.33) et proscrire les extraits de moins de 20 secondes (responsables de 79 erreurs récentes).",
    "Légendes et structure : Exiger un minimum de 4 phrases fortes par script et un lien explicite à Jésus dès le début, tout en évitant les mots de liaison faibles en attaque de phrase (source de 42 erreurs combinées)."
   ]
+ },
+ {
+  "semaine_du": "2026-12-21",
+  "au": "2026-12-27",
+  "reels_publies": 28,
+  "vues_totales": 5114,
+  "meilleurs": [
+   {
+    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
+    "score": 1931,
+    "etiquettes": {
+     "theme": "peur",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "question sur une situation vécue",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
+    "score": 1237,
+    "etiquettes": {
+     "theme": "découragement",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "affirmation forte",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
+    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
+    "score": 1205,
+    "etiquettes": {
+     "theme": "travail",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "courte (30-45 s)",
+     "legende": "affirmation forte",
+     "format_visuel": "plein écran"
+    }
+   }
+  ],
+  "gagnants": [
+   {
+    "id": "JC-AUTO-0061",
+    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
+    "theme": "travail",
+    "score": 1205
+   },
+   {
+    "id": "JC-AUTO-0032",
+    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+    "theme": "peur",
+    "score": 1931
+   },
+   {
+    "id": "JC-AUTO-0077",
+    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+    "theme": "découragement",
+    "score": 1237
+   }
+  ],
+  "experiences": {
+   "theme": [
+    {
+     "option": "peur",
+     "essais": 1,
+     "moyenne": 1.46,
+     "statut": "en test"
+    },
+    {
+     "option": "découragement",
+     "essais": 2,
+     "moyenne": 0.67,
+     "statut": "en test"
+    },
+    {
+     "option": "travail",
+     "essais": 2,
+     "moyenne": 0.28,
+     "statut": "en test"
+    },
+    {
+     "option": "pardon",
+     "essais": 2,
+     "moyenne": 0.13,
+     "statut": "en test"
+    },
+    {
+     "option": "argent",
+     "essais": 3,
+     "moyenne": 0.12,
+     "statut": "mesuré"
+    },
+    {
+     "option": "couple et pureté",
+     "essais": 1,
+     "moyenne": -0.1,
+     "statut": "en test"
+    },
+    {
+     "option": "identité en Christ",
+     "essais": 4,
+     "moyenne": -0.1,
+     "statut": "mesuré"
+    },
+    {
+     "option": "prière",
+     "essais": 3,
+     "moyenne": -0.49,
+     "statut": "mesuré"
+    },
+    {
+     "option": "discipline",
+     "essais": 2,
+     "moyenne": -2.05,
+     "statut": "en test"
+    },
+    {
+     "option": "famille",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "accroche": [
+    {
+     "option": "promesse (écoute jusqu'au bout)",
+     "essais": 5,
+     "moyenne": 0.46,
+     "statut": "mesuré"
+    },
+    {
+     "option": "question directe",
+     "essais": 5,
+     "moyenne": 0.21,
+     "statut": "mesuré"
+    },
+    {
+     "option": "émotion (phrase qui touche le cœur)",
+     "essais": 9,
+     "moyenne": -0.08,
+     "statut": "mesuré"
+    },
+    {
+     "option": "phrase-choc du pasteur",
+     "essais": 3,
+     "moyenne": -1.41,
+     "statut": "mesuré"
+    }
+   ],
+   "duree": [
+    {
+     "option": "moyenne (45-60 s)",
+     "essais": 7,
+     "moyenne": 0.32,
+     "statut": "mesuré"
+    },
+    {
+     "option": "courte (30-45 s)",
+     "essais": 19,
+     "moyenne": -0.25,
+     "statut": "mesuré"
+    },
+    {
+     "option": "longue (60-80 s)",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "legende": [
+    {
+     "option": "affirmation forte",
+     "essais": 6,
+     "moyenne": 0.2,
+     "statut": "mesuré"
+    },
+    {
+     "option": "question sur une situation vécue",
+     "essais": 12,
+     "moyenne": 0.02,
+     "statut": "mesuré"
+    },
+    {
+     "option": "mini-histoire",
+     "essais": 6,
+     "moyenne": -0.49,
+     "statut": "mesuré"
+    }
+   ],
+   "format_visuel": [
+    {
+     "option": "cadre rouge",
+     "essais": 3,
+     "moyenne": 0.07,
+     "statut": "mesuré"
+    },
+    {
+     "option": "plein écran",
+     "essais": 37,
+     "moyenne": -0.24,
+     "statut": "mesuré"
+    }
+   ]
+  },
+  "decisions": [
+   "Miser en priorité sur les thèmes de la 'peur' et du 'travail' pour les prochains scripts, car ils affichent les meilleures moyennes (ex: score de 1931 pour la thématique liée à la peur).",
+   "Utiliser exclusivement l'accroche de type 'promesse (écoute jusqu'au bout)', qui surperforme avec une moyenne de 0.46 sur 5 essais, au détriment des phrases-chocs du pasteur (-1.41).",
+   "Fixer systématiquement la durée des extraits entre 45 et 60 secondes (moyenne de 0.32), en éliminant les formats courts de 30-45 s qui affichent une moyenne négative de -0.25 et 114 extraits trop courts rejetés.",
+   "Rédiger les légendes sous forme d'affirmation forte (moyenne 0.2) ou de question sur une situation vécue (moyenne 0.02), en rejetant les mini-histoires (-0.49).",
+   "Appliquer un contrôle qualité strict avant publication pour éradiquer les 57 occurrences de 'trop peu de phrases' et garantir un minimum de 4 phrases fortes et cohérentes sans mots de liaison faibles au démarrage."
+  ]
  }
 ]

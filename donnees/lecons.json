@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "mediane_14j": 372,
  "gagnants": [
   {
@@ -281,10 +281,10 @@
   }
  ],
  "conseils": [
-  "Prioriser le thème de la « peur » et du « découragement » pour les prochains scripts, sachant que la peur affiche la meilleure moyenne actuelle (1.46).",
-  "Utiliser systématiquement l'accroche de type « promesse (écoute jusqu'au bout) », qui obtient la meilleure performance mesurée (moyenne de 0.46).",
-  "Fixer la durée des vidéos sur un format moyen de 45 à 60 secondes, seule tranche de durée affichant une performance positive (+0.32 en moyenne).",
-  "Employer une légende sous forme d'« affirmation forte » (moyenne de 0.20) plutôt qu'une mini-histoire qui sous-performe (-0.49).",
-  "Éliminer strictement les extraits de moins de 20 secondes et structurer au moins 4 phrases fortes consécutives pour contrer les 141 erreurs cumulées de fabrication."
+  "Miser en priorité sur les thèmes de la 'peur' et du 'travail' pour les prochains scripts, car ils affichent les meilleures moyennes (ex: score de 1931 pour la thématique liée à la peur).",
+  "Utiliser exclusivement l'accroche de type 'promesse (écoute jusqu'au bout)', qui surperforme avec une moyenne de 0.46 sur 5 essais, au détriment des phrases-chocs du pasteur (-1.41).",
+  "Fixer systématiquement la durée des extraits entre 45 et 60 secondes (moyenne de 0.32), en éliminant les formats courts de 30-45 s qui affichent une moyenne négative de -0.25 et 114 extraits trop courts rejetés.",
+  "Rédiger les légendes sous forme d'affirmation forte (moyenne 0.2) ou de question sur une situation vécue (moyenne 0.02), en rejetant les mini-histoires (-0.49).",
+  "Appliquer un contrôle qualité strict avant publication pour éradiquer les 57 occurrences de 'trop peu de phrases' et garantir un minimum de 4 phrases fortes et cohérentes sans mots de liaison faibles au démarrage."
  ]
 }

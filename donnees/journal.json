@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:01:54+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T14:02:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LA TRAHISON ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T14:02:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ EST PASSÉE TA *VISION* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T14:02:57+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-26T14:03:48+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2213261025966872 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
@@ -1495,8 +1475,28 @@
   "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×26 (2 s), openai/gpt-oss-20b ×8 (1 s), openai/gpt-oss-120b ×4 (1 s)"
  },
  {
+  "t": "2026-12-27T02:49:45+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 45 Reels mesurés, médiane 372, 3 gagnant(s)"
+ },
+ {
   "t": "2026-12-27T02:49:46+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-27T02:49:47+00:00",
+  "niveau": "info",
+  "message": "Rapport hebdomadaire écrit et envoyé"
+ },
+ {
+  "t": "2026-12-27T02:49:47+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 354 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 1 opportunité(s)."
+ },
+ {
+  "t": "2026-12-27T02:49:47+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 177 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
