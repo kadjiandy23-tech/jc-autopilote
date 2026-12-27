@@ -1,0 +1,143 @@
+{
+ "id": "JC-AUTO-0100",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi ce rocher ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   2138.75,
+   2142.75
+  ],
+  [
+   3090.44,
+   3092.79
+  ],
+  [
+   3092.99,
+   3099.83
+  ],
+  [
+   3099.83,
+   3111.27
+  ],
+  [
+   3111.71,
+   3114.76
+  ],
+  [
+   3115.08,
+   3118.72
+  ],
+  [
+   3119.04,
+   3122.25
+  ],
+  [
+   3122.65,
+   3129.06
+  ]
+ ],
+ "texte_ouverture": "Pourquoi ce *rocher* ?",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "solennel",
+ "legende": "Ce rocher révèle Jésus, la source de vie et de paix. 🌿",
+ "commentaire": "Ce rocher, c’est Jésus ? Suivez pour plus de lumière.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #rocher",
+ "corrections": [
+  [
+   "C'est le même rocher. Alléloïa. C'est ce même rocher qui a une image du Christ que dans exorciapie 17.",
+   "C'est le même rocher. Alléloïa. C'est ce même rocher qui a une image du Christ que dans l'exorcisme 17."
+  ],
+  [
+   "Ce même rocher, c'est-à-dire, c'est Christ. Deux Corinthians, j'appuie 10.",
+   "Ce même rocher, c'est-à-dire, c'est Christ. Deux Corinthiens, j'appuie 10."
+  ],
+  [
+   "Alléloïa",
+   "Alléluia"
+  ],
+  [
+   "l'exorcisme 17",
+   "Exode 17"
+  ],
+  [
+   "pour qu'ils les tanchent leur soif",
+   "pour étancher leur soif"
+  ],
+  [
+   "Je pleinais",
+   "Je plains"
+  ],
+  [
+   "j'ai essayé du rocher",
+   "jaillissait du rocher"
+  ],
+  [
+   "qui les a brûvés tous",
+   "qui les a abreuvés tous"
+  ],
+  [
+   "Deux Corinthiens, j'appuie 10",
+   "1 Corinthiens 10"
+  ],
+  [
+   "qui a brûvé Israël",
+   "qui a abreuvé Israël"
+  ]
+ ],
+ "texte_final": "Est-ce qu'on peut acclamer Jésus-Christ ? C'est le même rocher. Alléluia C'est ce même rocher qui a une image du Christ que dans Exode 17 Elle dit, pendant qu'ils étaient dans le désert et qu'ils ont crié à Dieu pour étancher leur soif Je plains Dieu a dit à Moïse, avance. Et quand Moïse avance, il a vu le rocher. Et de l'eau, jaillissait du rocher qui les a abreuvés tous Ce même rocher, c'est-à-dire, c'est Christ. 1 Corinthiens 10 Il y avait un rocher qui a abreuvé Israël Il y avait un rocher qui a abreuvé Israël et ce rocher c'est Christ.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Est-ce qu'on peut acclamer Jésus-Christ ? » (6 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "6 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 5 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 8,
+    "justification": "2 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "41 s, 2.5 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 25 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 7.1,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

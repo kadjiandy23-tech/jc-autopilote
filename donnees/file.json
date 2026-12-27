@@ -13629,5 +13629,39 @@
    ]
   },
   "statut_le": "2026-12-27T18:49:36+00:00"
+ },
+ {
+  "id": "JC-AUTO-0100",
+  "titre": "Pourquoi ce rocher ?",
+  "statut": "fiche",
+  "legende": "Ce rocher révèle Jésus, la source de vie et de paix. 🌿",
+  "commentaire": "Ce rocher, c’est Jésus ? Suivez pour plus de lumière.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #rocher",
+  "source_id": "fb_2508121986263112",
+  "etiquettes": {
+   "duree": "courte (30-45 s)",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 2138.8,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.1,
+   "notes": {
+    "accroche": 9,
+    "clarté": 9,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 10,
+    "partageabilité": 8,
+    "rythme": 10,
+    "originalité": 7,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-27T18:51:11+00:00"
  }
 ]
