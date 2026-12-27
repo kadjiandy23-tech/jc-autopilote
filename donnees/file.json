@@ -1390,7 +1390,7 @@
    ],
    "le": "2026-12-15T18:53:58+00:00"
   },
-  "prevision": -1.486,
+  "prevision": -1.147,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8d1da9ad8c4b1d51475fb7890de7d23c871f63d4/JC-AUTO-0014_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -1527,7 +1527,7 @@
    ],
    "le": "2026-12-15T18:56:42+00:00"
   },
-  "prevision": -2.267,
+  "prevision": -2.433,
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@f0a9af3dbfb83177a113697bbe7d125025a1d514/JC-AUTO-0015_v2_apercu.mp4",
   "reserve": "sans question au début : passe après les vidéos qui commencent par une question"
  },
@@ -5288,7 +5288,7 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.53
+  "prevision": 0.367
  },
  {
   "id": "JC-AUTO-0044",
@@ -6760,7 +6760,7 @@
    ],
    "le": "2026-12-19T00:42:12+00:00"
   },
-  "prevision": -0.363
+  "prevision": -0.418
  },
  {
   "id": "JC-AUTO-0056",
@@ -7129,7 +7129,7 @@
    ],
    "le": "2026-12-19T00:46:32+00:00"
   },
-  "prevision": -0.643
+  "prevision": -0.805
  },
  {
   "id": "JC-AUTO-0058",
@@ -7546,7 +7546,7 @@
    ],
    "le": "2026-12-19T01:03:08+00:00"
   },
-  "prevision": -0.359
+  "prevision": -0.522
  },
  {
   "id": "JC-AUTO-0061",
@@ -8470,7 +8470,7 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 1.627
+  "prevision": 0.483
  },
  {
   "id": "JC-AUTO-0066",
@@ -12475,7 +12475,7 @@
    ],
    "le": "2026-12-25T20:19:15+00:00"
   },
-  "prevision": -3.183
+  "prevision": -3.246
  },
  {
   "id": "JC-AUTO-0093",
@@ -13775,7 +13775,7 @@
    ],
    "le": "2026-12-27T19:18:26+00:00"
   },
-  "prevision": 0.485
+  "prevision": 0.428
  },
  {
   "id": "JC-AUTO-0100",
@@ -13956,6 +13956,6 @@
    ],
    "le": "2026-12-27T19:21:12+00:00"
   },
-  "prevision": 0.229
+  "prevision": 0.175
  }
 ]
