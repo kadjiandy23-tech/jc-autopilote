@@ -5,11 +5,6 @@
   "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 44 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-25T14:41:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER SA VISION ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-25T14:42:24+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi la peur ne te contrôle pas ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-26T23:30:40+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 177 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-27T00:00:11+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 09h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.53) · 12h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +1.63) · 15h00 JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » (note +0.46) · 18h00 JC-AUTO-0095 « COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ? » (note -0.01)"
  }
 ]
