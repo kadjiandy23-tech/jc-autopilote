@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 19 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-26T00:03:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS PERDRE LE FRUIT DE TON TRAVAIL ? » écarté (durée 25 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-26T00:05:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T00:24:46+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×58 (2 s)"
+ },
+ {
+  "t": "2026-12-27T00:25:15+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
