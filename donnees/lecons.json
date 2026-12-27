@@ -1,45 +1,39 @@
 {
  "date": "2026-12-27",
- "mediane_14j": 372,
+ "mediane_14j": 374,
  "gagnants": [
-  {
-   "id": "JC-AUTO-0061",
-   "titre": "QU'EST-CE QUI PREND TON COEUR ?",
-   "theme": "travail",
-   "score": 1205
-  },
   {
    "id": "JC-AUTO-0032",
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "theme": "peur",
-   "score": 1931
+   "score": 1947
   },
   {
    "id": "JC-AUTO-0077",
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "theme": "découragement",
-   "score": 1237
+   "score": 1241
   }
  ],
  "experiences": {
   "theme": [
    {
-    "option": "peur",
-    "essais": 1,
-    "moyenne": 1.46,
-    "statut": "en test"
-   },
-   {
     "option": "découragement",
-    "essais": 2,
-    "moyenne": 0.67,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": 0.46,
+    "statut": "mesuré"
    },
    {
     "option": "travail",
     "essais": 2,
     "moyenne": 0.28,
     "statut": "en test"
+   },
+   {
+    "option": "peur",
+    "essais": 3,
+    "moyenne": 0.25,
+    "statut": "mesuré"
    },
    {
     "option": "pardon",
@@ -54,12 +48,6 @@
     "statut": "mesuré"
    },
    {
-    "option": "couple et pureté",
-    "essais": 1,
-    "moyenne": -0.1,
-    "statut": "en test"
-   },
-   {
     "option": "identité en Christ",
     "essais": 4,
     "moyenne": -0.1,
@@ -70,6 +58,12 @@
     "essais": 3,
     "moyenne": -0.49,
     "statut": "mesuré"
+   },
+   {
+    "option": "couple et pureté",
+    "essais": 2,
+    "moyenne": -0.87,
+    "statut": "en test"
    },
    {
     "option": "discipline",
@@ -86,15 +80,15 @@
   ],
   "accroche": [
    {
-    "option": "promesse (écoute jusqu'au bout)",
-    "essais": 5,
-    "moyenne": 0.46,
-    "statut": "mesuré"
-   },
-   {
     "option": "question directe",
     "essais": 5,
     "moyenne": 0.21,
+    "statut": "mesuré"
+   },
+   {
+    "option": "promesse (écoute jusqu'au bout)",
+    "essais": 8,
+    "moyenne": -0.02,
     "statut": "mesuré"
    },
    {
@@ -105,21 +99,21 @@
    },
    {
     "option": "phrase-choc du pasteur",
-    "essais": 3,
-    "moyenne": -1.41,
+    "essais": 4,
+    "moyenne": -1.02,
     "statut": "mesuré"
    }
   ],
   "duree": [
    {
     "option": "moyenne (45-60 s)",
-    "essais": 7,
-    "moyenne": 0.32,
+    "essais": 8,
+    "moyenne": 0.07,
     "statut": "mesuré"
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 19,
+    "essais": 22,
     "moyenne": -0.25,
     "statut": "mesuré"
    },
@@ -133,14 +127,14 @@
   "legende": [
    {
     "option": "affirmation forte",
-    "essais": 6,
-    "moyenne": 0.2,
+    "essais": 8,
+    "moyenne": 0.04,
     "statut": "mesuré"
    },
    {
     "option": "question sur une situation vécue",
-    "essais": 12,
-    "moyenne": 0.02,
+    "essais": 14,
+    "moyenne": -0.09,
     "statut": "mesuré"
    },
    {
@@ -159,8 +153,8 @@
    },
    {
     "option": "plein écran",
-    "essais": 37,
-    "moyenne": -0.24,
+    "essais": 40,
+    "moyenne": -0.3,
     "statut": "mesuré"
    }
   ]
@@ -169,7 +163,7 @@
   {
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
-   "score": 1931,
+   "score": 1947,
    "etiquettes": {
     "theme": "peur",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -181,7 +175,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
-   "score": 1237,
+   "score": 1241,
    "etiquettes": {
     "theme": "découragement",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -193,7 +187,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
-   "score": 1205,
+   "score": 1209,
    "etiquettes": {
     "theme": "travail",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -228,18 +222,6 @@
  ],
  "moins_bons": [
   {
-   "titre": "COMMENT BRISER LES CHAÎNES DU QUOTIDIEN ?",
-   "legende": "Jésus brise toutes tes chaînes par sa vérité 🕊️",
-   "score": 136,
-   "etiquettes": {
-    "theme": "peur",
-    "accroche": "promesse (écoute jusqu'au bout)",
-    "duree": "courte (30-45 s)",
-    "legende": "affirmation forte",
-    "format_visuel": "plein écran"
-   }
-  },
-  {
    "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
    "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
    "score": 94,
@@ -254,7 +236,7 @@
   {
    "titre": "Pourquoi protéger nos enfants?",
    "legende": "Jésus nous appelle à défendre les faibles 🌿",
-   "score": 83,
+   "score": 84,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -262,7 +244,7 @@
   {
    "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
    "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
-   "score": 76,
+   "score": 78,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -270,7 +252,7 @@
   {
    "titre": "COMMENT HONORER DIEU DANS SA VIE ?",
    "legende": "Ton cœur est-il vraiment tourné vers Jésus dans le secret ? 🙏",
-   "score": 64,
+   "score": 72,
    "etiquettes": {
     "theme": "couple et pureté",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -278,13 +260,21 @@
     "legende": "question sur une situation vécue",
     "format_visuel": "plein écran"
    }
+  },
+  {
+   "titre": "ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU !",
+   "legende": "Place Jésus au centre de ton cœur ❤️",
+   "score": 52,
+   "etiquettes": {
+    "format_visuel": "plein écran"
+   }
   }
  ],
  "conseils": [
-  "Miser en priorité sur les thèmes de la 'peur' et du 'travail' pour les prochains scripts, car ils affichent les meilleures moyennes (ex: score de 1931 pour la thématique liée à la peur).",
-  "Utiliser exclusivement l'accroche de type 'promesse (écoute jusqu'au bout)', qui surperforme avec une moyenne de 0.46 sur 5 essais, au détriment des phrases-chocs du pasteur (-1.41).",
-  "Fixer systématiquement la durée des extraits entre 45 et 60 secondes (moyenne de 0.32), en éliminant les formats courts de 30-45 s qui affichent une moyenne négative de -0.25 et 114 extraits trop courts rejetés.",
-  "Rédiger les légendes sous forme d'affirmation forte (moyenne 0.2) ou de question sur une situation vécue (moyenne 0.02), en rejetant les mini-histoires (-0.49).",
-  "Appliquer un contrôle qualité strict avant publication pour éradiquer les 57 occurrences de 'trop peu de phrases' et garantir un minimum de 4 phrases fortes et cohérentes sans mots de liaison faibles au démarrage."
+  "Miser en priorité sur les thèmes du découragement et de la peur, qui affichent respectivement 0.46 et 0.25 de moyenne, à l'instar du gagnant JC-AUTO-0032 culminant à un score de 1947.",
+  "Bannir les formats trop courts de 30-45 secondes (moyenne négative de -0.25) au profit strict de la durée moyenne de 45 à 60 secondes qui obtient une moyenne positive de 0.07.",
+  "Utiliser systématiquement l'accroche par « question directe » (moyenne de 0.21 sur 5 essais) et proscrire définitivement la « phrase-choc du pasteur » qui plombe les scores à -1.02.",
+  "Renforcer la structure narrative en exigeant au minimum 4 phrases fortes sur le même sujet, corrigeant ainsi l'erreur récurrente recensée 36 fois sur la production.",
+  "Rédiger des légendes basées sur l'« affirmation forte » (moyenne de 0.04) plutôt que des mini-histoires (-0.49) pour éviter l'érosion de l'engagement observée sur les formats textuels longs."
  ]
 }

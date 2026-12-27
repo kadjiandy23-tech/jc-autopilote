@@ -603,5 +603,214 @@
    "Rédiger les légendes sous forme d'affirmation forte (moyenne 0.2) ou de question sur une situation vécue (moyenne 0.02), en rejetant les mini-histoires (-0.49).",
    "Appliquer un contrôle qualité strict avant publication pour éradiquer les 57 occurrences de 'trop peu de phrases' et garantir un minimum de 4 phrases fortes et cohérentes sans mots de liaison faibles au démarrage."
   ]
+ },
+ {
+  "semaine_du": "2026-12-21",
+  "au": "2026-12-27",
+  "reels_publies": 28,
+  "vues_totales": 4912,
+  "meilleurs": [
+   {
+    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
+    "score": 1947,
+    "etiquettes": {
+     "theme": "peur",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "question sur une situation vécue",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
+    "score": 1241,
+    "etiquettes": {
+     "theme": "découragement",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "moyenne (45-60 s)",
+     "legende": "affirmation forte",
+     "format_visuel": "plein écran"
+    }
+   },
+   {
+    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
+    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
+    "score": 1209,
+    "etiquettes": {
+     "theme": "travail",
+     "accroche": "promesse (écoute jusqu'au bout)",
+     "duree": "courte (30-45 s)",
+     "legende": "affirmation forte",
+     "format_visuel": "plein écran"
+    }
+   }
+  ],
+  "gagnants": [
+   {
+    "id": "JC-AUTO-0032",
+    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
+    "theme": "peur",
+    "score": 1947
+   },
+   {
+    "id": "JC-AUTO-0077",
+    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
+    "theme": "découragement",
+    "score": 1241
+   }
+  ],
+  "experiences": {
+   "theme": [
+    {
+     "option": "découragement",
+     "essais": 3,
+     "moyenne": 0.46,
+     "statut": "mesuré"
+    },
+    {
+     "option": "travail",
+     "essais": 2,
+     "moyenne": 0.28,
+     "statut": "en test"
+    },
+    {
+     "option": "peur",
+     "essais": 3,
+     "moyenne": 0.25,
+     "statut": "mesuré"
+    },
+    {
+     "option": "pardon",
+     "essais": 2,
+     "moyenne": 0.13,
+     "statut": "en test"
+    },
+    {
+     "option": "argent",
+     "essais": 3,
+     "moyenne": 0.12,
+     "statut": "mesuré"
+    },
+    {
+     "option": "identité en Christ",
+     "essais": 4,
+     "moyenne": -0.1,
+     "statut": "mesuré"
+    },
+    {
+     "option": "prière",
+     "essais": 3,
+     "moyenne": -0.49,
+     "statut": "mesuré"
+    },
+    {
+     "option": "couple et pureté",
+     "essais": 2,
+     "moyenne": -0.87,
+     "statut": "en test"
+    },
+    {
+     "option": "discipline",
+     "essais": 2,
+     "moyenne": -2.05,
+     "statut": "en test"
+    },
+    {
+     "option": "famille",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "accroche": [
+    {
+     "option": "question directe",
+     "essais": 5,
+     "moyenne": 0.21,
+     "statut": "mesuré"
+    },
+    {
+     "option": "promesse (écoute jusqu'au bout)",
+     "essais": 8,
+     "moyenne": -0.02,
+     "statut": "mesuré"
+    },
+    {
+     "option": "émotion (phrase qui touche le cœur)",
+     "essais": 9,
+     "moyenne": -0.08,
+     "statut": "mesuré"
+    },
+    {
+     "option": "phrase-choc du pasteur",
+     "essais": 4,
+     "moyenne": -1.02,
+     "statut": "mesuré"
+    }
+   ],
+   "duree": [
+    {
+     "option": "moyenne (45-60 s)",
+     "essais": 8,
+     "moyenne": 0.07,
+     "statut": "mesuré"
+    },
+    {
+     "option": "courte (30-45 s)",
+     "essais": 22,
+     "moyenne": -0.25,
+     "statut": "mesuré"
+    },
+    {
+     "option": "longue (60-80 s)",
+     "essais": 0,
+     "moyenne": null,
+     "statut": "en test"
+    }
+   ],
+   "legende": [
+    {
+     "option": "affirmation forte",
+     "essais": 8,
+     "moyenne": 0.04,
+     "statut": "mesuré"
+    },
+    {
+     "option": "question sur une situation vécue",
+     "essais": 14,
+     "moyenne": -0.09,
+     "statut": "mesuré"
+    },
+    {
+     "option": "mini-histoire",
+     "essais": 6,
+     "moyenne": -0.49,
+     "statut": "mesuré"
+    }
+   ],
+   "format_visuel": [
+    {
+     "option": "cadre rouge",
+     "essais": 3,
+     "moyenne": 0.07,
+     "statut": "mesuré"
+    },
+    {
+     "option": "plein écran",
+     "essais": 40,
+     "moyenne": -0.3,
+     "statut": "mesuré"
+    }
+   ]
+  },
+  "decisions": [
+   "Miser en priorité sur les thèmes du découragement et de la peur, qui affichent respectivement 0.46 et 0.25 de moyenne, à l'instar du gagnant JC-AUTO-0032 culminant à un score de 1947.",
+   "Bannir les formats trop courts de 30-45 secondes (moyenne négative de -0.25) au profit strict de la durée moyenne de 45 à 60 secondes qui obtient une moyenne positive de 0.07.",
+   "Utiliser systématiquement l'accroche par « question directe » (moyenne de 0.21 sur 5 essais) et proscrire définitivement la « phrase-choc du pasteur » qui plombe les scores à -1.02.",
+   "Renforcer la structure narrative en exigeant au minimum 4 phrases fortes sur le même sujet, corrigeant ainsi l'erreur récurrente recensée 36 fois sur la production.",
+   "Rédiger des légendes basées sur l'« affirmation forte » (moyenne de 0.04) plutôt que des mini-histoires (-0.49) pour éviter l'érosion de l'engagement observée sur les formats textuels longs."
+  ]
  }
 ]
