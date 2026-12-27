@@ -1,8 +1,8 @@
 [
  {
   "t": "2026-12-27T02:08:51+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×30 (1 s)"
  },
  {
   "t": "2026-12-27T02:09:24+00:00",
