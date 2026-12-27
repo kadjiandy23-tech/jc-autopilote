@@ -1,0 +1,108 @@
+{
+ "id": "JC-AUTO-0097",
+ "format": "extrait_avatar",
+ "titre": "COMMENT HONORER LES HOMMES SANS SE TROMPER ?",
+ "source": "sources_externes/auto/fb_1103843232675465.mp4",
+ "source_id": "fb_1103843232675465",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4947.11,
+   4952.87
+  ],
+  [
+   4929.35,
+   4940.06
+  ],
+  [
+   4940.54,
+   4944.82
+  ],
+  [
+   4954.36,
+   4961.11
+  ]
+ ],
+ "texte_ouverture": "Dieu est le seul *pont*",
+ "mots": "donnees/transcriptions/fb_1103843232675465.json",
+ "ambiance": "solennel",
+ "legende": "Honore les hommes en plaçant Jésus au centre. ✝️",
+ "commentaire": "Cherches-tu parfois l'approbation des hommes avant celle de Dieu ? Dis-nous en commentaire comment tu vis cette leçon au quotidien, et abonne-toi pour grandir dans la foi avec nous !",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "un digne",
+   "indignes"
+  ],
+  [
+   "honor, dieu, honor",
+   "honore Dieu, honore"
+  ],
+  [
+   "indignes d'être honoré",
+   "indignes d'être honorés"
+  ],
+  [
+   "Dieu est le seul pont",
+   "Dieu est le seul bon"
+  ]
+ ],
+ "texte_final": "comment honorer un papa, comment honorer une maman, comment honorer une personne. Nous, tous qui sommes ici, nous avons posé des actes, nous posons des actes qui nous rendent indignes d'être honorés Dieu est le seul juste. Dieu est le seul bon Dieu est le seul qui mérite les honneurs. La réponse à ça, honore Dieu, honore",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « comment honorer un papa, comment honorer une maman, comment honorer une personne. » (12 mots)"
+   },
+   "clarté": {
+    "note": 5,
+    "justification": "4 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "28 s, 2.1 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 20 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.0,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "La dernière phrase ne semble pas terminée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

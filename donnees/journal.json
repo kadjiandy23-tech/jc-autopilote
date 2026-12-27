@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-26T00:40:53+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-26T00:41:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « QUELLE EST L'IMAGE DE L'ÉGLISE ? » écarté (durée 29 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:41:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT RESTER FORT FACE AUX SOUCIS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T00:41:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TU FAIS CE QUE TU FAIS ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:41:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST‑CE QUI VOUS EMPÊCHE D'ÉCOUTER ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:42:16+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0093 « EST-CE QUE TA VIE DÉPEND DES HOMMES ? » (22 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-26T00:42:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI PAYEZ‑VOUS LA FACTURE AU CÂBLE ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T00:43:25+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT DÉCLENCHER LA PUISSANCE DE DIEU ? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:43:37+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT PRIER POUR LES AUTRES ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T00:43:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où est ton assurance ? » écarté : 1 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-26T00:43:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:44:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TES FINANCES ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:44:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI ES-TU LIMITÉ PAR TON HISTOIRE ? » écarté par la relecture : Le texte extrait manque de clarté, contient des redondances incohérentes (« Une limitation de source est une limitation, c'est-à-dire que les limitations de source sont des limitations ») et ne forme pas un message complet ou suffisamment édifiant pour la vie quotidienne selon les critères de la charte."
- },
- {
-  "t": "2026-12-26T00:44:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-26T00:44:32+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
- },
- {
   "t": "2026-12-26T00:44:32+00:00",
   "niveau": "info",
   "message": "Cerveau : 1 fiche(s) en 14 min · IA : gemini-flash-lite-latest ×54 (2 s), openai/gpt-oss-120b ×3 (2 s), openai/gpt-oss-20b ×3 (1 s), qwen/qwen3.8-27b ×3 (0 s)"
@@ -1498,5 +1423,80 @@
   "t": "2026-12-27T01:20:35+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-27T01:22:14+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-27T01:22:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-27T01:22:22+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-27T01:22:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-27T01:22:23+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-27T01:22:24+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-27T01:31:42+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1724227365820147 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-27T01:40:52+00:00",
+  "niveau": "info",
+  "message": "Extrait « Pourquoi tu travailles sans rien garder ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:41:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI ATTAQUE TES FINANCES ? » écarté (durée 34 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:41:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:41:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT RECEVOIR LA DIRECTION DE DIEU ? » écarté (durée 17 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:41:50+00:00",
+  "niveau": "info",
+  "message": "Extrait « Qu'est-ce qui t'empêche de réussir ? » écarté (durée 13 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:42:31+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » écarté (durée 30 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T01:43:54+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-27T01:44:04+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0097 « COMMENT HONORER LES HOMMES SANS SE TROMPER ? » (28 s, 0 corrections écartées)"
  }
 ]
