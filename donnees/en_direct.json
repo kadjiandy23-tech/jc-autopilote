@@ -5,6 +5,16 @@
  },
  "travaux": [
   {
+   "id": 52029067568,
+   "nom": "Fabrication des vidéos",
+   "fichier": "production.yml",
+   "depuis": "2026-12-27T00:05:27Z",
+   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52029067568",
+   "etape": "En attente de démarrage",
+   "n": 0,
+   "total": 1
+  },
+  {
    "id": 52028462048,
    "nom": "Fabrication des vidéos",
    "fichier": "production.yml",
@@ -123,5 +133,5 @@
   "creneau": "2026-12-27T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-27T00:00:13+00:00",
- "maj": "2026-12-27T00:02:21+00:00"
+ "maj": "2026-12-27T00:05:30+00:00"
 }
