@@ -5,18 +5,14 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 8,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 9
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0095",
-  "titre": "COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ?",
-  "creneau": "2026-12-27T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-27T05:37:19+00:00",
- "maj": "2026-12-27T17:58:25+00:00"
+ "maj": "2026-12-27T18:00:11+00:00"
 }
