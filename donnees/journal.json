@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:18:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté par la relecture : Le texte contient des annonces pratiques et locales (repas du Seigneur à 15h, connexion sur d'autres canaux) qui n'ont pas de sens complet universel pour un Reel de motivation chrétienne, et la transcription présente des incohérences majeures."
- },
- {
-  "t": "2026-12-27T00:19:50+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
-  "t": "2026-12-27T00:20:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT JÉSUS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-27T00:20:16+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU AU QUOTIDIEN ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T00:20:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « JÉSUS EST TOUT POUR MOI ! » écarté par la relecture : L'extrait contient des fragments de prière extatiques et répétitifs (« tout pour moi », « Je moi Papa ») qui ne forment pas un message de vie claire et structuré avec un début, un développement et une chute, tel qu'exigé par l'algorithme des Reels à fort taux de rétention."
- },
- {
-  "t": "2026-12-27T00:20:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TROUVER LA PAIX AU MILIEU DES ÉPREUVES ? » écarté (durée 34 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T00:21:55+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-27T07:00:12+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-27T07:02:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-27T07:02:15+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-27T07:02:18+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-27T07:02:19+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-27T07:02:20+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-27T07:02:20+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
