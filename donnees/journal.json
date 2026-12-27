@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T01:44:30+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-27T01:44:49+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT LIBÉRER TON ESPRIT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T14:40:28+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-27T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
