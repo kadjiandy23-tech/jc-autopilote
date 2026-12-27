@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:13:48+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-27T00:15:25+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-27T00:15:30+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-27T05:36:43+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 19 min · IA : gemini-flash-lite-latest ×23 (3 s), openai/gpt-oss-120b ×9 (1 s), openai/gpt-oss-20b ×1 (0 s)"
+ },
+ {
+  "t": "2026-12-27T05:37:19+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-27T05:37:20+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
