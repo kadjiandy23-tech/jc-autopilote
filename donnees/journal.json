@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T02:09:24+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-27T02:41:24+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
