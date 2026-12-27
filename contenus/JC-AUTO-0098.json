@@ -1,0 +1,104 @@
+{
+ "id": "JC-AUTO-0098",
+ "format": "extrait_avatar",
+ "titre": "COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ?",
+ "source": "sources_externes/auto/fb_2213261025966872.mp4",
+ "source_id": "fb_2213261025966872",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4379.51,
+   4382.35
+  ],
+  [
+   117.33,
+   121.72
+  ],
+  [
+   121.72,
+   125.85
+  ],
+  [
+   128.17,
+   132.89
+  ],
+  [
+   137.13,
+   141.33
+  ]
+ ],
+ "texte_ouverture": "Se préparer pour une nouvelle *saison*",
+ "mots": "donnees/transcriptions/fb_2213261025966872.json",
+ "ambiance": "espoir",
+ "legende": "Jésus équipe nos cœurs pour avancer avec foi. foi",
+ "commentaire": "Comment te prépares-tu pour cette nouvelle saison avec Jésus ? Suis notre Page pour grandir dans ta foi au quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "Dieu veut nous équiper à préparer nos cœurs.",
+   "Dieu veut nous équiper pour préparer nos cœurs."
+  ],
+  [
+   "A la directive, pour cette nouvelle saison.",
+   "À la direction pour cette nouvelle saison."
+  ],
+  [
+   "A ce moment, cette veillée, Dieu parlera à nos cœurs.",
+   "En ce moment, cette veillée, Dieu parlera à nos cœurs."
+  ]
+ ],
+ "texte_final": "Sans quoi un don de Dieu peut devenir un problème? Dieu veut nous équiper pour préparer nos cœurs. Et nous disposer à recevoir. À la direction pour cette nouvelle saison. Et nous avons cette grande veillée. Venez en famille, avec nos amis et nos proches. A l'espace, distinction divine. En ce moment, cette veillée, Dieu parlera à nos cœurs. Nous vous y abondons.",
+ "etiquettes": {
+  "theme": "travail",
+  "accroche": "promesse (écoute jusqu'au bout)",
+  "duree": "moyenne (45-60 s)",
+  "format_visuel": "plein écran",
+  "legende": "mini-histoire"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Sans quoi un don de Dieu peut devenir un problème? » (10 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "9 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "2 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "7 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "20 s, 3.1 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 15 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « travail » : ×0.97 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.8,
+  "faiblesses": [],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

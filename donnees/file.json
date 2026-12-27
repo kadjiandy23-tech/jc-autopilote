@@ -13402,5 +13402,40 @@
   },
   "prevision": 0.322,
   "creneau": "2026-12-27T09:00:00+00:00"
+ },
+ {
+  "id": "JC-AUTO-0098",
+  "titre": "COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ?",
+  "statut": "fiche",
+  "legende": "Jésus équipe nos cœurs pour avancer avec foi. foi",
+  "commentaire": "Comment te prépares-tu pour cette nouvelle saison avec Jésus ? Suis notre Page pour grandir dans ta foi au quotidien.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_2213261025966872",
+  "etiquettes": {
+   "theme": "travail",
+   "accroche": "promesse (écoute jusqu'au bout)",
+   "duree": "moyenne (45-60 s)",
+   "format_visuel": "plein écran",
+   "legende": "mini-histoire"
+  },
+  "debut_passage": 117.3,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.8,
+   "notes": {
+    "accroche": 9,
+    "clarté": 10,
+    "utilité concrète": 6,
+    "émotion": 4,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 8,
+    "originalité": 8,
+    "pertinence niche": 7
+   },
+   "faiblesses": []
+  },
+  "statut_le": "2026-12-27T05:40:34+00:00"
  }
 ]

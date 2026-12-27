@@ -1,55 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:15:30+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-27T00:15:33+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-27T00:15:34+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-27T00:15:35+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-27T00:15:35+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-27T00:15:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GÉRER SON *TRAVAIL* SANS COLÈRE ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T00:15:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MES PROJETS ÉCHOUENT TOUJOURS ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T00:16:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T00:16:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
- },
- {
-  "t": "2026-12-27T00:16:11+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAverser LES TRAHISONS ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T00:16:11+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI ES-TU COMBATTU ? » écarté (durée 15 s ou passage déjà utilisé)"
@@ -1498,5 +1448,55 @@
   "t": "2026-12-27T05:37:20+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-27T05:39:33+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-27T05:39:38+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-27T05:39:40+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-27T05:39:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-27T05:39:41+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-27T05:39:41+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-27T05:39:45+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT GÉRER TA COLÈRE AU TRAVAIL ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T05:39:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 15 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T05:40:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-27T05:40:34+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » (20 s, 2 corrections écartées)"
  }
 ]
