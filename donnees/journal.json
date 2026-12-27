@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T01:44:04+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0097 « COMMENT HONORER LES HOMMES SANS SE TROMPER ? » (28 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-27T01:44:30+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T14:40:11+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 20 min · IA : gemini-flash-lite-latest ×32 (2 s), openai/gpt-oss-20b ×11 (1 s), openai/gpt-oss-120b ×11 (1 s), qwen/qwen3.8-27b ×8 (1 s)"
+ },
+ {
+  "t": "2026-12-27T14:40:28+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
