@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-26T00:03:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-26T00:05:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (00:05)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T00:25:15+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-27T00:40:14+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
