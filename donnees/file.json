@@ -12851,7 +12851,7 @@
  {
   "id": "JC-AUTO-0095",
   "titre": "COMMENT SORTIR DES LIMITATIONS DE TA FAMILLE ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus est au-dessus de ton histoire et de tes origines familiales. 🌍",
   "commentaire": "Tes origines ne dictent pas ton avenir en Jésus. Quelle limitation décides-tu de confier à Dieu aujourd'hui ? Abonne-toi à Jeune Chrétien pour grandir dans la foi.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -12864,7 +12864,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 71.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.0,
@@ -12885,7 +12885,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-27T00:00:11+00:00",
+  "statut_le": "2026-12-27T18:00:03+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0095_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@adadff92b809ca13413a0c6808c385a86b2b41db/JC-AUTO-0095_apercu.mp4",
@@ -13033,7 +13033,9 @@
    "le": "2026-12-26T13:46:36+00:00"
   },
   "prevision": -0.012,
-  "creneau": "2026-12-27T18:00:00+00:00"
+  "creneau": "2026-12-27T18:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-27T18:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0096",
