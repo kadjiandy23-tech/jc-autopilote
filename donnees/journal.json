@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-25T19:49:29+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAVERSER LE DÉCOURAGEMENT ? » écarté par la relecture : La phrase contient une déclaration interdite par la charte ('Il en est ainsi au nom de Jésus.')."
- },
- {
   "t": "2026-12-25T19:50:03+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi jeûner et prier ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T00:13:19+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 12 min · IA : gemini-flash-lite-latest ×63 (2 s), openai/gpt-oss-20b ×2 (1 s)"
+ },
+ {
+  "t": "2026-12-27T00:13:48+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
