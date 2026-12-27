@@ -5,11 +5,6 @@
   "message": "Extrait « OÙ METS-TU TA CONFIANCE ? » écarté par la relecture : Le texte contient des annonces pratiques et locales (repas du Seigneur à 15h, connexion sur d'autres canaux) qui n'ont pas de sens complet universel pour un Reel de motivation chrétienne, et la transcription présente des incohérences majeures."
  },
  {
-  "t": "2026-12-27T00:18:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT AVANCER AVEC JÉSUS ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-27T00:19:50+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T06:35:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » programmé à 12:00 (12/20 ce mois)"
+ },
+ {
+  "t": "2026-12-27T07:00:12+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
