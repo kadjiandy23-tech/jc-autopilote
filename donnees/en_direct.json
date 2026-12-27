@@ -10,95 +10,36 @@
    "fichier": "analyse.yml",
    "depuis": "2026-12-27T02:43:33Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52046053963",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
-  },
-  {
-   "id": 52045838505,
-   "nom": "Fabrication des vidéos",
-   "fichier": "production.yml",
-   "depuis": "2026-12-27T02:41:24Z",
-   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52045838505",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 7,
-   "total": 13,
+   "etape": "Préparation",
+   "n": 3,
+   "total": 6,
    "etapes": [
     {
      "nom": "Préparation de la machine",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-27T02:41:34Z",
-     "fin": "2026-12-27T02:41:35Z"
+     "debut": "2026-12-27T02:49:32Z",
+     "fin": "2026-12-27T02:49:33Z"
     },
     {
      "nom": "Installation des outils",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-27T02:41:35Z",
-     "fin": "2026-12-27T02:41:37Z"
+     "debut": "2026-12-27T02:49:33Z",
+     "fin": "2026-12-27T02:49:35Z"
     },
     {
-     "nom": "Installation du montage vidéo",
+     "nom": "Run pip install requests numpy pillow pywebpush",
      "etat": "completed",
      "resultat": "success",
-     "debut": "2026-12-27T02:41:37Z",
-     "fin": "2026-12-27T02:41:50Z"
+     "debut": "2026-12-27T02:49:35Z",
+     "fin": "2026-12-27T02:49:43Z"
     },
     {
-     "nom": "Installation de l'IA",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-27T02:41:50Z",
-     "fin": "2026-12-27T02:42:05Z"
-    },
-    {
-     "nom": "IA open source locale (secours sans limite)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-27T02:42:05Z",
-     "fin": "2026-12-27T02:42:46Z"
-    },
-    {
-     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-27T02:42:46Z",
-     "fin": "2026-12-27T02:42:47Z"
-    },
-    {
-     "nom": "Recherche de nouvelles prédications",
-     "etat": "completed",
-     "resultat": "success",
-     "debut": "2026-12-27T02:42:47Z",
-     "fin": "2026-12-27T02:43:11Z"
-    },
-    {
-     "nom": "Choix des meilleurs passages (IA)",
+     "nom": "Run cd cerveau && python analyse.py",
      "etat": "in_progress",
      "resultat": null,
-     "debut": "2026-12-27T02:43:11Z",
-     "fin": null
-    },
-    {
-     "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
-    },
-    {
-     "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
+     "debut": "2026-12-27T02:49:43Z",
      "fin": null
     },
     {
@@ -116,7 +57,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-27T02:43:11Z"
+   "etape_depuis": "2026-12-27T02:49:43Z"
   }
  ],
  "stock": {
@@ -133,5 +74,5 @@
   "creneau": "2026-12-27T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-27T02:41:23+00:00",
- "maj": "2026-12-27T02:44:34+00:00"
+ "maj": "2026-12-27T02:49:46+00:00"
 }

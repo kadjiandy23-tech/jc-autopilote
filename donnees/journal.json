@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:01:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-26T14:01:54+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 23 s ou passage déjà utilisé)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-27T02:49:18+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×26 (2 s), openai/gpt-oss-20b ×8 (1 s), openai/gpt-oss-120b ×4 (1 s)"
+ },
+ {
+  "t": "2026-12-27T02:49:46+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
  }
 ]
