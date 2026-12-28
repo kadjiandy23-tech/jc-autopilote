@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-28T17:35:37Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52348981412",
-   "etape": "Choix des meilleurs passages (IA)",
-   "n": 7,
+   "etape": "Préparation",
+   "n": 13,
    "total": 13,
    "etapes": [
     {
@@ -65,48 +65,48 @@
     },
     {
      "nom": "Choix des meilleurs passages (IA)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-28T17:37:49Z",
-     "fin": null
+     "fin": "2026-12-28T18:16:37Z"
     },
     {
      "nom": "Montage des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-28T18:16:37Z",
+     "fin": "2026-12-28T18:16:37Z"
     },
     {
      "nom": "Bilan algorithme des vidéos",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-28T18:16:37Z",
+     "fin": "2026-12-28T18:16:37Z"
     },
     {
      "nom": "Signalement d'un problème",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "skipped",
+     "debut": "2026-12-28T18:16:37Z",
+     "fin": "2026-12-28T18:16:37Z"
     },
     {
      "nom": "Enregistrement",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-28T18:16:37Z",
+     "fin": "2026-12-28T18:16:39Z"
     },
     {
      "nom": "Vérification finale",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-28T18:16:39Z",
+     "fin": "2026-12-28T18:16:39Z"
     }
    ],
-   "etape_depuis": "2026-12-28T17:37:49Z"
+   "etape_depuis": null
   }
  ],
  "stock": {
@@ -119,5 +119,5 @@
  },
  "prochaine": null,
  "derniere_reparation": "2026-12-28T02:01:26+00:00",
- "maj": "2026-12-28T18:15:38+00:00"
+ "maj": "2026-12-28T18:16:40+00:00"
 }
