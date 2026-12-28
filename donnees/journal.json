@@ -1,23 +1,8 @@
 [
  {
-  "t": "2026-12-27T07:02:18+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-27T07:02:19+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
   "t": "2026-12-27T07:02:20+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-27T07:02:20+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  },
  {
   "t": "2026-12-27T07:03:24+00:00",
@@ -1498,5 +1483,20 @@
   "t": "2026-12-28T02:16:02+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-28T03:06:37+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 49 Reels mesurés, médiane 374, 2 gagnant(s)"
+ },
+ {
+  "t": "2026-12-28T03:06:37+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 348 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 0 opportunité(s)."
+ },
+ {
+  "t": "2026-12-28T03:06:37+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 191 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]

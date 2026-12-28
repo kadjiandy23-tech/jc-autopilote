@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "mediane_14j": 374,
  "gagnants": [
   {
@@ -271,10 +271,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur les thèmes du découragement et de la peur, qui affichent respectivement 0.46 et 0.25 de moyenne, à l'instar du gagnant JC-AUTO-0032 culminant à un score de 1947.",
-  "Bannir les formats trop courts de 30-45 secondes (moyenne négative de -0.25) au profit strict de la durée moyenne de 45 à 60 secondes qui obtient une moyenne positive de 0.07.",
-  "Utiliser systématiquement l'accroche par « question directe » (moyenne de 0.21 sur 5 essais) et proscrire définitivement la « phrase-choc du pasteur » qui plombe les scores à -1.02.",
-  "Renforcer la structure narrative en exigeant au minimum 4 phrases fortes sur le même sujet, corrigeant ainsi l'erreur récurrente recensée 36 fois sur la production.",
-  "Rédiger des légendes basées sur l'« affirmation forte » (moyenne de 0.04) plutôt que des mini-histoires (-0.49) pour éviter l'érosion de l'engagement observée sur les formats textuels longs."
+  "Prioriser les thèmes du découragement et de la peur, qui affichent les meilleures moyennes respectives de 0.46 et 0.25.",
+  "Utiliser systématiquement l'accroche par 'question directe' (moyenne de 0.21 sur 5 essais) au détriment des phrases-chocs de pasteurs qui chutent à -1.02.",
+  "Fixer la durée des vidéos entre 45 et 60 secondes, format qui détient une moyenne positive de 0.07 face aux formats courts à -0.25.",
+  "Rédiger les légendes sous forme d''affirmation forte' (moyenne 0.04) plutôt qu'en mini-histoires (moyenne -0.49).",
+  "Bloquer l'utilisation d'extraits de moins de 20 secondes, responsables de 112 erreurs récentes de fabrication."
  ]
 }
