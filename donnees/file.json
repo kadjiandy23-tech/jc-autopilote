@@ -13781,7 +13781,7 @@
  {
   "id": "JC-AUTO-0100",
   "titre": "Pourquoi ce rocher ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Ce rocher révèle Jésus, la source de vie et de paix. 🌿",
   "commentaire": "Ce rocher, c’est Jésus ? Suivez pour plus de lumière.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #rocher",
@@ -13791,7 +13791,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2138.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 7.1,
@@ -13810,7 +13810,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-28T00:00:03+00:00",
+  "statut_le": "2026-12-28T09:00:03+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0100_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@8091b8a31334541c8426a8143c8e23549fcbdbbb/JC-AUTO-0100_apercu.mp4",
@@ -13958,7 +13958,9 @@
    "le": "2026-12-27T19:21:12+00:00"
   },
   "prevision": 0.175,
-  "creneau": "2026-12-28T09:00:00+00:00"
+  "creneau": "2026-12-28T09:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-28T09:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0101",
