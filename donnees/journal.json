@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:49:31+00:00",
-  "niveau": "info",
-  "message": "Extrait « Où est la place de Dieu ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T13:49:32+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T13:40:44+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0104 « Pourquoi honorer ses parents? » monté (38 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-28T13:42:20+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0105 : montage refusé (contrôle algorithme : image figée 15 s sur 31 s)"
  }
 ]
