@@ -1,0 +1,106 @@
+{
+ "id": "JC-AUTO-0101",
+ "format": "extrait_avatar",
+ "titre": "LES PROBLÈMES DE FAMILLE VVIENNENT D'OÙ ?",
+ "source": "sources_externes/auto/7T0Lb_9oR6s.mp4",
+ "source_id": "7T0Lb_9oR6s",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   62.43,
+   65.91
+  ],
+  [
+   216.25,
+   219.45
+  ],
+  [
+   229.51,
+   237.79
+  ],
+  [
+   240.11,
+   244.1
+  ],
+  [
+   244.1,
+   246.55
+  ]
+ ],
+ "texte_ouverture": "Pourquoi ta *famille* traverse des crises ?",
+ "mots": "donnees/transcriptions/7T0Lb_9oR6s.json",
+ "ambiance": "solennel",
+ "legende": "Ton couple ou ta famille souffre ? Jésus restaure ce qui est brisé. 💔",
+ "commentaire": "La présence de Jésus dans un foyer change toute la dynamique conjugale et familiale. Qu'en penses-tu ? Abonne-toi pour plus de sagesse biblique.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Les problèmes familiaux, les problèmes conjugaux.",
+   "Les problèmes familiaux, les problèmes conjugaux."
+  ],
+  [
+   "C'est l'absence de la gloire\nqui a entraîné ce dysfonctionnement-là\ndans le domaine de la famille,\nd'où le célibat, les difficultés de mariage, etc.",
+   "C'est l'absence de la gloire qui a entraîné ce dysfonctionnement dans le domaine de la famille, d'où le célibat, les difficultés de mariage, etc."
+  ],
+  [
+   "Quelles que soient les challenges que passe ton couple,\ntu as besoin de la gloire.\nIl faut la gloire de Dieu.",
+   "Quels que soient les challenges que traverse ton couple, tu as besoin de la gloire. Il faut la gloire de Dieu."
+  ]
+ ],
+ "texte_final": "Est-ce que ça veut dire qu'on peut maximiser les épreuves par lesquelles on passe ? Donc amen. Les problèmes familiaux, les problèmes conjugaux. C'est l'absence de la gloire qui a entraîné ce dysfonctionnement dans le domaine de la famille, d'où le célibat, les difficultés de mariage, etc. Quels que soient les challenges que traverse ton couple, tu as besoin de la gloire. Il faut la gloire de Dieu.",
+ "etiquettes": {
+  "theme": "pardon",
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « Est-ce que ça veut dire qu'on peut maximiser les épreuves par lesquelles on passe ? » (15 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 7,
+    "justification": "5 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "2 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "21 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 7 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.1,
+  "faiblesses": [
+   "Première phrase longue (15 mots) : l'idée arrive tard."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
