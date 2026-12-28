@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:32:14+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
   "t": "2026-12-27T13:32:16+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T06:35:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0103 « EST-CE QUE LA PEUR TE RETIENT ? » programmé à 18:00 (13/20 ce mois)"
+ },
+ {
+  "t": "2026-12-28T07:00:08+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
