@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T03:24:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « MON DIEU EST AVEC MOI ! » écarté (durée 13 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T03:25:35+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T00:25:27+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0101 : montage refusé (nudité détectée vers 2 s (MALE_GENITALIA_EXPOSED 0.48) : vidéo écartée)"
+ },
+ {
+  "t": "2026-12-28T00:26:12+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
  }
 ]
