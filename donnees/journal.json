@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-27T06:35:00+00:00",
-  "niveau": "info",
-  "message": "TikTok + stories : JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » programmé à 12:00 (12/20 ce mois)"
- },
- {
-  "t": "2026-12-27T07:00:12+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : production.yml lancé (07:00)"
- },
- {
   "t": "2026-12-27T07:02:08+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-28T02:13:09+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0103 « EST‑CE QUE LA PEUR TE RETIENT ? » (37 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-28T02:13:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 10 min · IA : gemini-flash-lite-latest ×19 (2 s), openai/gpt-oss-120b ×4 (1 s), openai/gpt-oss-20b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-28T02:15:20+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0103 « EST‑CE QUE LA PEUR TE RETIENT ? » monté (36 s) et mis en ligne"
  }
 ]
