@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T05:36:43+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 19 min · IA : gemini-flash-lite-latest ×23 (3 s), openai/gpt-oss-120b ×9 (1 s), openai/gpt-oss-20b ×1 (0 s)"
- },
- {
   "t": "2026-12-27T05:37:19+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T01:30:32+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-28T02:01:27+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
