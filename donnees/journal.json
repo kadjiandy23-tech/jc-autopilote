@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T18:34:00+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-27T18:34:04+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T23:08:37+00:00",
   "niveau": "info",
   "message": "Metricool : 53 Reels Facebook, 16 Reels Instagram, 3 vidéos de Sanogo nouvelles (dont 1 clips), 340 publications de 4 pages concurrentes, notre page : 21162 abonnés"
+ },
+ {
+  "t": "2026-12-28T23:30:20+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
