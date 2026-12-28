@@ -8292,7 +8292,7 @@
  {
   "id": "JC-AUTO-0065",
   "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
   "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -8305,7 +8305,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 24.3,
-  "v": 17,
+  "v": 18,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -8324,7 +8324,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-28T00:00:03+00:00",
+  "statut_le": "2026-12-28T00:51:11+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0065_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@704a0d4435142546ac8f257f43bb19b6b62bd717/JC-AUTO-0065_apercu.mp4",
@@ -8471,8 +8471,7 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 0.483,
-  "creneau": "2026-12-28T15:00:00+00:00"
+  "prevision": 0.483
  },
  {
   "id": "JC-AUTO-0066",
@@ -14003,7 +14002,7 @@
  {
   "id": "JC-AUTO-0102",
   "titre": "QU'EST-CE QUI T'EMPÊCHE D'AVANCER ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus te libère des blessures du passé pour avancer. 🕊️",
   "commentaire": "Quels regrets du passé t'empêchent de saisir ce que Jésus a préparé pour toi aujourd'hui ? Prends un moment pour confier ton histoire à Christ. Abonne-toi pour plus de partages.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -14015,7 +14014,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2592.7,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.4,
@@ -14035,7 +14034,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-28T00:50:28+00:00",
+  "statut_le": "2026-12-28T00:51:11+00:00",
   "images_ambigues": 6,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0102_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@21f67b27683a88f66b02946629822637d00dca22/JC-AUTO-0102_apercu.mp4",
@@ -14181,6 +14180,8 @@
     }
    ],
    "le": "2026-12-28T00:50:28+00:00"
-  }
+  },
+  "prevision": -0.201,
+  "creneau": "2026-12-28T15:00:00+00:00"
  }
 ]

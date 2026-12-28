@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT TU Vois DIEU DANS TES BESOINS ? » écarté (durée 24 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-27T04:50:12+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
- },
- {
   "t": "2026-12-27T04:50:13+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×22 (2 s), openai/gpt-oss-120b ×9 (1 s), openai/gpt-oss-20b ×5 (1 s)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T00:50:28+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0102 « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » monté (27 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-28T00:51:11+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0102 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 15:00"
  }
 ]
