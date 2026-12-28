@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T07:02:08+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-27T07:02:15+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T02:15:20+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0103 « EST‑CE QUE LA PEUR TE RETIENT ? » monté (36 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-28T02:16:00+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0103 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 18:00"
  }
 ]
