@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-27T04:11:57+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT JÉBUS CHANGE NOTRE VIE ? » écarté (durée 27 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T04:12:05+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DES BLOCAGES DE FAMILLE ? » écarté (durée 35 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T04:12:13+00:00",
   "niveau": "info",
   "message": "Extrait « OÙ COMMENCE TA RELATION AVEC DIEU ? » écarté : phrase 4 commence par un mot faible"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-28T00:40:12+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 12 min · IA : gemini-flash-lite-latest ×49 (2 s), openai/gpt-oss-120b ×4 (1 s), openai/gpt-oss-20b ×2 (1 s), qwen/qwen3.8-27b ×1 (1 s)"
+ },
+ {
+  "t": "2026-12-28T00:40:46+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-28T00:40:47+00:00",
+  "niveau": "info",
+  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
  }
 ]
