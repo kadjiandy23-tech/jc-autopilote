@@ -110,18 +110,14 @@
   }
  ],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 1,
+  "creneaux_restants": 0,
+  "programmees": 0,
   "pretes": 9,
   "en_montage": 0,
-  "conformes": 2,
-  "besoin": 9
+  "conformes": 1,
+  "besoin": 8
  },
- "prochaine": {
-  "id": "JC-AUTO-0103",
-  "titre": "EST‑CE QUE LA PEUR TE RETIENT ?",
-  "creneau": "2026-12-28T18:00:00+00:00"
- },
+ "prochaine": null,
  "derniere_reparation": "2026-12-28T02:01:26+00:00",
- "maj": "2026-12-28T17:58:28+00:00"
+ "maj": "2026-12-28T18:00:11+00:00"
 }
