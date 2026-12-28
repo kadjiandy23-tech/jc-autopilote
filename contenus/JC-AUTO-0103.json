@@ -1,0 +1,125 @@
+{
+ "id": "JC-AUTO-0103",
+ "format": "extrait_avatar",
+ "titre": "EST‑CE QUE LA PEUR TE RETIENT ?",
+ "source": "sources_externes/auto/fb_2700655970363574.mp4",
+ "source_id": "fb_2700655970363574",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   6722.0,
+   6724.12
+  ],
+  [
+   7684.71,
+   7690.51
+  ],
+  [
+   7821.55,
+   7827.63
+  ],
+  [
+   7864.48,
+   7871.3
+  ],
+  [
+   7959.95,
+   7969.35
+  ],
+  [
+   7971.41,
+   7977.69
+  ]
+ ],
+ "texte_ouverture": "*peur* ? Ne reste pas figé",
+ "mots": "donnees/transcriptions/fb_2700655970363574.json",
+ "ambiance": "espoir",
+ "legende": "Jésus transforme la peur en foi 💪 #peur #foi #Jésus",
+ "commentaire": "Quelle peur as‑tu laissé derrière toi grâce à Jésus ? Suis‑nous pour plus d’encouragements.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #peur",
+ "corrections": [
+  [
+   "Ta gloire",
+   "Ta gloire"
+  ],
+  [
+   "Merci pour ce qu'on ignore",
+   "Merci pour ce que nous ignorons"
+  ],
+  [
+   "Merci pour tout ce que tu prends en charge",
+   "Merci pour tout ce que Tu prends en charge"
+  ],
+  [
+   "De De",
+   "De"
+  ],
+  [
+   "C S'il te plaît",
+   "C' S'il te plaît"
+  ],
+  [
+   "Au",
+   "Au"
+  ]
+ ],
+ "texte_final": "Est-ce qu'on peut prier le Seigneur ? Ta gloire Ta gloire Ta gloire C' S'il te plaît Est-ce qu'on peut embarrasser le Seigneur par nos ovations De crier de joie chez nous Au nom de Jésus Alors nous continuons nos programmes Déjà Merci Seigneur Merci pour ce que nous ignorons Merci pour ce qu'on voit Merci pour tout ce que Tu prends en charge Merci Merci pour la suite du programme Que toute la gloire te revienne Au",
+ "etiquettes": {
+  "theme": "peur",
+  "accroche": "émotion (phrase qui touche le cœur)",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Est-ce qu'on peut prier le Seigneur ? » (7 mots)"
+   },
+   "clarté": {
+    "note": 4,
+    "justification": "2 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 5,
+    "justification": "0 repère(s) de vie concrète, 2 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "37 s, 2.1 mots/s"
+   },
+   "originalité": {
+    "note": 10,
+    "justification": "ressemblance max avec nos 20 derniers titres : 0 %"
+   },
+   "pertinence niche": {
+    "note": 6,
+    "justification": "thème « peur » : ×0.66 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.8,
+  "faiblesses": [
+   "La dernière phrase ne semble pas terminée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

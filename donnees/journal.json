@@ -1,85 +1,5 @@
 [
  {
-  "t": "2026-12-27T05:37:19+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-27T05:37:20+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-27T05:39:33+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-27T05:39:38+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-27T05:39:40+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-27T05:39:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-27T05:39:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-27T05:39:41+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-27T05:39:45+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT GÉRER TA COLÈRE AU TRAVAIL ? » écarté (durée 20 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T05:39:53+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT PERDRE ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T05:40:02+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI VOLE TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T05:40:34+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » (20 s, 2 corrections écartées)"
- },
- {
-  "t": "2026-12-27T05:40:36+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 1 min · IA : gemini-flash-lite-latest ×4 (2 s), openai/gpt-oss-120b ×1 (1 s)"
- },
- {
-  "t": "2026-12-27T05:41:53+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » monté (20 s) et mis en ligne"
- },
- {
-  "t": "2026-12-27T05:42:37+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0098 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 12:00"
- },
- {
-  "t": "2026-12-27T05:42:39+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-27T06:35:00+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0098 « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » programmé à 12:00 (12/20 ce mois)"
@@ -1498,5 +1418,85 @@
   "t": "2026-12-28T02:01:27+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-28T02:03:01+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-28T02:03:06+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-28T02:03:09+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-28T02:03:10+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-28T02:03:10+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-28T02:03:11+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-28T02:03:16+00:00",
+  "niveau": "info",
+  "message": "Extrait « QU'EST-CE QUI DÉTRUIT TON *FOYER* ? » écarté (durée 14 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T02:09:19+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-28T02:09:27+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est passée ta joie de vivre ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-28T02:09:44+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR SA SAISON ? » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T02:10:34+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1463360635369374 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-28T02:11:20+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-28T02:12:11+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-28T02:12:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT VAINCRE LA PEUR ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-28T02:12:42+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI LA VIE SEMBLE SANS SENS ? » écarté (durée 29 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T02:13:09+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0103 « EST‑CE QUE LA PEUR TE RETIENT ? » (37 s, 2 corrections écartées)"
  }
 ]
