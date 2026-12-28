@@ -14005,7 +14005,7 @@
  {
   "id": "JC-AUTO-0102",
   "titre": "QU'EST-CE QUI T'EMPÊCHE D'AVANCER ?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Jésus te libère des blessures du passé pour avancer. 🕊️",
   "commentaire": "Quels regrets du passé t'empêchent de saisir ce que Jésus a préparé pour toi aujourd'hui ? Prends un moment pour confier ton histoire à Christ. Abonne-toi pour plus de partages.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -14017,7 +14017,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2592.7,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.4,
@@ -14037,7 +14037,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-28T00:51:11+00:00",
+  "statut_le": "2026-12-28T15:00:03+00:00",
   "images_ambigues": 6,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0102_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@21f67b27683a88f66b02946629822637d00dca22/JC-AUTO-0102_apercu.mp4",
@@ -14185,7 +14185,9 @@
    "le": "2026-12-28T00:50:28+00:00"
   },
   "prevision": -0.201,
-  "creneau": "2026-12-28T15:00:00+00:00"
+  "creneau": "2026-12-28T15:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-28T15:00:02+00:00"
  },
  {
   "id": "JC-AUTO-0103",

@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:49:33+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 17 min · IA : gemini-flash-lite-latest ×36 (3 s), openai/gpt-oss-120b ×10 (1 s), openai/gpt-oss-20b ×9 (1 s), qwen/qwen3.8-27b ×6 (0 s)"
- },
- {
   "t": "2026-12-27T13:50:05+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T13:42:39+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-28T15:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0102 « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
