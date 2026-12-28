@@ -13599,7 +13599,7 @@
  {
   "id": "JC-AUTO-0099",
   "titre": "Pourquoi adorer Jésus?",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "Adore Jésus et laisse‑Il marcher sur ton cœur 🙏",
   "commentaire": "Comment la vraie adoration transforme‑t‑elle ta vie quotidienne? Découvre plus de messages inspirés en suivant notre page.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
@@ -13608,7 +13608,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 1307.0,
-  "v": 3,
+  "v": 4,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.6,
@@ -13628,7 +13628,7 @@
     "Débit lent (1.8 mots/s) : risque de décrochage."
    ]
   },
-  "statut_le": "2026-12-28T00:00:03+00:00",
+  "statut_le": "2026-12-28T12:00:04+00:00",
   "images_ambigues": 4,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0099_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@d2d0836ab6c9bbd2de7561d68b76afdd58a3d681/JC-AUTO-0099_apercu.mp4",
@@ -13776,7 +13776,9 @@
    "le": "2026-12-27T19:18:26+00:00"
   },
   "prevision": 0.428,
-  "creneau": "2026-12-28T12:00:00+00:00"
+  "creneau": "2026-12-28T12:00:00+00:00",
+  "instagram": "non (test 1/jour)",
+  "envoye_le": "2026-12-28T12:00:03+00:00"
  },
  {
   "id": "JC-AUTO-0100",
