@@ -13965,7 +13965,7 @@
  {
   "id": "JC-AUTO-0101",
   "titre": "LES PROBLÈMES DE FAMILLE VVIENNENT D'OÙ ?",
-  "statut": "fiche",
+  "statut": "echec",
   "legende": "Ton couple ou ta famille souffre ? Jésus restaure ce qui est brisé. 💔",
   "commentaire": "La présence de Jésus dans un foyer change toute la dynamique conjugale et familiale. Qu'en penses-tu ? Abonne-toi pour plus de sagesse biblique.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -13978,7 +13978,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 62.4,
-  "v": 1,
+  "v": 2,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.1,
@@ -13997,6 +13997,7 @@
     "Première phrase longue (15 mots) : l'idée arrive tard."
    ]
   },
-  "statut_le": "2026-12-28T00:22:47+00:00"
+  "statut_le": "2026-12-28T00:25:27+00:00",
+  "erreur_montage": "nudité détectée vers 2 s (MALE_GENITALIA_EXPOSED 0.48) : vidéo écartée"
  }
 ]

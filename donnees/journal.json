@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-27T03:23:21+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-27T03:23:22+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-27T03:23:23+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
-  "t": "2026-12-27T03:23:23+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
-  "t": "2026-12-27T03:23:28+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TON *TRAVAIL* ? » écarté (durée 18 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T03:23:36+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T03:23:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « QU'EST-CE QUI VOLE TA *VIE* ? » écarté (durée 21 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T03:24:12+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SE PRÉPARER POUR SA SAISON ? » écarté (durée 17 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T03:24:41+00:00",
   "niveau": "info",
   "message": "Extrait « MON DIEU EST AVEC MOI ! » écarté (durée 13 s ou passage déjà utilisé)"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-28T00:22:47+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0101 « LES PROBLÈMES DE FAMILLE VVIENNENT D'OÙ ? » (21 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-28T00:22:55+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT PRIER POUR LES AUTRES ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:23:04+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où est ton cœur quand tu pries ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-28T00:23:11+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU CHAQUE JOUR ? » écarté (durée 22 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:23:28+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT LIMITES-TU DIEU ? » écarté par la relecture : Le texte extrait est décousu et incompréhensible par endroits, manquant de rigueur théologique et de clarté éditoriale pour un Reel percutant."
+ },
+ {
+  "t": "2026-12-28T00:23:35+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU HONORLES DIEU AU QUOTIDIEN ? » écarté (durée 25 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:23:36+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-28T00:23:36+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 21 min · IA : gemini-flash-lite-latest ×43 (2 s), openai/gpt-oss-120b ×4 (1 s), openai/gpt-oss-20b ×4 (1 s)"
+ },
+ {
+  "t": "2026-12-28T00:25:27+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0101 : montage refusé (nudité détectée vers 2 s (MALE_GENITALIA_EXPOSED 0.48) : vidéo écartée)"
  }
 ]
