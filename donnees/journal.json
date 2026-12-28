@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:40:28+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-27T15:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0088 « COMMENT LA VALEUR DE L'HONNEUR CHANGE TOUT ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T18:16:37+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 39 min · IA : openai/gpt-oss-120b ×26 (1 s), qwen/qwen3.8-27b ×24 (1 s), openai/gpt-oss-20b ×21 (1 s), gemini-flash-lite-latest ×3 (3 s)"
+ },
+ {
+  "t": "2026-12-28T18:17:43+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (9 vidéo(s) en stock)"
  }
 ]
