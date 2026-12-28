@@ -1,0 +1,78 @@
+{
+ "propositions": [
+  {
+   "evenement": "nuit-de-gloire-2026",
+   "type": "annonce",
+   "jour": "2026-12-29",
+   "heure": "18:00",
+   "lien": "https://www.facebook.com/photo.php?fbid=1734733144769569",
+   "debut": "2026-12-31",
+   "villes": [
+    "abidjan"
+   ],
+   "methode": "Partager la publication officielle sur la Page (crédit conservé)",
+   "statut": "à valider"
+  },
+  {
+   "evenement": "nuit-de-gloire-2026",
+   "type": "rappel",
+   "jour": "2026-12-31",
+   "heure": "12:00",
+   "lien": "https://www.facebook.com/photo.php?fbid=1734733144769569",
+   "debut": "2026-12-31",
+   "villes": [
+    "abidjan"
+   ],
+   "methode": "Partager la publication officielle sur la Page (crédit conservé)",
+   "statut": "à valider"
+  },
+  {
+   "evenement": "207689899338299_1730327341876816",
+   "type": "annonce",
+   "jour": "2027-01-24",
+   "heure": "18:00",
+   "lien": "https://www.facebook.com/207689899338299/posts/1730327341876816",
+   "debut": "2027-02-23",
+   "villes": [
+    "douala",
+    "ngaoundéré",
+    "yaoundé"
+   ],
+   "methode": "Partager la publication officielle sur la Page (crédit conservé)",
+   "statut": "à valider"
+  },
+  {
+   "evenement": "207689899338299_1730327341876816",
+   "type": "rappel",
+   "jour": "2027-02-22",
+   "heure": "12:00",
+   "lien": "https://www.facebook.com/207689899338299/posts/1730327341876816",
+   "debut": "2027-02-23",
+   "villes": [
+    "douala",
+    "ngaoundéré",
+    "yaoundé"
+   ],
+   "methode": "Partager la publication officielle sur la Page (crédit conservé)",
+   "statut": "à valider"
+  }
+ ],
+ "evenements": [
+  {
+   "id": "207689899338299_1730327341876816",
+   "lien": "https://www.facebook.com/207689899338299/posts/1730327341876816",
+   "publie_le": "20261223",
+   "debut": "2027-02-23",
+   "fin": "2027-03-05",
+   "villes": [
+    "douala",
+    "ngaoundéré",
+    "yaoundé"
+   ],
+   "score": 8,
+   "reactions": 5137,
+   "extrait": "🇨🇲🔥 C’EST OFFICIEL…\nJE SERAI BIENTÔT AU CAMEROUN !\n\nSous la conduite du Saint-Esprit, avec le ministère Messages de Vie, je serai aux côtés du Corps de Christ au Cameroun dans le cadre de la CAMPAGNE JÉSUS SAUVE AFRIQUE, pour manifester l’a"
+  }
+ ],
+ "mis_a_jour": "2026-12-28"
+}

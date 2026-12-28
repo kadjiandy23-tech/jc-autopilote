@@ -25,6 +25,9 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: cd cerveau && python analyse.py
+      - name: Relais des grands evenements Sanogo (propositions, rien n'est publie)
+        if: always()
+        run: cd cerveau && python relais_sanogo.py
       - name: Enregistrer
         if: always()
         run: cd cerveau && python -c "import etat; etat.enregistrer('Analyse $(date -u +%F)')"
