@@ -1,0 +1,133 @@
+{
+ "id": "JC-AUTO-0105",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi Jésus est‑il notre rocher ?",
+ "source": "sources_externes/auto/fb_2508121986263112.mp4",
+ "source_id": "fb_2508121986263112",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   5448.73,
+   5451.83
+  ],
+  [
+   3583.88,
+   3596.63
+  ],
+  [
+   3597.69,
+   3605.13
+  ],
+  [
+   3605.93,
+   3614.08
+  ]
+ ],
+ "texte_ouverture": "Rocher éternel",
+ "mots": "donnees/transcriptions/fb_2508121986263112.json",
+ "ambiance": "espoir",
+ "legende": "Jésus, le rocher qui ne faillit jamais ✝️",
+ "commentaire": "Comment ce rocher peut‑il soutenir tes projets quotidiens ? Découvre plus de messages comme celui‑ci en suivant notre page.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "jita indirect.",
+   "Jésus indirect."
+  ],
+  [
+   "qui est, on lit ensemble, car qui est dieu si ce n'est l'éternel",
+   "qui est Dieu, si ce n'est l'Éternel"
+  ],
+  [
+   "qui est éroché si ce n'est notre dieu",
+   "qui est rocher si ce n'est notre Dieu"
+  ],
+  [
+   "aller l'ouillard",
+   "aller le glorier"
+  ],
+  [
+   "qui est ce rocher si ce n'est le rocher là, c'est dieu",
+   "qui est ce rocher si ce n'est le rocher, c'est Dieu"
+  ],
+  [
+   "dans deux coréens, dans un coréen tiens, 14 coréens",
+   "dans 2 Corinthiens, dans un Corinthiens, 14"
+  ],
+  [
+   "ce rocher c'est christ. jésus christ est dieu.",
+   "ce rocher, c'est Christ. Jésus-Christ est Dieu."
+  ],
+  [
+   "'est pourquoi il a dit la même expression le dieu de paix. Jésus indirect.",
+   "C'est pourquoi il a dit la même expression : le Dieu de paix. Jésus l'affirme indirectement."
+  ],
+  [
+   "Il dit ceci, car qui est Dieu, si ce n'est l'Éternel et qui est rocher si ce n'est notre Dieu Amen.",
+   "Il dit ceci : qui est Dieu, sinon l'Éternel, et qui est le rocher, sinon notre Dieu ? Amen."
+  ],
+  [
+   "aller le glorier gloire à Dieu et qui est ce rocher si ce n'est le rocher, c'est Dieu Amen.",
+   "Allons le glorifier, gloire à Dieu. Et qui est ce rocher, sinon le rocher même, c’est‑à‑dire Dieu ? Amen."
+  ],
+  [
+   "Alors la Bible dit encore dans 2 Corinthiens, dans un Corinthiens, 14 lui tout à l'heure, ce rocher, c'est Christ. Jésus-Christ est Dieu.",
+   "Alors la Bible dit encore dans 2 Corinthiens 14, que ce rocher, c’est Christ. Jésus‑Christ est Dieu."
+  ]
+ ],
+ "texte_final": "C'est pourquoi il a dit la même expression : le Dieu de paix. Jésus l'affirme indirectement. Il dit ceci : qui est Dieu, sinon l'Éternel, et qui est le rocher, sinon notre Dieu ? Amen. Allons le glorifier, gloire à Dieu. Et qui est ce rocher, sinon le rocher même, c’est‑à‑dire Dieu ? Amen. Alors la Bible dit encore dans 2 Corinthiens 14, que ce rocher, c’est Christ. Jésus‑Christ est Dieu.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 6,
+    "justification": "1re phrase : « C'est pourquoi il a dit la même expression : le Dieu de paix. » (13 mots)"
+   },
+   "clarté": {
+    "note": 9,
+    "justification": "7 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 4 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "4 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "31 s, 2.3 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 22 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.8,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
