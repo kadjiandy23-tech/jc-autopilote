@@ -5,11 +5,6 @@
   "message": "Extrait « Qu'est-ce qui attaque tes finances ? » écarté (durée 14 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-27T13:35:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 31 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-27T13:35:57+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SE PREPARER POUR LA NOUVELLE ANNEE ? » écarté par la relecture : Le texte contient plusieurs fautes de transcription et, surtout, il fait la promotion d’un produit («kit de la traversée», «plateforme dédiée», «réserve ton kaba kaba»), ce qui contrevient à la charte qui interdit toute forme de promotion commerciale ou de collecte d’argent."
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T07:01:44+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-28T07:02:18+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
