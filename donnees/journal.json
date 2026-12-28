@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-27T04:12:13+00:00",
-  "niveau": "info",
-  "message": "Extrait « OÙ COMMENCE TA RELATION AVEC DIEU ? » écarté : phrase 4 commence par un mot faible"
- },
- {
-  "t": "2026-12-27T04:12:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 22 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T04:12:30+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PAS LIMITER DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-27T04:12:44+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 30 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-27T04:12:44+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-27T04:12:45+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×30 (4 s)"
- },
- {
-  "t": "2026-12-27T04:13:31+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-27T04:42:24+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-27T04:43:49+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-27T04:43:50+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-27T04:43:51+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-27T04:43:52+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
- },
- {
-  "t": "2026-12-27T04:43:53+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
- },
- {
   "t": "2026-12-27T04:43:54+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
@@ -1498,5 +1433,70 @@
   "t": "2026-12-28T00:40:47+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
+ },
+ {
+  "t": "2026-12-28T00:42:08+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-28T00:42:14+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-28T00:42:16+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-28T00:42:22+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook téléchargée : BRILLANTE, MAIS TOUT LE MONDE LA QUITTE (1 min)"
+ },
+ {
+  "t": "2026-12-28T00:42:39+00:00",
+  "niveau": "info",
+  "message": "Prédication transcrite : BRILLANTE, MAIS TOUT LE MONDE LA QUITTE"
+ },
+ {
+  "t": "2026-12-28T00:42:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TES MAUVAISES HABITUDES DÉTRUISENT TON *TRAVAIL* ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-28T00:42:53+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI ÇA NE RESTE PAS DANS TA MAIN ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:43:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT NE PLUS TOUT ABANDONNER ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
+ },
+ {
+  "t": "2026-12-28T00:43:08+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TON TRAVAIL NE PORTE PAS DE FRUIT ? » écarté : phrase 1 commence par un mot faible"
+ },
+ {
+  "t": "2026-12-28T00:43:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU N'AVANCES PAS ? » écarté (durée 20 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:43:23+00:00",
+  "niveau": "info",
+  "message": "Extrait « Où cours-tu sans vision ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:44:00+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT SE PRÉPARER POUR SA SAISON ? » écarté (durée 18 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-28T00:44:10+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0102 « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » (27 s, 0 corrections écartées)"
  }
 ]

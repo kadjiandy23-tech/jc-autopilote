@@ -1,0 +1,114 @@
+{
+ "id": "JC-AUTO-0102",
+ "format": "extrait_avatar",
+ "titre": "QU'EST-CE QUI T'EMPÊCHE D'AVANCER ?",
+ "source": "sources_externes/auto/fb_2213261025966872.mp4",
+ "source_id": "fb_2213261025966872",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   3314.96,
+   3323.2
+  ],
+  [
+   2626.45,
+   2629.73
+  ],
+  [
+   2592.69,
+   2598.81
+  ],
+  [
+   2612.27,
+   2616.89
+  ],
+  [
+   2688.97,
+   2691.81
+  ],
+  [
+   2720.37,
+   2722.75
+  ]
+ ],
+ "texte_ouverture": "Le *passé* bloque ta destinée",
+ "mots": "donnees/transcriptions/fb_2213261025966872.json",
+ "ambiance": "solennel",
+ "legende": "Jésus te libère des blessures du passé pour avancer. 🕊️",
+ "commentaire": "Quels regrets du passé t'empêchent de saisir ce que Jésus a préparé pour toi aujourd'hui ? Prends un moment pour confier ton histoire à Christ. Abonne-toi pour plus de partages.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "Toi tu seras chère d'État",
+   "Toi tu seras chef d'État"
+  ],
+  [
+   "Mais la prophétie ne dédie pas",
+   "Mais la prophétie ne prédit pas"
+  ],
+  [
+   "destiné",
+   "destinée"
+  ],
+  [
+   "Pour Car le Saint-Esprit Est celui qui localise",
+   "Car le Saint-Esprit est celui qui localise."
+  ]
+ ],
+ "texte_final": "Tu sais, qu'est-ce qui a fait que le serviteur inutile dans les serviteurs à qui Jésus a remis les talents a été disqualifié? l'orientation De tes regards Determine là où tu vas Donc Très souvent la prophétie dira Toi tu seras chef d'État Mais la prophétie ne prédit pas Qu'est-ce qui t'empêche De le devenir pas Parce que le plus souvent Dieu veut que ton attention Se focalise sur ta destinée Et l'endroit Où Jésus t'attendait Pour t'utiliser Car le Saint-Esprit est celui qui localise.",
+ "etiquettes": {
+  "theme": "famille",
+  "legende": "mini-histoire",
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Tu sais, qu'est-ce qui a fait que le serviteur inutile dans les serviteurs à qui Jésus a r » (23 mots)"
+   },
+   "clarté": {
+    "note": 7,
+    "justification": "2 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 10,
+    "justification": "Jésus/Christ cité 2 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 3,
+    "justification": "0 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "27 s, 3.1 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 7 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "thème « famille » : ×0.6 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.4,
+  "faiblesses": [
+   "Première phrase longue (23 mots) : l'idée arrive tard.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

@@ -13999,5 +13999,42 @@
   },
   "statut_le": "2026-12-28T00:25:27+00:00",
   "erreur_montage": "nudité détectée vers 2 s (MALE_GENITALIA_EXPOSED 0.48) : vidéo écartée"
+ },
+ {
+  "id": "JC-AUTO-0102",
+  "titre": "QU'EST-CE QUI T'EMPÊCHE D'AVANCER ?",
+  "statut": "fiche",
+  "legende": "Jésus te libère des blessures du passé pour avancer. 🕊️",
+  "commentaire": "Quels regrets du passé t'empêchent de saisir ce que Jésus a préparé pour toi aujourd'hui ? Prends un moment pour confier ton histoire à Christ. Abonne-toi pour plus de partages.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+  "source_id": "fb_2213261025966872",
+  "etiquettes": {
+   "theme": "famille",
+   "legende": "mini-histoire",
+   "duree": "courte (30-45 s)",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 2592.7,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.4,
+   "notes": {
+    "accroche": 8,
+    "clarté": 7,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 10,
+    "partageabilité": 3,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "Première phrase longue (23 mots) : l'idée arrive tard.",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-28T00:44:10+00:00"
  }
 ]
