@@ -182,6 +182,10 @@ def main(path):
             continue
         for j, c in enumerate(coupes(p, lignes[k], starts[k], ends[k])):
             cuts.append((c, k, j))
+    if not any(p.get("fin") for p in plans):  # carte de fin muette (sans « abonne-toi » dit à voix haute)
+        cuts.append((total, len(plans) - 1, -1))
+        total += float(script.get("fin_s", 1.6))
+        ends[-1] = total
     cuts.sort()
 
     print("2/4 audio (voix + nappe sombre + effets)…", flush=True)

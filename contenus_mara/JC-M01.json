@@ -1,7 +1,7 @@
 {
  "id": "JC-M01",
  "titre": "Ton attente n'est pas un retard",
- "voix_fichier": "voix/JC-M01_lent.wav",
+ "voix_fichier": "voix/JC-M01.wav",
  "legende": "Ton palais arrive 🙏",
  "hashtags": [
   "#jeunechretien",
@@ -17,27 +17,38 @@
  },
  "plans": [
   {
-   "voix": "Si ta vie n'avance pas, ce n'est peut-être pas un retard. C'est une préparation.",
+   "voix": "Quand tu fais tout ce qu'il faut et que rien ne change, écoute bien ceci.",
    "images": [
-    "images/JC-M01/00_bloque.webp",
-    "images/JC-M01/01_graine.webp"
+    "images/JC-M01/00_bloque.webp"
    ],
    "jaune": [
-    "retard",
-    "préparation"
+    "rien",
+    "change"
    ]
   },
   {
-   "voix": "Joseph a attendu treize ans.",
+   "voix": "Dieu ne t'a pas oublié. Il est en train de te préparer.",
    "images": [
-    "images/JC-M01/02_joseph_attend.webp"
+    "images/JC-M01/01_graine.webp"
    ],
-   "chiffre": "13 ANS",
-   "chiffre_mot": "treize",
+   "jaune": [
+    "oublié",
+    "préparer"
+   ],
    "impact": true
   },
   {
-   "voix": "Vendu par ses frères. Accusé injustement. Oublié en prison.",
+   "voix": "Joseph avait reçu un rêve de Dieu.",
+   "images": [
+    "images/JC-M01/02_joseph_attend.webp"
+   ],
+   "jaune": [
+    "rêve",
+    "dieu"
+   ]
+  },
+  {
+   "voix": "Et pourtant, ses propres frères l'ont vendu. On l'a accusé à tort. On l'a oublié en prison.",
    "images": [
     "images/JC-M01/03_vendu.webp",
     "images/JC-M01/04_accuse.webp",
@@ -45,48 +56,34 @@
    ],
    "jaune": [
     "vendu",
-    "accusé",
+    "tort",
     "oublié"
    ]
   },
   {
-   "voix": "Mais il a fait trois choses.",
+   "voix": "Treize ans. Treize longues années sans voir le rêve arriver.",
    "images": [
     "images/JC-M01/06_releve.webp"
    ],
-   "chiffre": "3 CHOSES",
-   "chiffre_mot": "trois",
+   "chiffre": "13 ANS",
+   "chiffre_mot": "treize",
    "montee": true
   },
   {
-   "voix": "Il est resté fidèle dans les petites choses.",
+   "voix": "Mais dans le noir, Joseph est resté fidèle. Il a prié. Il a continué à servir.",
    "images": [
-    "images/JC-M01/07_fidele.webp"
-   ],
-   "jaune": [
-    "fidèle"
-   ]
-  },
-  {
-   "voix": "Il n'a pas laissé l'injustice le rendre amer.",
-   "images": [
-    "images/JC-M01/08_pas_amer.webp"
-   ],
-   "jaune": [
-    "amer"
-   ]
-  },
-  {
-   "voix": "Et il a continué à servir les autres.",
-   "images": [
+    "images/JC-M01/08_pas_amer.webp",
+    "images/JC-M01/07_fidele.webp",
     "images/JC-M01/09_servir.webp"
    ],
    "jaune": [
+    "fidèle",
+    "prié",
     "servir"
    ]
   },
   {
-   "voix": "Et en une seule journée, Dieu l'a fait passer de la prison au palais.",
+   "voix": "Et un seul jour a suffi pour que Dieu le fasse passer de la prison au palais.",
    "images": [
     "images/JC-M01/10_porte_ouverte.webp",
     "images/JC-M01/11_palais.webp"
@@ -97,19 +94,25 @@
    "impact": true
   },
   {
-   "voix": "Jésus marche avec toi dans ton attente. Ne lâche rien.",
+   "voix": "Ce que tu traverses aujourd'hui n'est pas la fin de ton histoire.",
    "images": [
-    "images/JC-M01/12_jesus_marche.webp",
     "images/JC-M01/13_debout.webp"
    ],
    "jaune": [
-    "jésus",
-    "rien"
+    "fin"
    ]
   },
   {
-   "voix": "Abonne-toi à Jeune Chrétien.",
-   "fin": true
+   "voix": "Jésus est avec toi dans l'attente. Ne lâche rien. Ton jour arrive.",
+   "images": [
+    "images/JC-M01/12_jesus_marche.webp"
+   ],
+   "jaune": [
+    "jésus",
+    "rien",
+    "jour"
+   ],
+   "impact": true
   }
  ],
  "theme": "Quand ta vie n'avance pas"
