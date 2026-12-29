@@ -1,0 +1,20 @@
+{
+ "personnage": "the same young African man, early twenties, short black hair, light beard, grey t-shirt",
+ "scenes": [
+  {"nom": "00_annee", "image": "a young man standing alone on a hill at night looking at a giant glowing '2027' in the starry sky, back view, city lights below", "mouvement": "slow camera push in, stars twinkle, the glowing numbers pulse softly, wind moves his clothes", "perso": true},
+  {"nom": "01_argent", "image": "close-up of a worn leather wallet with a few banknotes and a lucky four-leaf clover on a wooden table", "mouvement": "banknotes slide slightly, the clover trembles, slow orbit camera"},
+  {"nom": "02_habitudes", "image": "a young man stuck in a glowing circular loop path drawn on the floor, walking in circles in a dark room", "mouvement": "he walks along the circle, the glowing path pulses, camera slowly rises", "perso": true},
+  {"nom": "03_lundi", "image": "a wall calendar with every Monday circled in red marker and crossed out, a young man sitting on a couch behind it looking guilty", "mouvement": "calendar pages flutter gently, he sighs and rubs his face, slow push in", "perso": true},
+  {"nom": "04_telephone", "image": "a young man in bed at sunrise scrolling his smartphone, a closed Bible on the nightstand, warm golden light through the window", "mouvement": "he scrolls his phone slowly, blinks, sunlight flickers, slow camera push in", "perso": true},
+  {"nom": "05_aveu", "image": "a young man sitting on the edge of his bed with a humble half smile, hand on his chest, soft morning light", "mouvement": "he nods slowly with a gentle smile, light dust floats, slow push in", "perso": true},
+  {"nom": "06_decision", "image": "a young man standing at a crossroads with two glowing paths at dawn, one dark and one bright", "mouvement": "he takes a decisive step onto the bright path, sunrise light grows, camera follows", "perso": true},
+  {"nom": "07_ecrire", "image": "a young man at a desk at night writing on a sheet of paper with a pen, a warm lamp lighting the page", "mouvement": "his hand writes on the paper, lamp light flickers softly, slow push in", "perso": true},
+  {"nom": "08_chaines", "image": "heavy iron chains breaking apart in slow motion with golden light bursting through the cracks, dark background", "mouvement": "the chains snap and fall apart, sparks of golden light fly, slow motion"},
+  {"nom": "09_construire", "image": "a young man smiling and laying bricks to build a small house at golden hour, hopeful mood", "mouvement": "he places a brick and smiles, warm sunlight, camera slowly orbits", "perso": true},
+  {"nom": "10_croix", "image": "a wooden cross on a hill at sunrise with powerful rays of light, clouds glowing, peaceful and majestic", "mouvement": "sun rays move across the clouds, light grows stronger, slow camera push toward the cross"},
+  {"nom": "11_aide", "image": "a strong hand of light reaching down from the sky and pulling up a young man's hand from the dark", "mouvement": "the glowing hand grips and pulls him up, light spreads, slow motion", "perso": true},
+  {"nom": "12_moisson", "image": "a vast golden wheat field at sunset ready for harvest, warm glowing light, peaceful", "mouvement": "wheat sways in the wind, sun glows, slow aerial camera glide"},
+  {"nom": "13_retiens", "image": "a young man walking confidently toward a bright sunrise on a road, calendar pages flying away behind him", "mouvement": "he walks forward with confidence, calendar pages blow away in the wind, camera tracks behind him", "perso": true},
+  {"nom": "14_fin", "image": "two young friends smiling looking at a smartphone together, sharing something inspiring, warm cozy light", "mouvement": "they smile and one points at the phone, gentle laughter, slow push in", "perso": true}
+ ]
+}
