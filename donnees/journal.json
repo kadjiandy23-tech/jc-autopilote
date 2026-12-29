@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-29T00:50:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VOIS TON PÈRE ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:50:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MA VIE EST-ELLE BLOQUÉE ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:50:01+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 1/3 fiches créées — il faut de nouvelles prédications."
  },
@@ -18,6 +8,11 @@
   "t": "2026-12-29T00:50:01+00:00",
   "niveau": "info",
   "message": "Cerveau : 1 fiche(s) en 31 min · IA : gemini-flash-lite-latest ×44 (3 s), openai/gpt-oss-120b ×7 (1 s), openai/gpt-oss-20b ×4 (1 s), gemini-flash-latest ×3 (53 s), qwen/qwen3.8-27b ×3 (1 s)"
+ },
+ {
+  "t": "2026-12-29T00:50:01+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT TU VOIS TON PÈRE ? » écarté (durée 26 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-29T00:51:26+00:00",
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T16:28:08+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0112 « Pourquoi la paix de Christ? » (30 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-29T16:31:14+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0113 « Pourquoi partager même quand on est petit? » (32 s, 0 corrections écartées)"
  }
 ]
