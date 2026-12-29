@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T03:35:19+00:00",
-  "niveau": "info",
-  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
- },
- {
   "t": "2026-12-29T03:35:23+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI CETTE FORCE DÉTRUIT TON TRAVAIL ? » écarté (durée 16 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T21:06:26+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T21:07:28+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
