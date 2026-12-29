@@ -7,16 +7,16 @@
  "stock": {
   "creneaux_restants": 1,
   "programmees": 1,
-  "pretes": 8,
-  "en_montage": 3,
+  "pretes": 9,
+  "en_montage": 2,
   "conformes": 1,
   "besoin": 9
  },
  "prochaine": {
-  "id": "JC-AUTO-0055",
-  "titre": "Pourquoi ne peux‑tu pas servir Jésus ?",
+  "id": "JC-AUTO-0111",
+  "titre": "COMMENT RECONNAÎTRE L'HONNEUR DANS SON COUPLE ?",
   "creneau": "2026-12-29T18:00:00+00:00"
  },
  "derniere_reparation": "2026-12-29T04:13:46+00:00",
- "maj": "2026-12-29T16:31:24+00:00"
+ "maj": "2026-12-29T16:33:33+00:00"
 }
