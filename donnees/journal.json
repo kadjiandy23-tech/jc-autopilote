@@ -1498,5 +1498,10 @@
   "t": "2026-12-29T04:48:28+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 205 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-29T06:34:15+00:00",
+  "niveau": "info",
+  "message": "TikTok + stories : JC-AUTO-0104 « Pourquoi honorer ses parents? » programmé à 12:00 (14/20 ce mois)"
  }
 ]
