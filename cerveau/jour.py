@@ -1,0 +1,97 @@
+"""Publication autonome de la grille du jour (nouvelle DA du 29/12/2026), appelée chaque minute par publication.py.
+
+contenus_jour/<AAAA-MM-JJ>/plan.json (écrit par editorial.py) contient 4 publications :
+  - texte / photo_admin : à l'heure dite, envoi au scénario Make (même webhook que les Reels) avec "type": "photo" ;
+    Make publie la photo sur la Page Facebook et sur Instagram. Activé seulement si config["make_photos"] est vrai
+    (le scénario Make doit d'abord savoir traiter "type": "photo").
+  - video_mara : dès que la vidéo est montée (videos_mara/<id>/<id>.mp4), elle entre dans file.json au créneau du
+    plan ; publication.py l'envoie ensuite à Make comme tous les Reels.
+Un plan n'est publié que si son statut est « valide » ou « auto ». L'état des envois est dans donnees/jour_envois.json.
+"""
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import requests
+
+import etat
+
+ROOT = Path(__file__).resolve().parent.parent
+BRUT = "https://raw.githubusercontent.com/kadjiandy23-tech/jc-autopilote/main/"
+
+
+def _plan(jour):
+    p = ROOT / "contenus_jour" / jour.isoformat() / "plan.json"
+    import json
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def _texte(pub):
+    tags = pub.get("hashtags") or []
+    return (pub.get("legende", "").strip() + "\n\n" + " ".join(tags if isinstance(tags, list) else [tags])).strip()
+
+
+def _video_dans_la_file(plan, pub, cfg):
+    vid = pub["id"]
+    mp4 = ROOT / "videos_mara" / vid / f"{vid}.mp4"
+    file = etat.lire("file.json", [])
+    if any(i["id"] == vid for i in file) or not mp4.exists():
+        return False
+    h, m = map(int, pub["heure"].split(":"))
+    creneau = datetime.fromisoformat(plan["date"]).replace(hour=h, minute=m, tzinfo=etat.maintenant().tzinfo)
+    tags = pub.get("hashtags") or []
+    file.append({"id": vid, "titre": pub.get("titre") or vid, "statut": "programmee", "creneau": creneau.isoformat(),
+                 "legende": pub.get("legende", ""), "hashtags": " ".join(tags) if isinstance(tags, list) else tags,
+                 "video_url": pub.get("video_url") or BRUT + f"videos_mara/{vid}/{vid}.mp4",
+                 "commentaire": pub.get("commentaire") or "Qu'est-ce qui t'a le plus parlé ? 🙏",
+                 "format": "mara", "nouvelle_da": True, "prevision": 99})
+    etat.ecrire("file.json", file)
+    etat.journal(f"Nouvelle DA : vidéo {vid} prête, programmée à {pub['heure']} le {plan['date']}")
+    return True
+
+
+def _envoyer_photo(pub, plan, cfg):
+    url = pub.get("image_url") or BRUT + f"contenus_jour/{plan['date']}/{pub['fichier']}"
+    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
+        "type": "photo", "id": f"{plan['date']}_{pub['heure']}", "image_url": url, "legende": _texte(pub),
+        "facebook": True, "instagram": bool(cfg.get("plateformes", {}).get("instagram", True)),
+        "commentaire": pub.get("commentaire") or ""})
+    if r.status_code >= 300:
+        raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
+
+
+def publier(cfg):
+    """Renvoie True si quelque chose a changé (à enregistrer)."""
+    now = etat.maintenant()
+    change = False
+    envois = etat.lire("jour_envois.json", {})
+    for jour in (now.date(), now.date() + timedelta(days=1)):
+        plan = _plan(jour)
+        if not plan or plan.get("statut") not in ("valide", "auto"):
+            continue
+        for pub in plan["publications"]:
+            if pub["format"] == "video_mara":
+                change |= _video_dans_la_file(plan, pub, cfg)
+                continue
+            if jour != now.date() or not cfg.get("make_photos") or pub.get("prive"):
+                continue
+            cle = f"{plan['date']} {pub['heure']}"
+            if envois.get(cle, {}).get("etat") == "envoye":
+                continue
+            h, m = map(int, pub["heure"].split(":"))
+            moment = now.replace(hour=h, minute=m, second=0, microsecond=0)
+            if not moment <= now < moment + timedelta(minutes=90):
+                continue
+            essais = envois.get(cle, {}).get("essais", 0)
+            if essais >= 3:
+                continue
+            try:
+                _envoyer_photo(pub, plan, cfg)
+                envois[cle] = {"etat": "envoye", "le": now.isoformat(timespec="seconds")}
+                etat.journal(f"Nouvelle DA : {pub['format']} de {pub['heure']} envoyé à Make (Facebook + Instagram)")
+            except Exception as e:
+                envois[cle] = {"etat": "echec", "essais": essais + 1, "erreur": str(e)[:200]}
+                etat.journal(f"Nouvelle DA : envoi {pub['format']} {pub['heure']} impossible ({str(e)[:150]})",
+                             "erreur" if essais >= 2 else "alerte")
+            etat.ecrire("jour_envois.json", envois)
+            change = True
+    return change

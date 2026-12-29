@@ -146,7 +146,7 @@ def synchroniser(message=None):
     return etat.enregistrer(message)
 
 
-AGENDA = [("analyse.yml", "23:30"), ("production.yml", "00:05"), ("production.yml", "07:00"), ("production.yml", "13:30")]  # heures UTC = Abidjan
+AGENDA = [("analyse.yml", "23:30")]  # 29/12/2026 : production d'extraits Sanogo arrêtée (nouvelle DA)  # heures UTC = Abidjan
 
 
 def lancer_workflow(fichier):
@@ -184,6 +184,12 @@ def orchestrer():
 
 def publier_dus(cfg):
     """Attribue les créneaux du jour aux vidéos prêtes, puis envoie à Make celles dont l'heure est arrivée."""
+    try:  # nouvelle DA (29/12/2026) : cartes, photo et vidéo MARA du plan du jour
+        import jour
+        if jour.publier(cfg):
+            synchroniser("Grille du jour")
+    except Exception as e:
+        etat.journal(f"Grille du jour : erreur ({str(e)[:200]})", "erreur")
     file = etat.lire("file.json", [])
     avant = json.dumps(file, sort_keys=True)
     attribuer_creneaux(file, cfg)

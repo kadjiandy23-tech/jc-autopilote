@@ -164,6 +164,10 @@ def controle(p):
     for k in ("texte_matin", "texte_apres_midi"):
         if not 200 <= len(p[k]["legende"]) <= 700:
             pb.append(f"{k} : légende de {len(p[k]['legende'])} caractères")
+    if "*" in tout:
+        pb.append("astérisques interdits (pas de gras)")
+    if not 200 <= len(p["photo"].get("legende", "")) <= 650:
+        pb.append(f"photo : légende de {len(p['photo'].get('legende', ''))} caractères")
     if p["texte_matin"]["surtitre"] == p["texte_apres_midi"]["surtitre"]:
         pb.append("les deux cartes ont la même accroche")
     return pb
@@ -208,7 +212,16 @@ def video(p, jour):
 
 
 def main():
-    jour = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today() + dt.timedelta(days=1)
+    if len(sys.argv) > 2 and sys.argv[1] == "--controle":  # utilisé par la tâche Claude du soir avant d'enregistrer
+        pb = controle(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")))
+        print("\n".join(pb) if pb else "OK")
+        raise SystemExit(1 if pb else 0)
+    if len(sys.argv) > 1 and sys.argv[1] == "--veille":
+        (ROOT / "donnees" / "veille_titres.json").write_text(json.dumps(
+            {"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "titres": veille()},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+        return
+    jour = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1] else dt.date.today() + dt.timedelta(days=1)
     dossier = ROOT / "contenus_jour" / jour.isoformat()
     if (dossier / "plan.json").exists():
         print("déjà préparé :", jour)
@@ -218,7 +231,15 @@ def main():
     hist = historique()
     print(len(titres), "titres d'actualité")
     p, pb = None, ["pas encore demandé"]
-    for essai in range(4):
+    redac = dossier / "redaction.json"
+    if redac.exists():  # rédigé par Claude (tâche cloud du soir) : prioritaire sur les IA gratuites
+        try:
+            p = json.loads(redac.read_text(encoding="utf-8"))
+            pb = controle(p)
+            print("rédaction Claude :", pb or "OK")
+        except Exception as e:
+            p, pb = None, [f"rédaction illisible : {e}"]
+    for essai in range(0 if not pb else 4):
         try:
             corr = f"\n\nCorrige ces problèmes de la version précédente : {pb}" if p else ""
             if not p or any(not x.startswith("vidéo") for x in pb):
@@ -235,20 +256,20 @@ def main():
         raise SystemExit(f"Contenus du {jour} refusés par les contrôles : {pb}")
     utilises = {h.get("decor") for h in hist[-len(DECORS) + 1:]}
     decor = next((d for d in DECORS[jour.toordinal() % len(DECORS):] + DECORS if d not in utilises), DECORS[0])
-    p["photo"]["decor"] = decor
+    p["photo"]["decor"] = p["photo"].get("decor") or decor
     for k in ("texte_matin", "texte_apres_midi", "photo", "video"):  # 5 hashtags maximum (charte)
         p[k]["hashtags"] = ([h for h in p[k].get("hashtags", []) if h.lower() != "#jeunechretien"])[:4]
         p[k]["hashtags"].insert(0, "#jeunechretien")
     cartes(p, dossier, jour)
     vid = video(p, jour)
-    plan = {"date": jour.isoformat(), "statut": "a_valider", "veille": titres[:15], "publications": [
+    plan = {"date": jour.isoformat(), "statut": "auto", "veille": titres[:15], "publications": [
         {"heure": "09:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_01_question_publication.png",
          "legende": p["texte_matin"]["legende"], "hashtags": p["texte_matin"]["hashtags"]},
         {"heure": "12:00", "format": "photo_admin", "brief": p["photo"], "etiquette_ia": True,
          "legende": p["photo"]["legende"], "hashtags": p["photo"]["hashtags"]},
         {"heure": "15:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_02_question_publication.png",
          "legende": p["texte_apres_midi"]["legende"], "hashtags": p["texte_apres_midi"]["hashtags"]},
-        {"heure": "18:00", "format": "video_mara", "id": vid, "legende": p["video"]["legende"],
+        {"heure": "18:00", "format": "video_mara", "id": vid, "titre": p["video"]["titre"], "legende": p["video"]["legende"],
          "hashtags": p["video"]["hashtags"]}]}
     (dossier / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     hist.append({"date": jour.isoformat(), "sujet_video": p["video"]["sujet"], "decor": decor,

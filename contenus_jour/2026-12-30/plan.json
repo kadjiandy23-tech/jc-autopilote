@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-30",
+ "statut": "auto",
+ "source": "rédigé par Claude (session du 29/12)",
+ "publications": [
+  {
+   "heure": "09:00",
+   "format": "texte",
+   "fichier": "DA-1230_01_question_publication.png",
+   "legende": "On est à deux jours de la fin de l'année, et beaucoup font leur bilan en comptant seulement ce qui a raté 😔\n\nLe projet qui n'a pas abouti. L'argent qui n'a pas suffi. La prière qui semble sans réponse.\n\nMais regarde bien : tu es encore là. Tu as traversé des jours où tu pensais lâcher. Ce n'est pas de la chance, c'est la fidélité de Jésus.\n\nAvant de demander plus pour 2027, prends cinq minutes pour lui dire merci pour 2026.\n\nPour quoi tu lui dis merci aujourd'hui ? 🙏",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#gratitude",
+    "#bilan2026"
+   ]
+  },
+  {
+   "heure": "12:00",
+   "format": "photo_admin",
+   "prive": true,
+   "note": "photo et légende dans le dépôt privé jc-studio"
+  },
+  {
+   "heure": "15:00",
+   "format": "texte",
+   "fichier": "DA-1230_02_question_publication.png",
+   "legende": "Pose-toi vraiment la question 👀\n\nPeut-être ce soir où tu as pleuré seul. Peut-être cette décision que tu regrettes encore. Peut-être ce moment où tu as tenu bon alors que personne ne le savait.\n\nJésus ne relit pas ton année comme un juge qui cherche tes fautes. Il la relit comme celui qui était là, à chaque page, même quand tu ne le sentais pas.\n\nIl ne te demande pas une année parfaite. Il te demande ton cœur.\n\nC'est quel moment, pour toi ? ✍️",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#foi",
+    "#finannee"
+   ]
+  },
+  {
+   "heure": "18:00",
+   "format": "video_mara",
+   "id": "JC-M02",
+   "titre": "Sortir de la dépression quand on est chrétien",
+   "legende": "La 3e clé 🙏",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#depression",
+    "#foi",
+    "#espoir"
+   ]
+  }
+ ]
+}

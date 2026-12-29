@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-31",
+ "statut": "auto",
+ "source": "rédigé par Claude (session du 29/12)",
+ "publications": [
+  {
+   "heure": "09:00",
+   "format": "texte",
+   "fichier": "DA-1231_01_question_publication.png",
+   "legende": "Ce soir, beaucoup vont aller à la veillée. C'est beau. Mais on peut traverser minuit à l'église et rester exactement le même.\n\nLe vrai passage, c'est quand tu laisses Jésus entrer dans ce que tu caches : la colère que tu gardes, l'habitude que personne ne connaît, la peur qui t'empêche d'avancer.\n\nIl ne vient pas te condamner. Il vient te libérer.\n\nAvant minuit, dis-lui une chose vraie. Une seule. 🙏",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#nouvelan",
+    "#veillee"
+   ]
+  },
+  {
+   "heure": "12:00",
+   "format": "photo_admin",
+   "prive": true,
+   "note": "photo et légende dans le dépôt privé jc-studio"
+  },
+  {
+   "heure": "15:00",
+   "format": "texte",
+   "fichier": "DA-1231_02_question_publication.png",
+   "legende": "Sois honnête avec toi-même 👀\n\nQu'est-ce que tu ne veux plus emporter en 2027 ?\n\nUne habitude qui te vole tes matins. Une relation qui te tire vers le bas. Une peur qui décide à ta place.\n\nTu n'as pas besoin d'avoir tout réglé pour venir à Jésus. Viens comme tu es, et laisse-le faire le reste.\n\nÉcris en commentaire UNE chose que tu laisses ce soir. ✍️",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#2027",
+    "#foi"
+   ]
+  },
+  {
+   "heure": "18:00",
+   "format": "video_mara",
+   "id": "JC-M03",
+   "titre": "Pourquoi 2027 risque de ressembler à 2026",
+   "legende": "Ce soir, tu décides ✍️",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#nouvelan",
+    "#2027",
+    "#foi"
+   ]
+  }
+ ]
+}
