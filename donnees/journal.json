@@ -1,8 +1,8 @@
 [
  {
   "t": "2026-12-28T01:29:59+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/1 fiches créées — il faut de nouvelles prédications."
+  "niveau": "info",
+  "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×25 (2 s), openai/gpt-oss-120b ×6 (1 s), openai/gpt-oss-20b ×4 (0 s), qwen/qwen3.8-27b ×2 (1 s)"
  },
  {
   "t": "2026-12-28T01:30:32+00:00",
