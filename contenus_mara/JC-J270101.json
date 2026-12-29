@@ -1,0 +1,143 @@
+{
+ "id": "JC-J270101",
+ "titre": "Persévérer pour Jésus",
+ "voix_fichier": "voix/JC-J270101.wav",
+ "legende": "Persévère ! 💪",
+ "hashtags": [
+  "#jeunechretien",
+  "#persévérance",
+  "#Jésus"
+ ],
+ "theme": "Exhortation sur la persévérance dans l’action",
+ "titre_ecran": "PERSÉVÉRER POUR JÉSUS",
+ "miniature": {
+  "image": "images/JC-J270101/00.webp",
+  "haut": "PERSÉVÉRER",
+  "bas": "pour Jésus"
+ },
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "niveau": 0.08,
+  "baisse": 0.7,
+  "debut": 60
+ },
+ "plans": [
+  {
+   "voix": "Qu’est‑ce qui se passe quand la Côte d’Ivoire soutient des soldats à Haïti ?",
+   "images": [
+    "images/JC-J270101/00.webp"
+   ],
+   "jaune": [
+    "soutient"
+   ]
+  },
+  {
+   "voix": "La foi ne se contente pas de parler, elle agit, même à des milliers de kilomètres.",
+   "images": [
+    "images/JC-J270101/01.webp"
+   ],
+   "jaune": [
+    "agit"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Tu vois les soldats, les familles, les cris, et tu te demandes si c’est utile.",
+   "images": [
+    "images/JC-J270101/02.webp"
+   ],
+   "jaune": []
+  },
+  {
+   "voix": "On te dit que c’est juste un geste, qu’on ne peut rien changer.",
+   "images": [
+    "images/JC-J270101/03.webp"
+   ],
+   "jaune": [
+    "geste"
+   ]
+  },
+  {
+   "voix": "Tu donnes de l’argent en secret, tu organises des repas, tu crées des liens.",
+   "images": [
+    "images/JC-J270101/04.webp"
+   ],
+   "jaune": [
+    "secret"
+   ]
+  },
+  {
+   "voix": "Mais la vérité est que chaque petite action construit la paix, pas l’ignorance.",
+   "images": [
+    "images/JC-J270101/05.webp"
+   ],
+   "jaune": [
+    "paix"
+   ]
+  },
+  {
+   "voix": "Commence par t’engager dans ton quartier, aide les voisins à réparer leurs maisons.",
+   "images": [
+    "images/JC-J270101/06.webp"
+   ],
+   "jaune": [
+    "quartier"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Ensuite, soutiens les associations locales qui livrent de la nourriture aux enfants.",
+   "images": [
+    "images/JC-J270101/07.webp"
+   ],
+   "jaune": [
+    "associations"
+   ]
+  },
+  {
+   "voix": "Enfin, partage tes ressources, tes talents, tes prières pour les soldats d’Haïti.",
+   "images": [
+    "images/JC-J270101/08.webp"
+   ],
+   "jaune": [
+    "partage"
+   ]
+  },
+  {
+   "voix": "Jésus, il a donné sa vie pour que nous puissions agir avec amour.",
+   "images": [
+    "images/JC-J270101/09.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  },
+  {
+   "voix": "La Bible dit : \"Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.\"",
+   "images": [
+    "images/JC-J270101/10.webp"
+   ],
+   "jaune": [],
+   "impact": true
+  },
+  {
+   "voix": "Chaque geste compte, chaque cœur touché est une victoire pour la foi.",
+   "images": [
+    "images/JC-J270101/11.webp"
+   ],
+   "jaune": [
+    "geste"
+   ]
+  },
+  {
+   "voix": "Aujourd’hui, décide de faire un petit acte de bonté, et laisse la paix grandir.",
+   "images": [
+    "images/JC-J270101/12.webp"
+   ],
+   "jaune": [
+    "Aujourd’hui"
+   ]
+  }
+ ]
+}
