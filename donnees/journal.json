@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:20:43+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour pK2lGTr-W2Y (45 min écoulées) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-29T14:20:44+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T23:01:06+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:02:09+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
