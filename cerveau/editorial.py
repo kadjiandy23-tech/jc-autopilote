@@ -1,0 +1,239 @@
+"""Cerveau éditorial de la nouvelle DA (décidée le 29/12/2026) : tourne chaque matin dans GitHub Actions, PC éteint.
+
+Pour le jour J+1, il prépare les 4 publications de la grille :
+  09 h  texte 1 (carte fond blanc, accroche tout en haut : « Savais-tu ? », « Écoute ça »…)
+  12 h  photo de l'admin (brief : décor différent à chaque fois, légende à la 1re personne)
+  15 h  texte 2 (actualité / atmosphère du moment ; citation exacte de Sanogo au plus 2 fois par semaine : pas ici)
+  18 h  vidéo style MARA (texte de la voix + scènes) -> voix.yml, images.yml puis montage_mara.yml s'enchaînent seuls
+
+Rien n'est publié ici : tout part dans contenus_jour/<date>/plan.json avec le statut « a_valider ».
+
+Usage : python cerveau/editorial.py [AAAA-MM-JJ]
+"""
+import datetime as dt
+import json
+import re
+import sys
+import unicodedata
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "cerveau"))
+sys.path.insert(0, str(ROOT / "montage"))
+import llm  # noqa: E402
+
+HIST = ROOT / "donnees" / "editorial.json"
+VERSETS = json.loads((ROOT / "moteur" / "versets_verifies.json").read_text(encoding="utf-8"))
+
+ACCROCHES = ["Savais-tu ?", "Écoute ça", "Sois honnête", "Arrête de faire ça", "Petit rappel", "Question du jour",
+             "Lis ça deux fois", "Dis-moi la vérité", "Personne ne te le dit", "À garder pour toi", "Vérité du jour",
+             "Pense à ça ce soir"]
+DECORS = ["terrasse de café à Cocody, fin d'après-midi", "bord de la lagune Ébrié au coucher du soleil",
+          "rue animée du Plateau, immeubles derrière", "marché coloré d'Adjamé, en arrière-plan flou",
+          "petite chambre simple, lumière de fenêtre le matin", "toit-terrasse d'immeuble, vue sur Abidjan",
+          "plage de Grand-Bassam, ciel nuageux", "salle de sport de quartier, après l'entraînement",
+          "bureau en open space, ordinateur portable", "bibliothèque universitaire, livres derrière",
+          "arrêt de gbaka, lumière du matin", "jardin public avec palmiers", "cuisine d'appartement, tasse de café",
+          "parking devant une église de quartier, sans foule", "pont HKB au loin, soirée"]
+CATEGORIES = {0: "actualité", 1: "vécu caché des chrétiens", 2: "actualité", 3: "histoire biblique racontée pour aujourd'hui",
+              4: "actualité", 5: "vécu caché des chrétiens", 6: "histoire biblique racontée pour aujourd'hui"}
+INTERDITS = ["abonne", "délivrance", "miracle", "prophétie", "prophetie", "sorcellerie", "envoûtement", "garanti"]
+STYLE_IMAGES = ("peinture à l'huile sombre et cinématographique, clair-obscur, lumière chaude dorée, tons bruns et ambrés, "
+                "personnage : jeune homme noir ivoirien d'environ 25 ans, cheveux courts bouclés, barbe légère, t-shirt "
+                "brun foncé, pantalon cargo ; décors d'Abidjan quand la scène est d'aujourd'hui ; aucun texte dans l'image")
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s.lower())
+    return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in s if not unicodedata.combining(c))).split()
+
+
+def veille():
+    """Titres d'actualité récents (Google News, flux RSS public, sans clé)."""
+    titres = []
+    for q in ["Côte d'Ivoire", "Abidjan jeunes", "gospel Côte d'Ivoire", "chrétiens Afrique", "tendance réseaux sociaux Côte d'Ivoire"]:
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:3d") + "&hl=fr&gl=CI&ceid=CI:fr")
+        try:
+            xml = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read()
+            for it in ET.fromstring(xml).iter("item"):
+                t = (it.findtext("title") or "").strip()
+                if t and t not in titres:
+                    titres.append(t)
+                if len(titres) >= 60:
+                    break
+        except Exception as e:  # la veille ne doit jamais bloquer la production
+            print("veille", q, ":", str(e)[:120])
+    return titres[:60]
+
+
+def historique():
+    return json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []
+
+
+def regles():
+    v = "\n".join(f"- {k} : « {x['texte']} »" for k, x in VERSETS.items())
+    return f"""Tu es le directeur éditorial de la page Facebook « Jeune Chrétien » (Côte d'Ivoire, jeunes chrétiens 18-35 ans).
+Règles OBLIGATOIRES :
+- 100 % original, en français naturel et conversationnel (comme on parle à Abidjan, sans argot excessif), aucun mot anglais.
+- Jésus au centre de chaque message, explicitement nommé.
+- Aucune promesse de délivrance, de miracle, de prophétie ou de richesse. Pas de politique partisane.
+- N'invente JAMAIS un événement, un chiffre ou une citation. Si tu parles d'actualité, appuie-toi uniquement sur les titres
+  fournis ou sur des moments connus du calendrier (fêtes, rentrée, examens, fin de mois…), sans détail inventé.
+- Versets : uniquement ceux-ci, mot pour mot (Louis Segond 1910), ou aucun verset :
+{v}
+- Jamais « abonne-toi », jamais d'appât à l'engagement (« tape amen », « partage sinon… »). Une vraie question est permise.
+- Ne commence jamais une phrase courte par « Tu… » en début de vidéo ; pas d'exclamation d'un seul mot.
+Réponds UNIQUEMENT en JSON valide."""
+
+
+def demande(jour, titres, hist):
+    recents = hist[-14:]
+    deja = json.dumps([{k: h.get(k) for k in ("date", "sujet_video", "accroches", "decor", "themes")} for h in recents],
+                      ensure_ascii=False)
+    cat = CATEGORIES[jour.weekday()]
+    acc_libres = [a for a in ACCROCHES if all(a not in h.get("accroches", []) for h in recents[-3:])]
+    return f"""Date de publication : {jour:%A %d %B %Y} (Côte d'Ivoire).
+Titres d'actualité des 3 derniers jours (à utiliser seulement s'ils sont pertinents et sans rien inventer) :
+{chr(10).join('- ' + t for t in titres) or '- (aucun titre récupéré : utilise le calendrier et l’atmosphère de saison)'}
+
+Déjà publié ces 14 derniers jours (NE RIEN répéter : ni sujet, ni angle, ni accroche, ni formule) :
+{deja}
+
+Prépare les 4 publications de ce jour, toutes sur des thèmes DIFFÉRENTS entre elles :
+1. "texte_matin" : carte texte. Au moins un des deux textes réagit à l'actualité ou à l'atmosphère du moment.
+2. "photo" : publication photo de l'administrateur (un jeune chrétien d'Abidjan). Légende à la PREMIÈRE PERSONNE (« je »),
+   sincère, sur son regard de croyant sur la vie ou l'actualité ; aucun fait inventé sur sa vie (pas de « hier j'ai… »).
+3. "texte_apres_midi" : carte texte, autre thème.
+4. "video" : script de vidéo courte style « exhortation » (60 à 70 s, 150 à 190 mots, 12 à 14 lignes), catégorie : {cat}.
+   Structure : question à suspense -> affirmation forte -> développement concret -> Jésus au centre -> vraie conclusion
+   (pas de fin abrupte). Chaque ligne = une scène avec sa propre image.
+
+Accroches possibles pour le haut des cartes (en choisir 2 DIFFÉRENTES, de préférence parmi : {', '.join(acc_libres)}).
+
+Format JSON exact :
+{{"texte_matin": {{"surtitre": "...", "texte": "phrase forte, 12 à 30 mots", "sous_titre": "phrase courte en italique, 6 à 14 mots",
+   "legende": "300 à 600 caractères, naturelle, aérée, 1 ou 2 emojis, finit par une vraie question", "hashtags": ["#jeunechretien", "..."], "theme": "..."}},
+ "texte_apres_midi": {{même format}},
+ "photo": {{"message": "idée en une phrase", "legende": "300 à 500 caractères, 1re personne", "hashtags": [...], "attitude": "pose et expression sur la photo", "tenue": "tenue jeune et simple", "theme": "..."}},
+ "video": {{"sujet": "...", "titre": "...", "titre_ecran": "3 à 5 mots en majuscules", "legende": "max 30 caractères + 1 emoji",
+   "hashtags": [...], "miniature": {{"haut": "2 à 4 mots MAJUSCULES", "bas": "4 à 7 mots"}},
+   "lignes": [{{"voix": "...", "scene": "description visuelle précise de l'image, en français", "jaune": ["1 ou 2 mots exacts de la ligne"]}}]}}}}"""
+
+
+def controle(p):
+    """Contrôles automatiques de la charte. Renvoie la liste des problèmes (vide = OK)."""
+    pb = []
+    tout = json.dumps(p, ensure_ascii=False).lower()
+    pb += [f"mot interdit : {m}" for m in INTERDITS if m in tout]
+    lignes = p["video"]["lignes"]
+    mots = sum(len(x["voix"].split()) for x in lignes)
+    if not 11 <= len(lignes) <= 15 or not 130 <= mots <= 210:
+        pb.append(f"vidéo : {len(lignes)} lignes, {mots} mots")
+    if "jésus" not in " ".join(x["voix"].lower() for x in lignes):
+        pb.append("vidéo : Jésus n'est pas nommé")
+    if re.match(r"tu\b", lignes[0]["voix"].strip().lower()) and len(lignes[0]["voix"].split()) < 8:
+        pb.append("vidéo : commence par une phrase courte en « Tu »")
+    for x in lignes:  # tout verset cité doit être mot pour mot dans la liste vérifiée
+        if re.search(r"la bible (dit|déclare)|écrit\s*:", x["voix"].lower()):
+            n = " ".join(norm(x["voix"]))
+            if not any(" ".join(norm(v["texte"]))[:60] in n for v in VERSETS.values()):
+                pb.append(f"verset non vérifié : {x['voix'][:80]}")
+    for k in ("texte_matin", "texte_apres_midi"):
+        if not 200 <= len(p[k]["legende"]) <= 700:
+            pb.append(f"{k} : légende de {len(p[k]['legende'])} caractères")
+    if p["texte_matin"]["surtitre"] == p["texte_apres_midi"]["surtitre"]:
+        pb.append("les deux cartes ont la même accroche")
+    return pb
+
+
+def cartes(p, dossier, jour):
+    from cartes import main as dessiner  # montage/cartes.py
+    lot = {"id": f"J{jour:%y%m%d}", "theme": "blanc", "accent": "#c8101e", "cartes": []}
+    for k in ("texte_matin", "texte_apres_midi"):
+        c = p[k]
+        lot["cartes"].append({"type": "question", "surtitre": c["surtitre"], "texte": c["texte"], "sous_titre": c["sous_titre"],
+                              "formats": ["publication"], "legende": c["legende"], "hashtags": c["hashtags"]})
+    f = dossier / "cartes.json"
+    f.write_text(json.dumps(lot, ensure_ascii=False, indent=1), encoding="utf-8")
+    dessiner(f, dossier)
+
+
+def video(p, jour):
+    v = p["video"]
+    vid = f"JC-J{jour:%y%m%d}"
+    (ROOT / "voix" / f"texte_{vid}.txt").write_text("\n".join(x["voix"].strip() for x in v["lignes"]) + "\n", encoding="utf-8")
+    scenes = {"style": STYLE_IMAGES, "largeur": 720, "hauteur": 1280,
+              "scenes": [{"nom": f"{i:02d}", "image": x["scene"], "graine": 11 + i} for i, x in enumerate(v["lignes"])]}
+    (ROOT / "images" / f"scenes_{vid}.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1), encoding="utf-8")
+    plans = []
+    for i, x in enumerate(v["lignes"]):
+        pl = {"voix": x["voix"].strip(), "images": [f"images/{vid}/{i:02d}.webp"],
+              "jaune": [j for j in x.get("jaune", []) if j.lower() in x["voix"].lower()][:2]}
+        if i in (1, len(v["lignes"]) // 2, len(v["lignes"]) - 3):
+            pl["impact"] = True
+        plans.append(pl)
+    musique = json.loads((ROOT / "donnees" / "config.json").read_text(encoding="utf-8")).get("musique_mara") or {
+        "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+        "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)", "niveau": 0.08, "baisse": 0.7}
+    musique = dict(musique, debut=[20, 45, 60, 80][jour.toordinal() % 4])
+    fiche = {"id": vid, "titre": v["titre"], "voix_fichier": f"voix/{vid}.wav", "legende": v["legende"],
+             "hashtags": v["hashtags"], "theme": v["sujet"], "titre_ecran": v["titre_ecran"],
+             "miniature": {"image": f"images/{vid}/00.webp", "haut": v["miniature"]["haut"], "bas": v["miniature"]["bas"]},
+             "musique": musique, "plans": plans}
+    (ROOT / "contenus_mara" / f"{vid}.json").write_text(json.dumps(fiche, ensure_ascii=False, indent=1), encoding="utf-8")
+    return vid
+
+
+def main():
+    jour = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today() + dt.timedelta(days=1)
+    dossier = ROOT / "contenus_jour" / jour.isoformat()
+    if (dossier / "plan.json").exists():
+        print("déjà préparé :", jour)
+        return
+    dossier.mkdir(parents=True, exist_ok=True)
+    titres = veille()
+    hist = historique()
+    print(len(titres), "titres d'actualité")
+    p, pb = None, ["pas encore demandé"]
+    for essai in range(4):
+        try:
+            p = llm.lire_json(llm.demander(regles(), demande(jour, titres, hist) + (
+                f"\n\nCorrige ces problèmes de la version précédente : {pb}" if p else ""), json_attendu=True))
+            pb = controle(p)
+        except Exception as e:
+            pb = [f"réponse illisible : {str(e)[:150]}"]
+        print("essai", essai + 1, ":", pb or "OK")
+        if not pb:
+            break
+    if pb:
+        raise SystemExit(f"Contenus du {jour} refusés par les contrôles : {pb}")
+    utilises = {h.get("decor") for h in hist[-len(DECORS) + 1:]}
+    decor = next((d for d in DECORS[jour.toordinal() % len(DECORS):] + DECORS if d not in utilises), DECORS[0])
+    p["photo"]["decor"] = decor
+    for k in ("texte_matin", "texte_apres_midi", "photo", "video"):  # 5 hashtags maximum (charte)
+        p[k]["hashtags"] = ([h for h in p[k].get("hashtags", []) if h.lower() != "#jeunechretien"])[:4]
+        p[k]["hashtags"].insert(0, "#jeunechretien")
+    cartes(p, dossier, jour)
+    vid = video(p, jour)
+    plan = {"date": jour.isoformat(), "statut": "a_valider", "veille": titres[:15], "publications": [
+        {"heure": "09:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_01_question_publication.png",
+         "legende": p["texte_matin"]["legende"], "hashtags": p["texte_matin"]["hashtags"]},
+        {"heure": "12:00", "format": "photo_admin", "brief": p["photo"], "etiquette_ia": True,
+         "legende": p["photo"]["legende"], "hashtags": p["photo"]["hashtags"]},
+        {"heure": "15:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_02_question_publication.png",
+         "legende": p["texte_apres_midi"]["legende"], "hashtags": p["texte_apres_midi"]["hashtags"]},
+        {"heure": "18:00", "format": "video_mara", "id": vid, "legende": p["video"]["legende"],
+         "hashtags": p["video"]["hashtags"]}]}
+    (dossier / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    hist.append({"date": jour.isoformat(), "sujet_video": p["video"]["sujet"], "decor": decor,
+                 "accroches": [p["texte_matin"]["surtitre"], p["texte_apres_midi"]["surtitre"]],
+                 "themes": [p[k]["theme"] for k in ("texte_matin", "photo", "texte_apres_midi")]})
+    HIST.write_text(json.dumps(hist[-60:], ensure_ascii=False, indent=1), encoding="utf-8")
+    print("OK", jour, vid)
+    # la voix est lancée par le workflow APRÈS l'enregistrement (sinon voix.yml ne verrait pas le texte)
+
+if __name__ == "__main__":
+    main()

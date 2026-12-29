@@ -56,7 +56,9 @@ def mots_mal_prononces(attendu, entendu, min_len=6):
 
 def check(script):
     """Contrôles automatiques de la charte (CHARTE_CONTENUS.md). Lève CharteError au premier problème."""
-    verses = json.loads((ROOT / "studio" / "versets_verifies.json").read_text(encoding="utf-8"))
+    vf = ROOT / "studio" / "versets_verifies.json"
+    vf = vf if vf.exists() else ROOT / "moteur" / "versets_verifies.json"
+    verses = json.loads(vf.read_text(encoding="utf-8"))
     engine = kinetic.SCENES if script.get("moteur") == "dynamique" else render.SCENES
     for s in script["scenes"]:
         if s["type"] not in engine:
