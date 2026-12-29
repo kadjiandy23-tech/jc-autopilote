@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-28T18:16:37+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-28T18:17:43+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (9 vidéo(s) en stock)"
- },
- {
-  "t": "2026-12-28T23:08:29+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 340 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
- },
- {
-  "t": "2026-12-28T23:08:37+00:00",
-  "niveau": "info",
-  "message": "Metricool : 53 Reels Facebook, 16 Reels Instagram, 3 vidéos de Sanogo nouvelles (dont 1 clips), 340 publications de 4 pages concurrentes, notre page : 21162 abonnés"
- },
- {
-  "t": "2026-12-28T23:29:41+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
-  "t": "2026-12-28T23:29:47+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
-  "t": "2026-12-28T23:29:51+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
- },
- {
-  "t": "2026-12-28T23:29:58+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook téléchargée : CE REGRET QUI TE VOLE TA JOIE (1 min)"
- },
- {
   "t": "2026-12-28T23:30:20+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
@@ -1498,5 +1458,45 @@
   "t": "2026-12-29T07:00:29+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : production.yml lancé (07:00)"
+ },
+ {
+  "t": "2026-12-29T07:02:47+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
+ },
+ {
+  "t": "2026-12-29T07:02:50+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
+ },
+ {
+  "t": "2026-12-29T07:02:53+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
+ },
+ {
+  "t": "2026-12-29T07:02:53+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : Marathon de prières | Orateur : Apôtre Mohammed SANOGO | Mar"
+ },
+ {
+  "t": "2026-12-29T07:02:54+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 7 types de coeurs avec lesquels Dieu réalise de très grandes"
+ },
+ {
+  "t": "2026-12-29T07:02:55+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 7 types de coeurs avec lesquels Dieu réalise de très grandes"
+ },
+ {
+  "t": "2026-12-29T07:02:55+00:00",
+  "niveau": "info",
+  "message": "Émission Facebook ignorée (durée 0 s) : 3 RÉALITÉS À HONORER POUR SORTIR DE LA CONFUSION (PARTIE 2) "
+ },
+ {
+  "t": "2026-12-29T07:02:56+00:00",
+  "niveau": "info",
+  "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
  }
 ]
