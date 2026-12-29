@@ -1,11 +1,6 @@
 [
  {
   "t": "2026-12-29T00:50:01+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI MA VIE EST-ELLE BLOQUÉE ? » écarté (durée 16 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:50:01+00:00",
   "niveau": "alerte",
   "message": "Stock insuffisant : 1/3 fiches créées — il faut de nouvelles prédications."
  },
