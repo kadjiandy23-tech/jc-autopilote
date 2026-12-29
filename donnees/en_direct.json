@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 2,
-  "programmees": 2,
+  "creneaux_restants": 1,
+  "programmees": 1,
   "pretes": 8,
   "en_montage": 0,
-  "conformes": 1,
-  "besoin": 10
+  "conformes": 0,
+  "besoin": 9
  },
  "prochaine": {
-  "id": "JC-AUTO-0110",
-  "titre": "ARRÊTE DE DOUTER!",
-  "creneau": "2026-12-29T15:00:00+00:00"
+  "id": "JC-AUTO-0055",
+  "titre": "Pourquoi ne peux‑tu pas servir Jésus ?",
+  "creneau": "2026-12-29T18:00:00+00:00"
  },
  "derniere_reparation": "2026-12-29T04:13:46+00:00",
- "maj": "2026-12-29T14:58:34+00:00"
+ "maj": "2026-12-29T15:00:14+00:00"
 }
