@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-28T23:30:20+00:00",
-  "niveau": "info",
-  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
- },
- {
   "t": "2026-12-28T23:30:38+00:00",
   "niveau": "info",
   "message": "Prédication transcrite : CE REGRET QUI TE VOLE TA JOIE"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T07:02:56+00:00",
   "niveau": "info",
   "message": "Aucune nouvelle prédication à transcrire aujourd’hui (on continue avec celles déjà en réserve)."
+ },
+ {
+  "t": "2026-12-29T07:03:39+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
