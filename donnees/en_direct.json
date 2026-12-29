@@ -10,8 +10,8 @@
    "fichier": "production.yml",
    "depuis": "2026-12-29T04:13:47Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52447067380",
-   "etape": "Préparation",
-   "n": 4,
+   "etape": "Recherche de nouvelles prédications",
+   "n": 6,
    "total": 13,
    "etapes": [
     {
@@ -44,23 +44,23 @@
     },
     {
      "nom": "IA open source locale (secours sans limite)",
-     "etat": "in_progress",
-     "resultat": null,
+     "etat": "completed",
+     "resultat": "success",
      "debut": "2026-12-29T04:14:32Z",
-     "fin": null
+     "fin": "2026-12-29T04:15:28Z"
     },
     {
      "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
-     "etat": "pending",
-     "resultat": null,
-     "debut": null,
-     "fin": null
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-29T04:15:28Z",
+     "fin": "2026-12-29T04:15:29Z"
     },
     {
      "nom": "Recherche de nouvelles prédications",
-     "etat": "pending",
+     "etat": "in_progress",
      "resultat": null,
-     "debut": null,
+     "debut": "2026-12-29T04:15:29Z",
      "fin": null
     },
     {
@@ -106,7 +106,7 @@
      "fin": null
     }
    ],
-   "etape_depuis": "2026-12-29T04:14:32Z"
+   "etape_depuis": "2026-12-29T04:15:29Z"
   }
  ],
  "stock": {
@@ -123,5 +123,5 @@
   "creneau": "2026-12-29T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-29T04:13:46+00:00",
- "maj": "2026-12-29T04:14:50+00:00"
+ "maj": "2026-12-29T04:15:54+00:00"
 }
