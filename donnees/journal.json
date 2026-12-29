@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-28T17:50:08+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour fb_2700655970363574 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-28T17:51:20+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT LIBÉRER TON TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T04:25:38+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0110 « ARRÊTE DE DOUTER! » monté (33 s) et mis en ligne"
+ },
+ {
+  "t": "2026-12-29T04:26:15+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0110 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 15:00"
  }
 ]
