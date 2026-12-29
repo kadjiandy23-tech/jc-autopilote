@@ -1,0 +1,161 @@
+{
+ "id": "JC-M03",
+ "titre": "Pourquoi 2027 risque de ressembler à 2026",
+ "voix_fichier": "voix/JC-M03.wav",
+ "legende": "Ce soir, tu décides ✍️",
+ "hashtags": [
+  "#jeunechretien",
+  "#jesus",
+  "#nouvelan",
+  "#2027",
+  "#foi"
+ ],
+ "miniature": {
+  "image": "images/JC-M03/00_nouvel_an.webp",
+  "haut": "2027 = 2026 ?",
+  "bas": "sauf si tu fais ça ce soir"
+ },
+ "theme": "2027 commence ce soir",
+ "titre_ecran": "2027 COMMENCE CE SOIR",
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "debut": 60,
+  "niveau": 0.08,
+  "baisse": 0.7
+ },
+ "plans": [
+  {
+   "voix": "Pourquoi ton année 2027 risque de ressembler à 2026 ? La raison va te surprendre.",
+   "images": [
+    "images/JC-M03/00_nouvel_an.webp",
+    "images/JC-M03/01_portefeuille.webp"
+   ],
+   "jaune": [
+    "2027",
+    "2026"
+   ]
+  },
+  {
+   "voix": "Ce n'est pas ton salaire. Ce n'est pas la chance.",
+   "images": [
+    "images/JC-M03/01_portefeuille.webp"
+   ],
+   "jaune": [
+    "salaire",
+    "chance"
+   ]
+  },
+  {
+   "voix": "Ce sont tes habitudes.",
+   "images": [
+    "images/JC-M03/02_telephone_nuit.webp"
+   ],
+   "jaune": [
+    "habitudes"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Combien de fois cette année as-tu dit : je commence lundi ?",
+   "images": [
+    "images/JC-M03/03_calendrier.webp"
+   ],
+   "jaune": [
+    "lundi"
+   ]
+  },
+  {
+   "voix": "Et combien de matins ton téléphone est passé avant ta prière ?",
+   "images": [
+    "images/JC-M03/04_bible_poussiere.webp"
+   ],
+   "jaune": [
+    "téléphone",
+    "prière"
+   ]
+  },
+  {
+   "voix": "Le premier janvier ne change rien tout seul. Ce qui change tout, c'est le jour où tu décides.",
+   "images": [
+    "images/JC-M03/05_miroir.webp"
+   ],
+   "jaune": [
+    "décides"
+   ],
+   "montee": true
+  },
+  {
+   "voix": "Alors ce soir, prends une feuille. Écris trois choses que tu laisses en 2026.",
+   "images": [
+    "images/JC-M03/06_ecrit.webp"
+   ],
+   "jaune": [
+    "trois"
+   ],
+   "chiffre": "3 CHOSES"
+  },
+  {
+   "voix": "Une habitude qui te freine. Une relation qui te tire vers le bas. Et une peur.",
+   "images": [
+    "images/JC-M03/07_sac_pierres.webp"
+   ],
+   "jaune": [
+    "habitude",
+    "relation",
+    "peur"
+   ]
+  },
+  {
+   "voix": "Puis écris une seule chose que tu veux construire avec Dieu.",
+   "images": [
+    "images/JC-M03/08_brique.webp"
+   ],
+   "jaune": [
+    "construire"
+   ]
+  },
+  {
+   "voix": "Jésus n'est pas venu te donner une résolution de plus. Il est venu te donner une vie nouvelle.",
+   "images": [
+    "images/JC-M03/09_jesus_epaule.webp"
+   ],
+   "jaune": [
+    "Jésus",
+    "vie nouvelle"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "La Bible dit : ne nous lassons pas de faire le bien ; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+   "images": [
+    "images/JC-M03/10_bible_matin.webp"
+   ],
+   "jaune": [
+    "moissonnerons"
+   ],
+   "montee": true
+  },
+  {
+   "voix": "Ce n'est pas le calendrier qui va changer ta vie. C'est toi, avec Jésus.",
+   "images": [
+    "images/JC-M03/05_miroir.webp"
+   ],
+   "jaune": [
+    "calendrier",
+    "Jésus"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Ton année 2027 commence ce soir. Avec lui.",
+   "images": [
+    "images/JC-M03/11_marche_2027.webp"
+   ],
+   "jaune": [
+    "2027",
+    "lui"
+   ]
+  }
+ ]
+}
