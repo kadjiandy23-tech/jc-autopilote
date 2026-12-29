@@ -81,12 +81,13 @@
    "montee": true
   },
   {
-   "voix": "Première clé : arrête de faire semblant devant Dieu.",
+   "voix": "Première clé : arrête de faire semblant devant Dieu. Dis-lui la vérité. Il connaît déjà tes larmes.",
    "images": [
     "images/JC-M02/08_masque.webp"
    ],
    "jaune": [
-    "semblant"
+    "semblant",
+    "larmes"
    ],
    "chiffre": "CLÉ 1",
    "chiffre_mot": "première"
@@ -103,13 +104,13 @@
    "chiffre_mot": "deuxième"
   },
   {
-   "voix": "Parle à quelqu'un, et n'aie pas honte de te faire aider.",
+   "voix": "Parle à quelqu'un de confiance, et n'aie pas honte de te faire aider.",
    "images": [
     "images/JC-M02/09_parler.webp"
    ],
    "jaune": [
-    "honte",
-    "aider"
+    "confiance",
+    "honte"
    ]
   },
   {
@@ -126,15 +127,36 @@
    "impact": true
   },
   {
-   "voix": "Il te relève, un jour après l'autre. Tiens bon.",
+   "voix": "Jésus n'a jamais rejeté ceux qui pleurent. Il s'approche, il écoute, et il relève.",
+   "images": [
+    "images/JC-M02/12_jesus_assis.webp"
+   ],
+   "jaune": [
+    "jamais",
+    "relève"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Ta douleur est réelle. Mais elle n'aura pas le dernier mot.",
    "images": [
     "images/JC-M02/11_releve.webp"
    ],
    "jaune": [
-    "relève",
-    "bon"
+    "réelle",
+    "dernier"
    ],
    "montee": true
+  },
+  {
+   "voix": "Alors aujourd'hui, ne reste pas seul. Parle à Dieu, parle à quelqu'un. Et tiens bon.",
+   "images": [
+    "images/JC-M02/13_matin.webp"
+   ],
+   "jaune": [
+    "seul",
+    "tiens"
+   ]
   }
  ]
 }

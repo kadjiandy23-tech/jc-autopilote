@@ -29,8 +29,30 @@ from render import FPS, H, W, clamp, ease_out, ease_out_back, font  # noqa: E402
 
 JAUNE = (255, 212, 0)
 SR = build.SR
-SUB_Y = 1180
+SUB_Y = 1330  # bas de l'écran, juste au-dessus de la zone réservée aux boutons Facebook/TikTok
 MARGE = 1.16
+
+
+def logo_transparent(width):
+    """Logo sans fond blanc (demande du 29/12) : lettres blanches, rouge éclairci pour ressortir sur les images
+    sombres, ombre douce derrière pour rester lisible sur n'importe quel fond."""
+    lg = load_logo(THEMES["sombre"], width)
+    a = np.asarray(lg).astype(np.float32)
+    rouge = (a[..., 0] - a[..., 1]) > 60
+    a[..., 0] = np.where(rouge, np.minimum(255, a[..., 0] * 1.15 + 20), a[..., 0])
+    a[..., 1] = np.where(rouge, a[..., 1] + 25, a[..., 1])
+    a[..., 2] = np.where(rouge, a[..., 2] + 30, a[..., 2])
+    lg = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+    m = 24
+    out = Image.new("RGBA", (lg.width + 2 * m, lg.height + 2 * m), (0, 0, 0, 0))
+    sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    sh.putalpha(Image.new("L", out.size, 0))
+    alpha = Image.new("L", out.size, 0)
+    alpha.paste(lg.getchannel("A"), (m, m))
+    sh.putalpha(alpha.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.85)))
+    out.alpha_composite(sh)
+    out.alpha_composite(lg, (m, m))
+    return out
 
 
 def preparer(path):
@@ -80,19 +102,25 @@ def ombre(d, xy, txt, f, fill, r=4):
 def sous_titre(frame, chunk, t, jaunes):
     d = ImageDraw.Draw(frame)
     toks = [w["w"].strip().upper() for w in chunk]
-    size = 64
+    size = 78
     while True:
         f = font("black", size)
         sp = f.getlength(" ")
         larg = [f.getlength(x) for x in toks]
-        if sum(larg) + sp * (len(toks) - 1) <= W - 200 or size <= 40:
+        if sum(larg) + sp * (len(toks) - 1) <= W - 160 or size <= 48:
             break
         size -= 4
     x = W / 2 - (sum(larg) + sp * (len(toks) - 1)) / 2
-    for w, tok, lw in zip(chunk, toks, larg):
-        if True:  # la phrase entière s'affiche d'un coup (plus lisible)
+    actif = max((i for i, w in enumerate(chunk) if w["s"] - 0.05 <= t), default=0)
+    pop = ease_out_back(clamp((t - chunk[0]["s"] + 0.05) / 0.18))
+    y = SUB_Y + (1 - pop) * 30
+    for i, (w, tok, lw) in enumerate(zip(chunk, toks, larg)):
+        if i == actif:  # le mot prononcé est surligné en rouge Jeune Chrétien (sous-titres dynamiques)
+            d.rounded_rectangle((x - 12, y - 6, x + lw + 12, y + size * 1.12), radius=14, fill=(200, 16, 30))
+            ombre(d, (x, y), tok, f, (255, 255, 255))
+        else:
             col = JAUNE if nrm(w["w"]) in jaunes else (255, 255, 255)
-            ombre(d, (x, SUB_Y), tok, f, col)
+            ombre(d, (x, y), tok, f, col)
         x += lw + sp
 
 
@@ -222,6 +250,9 @@ def main(path):
         cuts.append((total, len(plans) - 1, -1))
         total += float(script.get("fin_s", 1.6))
         ends[-1] = total
+    elif not any(p.get("fin") for p in plans):  # fin moins brusque : la musique continue ~2,5 s sur la dernière image
+        total += float(script.get("outro_s", 2.5))
+        ends[-1] = total
     cuts.sort()
 
     print("2/4 audio (voix + nappe sombre + effets)…", flush=True)
@@ -282,7 +313,11 @@ def main(path):
             chiffres_t[k] = tc
             poser(hk, tc - 0.03, 0.75)
     duck = 1 - 0.75 * env
-    mixed = voice * 1.6 + (nappe * 0.10 + grave * 0.08 + pouls * 0.06) * duck + sfx * 0.45
+    fondu = np.ones(n, dtype=np.float32)
+    k2 = int(2.0 * SR)
+    fondu[-k2:] = np.linspace(1, 0, k2)
+    duck = duck * fondu  # la musique s'éteint doucement à la fin
+    mixed = voice * 2.2 + (nappe * 0.09 + grave * 0.07 + pouls * 0.05) * duck + sfx * 0.38
     raw = work / "mix.wav"
     with wave.open(str(raw), "wb") as w:
         w.setnchannels(1)
@@ -291,7 +326,7 @@ def main(path):
         w.writeframes((np.clip(mixed, -1, 1) * 32767).astype(np.int16).tobytes())
     audio = work / "audio.m4a"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
-                    "loudnorm=I=-12:TP=-1.5:LRA=9,"
+                    "loudnorm=I=-10:TP=-1.0:LRA=8,"
                     "alimiter=limit=0.95", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(audio)],
                    check=True)
 
@@ -300,13 +335,11 @@ def main(path):
     for k, p in enumerate(plans):
         for j, im in enumerate(p.get("images", [])):
             imgs[(k, j)] = preparer(im)
-    lg = load_logo(THEMES["clair"], 170)
-    logo = Image.new("RGBA", (lg.width + 36, lg.height + 22), (0, 0, 0, 0))
-    ImageDraw.Draw(logo).rounded_rectangle((0, 0, logo.width - 1, logo.height - 1), radius=20, fill=(255, 255, 255, 200))
-    logo.paste(lg, (18, 11), lg)
+    logo = logo_transparent(190)
+    logo_grand = logo_transparent(520)
     fin_img = end_card(load_logo(THEMES["clair"], 640))
     jaunes = [{nrm(x) for x in p.get("jaune", [])} for p in plans]
-    subs = [chunks(ws, max_words=5, max_chars=30) for ws in lignes]
+    subs = [chunks(ws, max_words=4, max_chars=24) for ws in lignes]
     gr = grains()
 
     print(f"4/4 montage ({total:.1f} s)…", flush=True)
@@ -329,7 +362,7 @@ def main(path):
     if intro:
         titre_src = preparer(script["miniature"]["image"]) if script.get("miniature") else imgs[seq[0]]
         noir = Image.new("RGB", (W, H), (0, 0, 0))
-        noir.paste(logo, (W // 2 - logo.width // 2, H // 2 - logo.height // 2), logo)
+        noir.paste(logo_grand, (W // 2 - logo_grand.width // 2, H // 2 - logo_grand.height // 2), logo_grand)
     for fi in range(int(total * FPS)):
         t = fi / FPS
         if intro and t < t_noir + gap:
@@ -362,14 +395,14 @@ def main(path):
                 accroche(frame, plans[0]["voix"], jaunes[0])
             else:
                 cur = [s for s in subs[k] if s and s[0]["s"] - 0.05 <= t]
-                if script.get("sous_titres") and cur and not (k in chiffres_t and 0 <= t - chiffres_t[k] <= 1.6):
+                if script.get("sous_titres", True) and cur and not (k in chiffres_t and 0 <= t - chiffres_t[k] <= 1.6):
                     sous_titre(frame, cur[-1], t, jaunes[k])  # MARA n'en met pas : optionnel
                 if k in chiffres_t:
                     chiffre(frame, plans[k]["chiffre"], t - chiffres_t[k])
             if k > 0 and script.get("bandeau") and script.get("theme"):
                 bandeau(frame, script["theme"])
-            if script.get("logo_coin"):
-                frame.paste(logo, (56, 66), logo)
+            if script.get("logo_coin", True):
+                frame.paste(logo, (40, 50), logo)
         ff.stdin.write(frame.tobytes())
         if fi % (FPS * 10) == 0:
             print(f"   {t:.0f} s", flush=True)
