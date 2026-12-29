@@ -10,24 +10,118 @@
    "fichier": "production.yml",
    "depuis": "2026-12-29T00:05:26Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52413855791",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
+   "etape": "Préparation",
+   "n": 4,
+   "total": 13,
+   "etapes": [
+    {
+     "nom": "Préparation de la machine",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-29T00:17:15Z",
+     "fin": "2026-12-29T00:17:16Z"
+    },
+    {
+     "nom": "Installation des outils",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-29T00:17:16Z",
+     "fin": "2026-12-29T00:17:19Z"
+    },
+    {
+     "nom": "Installation du montage vidéo",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-29T00:17:19Z",
+     "fin": "2026-12-29T00:17:32Z"
+    },
+    {
+     "nom": "Installation de l'IA",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-29T00:17:32Z",
+     "fin": "2026-12-29T00:17:43Z"
+    },
+    {
+     "nom": "IA open source locale (secours sans limite)",
+     "etat": "in_progress",
+     "resultat": null,
+     "debut": "2026-12-29T00:17:43Z",
+     "fin": null
+    },
+    {
+     "nom": "Montage des fiches déjà prêtes (avant tout le reste)",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Recherche de nouvelles prédications",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Choix des meilleurs passages (IA)",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Montage des vidéos",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Bilan algorithme des vidéos",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Signalement d'un problème",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Enregistrement",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Vérification finale",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    }
+   ],
+   "etape_depuis": "2026-12-29T00:17:43Z"
   }
  ],
  "stock": {
   "creneaux_restants": 4,
   "programmees": 4,
-  "pretes": 5,
-  "en_montage": 1,
+  "pretes": 6,
+  "en_montage": 0,
   "conformes": 2,
   "besoin": 12
  },
  "prochaine": {
-  "id": "JC-AUTO-0065",
-  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "id": "JC-AUTO-0106",
+  "titre": "POURQUOI TES PRIÈRES RESTENT BLOQUÉES ?",
   "creneau": "2026-12-29T09:00:00+00:00"
  },
  "derniere_reparation": "2026-12-28T02:01:26+00:00",
- "maj": "2026-12-29T00:13:46+00:00"
+ "maj": "2026-12-29T00:17:55+00:00"
 }
