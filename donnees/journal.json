@@ -5,11 +5,6 @@
   "message": "Extrait « QU'EST-CE QUE DIEU CHERCHE VRAIMENT ? » écarté (durée 22 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-29T14:10:21+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU AU QUOTIDIEN ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-29T14:17:56+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi as‑tu peur? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T22:49:38+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T22:50:41+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
