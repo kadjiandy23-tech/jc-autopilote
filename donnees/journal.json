@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-28T17:51:20+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LIBÉRER TON TRAVAIL ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-28T17:53:26+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi l’obéissance vaut mieux que le sacrifice ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T04:26:15+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0110 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0043 à 15:00"
+ },
+ {
+  "t": "2026-12-29T04:26:17+00:00",
+  "niveau": "info",
+  "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
  }
 ]
