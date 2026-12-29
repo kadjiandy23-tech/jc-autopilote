@@ -33,3 +33,10 @@ jobs:
           git commit -m "Video : ${{ inputs.id }}" || exit 0
           git pull --rebase
           git push
+      - name: Version compressee pour Make (asset de la release "videos")
+        if: success()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          id="${{ inputs.id }}"
+          ffmpeg -v error -y -i "sorties/$id/$id.mp4" -c:v libx264 -crf 27 -preset slow -maxrate 2M -bufsize 4M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "/tmp/${id}_compresse.mp4"
+          gh release upload videos "/tmp/${id}_compresse.mp4" --clobber

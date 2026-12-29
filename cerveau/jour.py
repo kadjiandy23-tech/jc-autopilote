@@ -17,6 +17,7 @@ import etat
 
 ROOT = Path(__file__).resolve().parent.parent
 BRUT = "https://raw.githubusercontent.com/kadjiandy23-tech/jc-autopilote/main/"
+REL = "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/"  # vidéos compressées (montage_mara.yml)
 
 
 def _plan(jour):
@@ -41,7 +42,7 @@ def _video_dans_la_file(plan, pub, cfg):
     tags = pub.get("hashtags") or []
     file.append({"id": vid, "titre": pub.get("titre") or vid, "statut": "programmee", "creneau": creneau.isoformat(),
                  "legende": pub.get("legende", ""), "hashtags": " ".join(tags) if isinstance(tags, list) else tags,
-                 "video_url": pub.get("video_url") or BRUT + f"videos_mara/{vid}/{vid}.mp4",
+                 "video_url": pub.get("video_url") or REL + f"{vid}_compresse.mp4",
                  "commentaire": pub.get("commentaire") or "Qu'est-ce qui t'a le plus parlé ? 🙏",
                  "format": "mara", "nouvelle_da": True, "prevision": 99})
     etat.ecrire("file.json", file)
