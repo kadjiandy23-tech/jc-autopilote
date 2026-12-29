@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté : 15 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
  },
  {
-  "t": "2026-12-28T23:35:14+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL NE REÇOIT RIEN ? » écarté : 12 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-28T23:46:55+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI COURIR APRÈS L'ARGENT ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T12:00:01+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0104 « Pourquoi honorer ses parents? » envoyé à Make pour publication Facebook + Instagram"
+ },
+ {
+  "t": "2026-12-29T13:30:30+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (13:30)"
  }
 ]
