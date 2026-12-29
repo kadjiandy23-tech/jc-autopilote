@@ -5,11 +5,6 @@
   "message": "Extrait « PEUR DE CONNAÎTRE JÉSUS ? » écarté (durée 37 s ou passage déjà utilisé)"
  },
  {
-  "t": "2026-12-29T00:58:43+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? » écarté (durée 26 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-29T00:58:56+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi mon être est sans sens ? » écarté (durée 29 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:02:09+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:03:12+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
