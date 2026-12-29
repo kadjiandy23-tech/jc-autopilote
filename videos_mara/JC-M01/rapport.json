@@ -1,0 +1,18 @@
+{
+ "duree_reelle": 36.47,
+ "taille_mo": 167.8,
+ "loudness_lufs": -11.3,
+ "controles": {
+  "format_1080x1920": true,
+  "piste_audio": true,
+  "duree_ok": true,
+  "decodage_sans_erreur": true,
+  "volume_-14_lufs": false,
+  "accroche_visible_image_0": true
+ },
+ "ok": false,
+ "id": "JC-M01",
+ "titre": "Ton attente n'est pas un retard",
+ "moteur": "mara",
+ "temps_de_rendu_s": 166
+}
