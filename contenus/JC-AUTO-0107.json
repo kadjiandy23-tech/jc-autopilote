@@ -1,0 +1,115 @@
+{
+ "id": "JC-AUTO-0107",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi l'honneur vient de Jésus?",
+ "source": "sources_externes/auto/fb_1103843232675465.mp4",
+ "source_id": "fb_1103843232675465",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   4886.19,
+   4889.23
+  ],
+  [
+   4889.23,
+   4895.08
+  ],
+  [
+   4895.34,
+   4904.1
+  ],
+  [
+   4905.18,
+   4909.92
+  ],
+  [
+   4910.58,
+   4918.01
+  ]
+ ],
+ "texte_ouverture": "Honneur divin",
+ "mots": "donnees/transcriptions/fb_1103843232675465.json",
+ "ambiance": "espoir",
+ "legende": "L'honneur appartient à Jésus, notre modèle. 🙏",
+ "commentaire": "Vous sentez-vous parfois dévalorisé? Jésus vous honore chaque jour. Suivez notre page pour découvrir comment vivre cette vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #honneur",
+ "corrections": [
+  [
+   "comment est -ce que ces ressources montent ?",
+   "Comment ces ressources montent-elles ?"
+  ],
+  [
+   "comment est -ce qu'on ne retrogre de plus ?",
+   "Comment ne pas régresser davantage ?"
+  ],
+  [
+   "en menant le combat de l'honneur, y'a avec moi l'honneur, l'honneur.",
+   "En menant le combat de l'honneur, il y a l'honneur avec moi. L'honneur."
+  ],
+  [
+   "l'honneur, quand tu demandes l'honneur, ton père est amê.",
+   "L'honneur, quand tu le demandes, ton Père est aimant."
+  ],
+  [
+   "ne commence pas par ton père est amê.",
+   "Ne commence pas par \"Ton Père est aimant.\""
+  ],
+  [
+   "l'honneur est un acte composant d'abord vis -à -vis de celui qui est digne.",
+   "L'honneur est un acte qui commence d'abord vis-à-vis de celui qui est digne."
+  ]
+ ],
+ "texte_final": "Comment ne pas régresser davantage ? En menant le combat de l'honneur, il y a l'honneur avec moi. L'honneur. Alors, la Bible dit dans les apocalypses que Dieu est le seul digne de recevoir l'honneur. L'honneur, quand tu le demandes, ton Père est aimant. Ne commence pas par \"Ton Père est aimant.\" L'honneur est un acte qui commence d'abord vis-à-vis de celui qui est digne.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 10,
+    "justification": "1re phrase : « Comment ne pas régresser davantage ? » (6 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 4,
+    "justification": "1 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "3 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "30 s, 2.2 mots/s"
+   },
+   "originalité": {
+    "note": 7,
+    "justification": "ressemblance max avec nos 20 derniers titres : 25 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.3,
+  "faiblesses": [
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
