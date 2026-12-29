@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T01:07:17+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LA LOUANGE BRISE LES PRISONS ? » écarté par la relecture : L'extrait traite directement d'un thème de délivrance (les chaînes brisées, les portes de prison ouvertes, les captifs délivrés), ce qui contrevient aux interdictions explicites de la charte ('passages de délivrance, prophéties ou déclarations... interdits')."
- },
- {
   "t": "2026-12-29T01:07:33+00:00",
   "niveau": "info",
   "message": "Extrait « Où est ton assurance au quotidien ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:14:41+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:15:44+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
