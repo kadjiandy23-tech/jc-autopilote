@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T16:31:16+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 3 fiche(s) en 49 min · IA : openai/gpt-oss-20b ×29 (1 s), openai/gpt-oss-120b ×23 (1 s), gemini-flash-lite-latest ×17 (4 s), qwen/qwen3.8-27b ×1 (0 s)"
- },
- {
   "t": "2026-12-29T16:32:43+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0111 « COMMENT RECONNAÎTRE L'HONNEUR DANS SON COUPLE ? » monté (29 s) et mis en ligne"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T23:41:48+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:42:52+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
