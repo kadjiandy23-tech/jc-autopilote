@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T04:22:26+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 7 min · IA : gemini-flash-lite-latest ×20 (2 s), openai/gpt-oss-120b ×6 (1 s), openai/gpt-oss-20b ×1 (1 s)"
- },
- {
   "t": "2026-12-29T04:25:38+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0110 « ARRÊTE DE DOUTER! » monté (33 s) et mis en ligne"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T21:54:24+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T21:55:26+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
