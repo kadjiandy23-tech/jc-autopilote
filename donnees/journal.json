@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-29T00:49:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:49:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT NE PLUS SUBIR LE DÉCOURAGEMENT ? ! » écarté (durée 12 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:49:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « DIEU EST-IL LIMITÉ PAR TON ARGENT ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T00:49:46+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VALORISES DIEU ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-29T00:50:01+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TU VOIS TON PÈRE ? » écarté (durée 26 s ou passage déjà utilisé)"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-29T16:25:16+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0111 « COMMENT RECONNAÎTRE L'HONNEUR DANS SON COUPLE ? » (29 s, 2 corrections écartées)"
+ },
+ {
+  "t": "2026-12-29T16:28:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-29T16:28:02+00:00",
+  "niveau": "info",
+  "message": "Extrait « ARRÊTE DE TARDER À LA PRÉPARATION ! » écarté par la notation : Jésus absent (Première phrase longue (72 mots) : l'idée arrive tard.; La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).)"
+ },
+ {
+  "t": "2026-12-29T16:28:06+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour lf_Dk-un7MM (45 min écoulées) → plan B sans IA : 2 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-29T16:28:08+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0112 « Pourquoi la paix de Christ? » (30 s, 1 corrections écartées)"
  }
 ]

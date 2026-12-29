@@ -1,0 +1,125 @@
+{
+ "id": "JC-AUTO-0112",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi la paix de Christ?",
+ "source": "sources_externes/auto/lf_Dk-un7MM.mp4",
+ "source_id": "lf_Dk-un7MM",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   28.43,
+   35.64
+  ],
+  [
+   36.24,
+   44.9
+  ],
+  [
+   44.9,
+   48.86
+  ],
+  [
+   49.32,
+   56.08
+  ],
+  [
+   56.08,
+   58.99
+  ]
+ ],
+ "texte_ouverture": "Paix de Christ",
+ "mots": "donnees/transcriptions/lf_Dk-un7MM.json",
+ "ambiance": "espoir",
+ "legende": "La paix de Christ transforme les familles ❤️",
+ "commentaire": "Comment la paix de Christ peut-elle guérir les divisions familiales? Suivez notre page pour plus d'inspiration.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
+ "corrections": [
+  [
+   "allemagne",
+   "allemande"
+  ],
+  [
+   "deux fins papas",
+   "deux fins pères"
+  ],
+  [
+   "méchancée",
+   "méchanceté"
+  ],
+  [
+   "tu vas voir la gloire de dieu",
+   "tu vas voir la gloire de Dieu"
+  ],
+  [
+   "Nicole, qui est un allemande",
+   "Nicole, qui est une Allemande"
+  ],
+  [
+   "la réconciliation de ma famille qui est aujourd'hui divisée",
+   "la réconciliation de ma famille qui est aujourd'hui divisée"
+  ],
+  [
+   "par notre deux fins pères",
+   "par nos deux fins pères"
+  ],
+  [
+   "Une méchanceté des jalousies mortelles se sont révélées",
+   "Une méchanceté des jalousies mortelles s'est révélée"
+  ]
+ ],
+ "texte_final": "Tu vas voir la grâce de Dieu. Nicole, qui est une Allemande tu sens beaucoup d'actions de sorcellerie contre ta famille. la réconciliation de ma famille qui est aujourd'hui divisée et déchirée par la haine à cause de l'héritage de nombreuses maisons laissées par nos deux fins pères Une méchanceté des jalousies mortelles s'est révélée au sein de notre famille. Et cela s'amplifie de jour au jour dans le cœur de mes frères et sœurs que la paix de Christ reste dans notre famille. Oh Nicole, tu vas voir la gloire de Dieu Amen.",
+ "etiquettes": {
+  "duree": "courte (30-45 s)",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Tu vas voir la grâce de Dieu. » (7 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 7,
+    "justification": "3 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 8,
+    "justification": "3 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 9,
+    "justification": "3 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "30 s, 3.2 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 14 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 8.0,
+  "faiblesses": [
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
