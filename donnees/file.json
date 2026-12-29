@@ -6582,7 +6582,7 @@
  {
   "id": "JC-AUTO-0055",
   "titre": "Pourquoi ne peux‑tu pas servir Jésus ?",
-  "statut": "programmee",
+  "statut": "montee",
   "legende": "Quand tu es délivré du péché, tu peux servir Jésus ! ✝️",
   "commentaire": "Qu’est‑ce qui t’empêche d’être délivré ? Suis‑nous pour découvrir la liberté en Christ.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
@@ -6593,7 +6593,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 713.8,
-  "v": 3,
+  "v": 4,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -6613,7 +6613,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-29T00:00:15+00:00",
+  "statut_le": "2026-12-29T16:33:30+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0055_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@1314bd7133d2dcd4b88cc45352479f6de0c4d18e/JC-AUTO-0055_apercu.mp4",
@@ -6760,8 +6760,7 @@
    ],
    "le": "2026-12-19T00:42:12+00:00"
   },
-  "prevision": -0.418,
-  "creneau": "2026-12-29T18:00:00+00:00"
+  "prevision": -0.418
  },
  {
   "id": "JC-AUTO-0056",
@@ -15233,7 +15232,7 @@
  {
   "id": "JC-AUTO-0111",
   "titre": "COMMENT RECONNAÎTRE L'HONNEUR DANS SON COUPLE ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "L'honneur transforme le couple, Jésus nous montre le vrai respect 🙏 #couple…",
   "commentaire": "Quel geste d'honneur pouvez‑vous offrir aujourd'hui à votre conjoint·e ? Suivez-nous pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #couple",
@@ -15245,7 +15244,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 118.0,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 4.6,
@@ -15266,7 +15265,7 @@
     "La dernière phrase ne semble pas terminée."
    ]
   },
-  "statut_le": "2026-12-29T16:32:43+00:00",
+  "statut_le": "2026-12-29T16:33:30+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0111_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@2b31084667cd0b2fdbbdeaf58180a5cef2b81f3f/JC-AUTO-0111_apercu.mp4",
@@ -15412,7 +15411,9 @@
     }
    ],
    "le": "2026-12-29T16:32:43+00:00"
-  }
+  },
+  "prevision": -0.193,
+  "creneau": "2026-12-29T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0112",
