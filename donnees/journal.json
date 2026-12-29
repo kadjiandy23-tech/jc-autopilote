@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-28T01:29:59+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×25 (2 s), openai/gpt-oss-120b ×6 (1 s), openai/gpt-oss-20b ×4 (0 s), qwen/qwen3.8-27b ×2 (1 s)"
- },
- {
-  "t": "2026-12-28T01:30:32+00:00",
-  "niveau": "info",
-  "message": "Fabrication terminée avec succès (11 vidéo(s) en stock)"
- },
- {
   "t": "2026-12-28T02:01:27+00:00",
   "niveau": "info",
   "message": "Réparation automatique : 11 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-29T02:45:59+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0109 « Pourquoi tu restes bloqué ? » (41 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-29T02:46:01+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 31 min · IA : gemini-flash-lite-latest ×16 (2 s), openai/gpt-oss-20b ×13 (1 s), openai/gpt-oss-120b ×11 (1 s), qwen/qwen3.8-27b ×4 (1 s)"
+ },
+ {
+  "t": "2026-12-29T02:48:02+00:00",
+  "niveau": "erreur",
+  "message": "JC-AUTO-0109 : montage refusé (contrôle algorithme : image figée 28 s sur 41 s)"
  }
 ]
