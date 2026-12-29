@@ -26,7 +26,8 @@ sys.path.insert(0, str(ROOT / "montage"))
 import llm  # noqa: E402
 
 HIST = ROOT / "donnees" / "editorial.json"
-VERSETS = json.loads((ROOT / "moteur" / "versets_verifies.json").read_text(encoding="utf-8"))
+VERSETS = {k: {"texte": v["texte"] if isinstance(v, dict) else v}
+           for k, v in json.loads((ROOT / "moteur" / "versets_verifies.json").read_text(encoding="utf-8")).items()}
 
 ACCROCHES = ["Savais-tu ?", "Écoute ça", "Sois honnête", "Arrête de faire ça", "Petit rappel", "Question du jour",
              "Lis ça deux fois", "Dis-moi la vérité", "Personne ne te le dit", "À garder pour toi", "Vérité du jour",
