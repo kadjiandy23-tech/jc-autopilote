@@ -1,0 +1,151 @@
+{
+ "texte_matin": {
+  "surtitre": "Écoute ça",
+  "texte": "Le 1er janvier ne te rend pas meilleur, mais Jésus, lui, peut commencer à te refaire dès ce matin.",
+  "sous_titre": "Une date ne change rien, lui change tout",
+  "legende": "Nouvelle année, nouvelle page ? Une date sur le calendrier ne change pas ton cœur 🙏\n\nTu peux te réveiller ce matin avec les mêmes poids que hier : la fatigue, les dettes, les regrets, l'envie de recommencer sans savoir comment.\n\nMais Jésus n'attend pas que tu sois prêt. Il te rejoint exactement là où tu es, avec ce que tu portes, et il commence à travailler en toi dès aujourd'hui.\n\nQu'est-ce que tu veux lui confier en premier ce matin ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#1erjanvier",
+   "#bonneannee"
+  ],
+  "theme": "nouvelle année, Jésus change le cœur"
+ },
+ "texte_apres_midi": {
+  "surtitre": "Petit rappel",
+  "texte": "Tu n'as pas besoin de tout planifier pour 2027. Jésus te demande juste de marcher avec lui aujourd'hui.",
+  "sous_titre": "Un jour à la fois, avec lui",
+  "legende": "Pas besoin d'avoir les douze mois de l'année bien rangés dans ta tête ✨\n\nCertains se mettent la pression dès le premier jour : les projets, l'argent, le mariage, le travail. Tout veut être réglé tout de suite.\n\nJésus, lui, parle d'un pas à la fois. Il te demande de lui faire confiance pour aujourd'hui, et demain il sera encore là.\n\nRespire un moment. Il tient ton année mieux que toi.\n\nC'est quoi, le seul pas que tu peux faire aujourd'hui avec lui ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#confiance",
+   "#2027"
+  ],
+  "theme": "marcher avec Jésus un jour à la fois"
+ },
+ "photo": {
+  "message": "Je commence l'année avec Jésus",
+  "legende": "1er janvier. Je ne vais pas faire de grandes promesses que je ne tiendrai pas 🙏\n\nCe matin, je veux juste dire à Jésus que je compte sur lui pour cette année. Pas sur ma force, pas sur mes bonnes résolutions, sur lui.\n\nSi c'est aussi ton cas, on avance ensemble, un jour à la fois.\n\nQu'est-ce que tu veux lui demander pour cette nouvelle année ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#bonneannee",
+   "#foi"
+  ],
+  "decor": "un trottoir calme de Cocody Angré, tôt le matin, murs clairs et quelques palmiers",
+  "attitude": "debout, léger sourire, regard serein tourné vers l'objectif, mains dans les poches",
+  "tenue": "chemise blanche simple et jean bleu foncé",
+  "theme": "commencer l'année avec Jésus"
+ },
+ "video": {
+  "sujet": "Pourquoi les résolutions du 1er janvier tiennent rarement sans Jésus",
+  "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
+  "titre_ecran": "TES RÉSOLUTIONS 2027",
+  "legende": "Commence avec lui 🙏",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#resolutions",
+   "#2027"
+  ],
+  "miniature": {
+   "haut": "RÉSOLUTIONS 2027",
+   "bas": "Pourquoi elles tombent si vite"
+  },
+  "lignes": [
+   {
+    "voix": "Pourquoi les bonnes résolutions du 1er janvier meurent avant la fin du mois ?",
+    "scene": "un jeune homme assis seul sur son lit au petit matin, un carnet de résolutions ouvert devant lui, lumière grise douce",
+    "jaune": [
+     "bonnes résolutions"
+    ]
+   },
+   {
+    "voix": "Ce n'est pas un manque de volonté, c'est qu'on compte sur soi seul.",
+    "scene": "le même jeune homme fixe la page de son carnet, le visage pensif, rideau qui laisse passer le jour",
+    "jaune": [
+     "soi seul"
+    ]
+   },
+   {
+    "voix": "Ce matin, tout le monde s'envoie des vœux et des messages de bonne année.",
+    "scene": "gros plan sur un téléphone qui affiche de nombreux messages de vœux, main d'un jeune homme noir ivoirien, lumière du matin",
+    "jaune": [
+     "bonne année"
+    ]
+   },
+   {
+    "voix": "Toi aussi, tu as peut-être écrit une liste de bonnes décisions pour cette année.",
+    "scene": "le jeune homme écrit une liste à la main sur une table en bois dans une maison d'Abidjan, lumière chaude",
+    "jaune": [
+     "bonnes décisions"
+    ]
+   },
+   {
+    "voix": "Mais dès la première semaine, la fatigue et les vieilles habitudes reviennent.",
+    "scene": "le jeune homme épuisé rentre le soir dans une rue d'Abidjan, sac sur l'épaule, lampadaires allumés",
+    "jaune": [
+     "fatigue"
+    ]
+   },
+   {
+    "voix": "La vérité, c'est qu'une année neuve ne change personne, seul Jésus change un cœur.",
+    "scene": "un lever de soleil doré sur la lagune d'Abidjan, le jeune homme de dos regarde l'horizon",
+    "jaune": [
+     "seul Jésus"
+    ]
+   },
+   {
+    "voix": "Premier conseil, commence petit, dix minutes avec Jésus avant de toucher ton téléphone le matin.",
+    "scene": "le jeune homme assis au bord de son lit, mains jointes, téléphone posé retourné sur la table de nuit, lumière d'aube",
+    "jaune": [
+     "dix minutes"
+    ]
+   },
+   {
+    "voix": "Deuxième conseil, choisis un frère ou une sœur qui te demandera des nouvelles de ta foi.",
+    "scene": "deux jeunes ivoiriens assis sur un banc devant une église, ils discutent sérieusement avec un sourire, lumière douce",
+    "jaune": [
+     "un frère"
+    ]
+   },
+   {
+    "voix": "Troisième conseil, si tu tombes en février, relève-toi le jour même sans attendre l'an prochain.",
+    "scene": "le jeune homme se relève d'un genou sur un chemin de terre rouge après être tombé, soleil de fin de journée",
+    "jaune": [
+     "relève-toi"
+    ]
+   },
+   {
+    "voix": "Jésus n'attend pas une année parfaite, il attend que tu reviennes vers lui chaque jour.",
+    "scene": "une main tendue vers le jeune homme, silhouette lumineuse en contre-jour, chemin de campagne ivoirienne",
+    "jaune": [
+     "chaque jour"
+    ]
+   },
+   {
+    "voix": "Jésus ne t'a jamais lâché en 2026, il ne va pas te lâcher en 2027.",
+    "scene": "le jeune homme les yeux fermés, un rayon de lumière dorée sur son visage, ambiance paisible",
+    "jaune": [
+     "ne va pas te lâcher"
+    ]
+   },
+   {
+    "voix": "Ne cherche pas une année neuve, cherche Jésus, et chaque jour deviendra neuf avec lui.",
+    "scene": "le jeune homme ouvre grand la fenêtre sur un matin lumineux de quartier d'Abidjan, sourire apaisé",
+    "jaune": [
+     "cherche Jésus"
+    ]
+   },
+   {
+    "voix": "Alors respire, tu n'as pas à tout réussir aujourd'hui, Jésus marche avec toi toute l'année.",
+    "scene": "le jeune homme marche tranquillement sur un chemin bordé de palmiers au coucher du soleil, une seconde silhouette lumineuse à ses côtés",
+    "jaune": [
+     "Jésus marche"
+    ]
+   }
+  ]
+ }
+}

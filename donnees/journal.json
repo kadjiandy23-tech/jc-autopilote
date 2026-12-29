@@ -1495,8 +1495,8 @@
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  },
  {
-  "t": "2026-12-29T23:02:09+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+  "t": "2026-12-29T23:04:06+00:00",
+  "niveau": "info",
+  "message": "Rédaction Claude : 2027-01-01 écrit (vidéo : Pourquoi les résolutions du 1er janvier tiennent rarement sans Jésus)"
  }
 ]
