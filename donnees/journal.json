@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T00:52:00+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
   "t": "2026-12-29T00:53:43+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T16:34:22+00:00",
   "niveau": "erreur",
   "message": "JC-AUTO-0112 : montage refusé (nudité détectée vers 0 s (FEMALE_BREAST_EXPOSED 0.59) : vidéo écartée)"
+ },
+ {
+  "t": "2026-12-29T16:36:05+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0113 « Pourquoi partager même quand on est petit? » monté (32 s) et mis en ligne"
  }
 ]
