@@ -53,11 +53,14 @@ def mots(t):
 def score(wav, sr, attendu):
     a = wav[0].numpy().astype(np.float32)
     idx = np.linspace(0, len(a) - 1, int(len(a) * 16000 / sr)).astype(int)
-    segs, _ = juge.transcribe(a[idx], language="fr", beam_size=1)
+    segs, _ = juge.transcribe(a[idx], language="fr", beam_size=1, word_timestamps=True)
+    segs = list(segs)
     entendu = " ".join(s.text for s in segs)
+    fins = [w.end for s in segs for w in (s.words or [])]
+    fin = max(fins) if fins else None
     entendu = re.sub(r"(\d+)(er|ère)?", lambda m: "premier" if m.group(2) and m.group(1) == "1"
                      else num2words(int(m.group(1)), lang="fr"), entendu)
-    return difflib.SequenceMatcher(None, mots(attendu), mots(entendu)).ratio(), entendu
+    return difflib.SequenceMatcher(None, mots(attendu), mots(entendu)).ratio(), entendu, fin
 
 
 def nettoyer(wav, sr):
@@ -83,7 +86,11 @@ for i, p in enumerate(phrases):
         w = model.generate(p, language_id="fr", audio_prompt_path=ref, exaggeration=float(os.environ.get("EXAG", "0.5")),
                            cfg_weight=float(os.environ.get("CFG", "0.5")))
         w = nettoyer(w, model.sr)
-        sc, entendu = score(w, model.sr, p)
+        sc, entendu, fin = score(w, model.sr, p)
+        if fin is not None and w.shape[1] > int((fin + 0.45) * model.sr):  # bruit/parasites après le dernier mot
+            w = w[:, : int((fin + 0.35) * model.sr)].clone()
+            n = int(model.sr * 0.05)
+            w[0, -n:] *= torch.linspace(1, 0, n)
         print(f"   essai {essai + 1} : {sc:.2f} « {entendu.strip()[:70]} »", flush=True)
         if meilleur is None or sc > meilleur[0]:
             meilleur = (sc, w)
