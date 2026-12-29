@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T01:41:22+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? 🙏 » écarté (durée 23 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-29T01:41:51+00:00",
   "niveau": "info",
   "message": "Extrait « JESUS EST-IL TOUT POUR TOI ? » écarté par la relecture : Le texte extrait est décousu, contient des répétitions incohérentes issues d'une mauvaise transcription et ne forme pas un message complet avec un début et une chute claire, ce qui ne respecte pas les critères d'exigence éditoriale de la page."
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:49:07+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:50:10+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
