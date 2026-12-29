@@ -1,0 +1,141 @@
+{
+ "id": "JC-AUTO-0109",
+ "format": "extrait_avatar",
+ "titre": "Pourquoi tu restes bloqué ?",
+ "source": "sources_externes/auto/-YjNaOI9yuc.mp4",
+ "source_id": "-YjNaOI9yuc",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   431.51,
+   437.03
+  ],
+  [
+   442.39,
+   450.14
+  ],
+  [
+   451.5,
+   468.91
+  ],
+  [
+   470.35,
+   472.89
+  ],
+  [
+   474.97,
+   483.06
+  ]
+ ],
+ "texte_ouverture": "Élevez Dieu",
+ "mots": "donnees/transcriptions/-YjNaOI9yuc.json",
+ "ambiance": "espoir",
+ "legende": "Quand tu mets Dieu au centre, les relations changent 🌿",
+ "commentaire": "As-tu déjà essayé d’élever Dieu au-dessus de tes relations pour briser les blocages ? Suis notre page pour plus de conseils pratiques sur la foi au quotidien.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #relations",
+ "corrections": [
+  [
+   "malgré que tu as donné ta vie à jésus",
+   "malgré que tu as donné ta vie à Jésus"
+  ],
+  [
+   "tu l'as dans le bras",
+   "tu l'as dans le bras"
+  ],
+  [
+   "plus sur leur dos que l'honneur de ton créateur",
+   "plus sur leur dos que l'honneur de ton créateur"
+  ],
+  [
+   "pour sortir des blocages liés aux problèmes au manque de relations et aux problèmes relationnels",
+   "pour sortir des blocages liés aux problèmes de manque de relations et aux problèmes relationnels"
+  ],
+  [
+   "il faut élever dieu au -dessus des relations",
+   "il faut élever Dieu au-dessus des relations"
+  ],
+  [
+   "si, quand tu chantes, tu dis pas à dieu",
+   "si, quand tu chantes, tu ne dis pas à Dieu"
+  ],
+  [
+   "'est pourquoi",
+   "C'est pourquoi"
+  ],
+  [
+   "rester la suite",
+   "rester dans la suite"
+  ],
+  [
+   "malgré que tu as donné",
+   "malgré que tu aies donné"
+  ],
+  [
+   "tu l'as dans le bras",
+   "tu l'as dans les bras"
+  ],
+  [
+   "plus sur leur dos",
+   "plus sur leurs épaules"
+  ],
+  [
+   "Passez Sanogo",
+   "Pasteur Sanogo"
+  ]
+ ],
+ "texte_final": "C'est pourquoi je dis, plus vous passez du temps à rester dans la suite de vos problèmes du passé, c'est à eux que vous donnez l'honneur. malgré que tu aies donné ta vie à Jésus tu l'as dans les bras mais tu es plus sur leurs épaules que l'honneur de ton créateur Amen. Amen. Donc, pour sortir des blocages liés aux problèmes de manque de relations et aux problèmes relationnels il faut élever Dieu au-dessus des relations Amen. Amen. Alors, par exemple, aujourd'hui, on a une prière, vous voyez comment ? si, quand tu chantes, tu ne dis pas à Dieu par exemple, « Oh, Seigneur, merci d'être passé par Pasteur Sanogo pour me guérir.",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « C'est pourquoi je dis, plus vous passez du temps à rester dans la suite de vos problèmes d » (26 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 6,
+    "justification": "1 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 7,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait"
+   },
+   "partageabilité": {
+    "note": 4,
+    "justification": "1 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "41 s, 2.8 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.1,
+  "faiblesses": [
+   "Première phrase longue (26 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
