@@ -1,0 +1,38 @@
+name: Voix narrateur clonee (gratuit, voix de synthese)
+
+on:
+  workflow_dispatch:
+    inputs:
+      texte: {description: "Fichier texte (voix/texte_<id>.txt)", required: true}
+      sortie: {description: "Fichier de sortie (voix/<id>.wav)", required: true}
+      ref: {description: "Reference de la voix", default: "voix/narrateur_ref.wav"}
+      cfg: {description: "cfg_weight", default: "0.5"}
+      exag: {description: "exaggeration", default: "0.5"}
+      essais: {description: "essais par phrase", default: "3"}
+      vitesse: {description: "vitesse", default: "1.0"}
+
+permissions:
+  contents: write
+
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install --quiet --no-cache-dir chatterbox-tts num2words faster-whisper "setuptools<81"
+      - name: Generer la voix
+        run: python outils/voix_gratuite.py "${{ inputs.texte }}" "${{ inputs.ref }}" "${{ inputs.sortie }}"
+        env: {CFG: "${{ inputs.cfg }}", EXAG: "${{ inputs.exag }}", ESSAIS: "${{ inputs.essais }}", PAR_LIGNE: "1", VITESSE: "${{ inputs.vitesse }}"}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "jc-autopilote-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add voix || true
+          git commit -m "Voix : ${{ inputs.sortie }}" || exit 0
+          git pull --rebase
+          git push
