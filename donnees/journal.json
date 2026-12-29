@@ -5,11 +5,6 @@
   "message": "Extrait « COMMENT VAINCRE LE POIDS DES SOUCIS ? » écarté par la relecture : Le texte contient plusieurs erreurs de transcription (orthographe, ponctuation, syntaxe) et présente des formulations ambiguës qui ne respectent pas le principe de sens complet. De plus, il inclut des expressions qui ne sont pas clairement liées à Jésus (ex. « L'apôtre Paul » sans lien explicite à Jésus) et ne respecte pas la règle d’« aucun interdit » concernant la clarté et la pertinence du message."
  },
  {
-  "t": "2026-12-29T15:58:08+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT BRISE-T-ON LES CHAÎNES ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-29T16:03:55+00:00",
   "niveau": "info",
   "message": "Extrait « EST‑CE QUE C’EST IMPORTANT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T23:29:14+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:30:17+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
  }
 ]
