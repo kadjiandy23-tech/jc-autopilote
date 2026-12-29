@@ -9,7 +9,7 @@
  },
  {
   "phrase": "La dépression est une arme que le diable adore utiliser contre les chrétiens.",
-  "score": 0.923
+  "score": 1.0
  },
  {
   "phrase": "Son but ? T'isoler, et te faire taire.",
@@ -32,12 +32,16 @@
   "score": 1.0
  },
  {
-  "phrase": "Deuxième clé : sors de l'isolement. Parle à quelqu'un, et n'aie pas honte de te faire aider.",
-  "score": 0.789
+  "phrase": "Deuxième clé : sors de l'isolement.",
+  "score": 0.833
+ },
+ {
+  "phrase": "Parle à quelqu'un de confiance. Et n'aie pas honte de te faire aider.",
+  "score": 0.933
  },
  {
   "phrase": "Troisième clé : tu n'as pas besoin d'aller bien pour venir à Jésus. Viens comme tu es.",
-  "score": 0.973
+  "score": 1.0
  },
  {
   "phrase": "Il te relève, un jour après l'autre. Tiens bon.",
