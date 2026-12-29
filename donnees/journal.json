@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-28T23:31:41+00:00",
-  "niveau": "info",
-  "message": "Extrait « TON CARACTÈRE VA-T-IL TOUT DÉTRUIRE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-28T23:35:14+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI CETTE PEUR TE PARALYSE ? » écarté : 15 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T09:00:03+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0106 « POURQUOI TES PRIÈRES RESTENT BLOQUÉES ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
+ },
+ {
+  "t": "2026-12-29T12:00:01+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0104 « Pourquoi honorer ses parents? » envoyé à Make pour publication Facebook + Instagram"
  }
 ]
