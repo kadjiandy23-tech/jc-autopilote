@@ -108,9 +108,7 @@ Prépare les 4 publications de ce jour, toutes sur des thèmes DIFFÉRENTS entre
 2. "photo" : publication photo de l'administrateur (un jeune chrétien d'Abidjan). Légende à la PREMIÈRE PERSONNE (« je »),
    sincère, sur son regard de croyant sur la vie ou l'actualité ; aucun fait inventé sur sa vie (pas de « hier j'ai… »).
 3. "texte_apres_midi" : carte texte, autre thème.
-4. "video" : script de vidéo courte style « exhortation » (60 à 70 s, 150 à 190 mots, 12 à 14 lignes), catégorie : {cat}.
-   Structure : question à suspense -> affirmation forte -> développement concret -> Jésus au centre -> vraie conclusion
-   (pas de fin abrupte). Chaque ligne = une scène avec sa propre image.
+4. "video" : idée de vidéo courte style « exhortation » (le script sera écrit ensuite), catégorie : {cat}.
 
 Accroches possibles pour le haut des cartes (en choisir 2 DIFFÉRENTES, de préférence parmi : {', '.join(acc_libres)}).
 
@@ -121,7 +119,28 @@ Format JSON exact :
  "photo": {{"message": "idée en une phrase", "legende": "300 à 500 caractères, 1re personne", "hashtags": [...], "attitude": "pose et expression sur la photo", "tenue": "tenue jeune et simple", "theme": "..."}},
  "video": {{"sujet": "...", "titre": "...", "titre_ecran": "3 à 5 mots en majuscules", "legende": "max 30 caractères + 1 emoji",
    "hashtags": [...], "miniature": {{"haut": "2 à 4 mots MAJUSCULES", "bas": "4 à 7 mots"}},
-   "lignes": [{{"voix": "...", "scene": "description visuelle précise de l'image, en français", "jaune": ["1 ou 2 mots exacts de la ligne"]}}]}}}}"""
+   "angle": "l'angle original en 2 phrases, avec la vraie situation humaine de départ"}}}}"""
+
+
+SQUELETTE = ["question à suspense qui accroche (pas en « Tu » court) + promesse de réponse",
+             "affirmation forte et surprenante", "ce que la personne vit vraiment (situation concrète)",
+             "ce qu'elle ressent ou ce qu'on lui fait croire", "ce qu'elle fait en cachette ou en public",
+             "le basculement : la vérité", "premier conseil concret", "deuxième conseil concret",
+             "troisième conseil concret, le plus fort", "Jésus nommé : ce qu'il fait pour elle",
+             "verset de la liste mot pour mot introduit par « La Bible dit : », OU une phrase forte sur Jésus",
+             "phrase qui résume tout", "conclusion apaisante et décision pour aujourd'hui (pas de fin abrupte)"]
+
+
+def demande_video(jour, v):
+    lignes = "\n".join(f"{i + 1:02d}. {x}" for i, x in enumerate(SQUELETTE))
+    return f"""Écris le script de la vidéo du {jour:%d/%m/%Y}.
+Sujet : {v.get("sujet")} / angle : {v.get("angle")}
+EXACTEMENT 13 lignes, chacune de 10 à 18 mots (total 150 à 190 mots), dans cet ordre :
+{lignes}
+Ton : parlé, chaleureux, direct, comme un grand frère qui parle à un jeune d'Abidjan. Phrases simples à dire à voix haute.
+Pour chaque ligne, "scene" décrit UNE image précise et différente qui illustre exactement ce qui est dit
+(personnage, lieu, action, lumière), en français.
+JSON exact : {{"lignes": [{{"voix": "...", "scene": "...", "jaune": ["1 ou 2 mots exacts de la ligne"]}}, ... 13 objets]}}"""
 
 
 def controle(p):
@@ -201,8 +220,11 @@ def main():
     p, pb = None, ["pas encore demandé"]
     for essai in range(4):
         try:
-            p = llm.lire_json(llm.demander(regles(), demande(jour, titres, hist) + (
-                f"\n\nCorrige ces problèmes de la version précédente : {pb}" if p else ""), json_attendu=True))
+            corr = f"\n\nCorrige ces problèmes de la version précédente : {pb}" if p else ""
+            if not p or any(not x.startswith("vidéo") for x in pb):
+                p = llm.lire_json(llm.demander(regles(), demande(jour, titres, hist) + corr, json_attendu=True))
+            p["video"]["lignes"] = llm.lire_json(llm.demander(regles(), demande_video(jour, p["video"]) + corr,
+                                                              json_attendu=True))["lignes"]
             pb = controle(p)
         except Exception as e:
             pb = [f"réponse illisible : {str(e)[:150]}"]
