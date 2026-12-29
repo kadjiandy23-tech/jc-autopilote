@@ -15039,5 +15039,39 @@
   },
   "statut_le": "2026-12-29T02:48:02+00:00",
   "erreur_montage": "contrôle algorithme : image figée 28 s sur 41 s"
+ },
+ {
+  "id": "JC-AUTO-0110",
+  "titre": "ARRÊTE DE DOUTER!",
+  "statut": "fiche",
+  "legende": "Le Seigneur porte nos pas, marche avec Lui 🙏",
+  "commentaire": "Comment la présence de Jésus transforme-t-elle tes défis quotidiens? Découvre plus en suivant notre page.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+  "source_id": "fb_2700655970363574",
+  "etiquettes": {
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 5315.7,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 6.0,
+   "notes": {
+    "accroche": 9,
+    "clarté": 6,
+    "utilité concrète": 3,
+    "émotion": 3,
+    "Jésus au centre": 2,
+    "partageabilité": 7,
+    "rythme": 10,
+    "originalité": 9,
+    "pertinence niche": 5
+   },
+   "faiblesses": [
+    "La dernière phrase ne semble pas terminée.",
+    "Aucune situation concrète de la vie active (argent, travail, famille…)."
+   ]
+  },
+  "statut_le": "2026-12-29T04:22:24+00:00"
  }
 ]

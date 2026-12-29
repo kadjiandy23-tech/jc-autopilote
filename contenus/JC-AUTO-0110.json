@@ -1,0 +1,109 @@
+{
+ "id": "JC-AUTO-0110",
+ "format": "extrait_avatar",
+ "titre": "ARRÊTE DE DOUTER!",
+ "source": "sources_externes/auto/fb_2700655970363574.mp4",
+ "source_id": "fb_2700655970363574",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   5315.66,
+   5319.6
+  ],
+  [
+   5549.15,
+   5561.41
+  ],
+  [
+   5565.67,
+   5578.58
+  ],
+  [
+   5578.58,
+   5582.49
+  ]
+ ],
+ "texte_ouverture": "Confiance en Jésus",
+ "mots": "donnees/transcriptions/fb_2700655970363574.json",
+ "ambiance": "espoir",
+ "legende": "Le Seigneur porte nos pas, marche avec Lui 🙏",
+ "commentaire": "Comment la présence de Jésus transforme-t-elle tes défis quotidiens? Découvre plus en suivant notre page.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #foi",
+ "corrections": [
+  [
+   "alléluia on va se rasseoir dans la présence de dieu prendre ces quelques points de prière j'avais dit on était au joueur 29, c'est ça ? dis à la peçon qui a dit non, ça t'a pris dis -lui, tiens, montrez que à l'eau côte manque un peu alléluia en tout cas, on sent que le seigneur nous porte n'est -ce pas ? dans ces 40 jours que son nom soit béni on",
+   "Alléluia, nous allons nous asseoir dans la présence de Dieu, prendre ces quelques points de prière. J'avais dit que nous étions au chapitre 29, c’est ça ? Dis à celui qui a dit non, « ça t’a pris ? » Dis‑lui, « Tiens, montre que l’eau manque un peu ». Alléluia, en tout cas, on sent que le Seigneur nous porte, n’est‑ce pas ? Dans ces quarante jours, que Son nom soit béni."
+  ],
+  [
+   "Est-ce que le Seigneur nous fait du bien dans sa présence ?",
+   "Est‑ce que le Seigneur nous fait du bien dans sa présence ?"
+  ],
+  [
+   "Alléluia, nous allons nous asseoir dans la présence de Dieu, prendre ces quelques points de prière.",
+   "Alléluia, nous allons nous asseoir dans la présence de Dieu et prendre ces quelques points de prière."
+  ],
+  [
+   "Dis‑lui, « Tiens, montre que l’eau manque un peu ».",
+   "Dis‑lui, « Tiens, montre que l’eau manque un peu. »"
+  ],
+  [
+   "Dans ces quarante jours, que Son nom soit béni. sent la",
+   "Dans ces quarante jours, que Son nom soit béni. Sent la"
+  ]
+ ],
+ "texte_final": "Est‑ce que le Seigneur nous fait du bien dans sa présence ? Alléluia, nous allons nous asseoir dans la présence de Dieu et prendre ces quelques points de prière. J'avais dit que nous étions au chapitre 29, c’est ça ? Dis à celui qui a dit non, « ça t’a pris ? » Dis‑lui, « Tiens, montre que l’eau manque un peu. » Alléluia, en tout cas, on sent que le Seigneur nous porte, n’est‑ce pas ? Dans ces quarante jours, que Son nom soit béni. Sent la",
+ "etiquettes": {
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 9,
+    "justification": "1re phrase : « Est‑ce que le Seigneur nous fait du bien dans sa présence ? » (12 mots)"
+   },
+   "clarté": {
+    "note": 6,
+    "justification": "7 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 7,
+    "justification": "5 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "33 s, 2.7 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 10 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 6.0,
+  "faiblesses": [
+   "La dernière phrase ne semble pas terminée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
