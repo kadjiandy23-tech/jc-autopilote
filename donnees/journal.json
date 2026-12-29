@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-28T23:30:38+00:00",
-  "niveau": "info",
-  "message": "Prédication transcrite : CE REGRET QUI TE VOLE TA JOIE"
- },
- {
   "t": "2026-12-28T23:31:41+00:00",
   "niveau": "info",
   "message": "Extrait « TON CARACTÈRE VA-T-IL TOUT DÉTRUIRE ? » écarté : 10 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T07:03:39+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-29T09:00:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0106 « POURQUOI TES PRIÈRES RESTENT BLOQUÉES ? » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
