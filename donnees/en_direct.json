@@ -120,14 +120,18 @@
   }
  ],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
-  "pretes": 9,
+  "creneaux_restants": 4,
+  "programmees": 4,
+  "pretes": 5,
   "en_montage": 0,
   "conformes": 1,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
+ "prochaine": {
+  "id": "JC-AUTO-0065",
+  "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
+  "creneau": "2026-12-29T09:00:00+00:00"
+ },
  "derniere_reparation": "2026-12-28T02:01:26+00:00",
- "maj": "2026-12-28T23:57:10+00:00"
+ "maj": "2026-12-29T00:00:17+00:00"
 }
