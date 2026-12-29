@@ -136,7 +136,7 @@ def titre(frame, txt, age):
     while size > 80:
         f = font("black", size)
         lines = wrap(txt.upper(), f, W - 140)
-        if len(lines) <= 3:
+        if len(lines) <= 2 and max(f.getlength(x) for x in lines) <= W - 100:
             break
         size -= 10
     f = font("black", int(size * (0.75 + 0.25 * pop)))
@@ -407,7 +407,7 @@ def miniature(cfg, dest, logo):
         while True:
             f = font("black", size)
             lines = wrap(txt.upper(), f, W - 120)
-            if len(lines) <= 2 or size < 60:
+            if (len(lines) <= 2 and max(f.getlength(x) for x in lines) <= W - 100) or size < 60:
                 break
             size -= 8
         for line in lines:

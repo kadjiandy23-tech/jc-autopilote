@@ -20,7 +20,8 @@
   {
    "voix": "Comment sortir de la dépression quand on est chrétien ? La troisième clé, presque personne n'en parle.",
    "images": [
-    "images/JC-M02/00_nuit.webp"
+    "images/JC-M02/00_nuit.webp",
+    "images/JC-M02/01_larme.webp"
    ],
    "jaune": [
     "dépression",
@@ -28,16 +29,7 @@
    ]
   },
   {
-   "voix": "Mais d'abord, comprends une chose.",
-   "images": [
-    "images/JC-M02/01_larme.webp"
-   ],
-   "jaune": [
-    "chose"
-   ]
-  },
-  {
-   "voix": "La dépression est une arme que le diable adore utiliser contre les chrétiens.",
+   "voix": "La dépression est une arme que le diable utilise contre les chrétiens.",
    "images": [
     "images/JC-M02/02_arme.webp"
    ],
@@ -111,13 +103,13 @@
    "chiffre_mot": "deuxième"
   },
   {
-   "voix": "Parle à quelqu'un de confiance. Et n'aie pas honte de te faire aider.",
+   "voix": "Parle à quelqu'un, et n'aie pas honte de te faire aider.",
    "images": [
     "images/JC-M02/09_parler.webp"
    ],
    "jaune": [
-    "confiance",
-    "honte"
+    "honte",
+    "aider"
    ]
   },
   {
