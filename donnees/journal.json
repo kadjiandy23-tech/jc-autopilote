@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:19:03+00:00",
-  "niveau": "info",
-  "message": "Cerveau : IA indisponibles pour Yl_6b4twsuo (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
- },
- {
   "t": "2026-12-29T14:19:13+00:00",
   "niveau": "info",
   "message": "Cerveau : IA indisponibles pour pyVQiyKvuQk (45 min écoulées) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T22:55:54+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T22:56:56+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
