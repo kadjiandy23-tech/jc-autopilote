@@ -1,0 +1,148 @@
+{
+ "id": "JC-M02",
+ "titre": "Sortir de la dépression quand on est chrétien",
+ "voix_fichier": "voix/JC-M02.wav",
+ "legende": "La 3e clé 🙏",
+ "hashtags": [
+  "#jeunechretien",
+  "#jesus",
+  "#depression",
+  "#foi",
+  "#espoir"
+ ],
+ "miniature": {
+  "image": "images/JC-M02/02_arme.webp",
+  "haut": "DÉPRESSION",
+  "bas": "la 3e clé"
+ },
+ "theme": "Sortir de la dépression",
+ "plans": [
+  {
+   "voix": "Comment sortir de la dépression quand on est chrétien ? La troisième clé, presque personne n'en parle.",
+   "images": [
+    "images/JC-M02/00_nuit.webp"
+   ],
+   "jaune": [
+    "dépression",
+    "troisième"
+   ]
+  },
+  {
+   "voix": "Mais d'abord, comprends une chose.",
+   "images": [
+    "images/JC-M02/01_larme.webp"
+   ],
+   "jaune": [
+    "chose"
+   ]
+  },
+  {
+   "voix": "La dépression est une arme que le diable adore utiliser contre les chrétiens.",
+   "images": [
+    "images/JC-M02/02_arme.webp"
+   ],
+   "jaune": [
+    "arme",
+    "diable"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Son but ? T'isoler, et te faire taire.",
+   "images": [
+    "images/JC-M02/03_isole.webp"
+   ],
+   "jaune": [
+    "isoler",
+    "taire"
+   ]
+  },
+  {
+   "voix": "Il te souffle : un vrai chrétien n'a pas le droit d'aller mal.",
+   "images": [
+    "images/JC-M02/04_murmure.webp"
+   ],
+   "jaune": [
+    "droit"
+   ]
+  },
+  {
+   "voix": "Alors tu souris à l'église… et le soir, tu t'effondres seul.",
+   "images": [
+    "images/JC-M02/05_sourire_eglise.webp",
+    "images/JC-M02/06_effondre.webp"
+   ],
+   "jaune": [
+    "souris",
+    "effondres"
+   ]
+  },
+  {
+   "voix": "Mais la Bible dit : l'Éternel est près de ceux qui ont le cœur brisé.",
+   "images": [
+    "images/JC-M02/07_coeur_brise.webp"
+   ],
+   "jaune": [
+    "près",
+    "brisé"
+   ],
+   "montee": true
+  },
+  {
+   "voix": "Première clé : arrête de faire semblant devant Dieu.",
+   "images": [
+    "images/JC-M02/08_masque.webp"
+   ],
+   "jaune": [
+    "semblant"
+   ],
+   "chiffre": "CLÉ 1",
+   "chiffre_mot": "première"
+  },
+  {
+   "voix": "Deuxième clé : sors de l'isolement.",
+   "images": [
+    "images/JC-M02/03_isole.webp"
+   ],
+   "jaune": [
+    "isolement"
+   ],
+   "chiffre": "CLÉ 2",
+   "chiffre_mot": "deuxième"
+  },
+  {
+   "voix": "Parle à quelqu'un de confiance. Et n'aie pas honte de te faire aider.",
+   "images": [
+    "images/JC-M02/09_parler.webp"
+   ],
+   "jaune": [
+    "confiance",
+    "honte"
+   ]
+  },
+  {
+   "voix": "Troisième clé : tu n'as pas besoin d'aller bien pour venir à Jésus. Viens comme tu es.",
+   "images": [
+    "images/JC-M02/10_jesus_main.webp"
+   ],
+   "jaune": [
+    "Jésus",
+    "comme"
+   ],
+   "chiffre": "CLÉ 3",
+   "chiffre_mot": "troisième",
+   "impact": true
+  },
+  {
+   "voix": "Il te relève, un jour après l'autre. Tiens bon.",
+   "images": [
+    "images/JC-M02/11_releve.webp"
+   ],
+   "jaune": [
+    "relève",
+    "bon"
+   ],
+   "montee": true
+  }
+ ]
+}
