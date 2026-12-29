@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T03:02:10+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI CRAINDRE QUAND JÉSUS VEILLE ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-29T03:02:39+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT SE PRÉPARER POUR UNE NOUVELLE SAISON ? » écarté (durée 18 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T20:37:06+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T20:38:08+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
