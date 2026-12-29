@@ -1,0 +1,49 @@
+"""Images IA gratuites (FLUX.1-schnell sur Hugging Face, compte gratuit via le secret HF_TOKEN).
+Aucune donnée personnelle : uniquement des descriptions de scènes.
+
+Usage : python outils/images_flux.py images/scenes_<id>.json images/<id>
+JSON : {"style": "...", "largeur": 720, "hauteur": 1280, "scenes": [{"nom": "00_hook", "image": "...", "graine": 7}]}
+Une image déjà faite est sautée : on peut relancer sans tout refaire.
+"""
+import json
+import os
+import shutil
+import sys
+import time
+from pathlib import Path
+
+from gradio_client import Client
+
+
+def main(cfg_path, sortie):
+    cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
+    out = Path(sortie)
+    out.mkdir(parents=True, exist_ok=True)
+    flux = Client("black-forest-labs/FLUX.1-schnell", token=os.environ.get("HF_TOKEN") or None, verbose=False)
+    lw, lh = cfg.get("largeur", 720), cfg.get("hauteur", 1280)
+    ok = 0
+    for sc in cfg["scenes"]:
+        dest = out / f"{sc['nom']}.webp"
+        if dest.exists():
+            ok += 1
+            continue
+        prompt = f"{sc['image']}, {cfg['style']}"
+        for k in range(3):
+            try:
+                r = flux.predict(prompt, sc.get("graine", 7), False, lw, lh, 4, api_name="/infer")
+                shutil.copy(r[0], dest)
+                ok += 1
+                print("OK", dest, flush=True)
+                break
+            except Exception as e:
+                msg = str(e)
+                print(f"   échec {k + 1} {sc['nom']} : {msg[:150]}", flush=True)
+                if "ZeroGPU" in msg and "limit" in msg:
+                    print(f"Quota épuisé. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
+                    return
+                time.sleep(15 * (k + 1))
+    print(f"{ok}/{len(cfg['scenes'])} images prêtes", flush=True)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
