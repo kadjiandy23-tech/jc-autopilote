@@ -1,23 +1,8 @@
 [
  {
-  "t": "2026-12-28T17:53:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l’obéissance vaut mieux que le sacrifice ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-28T17:53:26+00:00",
-  "niveau": "info",
-  "message": "Extrait « HONORE TON TRAVAIL ! » écarté (durée 11 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-28T17:54:33+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi les portes se ferment-elles ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-28T17:54:33+00:00",
-  "niveau": "info",
-  "message": "Extrait « POURQUOI TON TRAVAIL STAGNE ? » écarté (durée 33 s ou passage déjà utilisé)"
  },
  {
   "t": "2026-12-28T17:58:55+00:00",
@@ -1498,5 +1483,20 @@
   "t": "2026-12-29T04:26:17+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-29T04:48:27+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 53 Reels mesurés, médiane 374, 2 gagnant(s)"
+ },
+ {
+  "t": "2026-12-29T04:48:28+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 340 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-29T04:48:28+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 205 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
