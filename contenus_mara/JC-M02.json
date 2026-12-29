@@ -158,5 +158,12 @@
     "tiens"
    ]
   }
- ]
+ ],
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "debut": 20,
+  "niveau": 0.08,
+  "baisse": 0.7
+ }
 }

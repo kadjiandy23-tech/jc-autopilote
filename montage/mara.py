@@ -318,6 +318,17 @@ def main(path):
     fondu[-k2:] = np.linspace(1, 0, k2)
     duck = duck * fondu  # la musique s'éteint doucement à la fin
     mixed = voice * 2.2 + (nappe * 0.09 + grave * 0.07 + pouls * 0.05) * duck + sfx * 0.38
+    mu = script.get("musique")
+    if mu:  # chanson de fond libre de droits, téléchargée à la volée (jamais stockée dans le dépôt public)
+        raw_mu = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(mu.get("debut", 0)), "-i", mu["url"], "-f", "s16le",
+                                 "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+        ch = np.frombuffer(raw_mu, dtype=np.int16).astype(np.float32) / 32768
+        if len(ch) < n:
+            ch = np.tile(ch, n // max(1, len(ch)) + 1)
+        ch = ch[:n]
+        ch = ch / (np.sqrt(np.mean(ch ** 2)) + 1e-6) * float(mu.get("niveau", 0.08))
+        sous_voix = 1 - float(mu.get("baisse", 0.7)) * env  # la musique s'efface sous la voix
+        mixed = voice * 2.2 + ch * sous_voix * fondu + grave * 0.04 * duck + sfx * 0.38
     raw = work / "mix.wav"
     with wave.open(str(raw), "wb") as w:
         w.setnchannels(1)
