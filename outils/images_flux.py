@@ -15,6 +15,20 @@ from pathlib import Path
 from gradio_client import Client
 
 
+def secours(prompt, lw, lh, dest):
+    """Si le quota ZeroGPU est épuisé : Inference Providers de Hugging Face (crédits gratuits mensuels du compte)."""
+    try:
+        from huggingface_hub import InferenceClient
+        img = InferenceClient(token=os.environ.get("HF_TOKEN")).text_to_image(
+            prompt, model="black-forest-labs/FLUX.1-schnell", width=lw, height=lh)
+        img.save(dest, "WEBP", quality=92)
+        print("OK (secours)", dest, flush=True)
+        return True
+    except Exception as e:
+        print("   secours impossible :", str(e)[:200], flush=True)
+        return False
+
+
 def main(cfg_path, sortie):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
     out = Path(sortie)
@@ -39,6 +53,9 @@ def main(cfg_path, sortie):
                 msg = str(e)
                 print(f"   échec {k + 1} {sc['nom']} : {msg[:150]}", flush=True)
                 if "ZeroGPU" in msg and "limit" in msg:
+                    if secours(prompt, lw, lh, dest):
+                        ok += 1
+                        break
                     print(f"Quota épuisé. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
                     return
                 time.sleep(15 * (k + 1))
