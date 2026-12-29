@@ -94,7 +94,7 @@ for i, p in enumerate(phrases):
         os.makedirs(sortie + "_phrases", exist_ok=True)
         sauver(f"{sortie}_phrases/{i + 1:02d}.wav", wav, model.sr)
         scores.append({"phrase": p, "score": round(meilleur[0], 3)})
-    pause = 0.12 if p.endswith((",", ":", ";")) else 0.2
+    pause = float(os.environ.get("PAUSE_VIRG", "0.3")) if p.endswith((",", ":", ";")) else float(os.environ.get("PAUSE_POINT", "0.6"))
     morceaux += [wav, torch.zeros(1, int(model.sr * pause))]
 brut = sortie + ".brut.wav"
 sauver(brut, torch.cat(morceaux, dim=1), model.sr)

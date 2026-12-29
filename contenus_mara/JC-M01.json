@@ -1,7 +1,7 @@
 {
  "id": "JC-M01",
  "titre": "Ton attente n'est pas un retard",
- "voix_fichier": "voix/JC-M01.wav",
+ "voix_fichier": "voix/JC-M01_lent.wav",
  "legende": "Ton palais arrive 🙏",
  "hashtags": [
   "#jeunechretien",
@@ -111,5 +111,6 @@
    "voix": "Abonne-toi à Jeune Chrétien.",
    "fin": true
   }
- ]
+ ],
+ "theme": "Quand ta vie n'avance pas"
 }

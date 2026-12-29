@@ -43,7 +43,7 @@ def drone(seconds, seed=6):
     for i in range(0, n):
         y += 0.02 * (x[i] - y)
         souffle[i] = y
-    out = base * 0.5 + souffle * 2.5
+    out = base * 0.5 + souffle * 0.0  # plus de souffle : il sonnait comme un bruit parasite
     fade = int(1.5 * SR)
     out[:fade] *= np.linspace(0, 1, fade)
     out[-fade:] *= np.linspace(1, 0, fade)

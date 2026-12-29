@@ -90,10 +90,19 @@ def sous_titre(frame, chunk, t, jaunes):
         size -= 4
     x = W / 2 - (sum(larg) + sp * (len(toks) - 1)) / 2
     for w, tok, lw in zip(chunk, toks, larg):
-        if t >= w["s"] - 0.05:
+        if True:  # la phrase entière s'affiche d'un coup (plus lisible)
             col = JAUNE if nrm(w["w"]) in jaunes else (255, 255, 255)
             ombre(d, (x, SUB_Y), tok, f, col)
         x += lw + sp
+
+
+def bandeau(frame, txt):
+    d = ImageDraw.Draw(frame)
+    f = font("black", 46)
+    tw = f.getlength(txt.upper())
+    x, y = W / 2 - tw / 2, 300
+    d.rounded_rectangle((x - 26, y - 14, x + tw + 26, y + 62), radius=16, fill=(0, 0, 0))
+    d.text((x, y), txt.upper(), font=f, fill=JAUNE)
 
 
 def accroche(frame, txt, jaunes):
@@ -178,8 +187,8 @@ def main(path):
     print("2/4 audio (voix + nappe sombre + effets)…", flush=True)
     vtmp = work / "voix_eq.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", voix["mp3"], "-af",
-                    "highpass=f=60,equalizer=f=120:t=q:w=1:g=2,equalizer=f=3000:t=q:w=1.2:g=3,"
-                    "acompressor=threshold=-24dB:ratio=4:attack=3:release=80:makeup=4",
+                    "afftdn=nf=-35,highpass=f=70,lowpass=f=11000,equalizer=f=120:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.2:g=2,"
+                    "deesser=i=0.4,acompressor=threshold=-22dB:ratio=2.5:attack=5:release=120:makeup=2",
                     "-ac", "1", "-ar", str(SR), str(vtmp)], check=True)
     voice = build.load_mono(str(vtmp))
     n = int(total * SR)
@@ -199,7 +208,8 @@ def main(path):
         sfx[i:i + len(son)] += son[: max(0, n - i)] * g
     wh, hk, rs = music.whoosh(0.45), music.impact(), music.riser()
     for c, k, j in cuts[1:]:
-        poser(wh, c - 0.18, 0.45)
+        if j == 0:  # whoosh seulement au changement de phrase, pas à chaque image
+            poser(wh, c - 0.18, 0.22)
     poser(hk, 0.0, 1.0)
     chiffres_t = {}
     for k, p in enumerate(plans):
@@ -216,7 +226,7 @@ def main(path):
             chiffres_t[k] = tc
             poser(hk, tc - 0.03, 0.75)
     duck = 1 - 0.75 * env
-    mixed = voice * 1.6 + (nappe * 0.12 + grave * 0.22 + pouls * 0.22) * duck + sfx * 0.55
+    mixed = voice * 1.6 + (nappe * 0.10 + grave * 0.08 + pouls * 0.06) * duck + sfx * 0.45
     raw = work / "mix.wav"
     with wave.open(str(raw), "wb") as w:
         w.setnchannels(1)
@@ -225,7 +235,7 @@ def main(path):
         w.writeframes((np.clip(mixed, -1, 1) * 32767).astype(np.int16).tobytes())
     audio = work / "audio.m4a"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
-                    "acompressor=threshold=-24dB:ratio=4:attack=4:release=100:makeup=3,loudnorm=I=-11:TP=-1:LRA=7,"
+                    "loudnorm=I=-12:TP=-1.5:LRA=9,"
                     "alimiter=limit=0.95", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(audio)],
                    check=True)
 
@@ -240,7 +250,7 @@ def main(path):
     logo.paste(lg, (18, 11), lg)
     fin_img = end_card(load_logo(THEMES["clair"], 640))
     jaunes = [{nrm(x) for x in p.get("jaune", [])} for p in plans]
-    subs = [chunks(ws, max_words=3, max_chars=20) for ws in lignes]
+    subs = [chunks(ws, max_words=5, max_chars=30) for ws in lignes]
     gr = grains()
 
     print(f"4/4 montage ({total:.1f} s)…", flush=True)
@@ -280,6 +290,8 @@ def main(path):
                     sous_titre(frame, cur[-1], t, jaunes[k])
                 if k in chiffres_t:
                     chiffre(frame, plans[k]["chiffre"], t - chiffres_t[k])
+            if k > 0 and script.get("theme"):  # le sujet reste écrit en haut : on sait de quoi on parle
+                bandeau(frame, script["theme"])
             frame.paste(logo, (56, 66), logo)
         ff.stdin.write(frame.tobytes())
         if fi % (FPS * 10) == 0:
