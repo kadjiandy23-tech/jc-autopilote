@@ -5,11 +5,6 @@
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
  },
  {
-  "t": "2026-12-28T18:16:37+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 39 min · IA : openai/gpt-oss-120b ×26 (1 s), qwen/qwen3.8-27b ×24 (1 s), openai/gpt-oss-20b ×21 (1 s), gemini-flash-lite-latest ×3 (3 s)"
- },
- {
   "t": "2026-12-28T18:17:43+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (9 vidéo(s) en stock)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T06:48:08+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (12 vidéo(s) en stock)"
+ },
+ {
+  "t": "2026-12-29T07:00:29+00:00",
+  "niveau": "info",
+  "message": "Chef d'orchestre : production.yml lancé (07:00)"
  }
 ]
