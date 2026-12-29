@@ -1,0 +1,122 @@
+{
+ "id": "JC-AUTO-0108",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI NE PEUX‑TU PAS SERVIR JÉSUS ?",
+ "source": "sources_externes/auto/fb_2452228395585949.mp4",
+ "source_id": "fb_2452228395585949",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   762.28,
+   766.88
+  ],
+  [
+   709.2,
+   713.54
+  ],
+  [
+   714.22,
+   723.2
+  ],
+  [
+   724.84,
+   727.82
+  ],
+  [
+   767.38,
+   771.32
+  ]
+ ],
+ "texte_ouverture": "*servir* Jésus aujourd'hui ?",
+ "mots": "donnees/transcriptions/fb_2452228395585949.json",
+ "ambiance": "espoir",
+ "legende": "Découvre comment la liberté en Christ change ton service 🙏 #identité #Jésus",
+ "commentaire": "Quel poids t'empêche de servir Jésus pleinement ? Réf : 714‑722. Suis la Page pour plus.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
+ "corrections": [
+  [
+   "Lorsque la parole de Dieu vient nous délier, elle vient nous amener au Seigneur pour qu'on puisse le servir.",
+   "Lorsque la parole de Dieu vient nous délier, elle nous amène au Seigneur afin que nous puissions le servir."
+  ],
+  [
+   "Qu'il brise toute forme de chaînes afin qu'il ne puisse pas le servir.",
+   "Qu'Il brise toute forme de chaînes afin que rien ne t'empêche de le servir."
+  ],
+  [
+   "Prends aujourd'hui la Seine-Sainte",
+   "Prends aujourd'hui la Sainte-Seine"
+  ],
+  [
+   "de Dieu vient nous délier",
+   "De Dieu vient nous délivrer"
+  ],
+  [
+   "elle vient nous amener au Seigneur pour qu'on puisse le servir.'est pas délivrés",
+   "elle vient nous amener au Seigneur pour qu'on puisse le servir. Ne sont pas délivrés"
+  ],
+  [
+   "on doit comprendre si qu'on est déliés",
+   "on doit comprendre si on est délivrés"
+  ]
+ ],
+ "texte_final": "Prends aujourd'hui la Sainte-Seine avec le Dieu qui brise les chaînes pour que tu puisses mieux le servir. De Dieu vient nous délivrer elle vient nous amener au Seigneur pour qu'on puisse le servir. Ne sont pas délivrés du péché, de l'impudicité, d'un démon, de la lourdeur, on ne peut pas efficacement servir Jésus. on doit comprendre si on est délivrés pour se mettre à sa disposition. Qu'Il brise toute forme de chaînes afin que rien ne t'empêche de le servir.",
+ "etiquettes": {
+  "theme": "identité en Christ",
+  "accroche": "phrase-choc du pasteur",
+  "duree": "courte (30-45 s)",
+  "legende": "mini-histoire",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « Prends aujourd'hui la Sainte-Seine avec le Dieu qui brise les chaînes pour que tu puisses  » (18 mots)"
+   },
+   "clarté": {
+    "note": 8,
+    "justification": "5 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 4,
+    "justification": "0 repère(s) de vie concrète, 1 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 9,
+    "justification": "Jésus/Christ cité 1 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 6,
+    "justification": "2 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "25 s, 3.3 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 10,
+    "justification": "thème « identité en Christ » : ×3.62 chez les pages comparables"
+   }
+  },
+  "moyenne": 6.6,
+  "faiblesses": [
+   "Première phrase longue (18 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}

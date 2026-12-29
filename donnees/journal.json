@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-28T00:48:32+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU COMME UN ROI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-28T00:48:42+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT LIMITES-TU DIEU DANS TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-28T00:48:50+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 15 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-28T00:48:50+00:00",
-  "niveau": "alerte",
-  "message": "Stock insuffisant : 1/2 fiches créées — il faut de nouvelles prédications."
- },
- {
-  "t": "2026-12-28T00:48:50+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 1 fiche(s) en 6 min · IA : gemini-flash-lite-latest ×37 (2 s)"
- },
- {
-  "t": "2026-12-28T00:50:28+00:00",
-  "niveau": "info",
-  "message": "JC-AUTO-0102 « QU'EST-CE QUI T'EMPÊCHE D'AVANCER ? » monté (27 s) et mis en ligne"
- },
- {
   "t": "2026-12-28T00:51:11+00:00",
   "niveau": "info",
   "message": "JC-AUTO-0102 (ouvre sur une question du pasteur) remplace la réserve JC-AUTO-0065 à 15:00"
@@ -1498,5 +1468,35 @@
   "t": "2026-12-29T01:39:10+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0107 « Pourquoi l'honneur vient de Jésus? » (30 s, 0 corrections écartées)"
+ },
+ {
+  "t": "2026-12-29T01:39:14+00:00",
+  "niveau": "info",
+  "message": "Extrait « POURQUOI TU N'AS PAS FINI TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-29T01:39:45+00:00",
+  "niveau": "info",
+  "message": "Cerveau : IA indisponibles pour fb_28902133222822058 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 0 passage(s) choisi(s) par calcul"
+ },
+ {
+  "t": "2026-12-29T01:41:22+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT FAIRE PLAISIR À DIEU ? 🙏 » écarté (durée 23 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-29T01:41:51+00:00",
+  "niveau": "info",
+  "message": "Extrait « JESUS EST-IL TOUT POUR TOI ? » écarté par la relecture : Le texte extrait est décousu, contient des répétitions incohérentes issues d'une mauvaise transcription et ne forme pas un message complet avec un début et une chute claire, ce qui ne respecte pas les critères d'exigence éditoriale de la page."
+ },
+ {
+  "t": "2026-12-29T01:42:54+00:00",
+  "niveau": "info",
+  "message": "Extrait « REMERCIER JÉSUS AU-DELÀ DE L'INCONNU ! » écarté (durée 21 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-29T01:43:18+00:00",
+  "niveau": "info",
+  "message": "Nouvelle fiche JC-AUTO-0108 « POURQUOI NE PEUX‑TU PAS SERVIR JÉSUS ? » (25 s, 3 corrections écartées)"
  }
 ]
