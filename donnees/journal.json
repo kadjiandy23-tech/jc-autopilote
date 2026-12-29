@@ -1470,11 +1470,6 @@
   "message": "Rédaction Claude : 2027-01-01 écrit (vidéo : Pourquoi les résolutions du 1er janvier tiennent rarement sans Jésus)"
  },
  {
-  "t": "2026-12-29T23:07:33+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 332 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
- },
- {
   "t": "2026-12-29T23:05:16+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T23:07:42+00:00",
   "niveau": "info",
   "message": "Metricool : 57 Reels Facebook, 17 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 332 publications de 4 pages concurrentes (textes abrégés à l'assemblage), notre page : 21162 abonnés"
+ },
+ {
+  "t": "2026-12-29T23:08:24+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
 ]
