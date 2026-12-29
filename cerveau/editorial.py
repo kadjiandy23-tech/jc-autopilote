@@ -265,7 +265,7 @@ def main():
     plan = {"date": jour.isoformat(), "statut": "auto", "veille": titres[:15], "publications": [
         {"heure": "09:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_01_question_publication.png",
          "legende": p["texte_matin"]["legende"], "hashtags": p["texte_matin"]["hashtags"]},
-        {"heure": "12:00", "format": "photo_admin", "brief": p["photo"], "etiquette_ia": True,
+        {"heure": "12:00", "format": "photo_admin", "prive": True, "brief": p["photo"], "etiquette_ia": True,
          "legende": p["photo"]["legende"], "hashtags": p["photo"]["hashtags"]},
         {"heure": "15:00", "format": "texte", "fichier": f"J{jour:%y%m%d}_02_question_publication.png",
          "legende": p["texte_apres_midi"]["legende"], "hashtags": p["texte_apres_midi"]["hashtags"]},
