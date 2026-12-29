@@ -1,18 +1,12 @@
 {
  "date": "2026-12-29",
- "mediane_14j": 374,
+ "mediane_14j": 353,
  "gagnants": [
-  {
-   "id": "JC-AUTO-0032",
-   "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
-   "theme": "peur",
-   "score": 1955
-  },
   {
    "id": "JC-AUTO-0077",
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "theme": "découragement",
-   "score": 1254
+   "score": 1256
   }
  ],
  "experiences": {
@@ -30,10 +24,10 @@
     "statut": "mesuré"
    },
    {
-    "option": "travail",
-    "essais": 3,
-    "moyenne": 0.16,
-    "statut": "mesuré"
+    "option": "famille",
+    "essais": 1,
+    "moyenne": 0.15,
+    "statut": "en test"
    },
    {
     "option": "pardon",
@@ -54,6 +48,12 @@
     "statut": "mesuré"
    },
    {
+    "option": "travail",
+    "essais": 4,
+    "moyenne": -0.16,
+    "statut": "mesuré"
+   },
+   {
     "option": "prière",
     "essais": 3,
     "moyenne": -0.49,
@@ -61,20 +61,14 @@
    },
    {
     "option": "couple et pureté",
-    "essais": 2,
-    "moyenne": -0.87,
-    "statut": "en test"
+    "essais": 3,
+    "moyenne": -0.81,
+    "statut": "mesuré"
    },
    {
     "option": "discipline",
     "essais": 2,
     "moyenne": -2.05,
-    "statut": "en test"
-   },
-   {
-    "option": "famille",
-    "essais": 0,
-    "moyenne": null,
     "statut": "en test"
    }
   ],
@@ -86,15 +80,15 @@
     "statut": "mesuré"
    },
    {
-    "option": "promesse (écoute jusqu'au bout)",
-    "essais": 8,
-    "moyenne": -0.02,
-    "statut": "mesuré"
-   },
-   {
     "option": "émotion (phrase qui touche le cœur)",
     "essais": 9,
     "moyenne": -0.08,
+    "statut": "mesuré"
+   },
+   {
+    "option": "promesse (écoute jusqu'au bout)",
+    "essais": 11,
+    "moyenne": -0.17,
     "statut": "mesuré"
    },
    {
@@ -107,13 +101,13 @@
   "duree": [
    {
     "option": "moyenne (45-60 s)",
-    "essais": 8,
-    "moyenne": 0.07,
+    "essais": 10,
+    "moyenne": -0.12,
     "statut": "mesuré"
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 24,
+    "essais": 26,
     "moyenne": -0.22,
     "statut": "mesuré"
    },
@@ -133,14 +127,14 @@
    },
    {
     "option": "question sur une situation vécue",
-    "essais": 14,
-    "moyenne": -0.09,
+    "essais": 16,
+    "moyenne": -0.11,
     "statut": "mesuré"
    },
    {
     "option": "mini-histoire",
-    "essais": 6,
-    "moyenne": -0.49,
+    "essais": 7,
+    "moyenne": -0.58,
     "statut": "mesuré"
    }
   ],
@@ -154,7 +148,7 @@
    {
     "option": "plein écran",
     "essais": 40,
-    "moyenne": -0.21,
+    "moyenne": -0.28,
     "statut": "mesuré"
    }
   ]
@@ -163,7 +157,7 @@
   {
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
-   "score": 1955,
+   "score": 1966,
    "etiquettes": {
     "theme": "peur",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -175,7 +169,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
-   "score": 1254,
+   "score": 1256,
    "etiquettes": {
     "theme": "découragement",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -187,7 +181,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
-   "score": 1222,
+   "score": 1224,
    "etiquettes": {
     "theme": "travail",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -199,7 +193,7 @@
   {
    "titre": "POURQUOI L'ARGENT EST UN PIÈGE POUR LES CHRÉTIENS ?",
    "legende": "L'abondance que Jésus donne sert à bénir les autres, pas seulement soi. 💰",
-   "score": 1027,
+   "score": 1030,
    "etiquettes": {
     "theme": "argent",
     "accroche": "question directe",
@@ -222,14 +216,10 @@
  ],
  "moins_bons": [
   {
-   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
-   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
+   "titre": "Pourquoi adorer Jésus?",
+   "legende": "Adore Jésus et laisse‑Il marcher sur ton cœur 🙏",
    "score": 94,
    "etiquettes": {
-    "theme": "identité en Christ",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
-    "legende": "affirmation forte",
     "format_visuel": "plein écran"
    }
   },
@@ -252,7 +242,7 @@
   {
    "titre": "COMMENT HONORER DIEU DANS SA VIE ?",
    "legende": "Ton cœur est-il vraiment tourné vers Jésus dans le secret ? 🙏",
-   "score": 76,
+   "score": 79,
    "etiquettes": {
     "theme": "couple et pureté",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -264,17 +254,17 @@
   {
    "titre": "ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU !",
    "legende": "Place Jésus au centre de ton cœur ❤️",
-   "score": 61,
+   "score": 68,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "Thèmes : Concentrer la production sur les sujets 'découragement' et 'peur' (moyennes respectives de 0.46 et 0.25), en évitant la discipline qui plombe l'engagement avec un score de -2.05.",
-  "Accroches : Utiliser prioritairement l'accroche 'question directe' qui obtient la meilleure moyenne (0.21), et proscrire les phrases-chocs de pasteurs qui chutent à -0.83.",
-  "Durées : Privilégier systématiquement le format moyen (45-60 s), affichant une moyenne positive de 0.07, face au format court (<45 s) qui sous-performe à -0.22.",
-  "Légendes : Opter pour l'affirmation forte (moyenne 0.03) ou la question sur une situation vécue, en veillant à bannir les mini-histoires qui retombent à -0.49.",
-  "Qualité de fabrication : Éliminer drastiquement les extraits trop courts ou incomplets pour éviter les 94 erreurs d'extraction et garantir la règle absolue du lien explicite à Jésus."
+  "Miser en priorité sur le thème du découragement (moyenne de 0,46) et de la peur, en évitant totalement la discipline (-2,05) et le couple/pureté (-0,81).",
+  "Utiliser exclusivement l'accroche par 'question directe' (moyenne de 0,21 sur 5 essais) au détriment des phrases-chocs de pasteurs (-0,83).",
+  "Garder une durée moyenne comprise entre 45 et 60 secondes, format le plus stable, et bannir tout extrait de moins de 20 secondes.",
+  "Accompagner les vidéos d'une légende sous forme d' 'affirmation forte' (moyenne de 0,03), qui surperforme légèrement face aux mini-histoires (-0,58).",
+  "Réintroduire le format visuel 'cadre rouge' (moyenne de 0,07 contre -0,28 pour le plein écran) pour stopper l'érosion de l'attention dans le fil d'actualité."
  ]
 }

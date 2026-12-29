@@ -55,23 +55,41 @@
    ],
    "methode": "Partager la publication officielle sur la Page (crédit conservé)",
    "statut": "à valider"
+  },
+  {
+   "evenement": "207689899338299_1720935889482628",
+   "type": "annonce",
+   "jour": "2026-12-30",
+   "heure": "18:00",
+   "lien": "https://www.facebook.com/207689899338299/posts/1720935889482628",
+   "debut": "2026-12-31",
+   "villes": [],
+   "methode": "Partager la publication officielle sur la Page (crédit conservé)",
+   "statut": "à valider"
   }
  ],
  "evenements": [
+  {
+   "id": "207689899338299_1720935889482628",
+   "lien": "https://www.facebook.com/207689899338299/posts/1720935889482628",
+   "publie_le": "20261214",
+   "debut": "2026-12-31",
+   "fin": "2026-12-31",
+   "villes": [],
+   "score": 5,
+   "reactions": 4718,
+   "extrait": "🔥 LA NUIT DE GLOIRE 26-27 : DIEU VEUT ÉCRIRE TES PROCHAINES ANNÉES ! 31 décembre 2026 Stade Olympique d'Ébimpé"
+  },
   {
    "id": "207689899338299_1730327341876816",
    "lien": "https://www.facebook.com/207689899338299/posts/1730327341876816",
    "publie_le": "20261223",
    "debut": "2027-02-23",
    "fin": "2027-03-05",
-   "villes": [
-    "douala",
-    "ngaoundéré",
-    "yaoundé"
-   ],
-   "score": 8,
-   "reactions": 5267,
-   "extrait": "🇨🇲🔥 C’EST OFFICIEL…\nJE SERAI BIENTÔT AU CAMEROUN !\n\nSous la conduite du Saint-Esprit, avec le ministère Messages de Vie, je serai aux côtés du Corps de Christ au Cameroun dans le cadre de la CAMPAGNE JÉSUS SAUVE AFRIQUE, pour manifester l’a"
+   "villes": [],
+   "score": 6,
+   "reactions": 5420,
+   "extrait": "🇨🇲🔥 C'EST OFFICIEL… JE SERAI BIENTÔT AU CAMEROUN ! CAMPAGNE JÉSUS SAUVE AFRIQUE, 23 février au 5 mars 2027"
   }
  ],
  "mis_a_jour": "2026-12-29"

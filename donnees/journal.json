@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-12-29T16:03:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « EST‑CE QUE C’EST IMPORTANT ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
-  "t": "2026-12-29T16:03:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi l'honneur est-il plus qu'une simple adoration? » écarté (durée 28 s ou passage déjà utilisé)"
- },
- {
-  "t": "2026-12-29T16:03:55+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT HONORER VRAIMENT DIEU ? » écarté : 11 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-29T16:08:12+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi tes relations te limitent-elles ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1483,20 @@
   "t": "2026-12-29T23:30:19+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:30:42+00:00",
+  "niveau": "info",
+  "message": "Analyse du jour : 56 Reels mesurés, médiane 353, 1 gagnant(s)"
+ },
+ {
+  "t": "2026-12-29T23:30:43+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 332 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
+ },
+ {
+  "t": "2026-12-29T23:30:43+00:00",
+  "niveau": "info",
+  "message": "Quotas du mois : Make ≈ 219 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
  }
 ]
