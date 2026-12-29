@@ -25,8 +25,11 @@ jobs:
         run: |
           git config user.name "jc-autopilote-bot"
           git config user.email "actions@users.noreply.github.com"
-          rm -rf "sorties/${{ inputs.id }}/_travail"
-          git add "sorties/${{ inputs.id }}" || true
+          id="${{ inputs.id }}"; d="videos_mara/$id"; mkdir -p "$d"
+          ffmpeg -v error -y -i "sorties/$id/$id.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$d/$id.mp4"
+          cp sorties/$id/miniature.jpg sorties/$id/planche.jpg sorties/$id/legende.txt sorties/$id/rapport.json "$d/" 2>/dev/null || true
+          ls -la "$d"
+          git add "$d" || true
           git commit -m "Video : ${{ inputs.id }}" || exit 0
           git pull --rebase
           git push

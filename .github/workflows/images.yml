@@ -32,7 +32,7 @@ jobs:
           # toutes les videos recit-motivation pas encore montees
           for c in contenus_mara/*.json; do
             id=$(basename "$c" .json)
-            [ -f "sorties/$id/$id.mp4" ] && continue
+            [ -f "videos_mara/$id/$id.mp4" ] && continue
             [ -f "images/scenes_$id.json" ] || continue
             python outils/images_flux.py "images/scenes_$id.json" "images/$id" || true
           done
@@ -51,7 +51,7 @@ jobs:
         run: |
           for c in contenus_mara/*.json; do
             id=$(basename "$c" .json)
-            [ -f "sorties/$id/$id.mp4" ] && continue
+            [ -f "videos_mara/$id/$id.mp4" ] && continue
             manque=$(python -c "import json,os,sys;c=json.load(open('$c',encoding='utf-8'));print(sum(not os.path.exists(i) for p in c['plans'] for i in p.get('images',[]))+(not os.path.exists(c['voix_fichier'])))")
             echo "$id : $manque fichier(s) manquant(s)"
             [ "$manque" = "0" ] && gh workflow run montage_mara.yml -f id="$id"
