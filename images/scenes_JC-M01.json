@@ -1,63 +1,77 @@
 {
- "style": "dark cinematic graphic novel illustration, ink and charcoal crosshatching with warm amber and sepia oil paint glazes, dramatic chiaroscuro lighting, deep shadows, moody atmosphere, textured paper grain, painterly, highly detailed, vertical composition, no text, no letters, no watermark",
+ "style": "dark textured oil painting in the style of epic biblical narrative illustration, thick visible brush strokes, rough canvas texture, heavy film grain, deep black shadows, warm amber and ochre candlelight, muted earthy palette, dramatic chiaroscuro, cinematic close framing, emotional, vertical composition, no text, no letters, no watermark",
  "largeur": 720,
  "hauteur": 1280,
  "scenes": [
   {
-   "nom": "00_hook",
-   "image": "a young Black African man in his twenties with short hair and a plain dark t-shirt sitting alone at a small desk at night in a tiny room, head in his hands, exhausted, a single desk lamp, papers and an old laptop"
+   "nom": "00_bloque",
+   "image": "a young Black African man in his twenties sitting alone at night at a small table covered with unpaid bills, head in his hands, a dim oil lamp, tiny bare room",
+   "graine": 11
   },
   {
-   "nom": "04_joseph",
-   "image": "an ancient Middle Eastern desert at dusk, a young Hebrew man with short dark curly hair and a short beard in a long colorful striped tunic standing on a rocky hill, silhouette against a huge sky"
+   "nom": "01_graine",
+   "image": "a single small seed buried deep in dark soil, its first white roots growing downward in the darkness, cross-section view underground, a faint warm glow",
+   "graine": 11
   },
   {
-   "nom": "06_vendu",
-   "image": "ancient desert scene, silhouettes of brothers handing a young man in a torn tunic with his hands tied to a camel caravan of traders, a small pouch of silver coins changing hands, sunset"
+   "nom": "02_joseph_attend",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, standing alone on a rocky desert hill at dusk looking at the far horizon, an hourglass half buried in the sand at his feet",
+   "graine": 11
   },
   {
-   "nom": "08_prison",
-   "image": "a dark ancient stone prison cell, iron bars, a single ray of light falling through a small high window onto a young man sitting on the floor, chains"
+   "nom": "03_vendu",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, hands tied with rope, being handed by his own brothers to camel caravan traders, a pouch of silver coins changing hands, ancient desert, sunset",
+   "graine": 11
   },
   {
-   "nom": "10_oubli",
-   "image": "an empty ancient prison cell wall covered with hundreds of scratched tally marks counting days, dust floating in a beam of light, abandoned"
+   "nom": "04_accuse",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, pulling himself away in an ancient Egyptian palace room while a rich Egyptian woman holds his torn cloak and points at him accusingly, guards entering",
+   "graine": 11
   },
   {
-   "nom": "11_treize",
-   "image": "a giant ancient hourglass standing in the desert sand at night, sand falling slowly, stars, solitary"
+   "nom": "05_oublie",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, sitting alone on the floor of a dark ancient stone prison cell, a single ray of light through a tiny high window, scratched tally marks on the wall",
+   "graine": 11
   },
   {
-   "nom": "12_palais",
-   "image": "heavy prison doors bursting open onto a blinding golden light, a young man stepping out of darkness into the light, rays of sun, dust"
+   "nom": "06_releve",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, in a dark prison cell, slowly raising his head with a calm determined gaze, light falling on his face",
+   "graine": 11
   },
   {
-   "nom": "13_puissant",
-   "image": "a young Hebrew man dressed in royal white linen and a gold chain standing on the steps of a monumental ancient Egyptian palace, a crowd bowing below him, golden hour, majestic"
+   "nom": "07_fidele",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, in an ancient Egyptian prison, carefully organizing jars and keeping records on a clay tablet while the old jailer watches him with trust",
+   "graine": 11
   },
   {
-   "nom": "14_preparation",
-   "image": "a young Black African man with short hair standing on a rooftop at sunrise looking over a modern West African city, seen from behind, hopeful golden light"
+   "nom": "08_pas_amer",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, kneeling in prayer in a dark prison cell, eyes closed, peaceful face, hands open, soft golden light around him",
+   "graine": 11
   },
   {
-   "nom": "16_fidele",
-   "image": "close-up of the hands of a young Black man carefully working at night in a small workshop, focused, a single warm lamp, tools and wood shavings"
+   "nom": "09_servir",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, in prison, sitting and listening with compassion to two worried prisoners, the royal cupbearer and the baker, telling him their dreams by candlelight",
+   "graine": 11
   },
   {
-   "nom": "17_coeur",
-   "image": "a young man standing in a violent storm with rain and wind, hand placed on his chest where a soft warm light glows from his heart, calm face"
+   "nom": "10_porte_ouverte",
+   "image": "the heavy wooden door of an ancient stone prison thrown open by Egyptian guards, bright golden light flooding into the dark cell",
+   "graine": 11
   },
   {
-   "nom": "18_servir",
-   "image": "a strong hand reaching down to pull another person up out of a dark pit toward the light, dramatic, hope"
+   "nom": "11_palais",
+   "image": "a young Hebrew man named Joseph, short dark curly hair, short beard, olive skin, now dressed in fine white linen royal robes with a gold chain around his neck, standing before Pharaoh in a vast golden Egyptian palace hall with tall columns",
+   "graine": 11
   },
   {
-   "nom": "20_jesus",
-   "image": "two figures walking side by side on a long dusty road at dawn seen from behind, one is a young man, the other is a man in a simple robe surrounded by a soft heavenly glow, his face not visible"
+   "nom": "12_jesus_marche",
+   "image": "Jesus in a simple robe, seen from behind, walking beside a tired young Black African man in modern clothes on a long dusty road at sunset, his hand on the young man's shoulder",
+   "graine": 11
   },
   {
-   "nom": "21_palais_arrive",
-   "image": "a young man climbing a long stone staircase toward huge open doors filled with radiant golden light, seen from behind, epic, triumphant"
+   "nom": "13_debout",
+   "image": "a young Black African man in modern clothes standing up straight on a hilltop facing a sunrise, determined, wind in his clothes, a new day",
+   "graine": 11
   }
  ]
 }

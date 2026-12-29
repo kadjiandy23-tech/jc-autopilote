@@ -11,7 +11,7 @@
   "#joseph"
  ],
  "miniature": {
-  "image": "images/JC-M01/08_prison.webp",
+  "image": "images/JC-M01/05_oublie.webp",
   "haut": "13 ANS",
   "bas": "avant le palais"
  },
@@ -19,8 +19,8 @@
   {
    "voix": "Si ta vie n'avance pas, ce n'est peut-être pas un retard. C'est une préparation.",
    "images": [
-    "images/JC-M01/00_hook.webp",
-    "images/JC-M01/14_preparation.webp"
+    "images/JC-M01/00_bloque.webp",
+    "images/JC-M01/01_graine.webp"
    ],
    "jaune": [
     "retard",
@@ -30,7 +30,7 @@
   {
    "voix": "Joseph a attendu treize ans.",
    "images": [
-    "images/JC-M01/04_joseph.webp"
+    "images/JC-M01/02_joseph_attend.webp"
    ],
    "chiffre": "13 ANS",
    "chiffre_mot": "treize",
@@ -39,9 +39,9 @@
   {
    "voix": "Vendu par ses frères. Accusé injustement. Oublié en prison.",
    "images": [
-    "images/JC-M01/06_vendu.webp",
-    "images/JC-M01/08_prison.webp",
-    "images/JC-M01/10_oubli.webp"
+    "images/JC-M01/03_vendu.webp",
+    "images/JC-M01/04_accuse.webp",
+    "images/JC-M01/05_oublie.webp"
    ],
    "jaune": [
     "vendu",
@@ -52,7 +52,7 @@
   {
    "voix": "Mais il a fait trois choses.",
    "images": [
-    "images/JC-M01/11_treize.webp"
+    "images/JC-M01/06_releve.webp"
    ],
    "chiffre": "3 CHOSES",
    "chiffre_mot": "trois",
@@ -61,7 +61,7 @@
   {
    "voix": "Il est resté fidèle dans les petites choses.",
    "images": [
-    "images/JC-M01/16_fidele.webp"
+    "images/JC-M01/07_fidele.webp"
    ],
    "jaune": [
     "fidèle"
@@ -70,7 +70,7 @@
   {
    "voix": "Il n'a pas laissé l'injustice le rendre amer.",
    "images": [
-    "images/JC-M01/17_coeur.webp"
+    "images/JC-M01/08_pas_amer.webp"
    ],
    "jaune": [
     "amer"
@@ -79,7 +79,7 @@
   {
    "voix": "Et il a continué à servir les autres.",
    "images": [
-    "images/JC-M01/18_servir.webp"
+    "images/JC-M01/09_servir.webp"
    ],
    "jaune": [
     "servir"
@@ -88,8 +88,8 @@
   {
    "voix": "Et en une seule journée, Dieu l'a fait passer de la prison au palais.",
    "images": [
-    "images/JC-M01/12_palais.webp",
-    "images/JC-M01/13_puissant.webp"
+    "images/JC-M01/10_porte_ouverte.webp",
+    "images/JC-M01/11_palais.webp"
    ],
    "jaune": [
     "palais"
@@ -99,8 +99,8 @@
   {
    "voix": "Jésus marche avec toi dans ton attente. Ne lâche rien.",
    "images": [
-    "images/JC-M01/20_jesus.webp",
-    "images/JC-M01/21_palais_arrive.webp"
+    "images/JC-M01/12_jesus_marche.webp",
+    "images/JC-M01/13_debout.webp"
    ],
    "jaune": [
     "jésus",

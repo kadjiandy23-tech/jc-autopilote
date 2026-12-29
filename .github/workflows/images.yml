@@ -3,15 +3,14 @@ name: Images IA (gratuit, sans donnees personnelles)
 on:
   workflow_dispatch:
     inputs:
-      scenes:
-        description: "Fichier JSON des scenes (images/scenes_<id>.json)"
-        required: true
-      sortie:
-        description: "Dossier de sortie (images/<id>)"
-        required: true
+      scenes: {description: "Fichier JSON des scenes (vide = toutes les videos en attente)", required: false, default: ""}
+      sortie: {description: "Dossier de sortie (images/<id>)", required: false, default: ""}
+  schedule:
+    - cron: "17 */3 * * *"   # reessaie toutes les 3 h tant que le quota gratuit bloque
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   images:
@@ -20,19 +19,40 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+        with: {python-version: "3.11"}
       - run: pip install --quiet gradio_client huggingface_hub pillow
       - name: Generer les images
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python outils/images_flux.py "${{ inputs.scenes }}" "${{ inputs.sortie }}"
+        run: |
+          if [ -n "${{ inputs.scenes }}" ]; then
+            python outils/images_flux.py "${{ inputs.scenes }}" "${{ inputs.sortie }}" || true
+            exit 0
+          fi
+          # toutes les videos recit-motivation pas encore montees
+          for c in contenus_mara/*.json; do
+            id=$(basename "$c" .json)
+            [ -f "sorties/$id/$id.mp4" ] && continue
+            [ -f "images/scenes_$id.json" ] || continue
+            python outils/images_flux.py "images/scenes_$id.json" "images/$id" || true
+          done
       - name: Enregistrer
         if: always()
         run: |
           git config user.name "jc-autopilote-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add "${{ inputs.sortie }}" || true
-          git commit -m "Images : ${{ inputs.sortie }}" || exit 0
+          git add images || true
+          git commit -m "Images IA" || exit 0
           git pull --rebase
           git push
+      - name: Lancer le montage des videos dont toutes les images sont pretes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for c in contenus_mara/*.json; do
+            id=$(basename "$c" .json)
+            [ -f "sorties/$id/$id.mp4" ] && continue
+            manque=$(python -c "import json,os,sys;c=json.load(open('$c',encoding='utf-8'));print(sum(not os.path.exists(i) for p in c['plans'] for i in p.get('images',[]))+(not os.path.exists(c['voix_fichier'])))")
+            echo "$id : $manque fichier(s) manquant(s)"
+            [ "$manque" = "0" ] && gh workflow run montage_mara.yml -f id="$id"
+          done
