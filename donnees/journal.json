@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T00:09:39+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TU VOIS DIEU AU QUOTIDIEN ? » écarté par la relecture : L'extrait ne respecte pas la charte : le sens complet n'est pas assuré en raison d'une transcription incohérente ou déformée (« sacré du royal », « élu la puissance »), la transition thématique vers le péché est abrupte, et la phrase finale est syntaxiquement incomplète (« si tu n'as pas la crainte de Dieu, et c'est ça... » sans proposition principale)."
- },
- {
   "t": "2026-12-29T00:10:44+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT NE PAS LIMITER DIEU DANS TA VIE ? » écarté : 2 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-29T14:20:44+00:00",
   "niveau": "info",
   "message": "Cerveau : 0 fiche(s) en 48 min · IA : gemini-flash-lite-latest ×26 (4 s), openai/gpt-oss-120b ×20 (1 s), openai/gpt-oss-20b ×14 (1 s), qwen/qwen3.8-27b ×6 (1 s)"
+ },
+ {
+  "t": "2026-12-29T15:00:05+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0110 « ARRÊTE DE DOUTER! » envoyé à Make pour publication Facebook (Instagram : test 1 Reel/jour)"
  }
 ]
