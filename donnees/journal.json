@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T03:39:06+00:00",
-  "niveau": "info",
-  "message": "Extrait « Pourquoi prier pour la guérison? » écarté par la relecture : Le texte contient de nombreuses phrases incompréhensibles ou mal transcrites, ne forme pas un message clair et complet, et ne respecte pas la charte qui exige un sens complet et aucune ambiguïté."
- },
- {
   "t": "2026-12-29T03:44:53+00:00",
   "niveau": "info",
   "message": "Extrait « QU'EST-CE QUE DIEU ATTEND DE TOI ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T21:19:58+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T21:21:01+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
