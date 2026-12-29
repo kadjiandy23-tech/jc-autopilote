@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-27T18:34:04+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
- },
- {
   "t": "2026-12-27T18:34:07+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 25893 s) : Veillée de clôture des 40 jours de jeûne et prières | Orateu"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-28T23:30:20+00:00",
   "niveau": "info",
   "message": "Chef d'orchestre : analyse.yml lancé (23:30)"
+ },
+ {
+  "t": "2026-12-29T00:00:15+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 09h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.48) · 12h00 JC-AUTO-0104 « Pourquoi honorer ses parents? » (note +0.51) · 15h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.37) · 18h00 JC-AUTO-0055 « Pourquoi ne peux‑tu pas servir Jésus ? » (note -0.42)"
  }
 ]

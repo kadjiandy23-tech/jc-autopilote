@@ -5109,7 +5109,7 @@
  {
   "id": "JC-AUTO-0043",
   "titre": "Tu honores Dieu de cœur ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Jésus veut ta présence, pas tes lèvres. 🙏",
   "commentaire": "« Dieu ne va jamais considérer que tu l'honores si tu danses, puis t'as tête ailleurs. » — P. Sanogo. Suis la Page pour plus de vérité.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
@@ -5121,7 +5121,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 27.6,
-  "v": 16,
+  "v": 17,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.0,
@@ -5141,7 +5141,7 @@
     "Débit très rapide (4.6 mots/s) : sous-titres difficiles à lire."
    ]
   },
-  "statut_le": "2026-12-28T02:16:00+00:00",
+  "statut_le": "2026-12-29T00:00:15+00:00",
   "images_ambigues": 3,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0043_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@420ea51ec3d393dbbd353ea737081e7255b14020/JC-AUTO-0043_apercu.mp4",
@@ -5288,7 +5288,8 @@
    ],
    "le": "2026-12-17T00:09:25+00:00"
   },
-  "prevision": 0.367
+  "prevision": 0.367,
+  "creneau": "2026-12-29T15:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0044",
@@ -6582,7 +6583,7 @@
  {
   "id": "JC-AUTO-0055",
   "titre": "Pourquoi ne peux‑tu pas servir Jésus ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Quand tu es délivré du péché, tu peux servir Jésus ! ✝️",
   "commentaire": "Qu’est‑ce qui t’empêche d’être délivré ? Suis‑nous pour découvrir la liberté en Christ.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #identité",
@@ -6593,7 +6594,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 713.8,
-  "v": 2,
+  "v": 3,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -6613,7 +6614,7 @@
     "Aucune situation concrète de la vie active (argent, travail, famille…)."
    ]
   },
-  "statut_le": "2026-12-19T00:42:12+00:00",
+  "statut_le": "2026-12-29T00:00:15+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0055_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@1314bd7133d2dcd4b88cc45352479f6de0c4d18e/JC-AUTO-0055_apercu.mp4",
@@ -6760,7 +6761,8 @@
    ],
    "le": "2026-12-19T00:42:12+00:00"
   },
-  "prevision": -0.418
+  "prevision": -0.418,
+  "creneau": "2026-12-29T18:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0056",
@@ -8291,7 +8293,7 @@
  {
   "id": "JC-AUTO-0065",
   "titre": "POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "La vraie paix vient de Jésus, pas de ton compte en banque. 💸",
   "commentaire": "L'argent ne remplit pas l'âme. As-tu déjà ressenti ce vide malgré la réussite ? Dis-le-nous en commentaire et abonne-toi à Jeune Chrétien !",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #argent",
@@ -8304,7 +8306,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 24.3,
-  "v": 18,
+  "v": 19,
   "ouvre_question": false,
   "notation": {
    "moyenne": 6.7,
@@ -8323,7 +8325,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-28T00:51:11+00:00",
+  "statut_le": "2026-12-29T00:00:15+00:00",
   "images_ambigues": 2,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0065_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@704a0d4435142546ac8f257f43bb19b6b62bd717/JC-AUTO-0065_apercu.mp4",
@@ -8470,7 +8472,8 @@
    ],
    "le": "2026-12-20T18:01:34+00:00"
   },
-  "prevision": 0.484
+  "prevision": 0.484,
+  "creneau": "2026-12-29T09:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0066",
@@ -14383,7 +14386,7 @@
  {
   "id": "JC-AUTO-0104",
   "titre": "Pourquoi honorer ses parents?",
-  "statut": "montee",
+  "statut": "programmee",
   "legende": "Honore tes parents comme Jésus nous enseigne ❤️",
   "commentaire": "Comment peux-tu montrer à tes parents qu'ils comptent pour toi? Suis notre page pour plus d'inspiration spirituelle.",
   "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #famille",
@@ -14392,7 +14395,7 @@
    "format_visuel": "plein écran"
   },
   "debut_passage": 2302.9,
-  "v": 2,
+  "v": 3,
   "ouvre_question": true,
   "notation": {
    "moyenne": 6.7,
@@ -14411,7 +14414,7 @@
     "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12)."
    ]
   },
-  "statut_le": "2026-12-28T13:40:44+00:00",
+  "statut_le": "2026-12-29T00:00:15+00:00",
   "images_ambigues": 0,
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-AUTO-0104_compresse.mp4",
   "apercu_url": "https://cdn.jsdelivr.net/gh/kadjiandy23-tech/jc-autopilote@4c53dfc32bad7becde6d626ac4f773d88cd70bcf/JC-AUTO-0104_apercu.mp4",
@@ -14558,7 +14561,8 @@
    ],
    "le": "2026-12-28T13:40:44+00:00"
   },
-  "prevision": 0.513
+  "prevision": 0.513,
+  "creneau": "2026-12-29T12:00:00+00:00"
  },
  {
   "id": "JC-AUTO-0105",
