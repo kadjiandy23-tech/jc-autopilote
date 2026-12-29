@@ -1352,7 +1352,7 @@
 {
 "start": 48.48,
 "end": 49.58,
-"text": "il rentre dans notre cœur",
+"text": "il rentre dans notre cœur,",
 "words": [
 {
 "w": "il",
@@ -1375,20 +1375,20 @@
 "e": 49.28
 },
 {
-"w": "cœur",
+"w": "cœur,",
 "s": 49.28,
 "e": 49.58
 }
 ]
 },
 {
-"start": 49.58,
+"start": 49.68,
 "end": 50.52,
 "text": "et puis il remède la joie.",
 "words": [
 {
 "w": "et",
-"s": 49.58,
+"s": 49.68,
 "e": 49.8
 },
 {
