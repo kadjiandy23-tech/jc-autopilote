@@ -1,0 +1,139 @@
+{
+ "id": "JC-AUTO-0111",
+ "format": "extrait_avatar",
+ "titre": "COMMENT RECONNAÎTRE L'HONNEUR DANS SON COUPLE ?",
+ "source": "sources_externes/auto/Yl_6b4twsuo.mp4",
+ "source_id": "Yl_6b4twsuo",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   206.04,
+   212.92
+  ],
+  [
+   117.99,
+   124.31
+  ],
+  [
+   128.99,
+   132.97
+  ],
+  [
+   136.45,
+   139.03
+  ],
+  [
+   166.48,
+   172.74
+  ],
+  [
+   185.9,
+   188.54
+  ]
+ ],
+ "texte_ouverture": "*honorer* son partenaire",
+ "mots": "donnees/transcriptions/Yl_6b4twsuo.json",
+ "ambiance": "espoir",
+ "legende": "L'honneur transforme le couple, Jésus nous montre le vrai respect 🙏 #couple…",
+ "commentaire": "Quel geste d'honneur pouvez‑vous offrir aujourd'hui à votre conjoint·e ? Suivez-nous pour plus de vérité.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #couple",
+ "corrections": [
+  [
+   "Tu vois, tu as assis, quelqu'un ne vieille pas, elle ne te salue pas,",
+   "Tu vois, tu es assis, quelqu'un ne te voit pas, elle ne te salue pas,"
+  ],
+  [
+   "il ne tient même pas qu'on ait ta présence, on t'a méprisé.",
+   "il ne tient même pas compte de ta présence, on t'a méprisé."
+  ],
+  [
+   "la conscience, être conscient de sa présence.",
+   "la conscience, être conscient de Sa présence."
+  ],
+  [
+   "est-ce que tu sais que quand tu dis ça, ce mot-là, c'est que tu n'es pas concerné sa présence",
+   "est‑ce que tu sais que quand tu dis ça, ce mot‑là, c’est que tu n’es pas conscient de Sa présence"
+  ],
+  [
+   "Tu vois, tu es assis, quelqu'un ne te voit pas, elle ne te salue pas, il ne tient même pas compte de ta présence, on t'a méprisé",
+   "Tu vois, tu es assis, quelqu’un ne te voit pas, il ne te salue pas, il ne tient même pas compte de ta présence, tu es méprisé"
+  ],
+  [
+   "Tu de lui montrer une forme de respect, c'est déjà un premier pas",
+   "Le fait de lui montrer une forme de respect, c’est déjà un premier pas"
+  ],
+  [
+   "la conscience, être conscient de Sa présence",
+   "La conscience, être conscient de Sa présence"
+  ],
+  [
+   "Quelqu'un qui est conscient de la présence du public aura tendance à dire ceci, il aura tendance à vouloir présenter Dieu aux gens, aux autres",
+   "Quelqu’un qui est conscient de la présence de Dieu aura tendance à dire ceci, il aura tendance à vouloir présenter Dieu aux gens"
+  ],
+  [
+   "Mais, dès l'instant que tu adores, par exemple,",
+   "Mais, dès l’instant où tu adores, par exemple,"
+  ]
+ ],
+ "texte_final": "est‑ce que tu sais que quand tu dis ça, ce mot‑là, c’est que tu n’es pas conscient de Sa présence Tu vois, tu es assis, quelqu’un ne te voit pas, il ne te salue pas, il ne tient même pas compte de ta présence, tu es méprisé Le fait de lui montrer une forme de respect, c’est déjà un premier pas La conscience, être conscient de Sa présence Quelqu’un qui est conscient de la présence de Dieu aura tendance à dire ceci, il aura tendance à vouloir présenter Dieu aux gens Mais, dès l’instant où tu adores, par exemple,",
+ "etiquettes": {
+  "accroche": "question directe",
+  "duree": "courte (30-45 s)",
+  "legende": "affirmation forte",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 3,
+    "justification": "1re phrase : « est‑ce que tu sais que quand tu dis ça, ce mot‑là, c’est que tu n’es pas conscient de Sa p » (99 mots)"
+   },
+   "clarté": {
+    "note": 3,
+    "justification": "1 phrases complètes ; fin coupée"
+   },
+   "utilité concrète": {
+    "note": 3,
+    "justification": "0 repère(s) de vie concrète, 0 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 3,
+    "justification": "0 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 3,
+    "justification": "0 phrase(s) courte(s) citable(s)"
+   },
+   "rythme": {
+    "note": 10,
+    "justification": "29 s, 3.5 mots/s"
+   },
+   "originalité": {
+    "note": 9,
+    "justification": "ressemblance max avec nos 20 derniers titres : 5 %"
+   },
+   "pertinence niche": {
+    "note": 5,
+    "justification": "indisponible : pas assez de publications comparables sur ce thème"
+   }
+  },
+  "moyenne": 4.6,
+  "faiblesses": [
+   "Première phrase longue (99 mots) : l'idée arrive tard.",
+   "La vidéo ne commence pas par une question prononcée par le pasteur (priorité du 15/12).",
+   "La dernière phrase ne semble pas terminée.",
+   "Aucune situation concrète de la vie active (argent, travail, famille…)."
+  ],
+  "corrections": [
+   "Ouvrir sur une question que le pasteur pose lui-même, à laquelle la suite répond.",
+   "Prolonger ou couper l'extrait à la fin d'une phrase."
+  ],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
