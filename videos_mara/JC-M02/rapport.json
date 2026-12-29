@@ -1,0 +1,18 @@
+{
+ "duree_reelle": 68.53,
+ "taille_mo": 301.1,
+ "loudness_lufs": -12.9,
+ "controles": {
+  "format_1080x1920": true,
+  "piste_audio": true,
+  "duree_ok": true,
+  "decodage_sans_erreur": true,
+  "volume_-14_lufs": false,
+  "accroche_visible_image_0": false
+ },
+ "ok": false,
+ "id": "JC-M02",
+ "titre": "Sortir de la dépression quand on est chrétien",
+ "moteur": "mara",
+ "temps_de_rendu_s": 311
+}
