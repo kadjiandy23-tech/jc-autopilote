@@ -24,23 +24,31 @@
   "score": 1.0
  },
  {
-  "phrase": "Première clé : arrête de faire semblant devant Dieu.",
-  "score": 1.0
+  "phrase": "Première clé : arrête de faire semblant devant Dieu. Dis-lui la vérité. Il connaît déjà tes larmes.",
+  "score": 0.971
  },
  {
   "phrase": "Deuxième clé : sors de l'isolement.",
   "score": 0.833
  },
  {
-  "phrase": "Parle à quelqu'un, et n'aie pas honte de te faire aider.",
-  "score": 0.923
+  "phrase": "Parle à quelqu'un de confiance, et n'aie pas honte de te faire aider.",
+  "score": 0.933
  },
  {
   "phrase": "Troisième clé : tu n'as pas besoin d'aller bien pour venir à Jésus. Viens comme tu es.",
   "score": 1.0
  },
  {
-  "phrase": "Il te relève, un jour après l'autre. Tiens bon.",
+  "phrase": "Jésus n'a jamais rejeté ceux qui pleurent. Il s'approche, il écoute, et il relève.",
   "score": 1.0
+ },
+ {
+  "phrase": "Ta douleur est réelle. Mais elle n'aura pas le dernier mot.",
+  "score": 1.0
+ },
+ {
+  "phrase": "Alors aujourd'hui, ne reste pas seul. Parle à Dieu, parle à quelqu'un. Et tiens bon.",
+  "score": 0.765
  }
 ]
