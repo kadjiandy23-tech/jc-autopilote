@@ -127,6 +127,29 @@ def accroche(frame, txt, jaunes):
     frame.paste(layer, (0, 0), layer)
 
 
+def titre(frame, txt, age):
+    """Carte-titre MARA : gros titre en capitales, jaune bordé de noir, dans le tiers inférieur (hors zone UI)."""
+    if not txt:
+        return
+    pop = ease_out_back(clamp(age / 0.25))
+    size = 150
+    while size > 80:
+        f = font("black", size)
+        lines = wrap(txt.upper(), f, W - 140)
+        if len(lines) <= 3:
+            break
+        size -= 10
+    f = font("black", int(size * (0.75 + 0.25 * pop)))
+    lines = wrap(txt.upper(), f, W - 140)
+    d = ImageDraw.Draw(frame)
+    y = 1240 - len(lines) * size * 0.98
+    for line in lines:
+        x = W / 2 - f.getlength(line) / 2
+        d.text((x + 7, y + 7), line, font=f, fill=(0, 0, 0))
+        d.text((x, y), line, font=f, fill=JAUNE, stroke_width=6, stroke_fill=(0, 0, 0))
+        y += size * 0.98
+
+
 def chiffre(frame, txt, age):
     """Chiffre-clé jaune qui claque au centre (1,6 s)."""
     if age < 0 or age > 1.6:
@@ -174,6 +197,19 @@ def main(path):
     for i in range(1, len(starts)):
         starts[i] = max(starts[i], starts[i - 1] + 0.5)
     ends = starts[1:] + [total]
+    # Ouverture MARA (analyse du 29/12) : rafale d'images (0,25 s chacune) pendant la phrase d'accroche,
+    # carte-titre, puis 1,2 s d'écran noir avec le logo (respiration), puis le récit.
+    intro = script.get("intro", True) and len(plans) > 1
+    gap = float(script.get("noir_s", 1.2)) if intro else 0.0
+    t_noir = starts[1] if intro else 0.0
+    if intro:
+        for k in range(1, len(plans)):
+            starts[k] += gap
+            for w in lignes[k]:
+                w["s"] += gap
+                w["e"] += gap
+        total += gap
+        ends = starts[1:] + [total]
     # toutes les coupes (plan, image) avec leur instant
     cuts = []
     for k, p in enumerate(plans):
@@ -182,7 +218,7 @@ def main(path):
             continue
         for j, c in enumerate(coupes(p, lignes[k], starts[k], ends[k])):
             cuts.append((c, k, j))
-    if not any(p.get("fin") for p in plans):  # carte de fin muette (sans « abonne-toi » dit à voix haute)
+    if script.get("carte_fin") and not any(p.get("fin") for p in plans):  # MARA finit sur l'image : carte optionnelle
         cuts.append((total, len(plans) - 1, -1))
         total += float(script.get("fin_s", 1.6))
         ends[-1] = total
@@ -196,6 +232,9 @@ def main(path):
                     "-ac", "1", "-ar", str(SR), str(vtmp)], check=True)
     voice = build.load_mono(str(vtmp))
     n = int(total * SR)
+    if gap:  # silence de l'écran noir inséré après l'accroche
+        i = int(t_noir * SR)
+        voice = np.concatenate([voice[:i], np.zeros(int(gap * SR), dtype=voice.dtype), voice[i:]])
     voice = np.pad(voice, (0, max(0, n - len(voice))))[:n]
 
     def ajuste(x):
@@ -215,6 +254,19 @@ def main(path):
         if j == 0:  # whoosh seulement au changement de phrase, pas à chaque image
             poser(wh, c - 0.18, 0.22)
     poser(hk, 0.0, 1.0)
+    RAF = 0.25
+    seq = []
+    for k, p in enumerate(plans):
+        for j in range(len(p.get("images", []))):
+            seq.append((k, j))
+    raf_end = min(len(seq) * RAF, t_noir * 0.65) if intro else 0.0
+    if intro:
+        tic = music.whoosh(0.18)
+        for i in range(1, int(raf_end / RAF)):
+            poser(tic, i * RAF - 0.05, 0.10)
+        poser(hk, raf_end - 0.03, 0.7)      # la carte-titre claque
+        poser(hk, t_noir, 0.9)              # signature sur l'écran noir
+        poser(wh, t_noir + gap - 0.2, 0.25)
     chiffres_t = {}
     for k, p in enumerate(plans):
         if p.get("impact") and k > 0:
@@ -274,9 +326,29 @@ def main(path):
         sec = max((clamp(1 - (t - ti) / 0.35) for ti in impacts if 0 <= t - ti < 0.35), default=0)
         return mouvement(imgs[(k, j)], ci, p, sec)
 
+    if intro:
+        titre_src = preparer(script["miniature"]["image"]) if script.get("miniature") else imgs[seq[0]]
+        noir = Image.new("RGB", (W, H), (0, 0, 0))
+        noir.paste(logo, (W // 2 - logo.width // 2, H // 2 - logo.height // 2), logo)
     for fi in range(int(total * FPS)):
         t = fi / FPS
-        ci = max(i for i, (c, _, _) in enumerate(cuts) if c <= t or i == 0)
+        if intro and t < t_noir + gap:
+            if t >= t_noir:
+                frame = noir
+            else:
+                if t < raf_end:
+                    i = min(int(t / RAF), len(seq) - 1)
+                    frame = mouvement(imgs[seq[i]], i, clamp((t - i * RAF) / RAF) * 0.4)
+                else:
+                    frame = mouvement(titre_src, 0, clamp((t - raf_end) / max(0.5, t_noir - raf_end)))
+                a = np.asarray(frame).astype(np.float32) + gr[fi % len(gr)]
+                frame = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+                if t >= raf_end:
+                    titre(frame, script.get("titre_ecran") or script.get("theme") or script.get("titre", ""),
+                          t - raf_end)
+            ff.stdin.write(frame.tobytes())
+            continue
+        ci =max(i for i, (c, _, _) in enumerate(cuts) if c <= t or i == 0)
         c, k, j = cuts[ci]
         frame = vue(ci, t)
         if ci > 0 and t - c < 0.12 and j >= 0:  # coupe sèche avec mini fondu
@@ -290,13 +362,14 @@ def main(path):
                 accroche(frame, plans[0]["voix"], jaunes[0])
             else:
                 cur = [s for s in subs[k] if s and s[0]["s"] - 0.05 <= t]
-                if cur and not (k in chiffres_t and 0 <= t - chiffres_t[k] <= 1.6):
-                    sous_titre(frame, cur[-1], t, jaunes[k])
+                if script.get("sous_titres") and cur and not (k in chiffres_t and 0 <= t - chiffres_t[k] <= 1.6):
+                    sous_titre(frame, cur[-1], t, jaunes[k])  # MARA n'en met pas : optionnel
                 if k in chiffres_t:
                     chiffre(frame, plans[k]["chiffre"], t - chiffres_t[k])
-            if k > 0 and script.get("theme"):  # le sujet reste écrit en haut : on sait de quoi on parle
+            if k > 0 and script.get("bandeau") and script.get("theme"):
                 bandeau(frame, script["theme"])
-            frame.paste(logo, (56, 66), logo)
+            if script.get("logo_coin"):
+                frame.paste(logo, (56, 66), logo)
         ff.stdin.write(frame.tobytes())
         if fi % (FPS * 10) == 0:
             print(f"   {t:.0f} s", flush=True)
