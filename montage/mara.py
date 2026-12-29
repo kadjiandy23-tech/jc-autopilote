@@ -370,6 +370,27 @@ def main(path):
         sec = max((clamp(1 - (t - ti) / 0.35) for ti in impacts if 0 <= t - ti < 0.35), default=0)
         return mouvement(imgs[(k, j)], ci, p, sec)
 
+    cadre = script.get("cadre", "dore")
+    if cadre:  # liseré doré fin (choix du 29/12) : image réduite, coins arrondis, fond noir autour
+        ech = 0.9
+        cw, chh = int(W * ech), int(H * ech)
+        ox, oy = (W - cw) // 2, (H - chh) // 2
+        masque = Image.new("L", (cw, chh), 0)
+        ImageDraw.Draw(masque).rounded_rectangle((0, 0, cw - 1, chh - 1), radius=38, fill=255)
+        fond_cadre = Image.new("RGB", (W, H), (6, 4, 3))
+        bord = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        db = ImageDraw.Draw(bord)
+        db.rounded_rectangle((ox - 9, oy - 9, ox + cw + 8, oy + chh + 8), radius=46, outline=(120, 90, 30, 255), width=3)
+        db.rounded_rectangle((ox - 5, oy - 5, ox + cw + 4, oy + chh + 4), radius=42, outline=(226, 186, 92, 255), width=4)
+
+    def encadrer(fr):
+        if not cadre:
+            return fr
+        out = fond_cadre.copy()
+        out.paste(fr.resize((cw, chh), Image.BILINEAR), (ox, oy), masque)
+        out.paste(bord, (0, 0), bord)
+        return out
+
     if intro:
         titre_src = preparer(script["miniature"]["image"]) if script.get("miniature") else imgs[seq[0]]
         noir = Image.new("RGB", (W, H), (0, 0, 0))
@@ -390,7 +411,7 @@ def main(path):
                 if t >= raf_end:
                     titre(frame, script.get("titre_ecran") or script.get("theme") or script.get("titre", ""),
                           t - raf_end)
-            ff.stdin.write(frame.tobytes())
+            ff.stdin.write(encadrer(frame).tobytes())
             continue
         ci =max(i for i, (c, _, _) in enumerate(cuts) if c <= t or i == 0)
         c, k, j = cuts[ci]
@@ -414,7 +435,7 @@ def main(path):
                 bandeau(frame, script["theme"])
             if script.get("logo_coin", True):
                 frame.paste(logo, (40, 50), logo)
-        ff.stdin.write(frame.tobytes())
+        ff.stdin.write(encadrer(frame).tobytes())
         if fi % (FPS * 10) == 0:
             print(f"   {t:.0f} s", flush=True)
     ff.stdin.close()
