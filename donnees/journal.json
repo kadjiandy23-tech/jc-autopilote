@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T15:54:56+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT TRAverser les souffrances ? » écarté par la relecture : Le texte contient des phrases incomplètes, des répétitions, et manque de clarté. Il ne respecte pas le principe de sens complet et ne présente pas un message clair et motivant. De plus, la structure est confuse et ne suit pas les exigences de la charte."
- },
- {
   "t": "2026-12-29T15:56:11+00:00",
   "niveau": "info",
   "message": "Extrait « Pourquoi je ne peux rien sans toi? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T23:22:59+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:24:02+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
