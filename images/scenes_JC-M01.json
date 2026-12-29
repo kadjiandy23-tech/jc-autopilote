@@ -3,28 +3,69 @@
  "largeur": 720,
  "hauteur": 1280,
  "scenes": [
-  {"nom": "00_hook", "image": "a young Black African man in his twenties with short hair and a plain dark t-shirt sitting alone at a small desk at night in a tiny room, head in his hands, exhausted, a single desk lamp, papers and an old laptop"},
-  {"nom": "01_efforts", "image": "a young Black African man with short hair kneeling in prayer by a small window at dawn in a modest bedroom, an alarm clock showing early morning, first light"},
-  {"nom": "02_portes", "image": "gigantic closed ancient wooden doors with iron bands towering over a tiny lone man standing in front of them, seen from behind, dust in the air"},
-  {"nom": "03_bloque", "image": "a crowd of people in motion walking forward in a city street, blurred, while one young man stands completely still in the middle, seen from behind"},
-  {"nom": "04_joseph", "image": "an ancient Middle Eastern desert at dusk, a young Hebrew man with short dark curly hair and a short beard in a long colorful striped tunic standing on a rocky hill, silhouette against a huge sky"},
-  {"nom": "05_reve", "image": "a young Hebrew man in a striped tunic sleeping on the ground under a vast starry night sky, eleven bright stars, the moon and the sun glowing in the sky above him like a dream"},
-  {"nom": "06_vendu", "image": "ancient desert scene, silhouettes of brothers handing a young man in a torn tunic with his hands tied to a camel caravan of traders, a small pouch of silver coins changing hands, sunset"},
-  {"nom": "07_egypte", "image": "a young Hebrew servant carrying heavy jars in the courtyard of a rich ancient Egyptian house, columns and hieroglyph-free walls, pyramids in the hazy distance, hard working"},
-  {"nom": "08_prison", "image": "a dark ancient stone prison cell, iron bars, a single ray of light falling through a small high window onto a young man sitting on the floor, chains"},
-  {"nom": "09_aide", "image": "inside an ancient stone prison by candlelight, a young Hebrew man kindly listening to another prisoner, the royal cupbearer, both sitting on the floor, warm candle glow"},
-  {"nom": "10_oubli", "image": "an empty ancient prison cell wall covered with hundreds of scratched tally marks counting days, dust floating in a beam of light, abandoned"},
-  {"nom": "11_treize", "image": "a giant ancient hourglass standing in the desert sand at night, sand falling slowly, stars, solitary"},
-  {"nom": "12_palais", "image": "heavy prison doors bursting open onto a blinding golden light, a young man stepping out of darkness into the light, rays of sun, dust"},
-  {"nom": "13_puissant", "image": "a young Hebrew man dressed in royal white linen and a gold chain standing on the steps of a monumental ancient Egyptian palace, a crowd bowing below him, golden hour, majestic"},
-  {"nom": "14_preparation", "image": "a young Black African man with short hair standing on a rooftop at sunrise looking over a modern West African city, seen from behind, hopeful golden light"},
-  {"nom": "15_trois", "image": "three lit candles glowing in total darkness on an old wooden table, warm flames, smoke"},
-  {"nom": "16_fidele", "image": "close-up of the hands of a young Black man carefully working at night in a small workshop, focused, a single warm lamp, tools and wood shavings"},
-  {"nom": "17_coeur", "image": "a young man standing in a violent storm with rain and wind, hand placed on his chest where a soft warm light glows from his heart, calm face"},
-  {"nom": "18_servir", "image": "a strong hand reaching down to pull another person up out of a dark pit toward the light, dramatic, hope"},
-  {"nom": "19_pas_seul", "image": "a young Hebrew man praying in a dark stone prison cell while a powerful beam of heavenly golden light pours through the small window onto him"},
-  {"nom": "20_jesus", "image": "two figures walking side by side on a long dusty road at dawn seen from behind, one is a young man, the other is a man in a simple robe surrounded by a soft heavenly glow, his face not visible"},
-  {"nom": "21_palais_arrive", "image": "a young man climbing a long stone staircase toward huge open doors filled with radiant golden light, seen from behind, epic, triumphant"},
-  {"nom": "22_moisson", "image": "a vast wheat field ready for harvest at golden hour, sheaves of wheat, warm sunlight, peaceful, hope"}
+  {
+   "nom": "00_hook",
+   "image": "a young Black African man in his twenties with short hair and a plain dark t-shirt sitting alone at a small desk at night in a tiny room, head in his hands, exhausted, a single desk lamp, papers and an old laptop"
+  },
+  {
+   "nom": "04_joseph",
+   "image": "an ancient Middle Eastern desert at dusk, a young Hebrew man with short dark curly hair and a short beard in a long colorful striped tunic standing on a rocky hill, silhouette against a huge sky"
+  },
+  {
+   "nom": "05_reve",
+   "image": "a young Hebrew man in a striped tunic sleeping on the ground under a vast starry night sky, eleven bright stars, the moon and the sun glowing in the sky above him like a dream"
+  },
+  {
+   "nom": "06_vendu",
+   "image": "ancient desert scene, silhouettes of brothers handing a young man in a torn tunic with his hands tied to a camel caravan of traders, a small pouch of silver coins changing hands, sunset"
+  },
+  {
+   "nom": "08_prison",
+   "image": "a dark ancient stone prison cell, iron bars, a single ray of light falling through a small high window onto a young man sitting on the floor, chains"
+  },
+  {
+   "nom": "09_aide",
+   "image": "inside an ancient stone prison by candlelight, a young Hebrew man kindly listening to another prisoner, the royal cupbearer, both sitting on the floor, warm candle glow"
+  },
+  {
+   "nom": "10_oubli",
+   "image": "an empty ancient prison cell wall covered with hundreds of scratched tally marks counting days, dust floating in a beam of light, abandoned"
+  },
+  {
+   "nom": "11_treize",
+   "image": "a giant ancient hourglass standing in the desert sand at night, sand falling slowly, stars, solitary"
+  },
+  {
+   "nom": "12_palais",
+   "image": "heavy prison doors bursting open onto a blinding golden light, a young man stepping out of darkness into the light, rays of sun, dust"
+  },
+  {
+   "nom": "13_puissant",
+   "image": "a young Hebrew man dressed in royal white linen and a gold chain standing on the steps of a monumental ancient Egyptian palace, a crowd bowing below him, golden hour, majestic"
+  },
+  {
+   "nom": "14_preparation",
+   "image": "a young Black African man with short hair standing on a rooftop at sunrise looking over a modern West African city, seen from behind, hopeful golden light"
+  },
+  {
+   "nom": "16_fidele",
+   "image": "close-up of the hands of a young Black man carefully working at night in a small workshop, focused, a single warm lamp, tools and wood shavings"
+  },
+  {
+   "nom": "17_coeur",
+   "image": "a young man standing in a violent storm with rain and wind, hand placed on his chest where a soft warm light glows from his heart, calm face"
+  },
+  {
+   "nom": "18_servir",
+   "image": "a strong hand reaching down to pull another person up out of a dark pit toward the light, dramatic, hope"
+  },
+  {
+   "nom": "20_jesus",
+   "image": "two figures walking side by side on a long dusty road at dawn seen from behind, one is a young man, the other is a man in a simple robe surrounded by a soft heavenly glow, his face not visible"
+  },
+  {
+   "nom": "21_palais_arrive",
+   "image": "a young man climbing a long stone staircase toward huge open doors filled with radiant golden light, seen from behind, epic, triumphant"
+  }
  ]
 }
