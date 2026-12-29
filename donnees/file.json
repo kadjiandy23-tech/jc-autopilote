@@ -14598,5 +14598,43 @@
   },
   "statut_le": "2026-12-28T13:42:20+00:00",
   "erreur_montage": "contrôle algorithme : image figée 15 s sur 31 s"
+ },
+ {
+  "id": "JC-AUTO-0106",
+  "titre": "POURQUOI TES PRIÈRES RESTENT BLOQUÉES ?",
+  "statut": "fiche",
+  "legende": "Tu pries sans voir de réponse ? Reviens à Jésus 🙏",
+  "commentaire": "Honorer Dieu commence par croire ce que Jésus dit de toi. Quelle valeur donnes-tu à Sa Parole au quotidien ? Abonne-toi à la page pour fortifier ta foi.",
+  "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+  "source_id": "pK2lGTr-W2Y",
+  "etiquettes": {
+   "theme": "prière",
+   "accroche": "question directe",
+   "duree": "moyenne (45-60 s)",
+   "legende": "question sur une situation vécue",
+   "format_visuel": "plein écran"
+  },
+  "debut_passage": 415.6,
+  "v": 1,
+  "ouvre_question": true,
+  "notation": {
+   "moyenne": 7.4,
+   "notes": {
+    "accroche": 8,
+    "clarté": 10,
+    "utilité concrète": 8,
+    "émotion": 6,
+    "Jésus au centre": 2,
+    "partageabilité": 10,
+    "rythme": 8,
+    "originalité": 8,
+    "pertinence niche": 7
+   },
+   "faiblesses": [
+    "Première phrase longue (18 mots) : l'idée arrive tard.",
+    "Débit très rapide (4.5 mots/s) : sous-titres difficiles à lire."
+   ]
+  },
+  "statut_le": "2026-12-29T00:12:27+00:00"
  }
 ]

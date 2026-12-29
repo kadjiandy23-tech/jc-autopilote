@@ -1,0 +1,139 @@
+{
+ "id": "JC-AUTO-0106",
+ "format": "extrait_avatar",
+ "titre": "POURQUOI TES PRIÈRES RESTENT BLOQUÉES ?",
+ "source": "sources_externes/auto/pK2lGTr-W2Y.mp4",
+ "source_id": "pK2lGTr-W2Y",
+ "structure": "paroles fortes",
+ "segments": [
+  [
+   415.55,
+   419.47
+  ],
+  [
+   443.19,
+   447.21
+  ],
+  [
+   426.77,
+   432.83
+  ],
+  [
+   488.21,
+   491.23
+  ],
+  [
+   492.21,
+   498.62
+  ],
+  [
+   499.12,
+   502.67
+  ],
+  [
+   504.03,
+   509.96
+  ],
+  [
+   510.3,
+   518.1
+  ],
+  [
+   518.44,
+   523.59
+  ]
+ ],
+ "texte_ouverture": "Pourquoi ta *prière* semble bloquée ?",
+ "mots": "donnees/transcriptions/pK2lGTr-W2Y.json",
+ "ambiance": "solennel",
+ "legende": "Tu pries sans voir de réponse ? Reviens à Jésus 🙏",
+ "commentaire": "Honorer Dieu commence par croire ce que Jésus dit de toi. Quelle valeur donnes-tu à Sa Parole au quotidien ? Abonne-toi à la page pour fortifier ta foi.",
+ "hashtags": "#jeunechretien #mohammedsanogo #pasteurmohammedsanogo #jesus #priere",
+ "corrections": [
+  [
+   "Pourquoi, en fait, vous priez, vous êtes dans la maison de Dieu, mais vous n'êtes pas béni.",
+   "Pourquoi, en fait, vous priez, vous êtes dans la maison de Dieu, mais vous n'êtes pas bénis ?"
+  ],
+  [
+   "à 90 ans pour ça. C'est dû à un problème d'honneur. Même le manque de synthété a dû à un problème d'honneur. C'est parce que tu n'as pas suffisamment de respect pour Dieu.",
+   "À 90 %, c'est dû à un problème d'honneur. Même le manque de sainteté est dû à un problème d'honneur. C'est parce que tu n'as pas suffisamment de respect pour Dieu."
+  ],
+  [
+   "que c'est la maison de Dieu à lui à partir, si tu respectes Dieu, tu vas respecter sa maison.",
+   "que c'est la maison de Dieu et qu'elle lui appartient, si tu respectes Dieu, tu vas respecter sa maison."
+  ],
+  [
+   "Ça traduit un état du cœur.",
+   "Ça traduit l'état de ton cœur."
+  ],
+  [
+   "Quelqu'un qui se rejette ça veut dire qu'il n'a pas cru que son corps appartient à Dieu. Ça déjà. Donc il a fait la prière pour dire je te donne ma vie, mais il ne croit pas que Dieu a pris sa vie.",
+   "Quelqu'un qui se rejette, cela veut dire qu'il n'a pas cru que son corps appartient à Dieu. Il a fait la prière pour dire : « Je te donne ma vie », mais il ne croit pas que Dieu a pris sa vie."
+  ],
+  [
+   "On aurait Dieu c'est valoriser sa parole. Quel est le coût? Quel valeur tu donnes à ce que Dieu dit?",
+   "Honorer Dieu, c'est valoriser Sa parole. Quelle valeur tu donnes à ce que Dieu dit ?"
+  ],
+  [
+   "Dieu dit que tu es ma fille, bien nommé, j'ai thème. Mais là, est-ce que c'est qu'il dit là, du prix à tes yeux? Si tu en donnes cette voix.",
+   "Dieu dit : « Tu es ma fille bien-aimée, je t'aime. » Mais est-ce que ce qu'Il dit a du prix à tes yeux ?"
+  ]
+ ],
+ "texte_final": "Pourquoi, en fait, vous priez, vous êtes dans la maison de Dieu, mais vous n'êtes pas bénis ? conscient que c'est la maison de Dieu et qu'elle lui appartient, si tu respectes Dieu, tu vas respecter sa maison. À 90 %, c'est dû à un problème d'honneur. Même le manque de sainteté est dû à un problème d'honneur. C'est parce que tu n'as pas suffisamment de respect pour Dieu. faites très attention à votre manière de parler. Ça traduit l'état de ton cœur. Tu vois? Quelqu'un qui se rejette, cela veut dire qu'il n'a pas cru que son corps appartient à Dieu. Il a fait la prière pour dire : « Je te donne ma vie », mais il ne croit pas que Dieu a pris sa vie. veut dire que si tu ne crois pas que Dieu a pris sa vie, ça veut dire que lui il t'a dit que tu es ma fille, mais lui-même tu ne crois pas en sa parole. Honorer Dieu, c'est valoriser Sa parole. Quelle valeur tu donnes à ce que Dieu dit ? Dieu dit : « Tu es ma fille bien-aimée, je t'aime. » Mais est-ce que ce qu'Il dit a du prix à tes yeux ?",
+ "etiquettes": {
+  "theme": "prière",
+  "accroche": "question directe",
+  "duree": "moyenne (45-60 s)",
+  "legende": "question sur une situation vécue",
+  "format_visuel": "plein écran"
+ },
+ "format_visuel": "plein écran",
+ "notation": {
+  "notes": {
+   "accroche": {
+    "note": 8,
+    "justification": "1re phrase : « Pourquoi, en fait, vous priez, vous êtes dans la maison de Dieu, mais vous n'êtes pas béni » (18 mots)"
+   },
+   "clarté": {
+    "note": 10,
+    "justification": "14 phrases complètes ; fin nette"
+   },
+   "utilité concrète": {
+    "note": 8,
+    "justification": "1 repère(s) de vie concrète, 4 verbe(s) d'action"
+   },
+   "émotion": {
+    "note": 6,
+    "justification": "2 mot(s) chargés d'émotion"
+   },
+   "Jésus au centre": {
+    "note": 2,
+    "justification": "Jésus/Christ cité 0 fois dans l'extrait, et dans la légende/ouverture"
+   },
+   "partageabilité": {
+    "note": 10,
+    "justification": "9 phrase(s) courte(s) citable(s) ; sujet universel"
+   },
+   "rythme": {
+    "note": 8,
+    "justification": "46 s, 4.5 mots/s"
+   },
+   "originalité": {
+    "note": 8,
+    "justification": "ressemblance max avec nos 20 derniers titres : 12 %"
+   },
+   "pertinence niche": {
+    "note": 7,
+    "justification": "thème « prière » : ×0.96 chez les pages comparables"
+   }
+  },
+  "moyenne": 7.4,
+  "faiblesses": [
+   "Première phrase longue (18 mots) : l'idée arrive tard.",
+   "Débit très rapide (4.5 mots/s) : sous-titres difficiles à lire."
+  ],
+  "corrections": [],
+  "bloquant": null,
+  "avertissement": "Grille de contrôle sur des critères observables, pas une probabilité de viralité."
+ }
+}
