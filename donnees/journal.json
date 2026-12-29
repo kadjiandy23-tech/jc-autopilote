@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-27T23:30:35+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 191 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
-  "t": "2026-12-28T00:00:03+00:00",
-  "niveau": "info",
-  "message": "Plan du jour : 09h00 JC-AUTO-0100 « Pourquoi ce rocher ? » (note +0.17) · 12h00 JC-AUTO-0099 « Pourquoi adorer Jésus? » (note +0.43) · 15h00 JC-AUTO-0065 « POURQUOI ES-TU MALHEUREUX AVEC TON ARGENT ? » (note +0.48) · 18h00 JC-AUTO-0043 « Tu honores Dieu de cœur ? » (note +0.37)"
- },
- {
-  "t": "2026-12-28T00:00:07+00:00",
-  "niveau": "info",
-  "message": "Réparation automatique : 10 vidéo(s) disponible(s) pour 12 créneaux (aujourd'hui + demain) → fabrication relancée"
- },
- {
-  "t": "2026-12-28T00:01:46+00:00",
-  "niveau": "info",
-  "message": "Émission Facebook ignorée (durée 0 s) : Honore ta femme par tes paroles, et elle s'épanouira davanta"
- },
- {
   "t": "2026-12-28T00:01:50+00:00",
   "niveau": "info",
   "message": "Émission Facebook ignorée (durée 0 s) : Mets en lumière les qualités, pas les défauts. C'est ainsi q"
@@ -1498,5 +1478,25 @@
   "t": "2026-12-29T00:12:27+00:00",
   "niveau": "info",
   "message": "Nouvelle fiche JC-AUTO-0106 « POURQUOI TES PRIÈRES RESTENT BLOQUÉES ? » (46 s, 1 corrections écartées)"
+ },
+ {
+  "t": "2026-12-29T00:12:29+00:00",
+  "niveau": "info",
+  "message": "Extrait « COMMENT HONORER DIEU DANS SA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
+ },
+ {
+  "t": "2026-12-29T00:12:29+00:00",
+  "niveau": "alerte",
+  "message": "Stock insuffisant : 1/3 fiches créées — il faut de nouvelles prédications."
+ },
+ {
+  "t": "2026-12-29T00:12:30+00:00",
+  "niveau": "info",
+  "message": "Cerveau : 1 fiche(s) en 42 min · IA : gemini-flash-lite-latest ×42 (1 s), gemini-flash-latest ×19 (49 s), openai/gpt-oss-20b ×12 (1 s), openai/gpt-oss-120b ×9 (2 s), qwen/qwen3.8-27b ×4 (0 s)"
+ },
+ {
+  "t": "2026-12-29T00:17:03+00:00",
+  "niveau": "info",
+  "message": "JC-AUTO-0106 « POURQUOI TES PRIÈRES RESTENT BLOQUÉES ? » monté (46 s) et mis en ligne"
  }
 ]
