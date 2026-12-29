@@ -5,11 +5,6 @@
   "message": "Extrait « POURQUOI ÊTES-VOUS ÉPUISÉS ? » écarté par la relecture : Le texte contient des références explicites à la 'délivrance' ('délivrés du péché', 'délivrés d'un démon', 'lorsqu'on est délivrés'), ce qui est strictement interdit par les règles absolues (interdiction des passages de délivrance). De plus, la phrase 'C’est l’un des effets de l’âme, l’espoir' est incohérente et semble être une erreur de transcription majeure pour 'découragement', rendant le sens incomplet ou confus sans une correction lourde qui changerait la structure."
  },
  {
-  "t": "2026-12-29T01:00:48+00:00",
-  "niveau": "info",
-  "message": "Extrait « PRIEZ-VOUS POUR LES FARDES » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-29T01:02:05+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI FAIRES-TU TOUT ÇA ? » écarté (durée 19 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:06:21+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:07:23+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
