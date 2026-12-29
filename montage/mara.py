@@ -1,0 +1,335 @@
+"""Moteur vidéo « récit-motivation » (29/12/2026), inspiré du rythme des vidéos type MARA :
+images texturées plein écran (roman graphique sombre), coupes rapides (une image toutes les 3 à 4 s),
+zoom lent, grain de film et vignette, chiffres-clés en jaune qui claquent, sous-titres discrets au centre,
+nappe sombre + pulsation, whoosh à chaque coupe, impacts et montées. 30 s à 1 min.
+
+Usage : py -3.14 studio/mara.py contenus/<id>.json
+JSON : {"id", "titre", "voix_fichier", "legende", "hashtags", "miniature": {"image", "haut", "bas"},
+        "plans": [{"voix": "...", "images": ["a.webp", "b.webp"], "jaune": ["mot"], "chiffre": "13 ANS",
+                   "chiffre_mot": "treize", "impact": true, "montee": true, "fin": true}]}
+"""
+import json
+import re
+import subprocess
+import sys
+import time
+import wave
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
+import music  # noqa: E402
+import tts  # noqa: E402
+from kinetic import THEMES, load_logo  # noqa: E402
+from plein_ecran import aligner, chunks, cover, end_card, nrm, wrap  # noqa: E402
+from render import FPS, H, W, clamp, ease_out, ease_out_back, font  # noqa: E402
+
+JAUNE = (255, 212, 0)
+SR = build.SR
+SUB_Y = 1180
+MARGE = 1.16
+
+
+def preparer(path):
+    """Étalonnage sombre et contrasté, vignette, image un peu plus grande que l'écran pour le mouvement."""
+    src = Image.open(path).convert("RGB")
+    big = cover(src, int(W * MARGE), int(H * MARGE))
+    a = np.asarray(big).astype(np.float32) / 255
+    a = np.clip((a - 0.5) * 1.18 + 0.47, 0, 1)                       # contraste, un peu plus sombre
+    gris = a.mean(axis=2, keepdims=True)
+    a = gris + (a - gris) * 0.85                                       # légère désaturation
+    a *= np.array([1.04, 0.99, 0.9])                                   # teinte ambre
+    hh, ww = a.shape[:2]
+    yy, xx = np.mgrid[0:hh, 0:ww]
+    d = np.sqrt(((xx - ww / 2) / (ww / 2)) ** 2 + ((yy - hh / 2) / (hh / 2)) ** 2)
+    a *= np.clip(1.15 - 0.55 * d ** 2, 0.25, 1)[..., None]            # vignette
+    return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
+
+
+def mouvement(img, k, p, secousse=0.0):
+    """Zoom lent avant/arrière + glissement, différent à chaque image ; secousse brève sur les impacts."""
+    z = [1.0 + 0.13 * p, 1.13 - 0.13 * p, 1.05 + 0.05 * p, 1.08][k % 4]
+    bw, bh = img.size
+    cw, ch = bw / MARGE / z, bh / MARGE / z
+    cx, cy = bw / 2, bh / 2
+    if k % 4 == 3:
+        cx += (p - 0.5) * (bw - cw) * 0.85
+    if k % 4 == 2:
+        cy += (0.5 - p) * (bh - ch) * 0.6
+    if secousse > 0:
+        cx += np.sin(p * 900) * 14 * secousse
+        cy += np.cos(p * 700) * 10 * secousse
+    box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
+    return img.crop(box).resize((W, H), Image.BILINEAR)
+
+
+def grains(n=6, seed=7):
+    rng = np.random.default_rng(seed)
+    return [rng.normal(0, 9, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1) for _ in range(n)]
+
+
+def ombre(d, xy, txt, f, fill, r=4):
+    x, y = xy
+    d.text((x + r, y + r), txt, font=f, fill=(0, 0, 0))
+    d.text((x, y), txt, font=f, fill=fill, stroke_width=3, stroke_fill=(0, 0, 0))
+
+
+def sous_titre(frame, chunk, t, jaunes):
+    d = ImageDraw.Draw(frame)
+    toks = [w["w"].strip().upper() for w in chunk]
+    size = 64
+    while True:
+        f = font("black", size)
+        sp = f.getlength(" ")
+        larg = [f.getlength(x) for x in toks]
+        if sum(larg) + sp * (len(toks) - 1) <= W - 200 or size <= 40:
+            break
+        size -= 4
+    x = W / 2 - (sum(larg) + sp * (len(toks) - 1)) / 2
+    for w, tok, lw in zip(chunk, toks, larg):
+        if t >= w["s"] - 0.05:
+            col = JAUNE if nrm(w["w"]) in jaunes else (255, 255, 255)
+            ombre(d, (x, SUB_Y), tok, f, col)
+        x += lw + sp
+
+
+def accroche(frame, txt, jaunes):
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    size = 96
+    while size > 56:
+        f = font("black", size)
+        lines = wrap(txt.upper(), f, W - 150)
+        if len(lines) <= 4:
+            break
+        size -= 6
+    y = 640 - len(lines) * size * 0.55
+    for line in lines:
+        x = W / 2 - f.getlength(line) / 2
+        for tok in line.split():
+            col = JAUNE if nrm(tok) in jaunes else (255, 255, 255)
+            d.text((x + 5, y + 5), tok, font=f, fill=(0, 0, 0, 200))
+            d.text((x, y), tok, font=f, fill=col, stroke_width=4, stroke_fill=(0, 0, 0))
+            x += f.getlength(tok + " ")
+        y += size * 1.12
+    frame.paste(layer, (0, 0), layer)
+
+
+def chiffre(frame, txt, age):
+    """Chiffre-clé jaune qui claque au centre (1,6 s)."""
+    if age < 0 or age > 1.6:
+        return
+    pop = ease_out_back(clamp(age / 0.22))
+    a = clamp((1.6 - age) / 0.25)
+    f = font("black", int(190 * (0.6 + 0.4 * pop)))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    lw = f.getlength(txt)
+    d.text((W / 2 - lw / 2 + 8, 760 + 8), txt, font=f, fill=(0, 0, 0, 220))
+    d.text((W / 2 - lw / 2, 760), txt, font=f, fill=JAUNE, stroke_width=6, stroke_fill=(0, 0, 0))
+    if a < 1:
+        layer.putalpha(layer.getchannel("A").point(lambda v: int(v * a)))
+    frame.paste(layer, (0, 0), layer)
+
+
+def coupes(plan, ws, debut, fin):
+    """Instants où l'on passe d'une image à la suivante dans un plan (de préférence en fin de phrase)."""
+    n = len(plan.get("images", []))
+    if n <= 1:
+        return [debut]
+    fins_phrase = [ws[i + 1]["s"] - 0.05 for i in range(len(ws) - 1) if re.search(r"[.?!…]$", ws[i]["w"])]
+    res = [debut]
+    for j in range(1, n):
+        cible = debut + (fin - debut) * j / n
+        cands = [c for c in fins_phrase if c > res[-1] + 1.2] or [cible]
+        res.append(min(cands, key=lambda c: abs(c - cible)) if abs(min(cands, key=lambda c: abs(c - cible)) - cible) < 2.5 else cible)
+    return res
+
+
+def main(path):
+    t0 = time.time()
+    script = json.loads(Path(path).read_text(encoding="utf-8"))
+    vid, plans = script["id"], script["plans"]
+    out = build.ROOT / "sorties" / vid
+    work = out / "_travail"
+    work.mkdir(parents=True, exist_ok=True)
+
+    print("1/4 synchronisation de la voix (Whisper)…", flush=True)
+    voix = tts.from_file([p["voix"] for p in plans], script["voix_fichier"], work)
+    total = voix["dur"] + 0.4
+    lignes = aligner(plans, [w for ws in voix["lines"] for w in ws])
+    starts = [0.0] + [(ws[0]["s"] - 0.06 if ws else 0) for ws in lignes[1:]]
+    for i in range(1, len(starts)):
+        starts[i] = max(starts[i], starts[i - 1] + 0.5)
+    ends = starts[1:] + [total]
+    # toutes les coupes (plan, image) avec leur instant
+    cuts = []
+    for k, p in enumerate(plans):
+        if p.get("fin"):
+            cuts.append((starts[k], k, -1))
+            continue
+        for j, c in enumerate(coupes(p, lignes[k], starts[k], ends[k])):
+            cuts.append((c, k, j))
+    cuts.sort()
+
+    print("2/4 audio (voix + nappe sombre + effets)…", flush=True)
+    vtmp = work / "voix_eq.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", voix["mp3"], "-af",
+                    "highpass=f=60,equalizer=f=120:t=q:w=1:g=2,equalizer=f=3000:t=q:w=1.2:g=3,"
+                    "acompressor=threshold=-24dB:ratio=4:attack=3:release=80:makeup=4",
+                    "-ac", "1", "-ar", str(SR), str(vtmp)], check=True)
+    voice = build.load_mono(str(vtmp))
+    n = int(total * SR)
+    voice = np.pad(voice, (0, max(0, n - len(voice))))[:n]
+
+    def ajuste(x):
+        return np.pad(x, (0, max(0, n - len(x))))[:n]
+    nappe = ajuste(music.pad_array(total + 1, "sombre"))
+    grave = ajuste(music.drone(total + 1))
+    pouls = ajuste(music.battement(total + 1, bpm=script.get("bpm", 70)))
+    pouls[: int(starts[1] * SR)] = 0
+    env = np.clip(np.convolve(np.abs(voice), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same") / 0.05, 0, 1)
+    sfx = np.zeros(n, dtype=np.float32)
+
+    def poser(son, t, g):
+        i = int(max(0, t) * SR)
+        sfx[i:i + len(son)] += son[: max(0, n - i)] * g
+    wh, hk, rs = music.whoosh(0.45), music.impact(), music.riser()
+    for c, k, j in cuts[1:]:
+        poser(wh, c - 0.18, 0.45)
+    poser(hk, 0.0, 1.0)
+    chiffres_t = {}
+    for k, p in enumerate(plans):
+        if p.get("impact") and k > 0:
+            poser(hk, starts[k] - 0.04, 0.8)
+        if p.get("montee") and k > 0:
+            poser(rs, starts[k] - len(rs) / SR, 0.6)
+        if p.get("chiffre"):
+            tc = starts[k] + 0.15
+            if p.get("chiffre_mot"):
+                m = [w for w in lignes[k] if nrm(w["w"]).startswith(nrm(p["chiffre_mot"]))]
+                if m:
+                    tc = m[0]["s"]
+            chiffres_t[k] = tc
+            poser(hk, tc - 0.03, 0.75)
+    duck = 1 - 0.75 * env
+    mixed = voice * 1.6 + (nappe * 0.12 + grave * 0.22 + pouls * 0.22) * duck + sfx * 0.55
+    raw = work / "mix.wav"
+    with wave.open(str(raw), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(mixed, -1, 1) * 32767).astype(np.int16).tobytes())
+    audio = work / "audio.m4a"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
+                    "acompressor=threshold=-24dB:ratio=4:attack=4:release=100:makeup=3,loudnorm=I=-11:TP=-1:LRA=7,"
+                    "alimiter=limit=0.95", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(audio)],
+                   check=True)
+
+    print("3/4 images…", flush=True)
+    imgs = {}
+    for k, p in enumerate(plans):
+        for j, im in enumerate(p.get("images", [])):
+            imgs[(k, j)] = preparer(im)
+    lg = load_logo(THEMES["clair"], 170)
+    logo = Image.new("RGBA", (lg.width + 36, lg.height + 22), (0, 0, 0, 0))
+    ImageDraw.Draw(logo).rounded_rectangle((0, 0, logo.width - 1, logo.height - 1), radius=20, fill=(255, 255, 255, 200))
+    logo.paste(lg, (18, 11), lg)
+    fin_img = end_card(load_logo(THEMES["clair"], 640))
+    jaunes = [{nrm(x) for x in p.get("jaune", [])} for p in plans]
+    subs = [chunks(ws, max_words=3, max_chars=20) for ws in lignes]
+    gr = grains()
+
+    print(f"4/4 montage ({total:.1f} s)…", flush=True)
+    mp4 = out / f"{vid}.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-i", str(audio), "-c:v", "libx264", "-preset", "medium",
+                           "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "copy", "-shortest", "-movflags", "+faststart",
+                           str(mp4)], stdin=subprocess.PIPE)
+    impacts = [starts[k] for k, p in enumerate(plans) if p.get("impact")] + list(chiffres_t.values())
+
+    def vue(ci, t):
+        c, k, j = cuts[ci]
+        if j < 0:
+            return fin_img.copy()
+        fin_c = cuts[ci + 1][0] if ci + 1 < len(cuts) else total
+        p = clamp((t - c) / max(0.5, fin_c - c + 0.3))
+        sec = max((clamp(1 - (t - ti) / 0.35) for ti in impacts if 0 <= t - ti < 0.35), default=0)
+        return mouvement(imgs[(k, j)], ci, p, sec)
+
+    for fi in range(int(total * FPS)):
+        t = fi / FPS
+        ci = max(i for i, (c, _, _) in enumerate(cuts) if c <= t or i == 0)
+        c, k, j = cuts[ci]
+        frame = vue(ci, t)
+        if ci > 0 and t - c < 0.12 and j >= 0:  # coupe sèche avec mini fondu
+            frame = Image.blend(vue(ci - 1, t), frame, clamp((t - c) / 0.12))
+        if j >= 0:
+            a = np.asarray(frame).astype(np.float32) + gr[fi % len(gr)]
+            if any(0 <= t - ti < 0.08 for ti in impacts):  # flash blanc bref sur les impacts
+                a = a * 0.6 + 255 * 0.4
+            frame = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+            if k == 0:
+                accroche(frame, plans[0]["voix"], jaunes[0])
+            else:
+                cur = [s for s in subs[k] if s and s[0]["s"] - 0.05 <= t]
+                if cur and not (k in chiffres_t and 0 <= t - chiffres_t[k] <= 1.6):
+                    sous_titre(frame, cur[-1], t, jaunes[k])
+                if k in chiffres_t:
+                    chiffre(frame, plans[k]["chiffre"], t - chiffres_t[k])
+            frame.paste(logo, (56, 66), logo)
+        ff.stdin.write(frame.tobytes())
+        if fi % (FPS * 10) == 0:
+            print(f"   {t:.0f} s", flush=True)
+    ff.stdin.close()
+    ff.wait()
+
+    print("miniature…", flush=True)
+    mini = script.get("miniature")
+    if mini:
+        miniature(mini, out / "miniature.jpg", logo)
+
+    print("contrôle qualité…", flush=True)
+    rapport = build.qc(mp4, total, out)
+    rapport.update({"id": vid, "titre": script.get("titre"), "moteur": "mara",
+                    "temps_de_rendu_s": round(time.time() - t0)})
+    (out / "rapport.json").write_text(json.dumps(rapport, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "legende.txt").write_text(script.get("legende", "") + "\n\n" + " ".join(script.get("hashtags", [])),
+                                     encoding="utf-8")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf",
+                    "select='not(mod(n\\,90))',scale=270:480,tile=8x3", "-frames:v", "1", str(out / "planche.jpg")])
+    print(json.dumps(rapport, ensure_ascii=False))
+
+
+def miniature(cfg, dest, logo):
+    """Miniature accrocheuse 1080x1920 : image dramatique, gros texte jaune + blanc dans la zone centrale."""
+    img = preparer(cfg["image"]).resize((int(W * MARGE), int(H * MARGE)))
+    img = cover(img, W, H)
+    a = np.asarray(img).astype(np.float32)
+    yy = np.linspace(0, 1, H)[:, None, None]
+    a *= 1 - 0.55 * np.clip((yy - 0.45) / 0.4, 0, 1) * np.clip((0.95 - yy) / 0.1, 0, 1) ** 0
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(img)
+    y = 980
+    for txt, col, size in ((cfg["haut"], JAUNE, 190), (cfg["bas"], (255, 255, 255), 96)):
+        while True:
+            f = font("black", size)
+            lines = wrap(txt.upper(), f, W - 120)
+            if len(lines) <= 2 or size < 60:
+                break
+            size -= 8
+        for line in lines:
+            lw = f.getlength(line)
+            d.text((W / 2 - lw / 2 + 8, y + 8), line, font=f, fill=(0, 0, 0))
+            d.text((W / 2 - lw / 2, y), line, font=f, fill=col, stroke_width=7, stroke_fill=(0, 0, 0))
+            y += size * 1.08
+        y += 20
+    img.paste(logo, (56, 66), logo)
+    img.save(dest, quality=92)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

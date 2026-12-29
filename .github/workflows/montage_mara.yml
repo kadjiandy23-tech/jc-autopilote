@@ -1,0 +1,32 @@
+name: Montage video style recit-motivation (gratuit)
+
+on:
+  workflow_dispatch:
+    inputs:
+      id: {description: "Identifiant (contenus_mara/<id>.json)", required: true}
+
+permissions:
+  contents: write
+
+jobs:
+  montage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install --quiet numpy pillow faster-whisper
+      - name: Monter la video
+        run: python montage/mara.py "contenus_mara/${{ inputs.id }}.json"
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "jc-autopilote-bot"
+          git config user.email "actions@users.noreply.github.com"
+          rm -rf "sorties/${{ inputs.id }}/_travail"
+          git add "sorties/${{ inputs.id }}" || true
+          git commit -m "Video : ${{ inputs.id }}" || exit 0
+          git pull --rebase
+          git push
