@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T15:54:49+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT CONNAÎTRE VRAIMENT DIEU ? » écarté (durée 33 s ou passage déjà utilisé)"
- },
- {
   "t": "2026-12-29T15:54:56+00:00",
   "niveau": "info",
   "message": "Extrait « COMMENT TRAverser les souffrances ? » écarté par la relecture : Le texte contient des phrases incomplètes, des répétitions, et manque de clarté. Il ne respecte pas le principe de sens complet et ne présente pas un message clair et motivant. De plus, la structure est confuse et ne suit pas les exigences de la charte."
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T23:21:57+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T23:22:59+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
