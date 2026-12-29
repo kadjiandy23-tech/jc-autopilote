@@ -5,11 +5,6 @@
   "message": "Stock insuffisant : 0/2 fiches créées — il faut de nouvelles prédications."
  },
  {
-  "t": "2026-12-29T01:08:25+00:00",
-  "niveau": "info",
-  "message": "Cerveau : 0 fiche(s) en 15 min · IA : gemini-flash-lite-latest ×48 (1 s), openai/gpt-oss-20b ×5 (1 s), openai/gpt-oss-120b ×4 (2 s), qwen/qwen3.8-27b ×4 (1 s)"
- },
- {
   "t": "2026-12-29T01:09:34+00:00",
   "niveau": "info",
   "message": "Fabrication terminée avec succès (10 vidéo(s) en stock)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:24:05+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:25:08+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
