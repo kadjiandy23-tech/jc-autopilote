@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T04:48:28+00:00",
-  "niveau": "info",
-  "message": "Veille concurrentielle : 340 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
- },
- {
   "t": "2026-12-29T06:34:15+00:00",
   "niveau": "info",
   "message": "TikTok + stories : JC-AUTO-0104 « Pourquoi honorer ses parents? » programmé à 12:00 (14/20 ce mois)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T22:00:38+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T22:01:40+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
