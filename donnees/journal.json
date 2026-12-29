@@ -5,11 +5,6 @@
   "message": "Cerveau : IA indisponibles pour fb_1103843232675465 (aucune IA n'a pu lire la prédication, même en morceaux) → plan B sans IA : 1 passage(s) choisi(s) par calcul"
  },
  {
-  "t": "2026-12-29T01:39:10+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0107 « Pourquoi l'honneur vient de Jésus? » (30 s, 0 corrections écartées)"
- },
- {
   "t": "2026-12-29T01:39:14+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI TU N'AS PAS FINI TA VIE ? » écarté (durée 19 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:44:57+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:45:59+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
