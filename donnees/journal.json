@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:35:03+00:00",
-  "niveau": "info",
-  "message": "Extrait « COMMENT SORTIR DU DÉCOURAGEMENT ? » écarté : 3 passages (il en faut 4 à 9 pour le niveau de nos meilleures vidéos)"
- },
- {
   "t": "2026-12-29T13:48:09+00:00",
   "niveau": "info",
   "message": "Extrait « POURQUOI COURS-TU APRÈS L'ARGENT ? » écarté (durée 22 s ou passage déjà utilisé)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T22:37:06+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T22:38:08+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
