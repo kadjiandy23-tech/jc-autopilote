@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-29T01:43:18+00:00",
-  "niveau": "info",
-  "message": "Nouvelle fiche JC-AUTO-0108 « POURQUOI NE PEUX‑TU PAS SERVIR JÉSUS ? » (25 s, 3 corrections écartées)"
- },
- {
   "t": "2026-12-29T01:43:20+00:00",
   "niveau": "info",
   "message": "Cerveau : 2 fiche(s) en 9 min · IA : gemini-flash-lite-latest ×17 (3 s), openai/gpt-oss-120b ×9 (1 s), openai/gpt-oss-20b ×8 (0 s), qwen/qwen3.8-27b ×2 (0 s)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-29T19:52:15+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-29T19:53:18+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
