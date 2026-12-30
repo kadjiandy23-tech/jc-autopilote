@@ -127,6 +127,42 @@ def _card(c, fmt, th, acc, logo, k):
     return img, y + 30 <= logo_y
 
 
+# Style « texte sur fond » façon Facebook (30/12/2026) : carré, dégradé coloré, grand texte blanc centré.
+FONDS = [((200, 16, 30), (120, 6, 20)), ((106, 27, 154), (198, 40, 120)), ((15, 32, 67), (36, 90, 160)),
+         ((0, 105, 92), (38, 166, 154)), ((30, 30, 30), (90, 20, 25)), ((230, 81, 0), (200, 16, 30))]
+
+
+def carte_fond(c, k_fond, logo):
+    w = h = 1080
+    a, b = FONDS[k_fond % len(FONDS)]
+    img = Image.new("RGB", (w, h))
+    d = ImageDraw.Draw(img)
+    for y in range(h):  # dégradé diagonal simple
+        t = y / h
+        d.line((0, y, w, y), fill=tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3)))
+    texte = c.get("texte") or c.get("titre") or ""
+    for taille in (92, 84, 76, 68, 60, 54):
+        f, lines = fit(texte, "extrabold", w - 180, 7, taille)
+        asc, desc = f.getmetrics()
+        lh = int((asc + desc) * 1.12)
+        f2 = l2 = None
+        hauteur = lh * len(lines)
+        if c.get("sous_titre"):
+            f2, l2 = fit(c["sous_titre"], "serif_bi", w - 220, 3, int(taille * 0.55))
+            a2, d2 = f2.getmetrics()
+            hauteur += 50 + int((a2 + d2) * 1.2) * len(l2)
+        if hauteur <= h - 330:
+            break
+    y = (h - hauteur) / 2 - 30
+    y = draw_lines(d, lines, f, w / 2, y, (255, 255, 255), 1.12)
+    if l2:
+        draw_lines(d, l2, f2, w / 2, y + 50, (255, 235, 220), 1.2)
+    fm = font("bold", 30)
+    m = "JEUNE CHRÉTIEN"
+    d.text((w / 2 - fm.getlength(m) / 2, h - 90), m, font=fm, fill=(255, 255, 255))
+    return img
+
+
 def main(path, out=None):
     lot = json.loads(Path(path).read_text(encoding="utf-8"))
     verses = json.loads((ROOT / "moteur" / "versets_verifies.json").read_text(encoding="utf-8"))
@@ -149,7 +185,10 @@ def main(path, out=None):
                          "hashtags": c.get("hashtags", [])})
         for fmt in c.get("formats", ["publication"]):
             name = f"{lot['id']}_{i:02d}_{c['type']}_{fmt}.png"
-            card(c, fmt, th, acc, logo).save(out / name)
+            if lot.get("style") == "fond" and fmt == "publication":
+                carte_fond(c, sum(map(ord, lot["id"])) + i, logo).save(out / name)
+            else:
+                card(c, fmt, th, acc, logo).save(out / name)
             print("OK", name)
         if leg:
             (out / f"{lot['id']}_{i:02d}_legende.txt").write_text(leg + "\n\n" + " ".join(c.get("hashtags", [])),

@@ -175,7 +175,7 @@ def controle(p):
 
 def cartes(p, dossier, jour):
     from cartes import main as dessiner  # montage/cartes.py
-    lot = {"id": f"J{jour:%y%m%d}", "theme": "blanc", "accent": "#c8101e", "cartes": []}
+    lot = {"id": f"J{jour:%y%m%d}", "theme": "blanc", "style": "fond", "accent": "#c8101e", "cartes": []}
     for k in ("texte_matin", "texte_apres_midi"):
         c = p[k]
         lot["cartes"].append({"type": "question", "surtitre": c["surtitre"], "texte": c["texte"], "sous_titre": c["sous_titre"],
@@ -335,7 +335,7 @@ def main():
         ex = cartes_extra(n, p, jour, hist)
         if ex:
             from cartes import main as dessiner
-            lot = {"id": f"X{jour:%y%m%d}", "theme": "blanc", "accent": "#c8101e", "cartes": [
+            lot = {"id": f"X{jour:%y%m%d}", "theme": "blanc", "style": "fond", "accent": "#c8101e", "cartes": [
                 {"type": "question", "surtitre": c["surtitre"], "texte": c["texte"], "sous_titre": c.get("sous_titre", ""),
                  "formats": ["publication"], "legende": c["legende"], "hashtags": c.get("hashtags", [])} for c in ex]}
             fx = dossier / "cartes_extra.json"
