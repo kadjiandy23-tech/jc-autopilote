@@ -1,0 +1,146 @@
+{
+ "id": "JC-J270102",
+ "titre": "Seul au milieu de l'église",
+ "voix_fichier": "voix/JC-J270102.wav",
+ "legende": "Tu n'es pas invisible 🤍",
+ "hashtags": [
+  "#jeunechretien",
+  "#jesus",
+  "#solitude",
+  "#eglise"
+ ],
+ "theme": "Se sentir seul au milieu de l'église : Jésus voit ce que personne ne voit",
+ "titre_ecran": "SEUL MAIS PAS OUBLIÉ",
+ "miniature": {
+  "image": "images/JC-J270102/00.webp",
+  "haut": "SEUL À L'ÉGLISE ?",
+  "bas": "Jésus voit ce que personne ne voit"
+ },
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "niveau": 0.08,
+  "baisse": 0.7,
+  "debut": 80
+ },
+ "plans": [
+  {
+   "voix": "Pourquoi certains jeunes se sentent-ils si seuls justement au milieu de l'église ?",
+   "images": [
+    "images/JC-J270102/00.webp"
+   ],
+   "jaune": [
+    "seuls"
+   ]
+  },
+  {
+   "voix": "Tu peux chanter fort, sourire à tout le monde, et pourtant te sentir complètement invisible.",
+   "images": [
+    "images/JC-J270102/01.webp"
+   ],
+   "jaune": [
+    "invisible"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Le dimanche, tout le monde se salue, puis chacun rentre sans demander comment tu vas.",
+   "images": [
+    "images/JC-J270102/02.webp"
+   ],
+   "jaune": [
+    "comment tu vas"
+   ]
+  },
+  {
+   "voix": "Après les fêtes, la solitude pèse plus lourd quand tout le monde semble entouré.",
+   "images": [
+    "images/JC-J270102/03.webp"
+   ],
+   "jaune": [
+    "solitude"
+   ]
+  },
+  {
+   "voix": "Tu te dis que quelque chose ne va pas chez toi, alors tu fais semblant.",
+   "images": [
+    "images/JC-J270102/04.webp"
+   ],
+   "jaune": [
+    "fais semblant"
+   ]
+  },
+  {
+   "voix": "La vérité : ce n'est pas un manque de foi, c'est un cœur fatigué.",
+   "images": [
+    "images/JC-J270102/05.webp"
+   ],
+   "jaune": [
+    "cœur fatigué"
+   ]
+  },
+  {
+   "voix": "Premier conseil : choisis une personne mûre de ton église et dis-lui que tu vas mal.",
+   "images": [
+    "images/JC-J270102/06.webp"
+   ],
+   "jaune": [],
+   "impact": true
+  },
+  {
+   "voix": "Deuxième conseil : propose à quelqu'un de seul de partager un repas cette semaine.",
+   "images": [
+    "images/JC-J270102/07.webp"
+   ],
+   "jaune": [
+    "un repas"
+   ]
+  },
+  {
+   "voix": "Troisième conseil : chaque soir, dis à Jésus avec tes mots ce que tu caches.",
+   "images": [
+    "images/JC-J270102/08.webp"
+   ],
+   "jaune": [
+    "chaque soir"
+   ]
+  },
+  {
+   "voix": "Jésus ne t'a jamais laissé seul : il connaît ton prénom, ta fatigue, et il reste là.",
+   "images": [
+    "images/JC-J270102/09.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  },
+  {
+   "voix": "Jésus ne te demande pas de faire semblant : viens à lui comme tu es.",
+   "images": [
+    "images/JC-J270102/10.webp"
+   ],
+   "jaune": [
+    "comme tu es"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Tu n'es pas invisible : tu es connu, aimé, et attendu par Jésus.",
+   "images": [
+    "images/JC-J270102/11.webp"
+   ],
+   "jaune": [
+    "aimé"
+   ]
+  },
+  {
+   "voix": "Respire, dépose ce poids ce soir, parce que Jésus tient déjà ta main.",
+   "images": [
+    "images/JC-J270102/12.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  }
+ ]
+}

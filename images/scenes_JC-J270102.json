@@ -1,0 +1,72 @@
+{
+ "style": "peinture à l'huile sombre et cinématographique, clair-obscur, lumière chaude dorée, tons bruns et ambrés, personnage : jeune homme noir ivoirien d'environ 25 ans, cheveux courts bouclés, barbe légère, t-shirt brun foncé, pantalon cargo ; décors d'Abidjan quand la scène est d'aujourd'hui ; aucun texte dans l'image",
+ "largeur": 720,
+ "hauteur": 1280,
+ "scenes": [
+  {
+   "nom": "00",
+   "image": "Un jeune homme ivoirien d'environ 25 ans assis seul au bout d'un banc d'église, des gens souriants autour de lui, lumière douce du matin",
+   "graine": 11
+  },
+  {
+   "nom": "01",
+   "image": "Le même jeune homme, mains levées et sourire fatigué dans une assemblée qui chante, regard un peu vide, lumière chaude",
+   "graine": 12
+  },
+  {
+   "nom": "02",
+   "image": "Parvis d'une église d'Abidjan après le culte, des groupes qui se saluent et partent, le jeune homme reste seul sur les marches",
+   "graine": 13
+  },
+  {
+   "nom": "03",
+   "image": "Le jeune homme marche seul dans une rue d'Abidjan le soir, fenêtres éclairées d'où l'on voit des familles réunies, ambiance de guirlandes",
+   "graine": 14
+  },
+  {
+   "nom": "04",
+   "image": "Gros plan sur le jeune homme qui force un sourire devant un miroir dans une petite chambre, regard triste, lumière de lampe",
+   "graine": 15
+  },
+  {
+   "nom": "05",
+   "image": "Le jeune homme assis sur son lit, la main sur la poitrine, lumière dorée du soir entrant par la fenêtre",
+   "graine": 16
+  },
+  {
+   "nom": "06",
+   "image": "Le jeune homme parle avec un homme mûr et bienveillant sur un banc dans la cour d'une église, l'aîné l'écoute attentivement",
+   "graine": 17
+  },
+  {
+   "nom": "07",
+   "image": "Deux jeunes ivoiriens partagent un plat d'attiéké poisson à une table simple sous un auvent, ils sourient, lumière de midi",
+   "graine": 18
+  },
+  {
+   "nom": "08",
+   "image": "Le jeune homme assis au bord de son lit, mains jointes, parle à voix basse, petite lampe allumée, nuit calme",
+   "graine": 19
+  },
+  {
+   "nom": "09",
+   "image": "Silhouette lumineuse et douce d'une présence derrière le jeune homme qui prie, rayon de lumière chaude sur son épaule, sans visage précis",
+   "graine": 20
+  },
+  {
+   "nom": "10",
+   "image": "Le jeune homme pose enfin son sac lourd au pied d'une grande porte ouverte baignée de lumière dorée, vue de dos",
+   "graine": 21
+  },
+  {
+   "nom": "11",
+   "image": "Le jeune homme dans la foule d'un marché d'Abidjan lève les yeux, un rayon de soleil l'éclaire seul, expression de paix",
+   "graine": 22
+  },
+  {
+   "nom": "12",
+   "image": "Le jeune homme au coucher du soleil sur la lagune d'Abidjan, épaules relâchées, sourire paisible, ciel orangé",
+   "graine": 23
+  }
+ ]
+}

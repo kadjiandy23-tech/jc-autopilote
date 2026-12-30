@@ -1,0 +1,42 @@
+{
+ "id": "X270102",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Gérer son argent",
+   "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+   "sous_titre": "La sagesse financière avec Jésus chaque jour",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Apprendre à économiser demande de la discipline dans notre vie de tous les jours. Jésus nous enseigne la patience dans la gestion de nos biens. 💰 Comment gères-tu ton budget ce mois-ci ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#gestion",
+    "#sagesse",
+    "#abidjan",
+    "#foi"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Persévérer ensemble",
+   "texte": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+   "sous_titre": "Continuer à faire le bien avec Jésus",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Quand les efforts au travail ou dans les études semblent inutiles, gardons les yeux fixés sur Jésus. Il voit tout ce que nous faisons avec intégrité. 🙏 Quel domaine te demande le plus de patience actuellement ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#perseverance",
+    "#travail",
+    "#esperance",
+    "#coteivoire"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "J270102",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Pense à ça",
+   "texte": "Ce samedi, arrête de courir une minute. Jésus t'invite au repos, pas à une performance de plus.",
+   "sous_titre": "Le repos que Jésus donne n'a pas de prix",
+   "formats": [
+    "publication"
+   ],
+   "legende": "On sort à peine des fêtes et déjà la tête tourne : les projets, l'argent, ce que les autres vont penser.\n\nMais Jésus ne t'a jamais demandé d'être épuisé pour mériter son amour. Il t'attend au même endroit : là où tu poses tout et où tu respires.\n\nCe samedi, prends dix minutes sans téléphone. Parle-lui comme à un grand frère. 🙏\n\nQu'est-ce que tu as besoin de lui laisser aujourd'hui ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#repos",
+    "#samedi"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Lis ça deux fois",
+   "texte": "La reprise approche : boulot, cours, transport. Jésus y sera avant toi, alors tu peux avancer sans peur.",
+   "sous_titre": "Il connaît déjà ta semaine",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Il y a ceux qui attendent la reprise avec impatience, et ceux qui la redoutent. Peut-être que tu es dans le deuxième groupe.\n\nLa bonne nouvelle, c'est que Jésus ne commence pas la semaine après toi. Il est déjà dans ce bureau, dans cette salle de classe, dans ce taxi bondé.\n\nTu n'as pas à tout contrôler. Tu as juste à marcher avec lui. ✨\n\nQuelle partie de ta semaine veux-tu lui confier dès ce soir ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#reprise",
+    "#confiance"
+   ]
+  }
+ ]
+}
