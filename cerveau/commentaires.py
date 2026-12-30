@@ -19,24 +19,41 @@ import etat
 PAGE_ID = "580484165146240"
 
 
-def lister(nb_posts=8):
-    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=120,
-                      json={"type": "lister_commentaires", "nb_posts": str(nb_posts)})
-    r.raise_for_status()
+def _reste_defi():
+    d = etat.lire("defis.json", {})
+    t = d.get("taches", {}).get("reponses_commentaires") or {}
+    if d.get("fin") and dt.date.fromisoformat(d["fin"]) < dt.date.today():
+        return int(t.get("objectif") or 0)  # semaine pas encore relue : on vise l'objectif reconduit
+    return max(0, int(t.get("objectif") or 0) - int(t.get("fait") or 0) - int(t.get("fait_par_le_systeme") or 0))
+
+
+def lister(nb_posts=None):
+    """Petite lecture (8 dernières publications) chaque jour ; grande lecture (60 publications, jusqu'à 6 mois)
+    quand le défi demande plus de réponses que la réserve de commentaires déjà trouvés."""
+    ancien = etat.lire("commentaires.json", {}).get("a_examiner", [])
     faits = {x["comment_id"] for x in etat.lire("reponses.json", []) if x.get("statut") in ("envoye", "a_envoyer")}
-    limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=10)).isoformat()
-    out = []
+    reserve = [c for c in ancien if c["comment_id"] not in faits]
+    reste = _reste_defi()
+    grand = nb_posts is None and reste > len(reserve)
+    nb = nb_posts or (60 if grand else 8)
+    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=300,
+                      json={"type": "lister_commentaires", "nb_posts": str(nb)})
+    r.raise_for_status()
+    limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=183 if grand else 30)).isoformat()
+    vus = {c["comment_id"] for c in reserve}
     for ligne in r.text.splitlines():
         p = ligne.split("§", 5)
         if len(p) < 6 or not p[1]:
             continue
         post, cid, de_id, de, quand, texte = p
-        if de_id == PAGE_ID or cid in faits or (quand and quand < limite) or not texte.strip():
+        if de_id == PAGE_ID or cid in faits or cid in vus or (quand and quand < limite) or not texte.strip():
             continue
-        out.append({"comment_id": cid, "post_id": post, "auteur": de, "date": quand, "commentaire": texte.strip()})
+        vus.add(cid)
+        reserve.append({"comment_id": cid, "post_id": post, "auteur": de, "date": quand, "commentaire": texte.strip()})
+    reserve.sort(key=lambda c: c.get("date") or "", reverse=True)
     etat.ecrire("commentaires.json", {"lu_le": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-                                      "a_examiner": out})
-    print(len(out), "commentaires à examiner")
+                                      "lecture": f"{nb} publications", "reste_defi": reste, "a_examiner": reserve})
+    print(len(reserve), "commentaires à examiner (lecture de", nb, "publications, défi restant", reste, ")")
 
 
 def repondre():
@@ -67,4 +84,7 @@ def repondre():
 
 
 if __name__ == "__main__":
-    {"lister": lister, "repondre": repondre}[sys.argv[1]]()
+    if sys.argv[1] == "lister":
+        lister(int(sys.argv[2]) if len(sys.argv) > 2 else None)
+    else:
+        repondre()

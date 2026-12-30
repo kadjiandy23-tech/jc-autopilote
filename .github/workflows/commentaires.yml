@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action: {description: "lister ou repondre", required: false, default: "lister"}
+      nb: {description: "nombre de publications a lire (vide = automatique)", required: false, default: ""}
 
 concurrency: {group: etat, cancel-in-progress: false}
 permissions: {contents: write}
@@ -27,7 +28,7 @@ jobs:
         run: |
           cd cerveau
           if [ "${{ github.event_name }}" = "push" ]; then python commentaires.py repondre
-          else python commentaires.py "${{ inputs.action || 'lister' }}"; fi
+          else python commentaires.py "${{ inputs.action || 'lister' }}" ${{ inputs.nb }}; fi
       - name: Enregistrer
         if: always()
         run: |
