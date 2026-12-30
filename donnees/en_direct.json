@@ -10,9 +10,61 @@
    "fichier": "analyse.yml",
    "depuis": "2026-12-30T03:39:12Z",
    "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52672675157",
-   "etape": "En attente de démarrage",
-   "n": 0,
-   "total": 1
+   "etape": "Préparation",
+   "n": 3,
+   "total": 7,
+   "etapes": [
+    {
+     "nom": "Préparation de la machine",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-30T03:39:22Z",
+     "fin": "2026-12-30T03:39:28Z"
+    },
+    {
+     "nom": "Installation des outils",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-30T03:39:28Z",
+     "fin": "2026-12-30T03:39:34Z"
+    },
+    {
+     "nom": "Run pip install requests numpy pillow pywebpush",
+     "etat": "completed",
+     "resultat": "success",
+     "debut": "2026-12-30T03:39:34Z",
+     "fin": "2026-12-30T03:39:43Z"
+    },
+    {
+     "nom": "Run cd cerveau && python analyse.py",
+     "etat": "in_progress",
+     "resultat": null,
+     "debut": "2026-12-30T03:39:43Z",
+     "fin": null
+    },
+    {
+     "nom": "Relais des grands evenements Sanogo (propositions, rien n'est publie)",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Enregistrement",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    },
+    {
+     "nom": "Vérification finale",
+     "etat": "pending",
+     "resultat": null,
+     "debut": null,
+     "fin": null
+    }
+   ],
+   "etape_depuis": "2026-12-30T03:39:43Z"
   }
  ],
  "stock": {
@@ -29,5 +81,5 @@
   "creneau": "2026-12-30T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2026-12-30T03:39:19+00:00"
+ "maj": "2026-12-30T03:40:23+00:00"
 }
