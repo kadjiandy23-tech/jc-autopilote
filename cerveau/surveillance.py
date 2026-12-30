@@ -89,6 +89,9 @@ def stock():
 def reparer(en_cours, st, memo):
     """Relance la production s'il manque des vidéos et que rien n'en fabrique."""
     import publication
+    # 30/12 : nouvelle DA (1 vidéo MARA/jour faite par montage_mara.yml) : l'ancienne fabrication est désactivée
+    if not etat.config().get("ancienne_fabrication"):
+        return None
     if etat.config().get("pause") or any(t["fichier"] == "production.yml" for t in en_cours):
         return None
     dispo = st["programmees"] + st["pretes"] + st["en_montage"]  # 15/12 soir : toutes les vidéos comptent
@@ -118,6 +121,8 @@ def prevenir(st, memo):
     - réserve basse (moins d'un jour d'avance) : une fois toutes les 6 h, avec ce que le système fait ;
     - réserve rétablie : une fois, quand tout est revenu à la normale ;
     - prochain créneau (dans moins de 3 h) sans aucune vidéo : une fois par créneau."""
+    if not etat.config().get("ancienne_fabrication"):
+        return  # 30/12 : nouvelle DA, les créneaux 09/12/15 h sont des cartes et des photos, pas des vidéos
     now = etat.maintenant()
     par_jour = max(1, len(etat.config()["creneaux"]))
     dispo = st["programmees"] + st["pretes"]
