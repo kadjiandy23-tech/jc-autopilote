@@ -1,0 +1,151 @@
+{
+ "texte_matin": {
+  "surtitre": "Pense à ça",
+  "texte": "Ce samedi, arrête de courir une minute. Jésus t'invite au repos, pas à une performance de plus.",
+  "sous_titre": "Le repos que Jésus donne n'a pas de prix",
+  "legende": "On sort à peine des fêtes et déjà la tête tourne : les projets, l'argent, ce que les autres vont penser.\n\nMais Jésus ne t'a jamais demandé d'être épuisé pour mériter son amour. Il t'attend au même endroit : là où tu poses tout et où tu respires.\n\nCe samedi, prends dix minutes sans téléphone. Parle-lui comme à un grand frère. 🙏\n\nQu'est-ce que tu as besoin de lui laisser aujourd'hui ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#repos",
+   "#samedi"
+  ],
+  "theme": "le repos que Jésus donne"
+ },
+ "texte_apres_midi": {
+  "surtitre": "Lis ça deux fois",
+  "texte": "La reprise approche : boulot, cours, transport. Jésus y sera avant toi, alors tu peux avancer sans peur.",
+  "sous_titre": "Il connaît déjà ta semaine",
+  "legende": "Il y a ceux qui attendent la reprise avec impatience, et ceux qui la redoutent. Peut-être que tu es dans le deuxième groupe.\n\nLa bonne nouvelle, c'est que Jésus ne commence pas la semaine après toi. Il est déjà dans ce bureau, dans cette salle de classe, dans ce taxi bondé.\n\nTu n'as pas à tout contrôler. Tu as juste à marcher avec lui. ✨\n\nQuelle partie de ta semaine veux-tu lui confier dès ce soir ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#reprise",
+   "#confiance"
+  ],
+  "theme": "la reprise, Jésus marche devant toi"
+ },
+ "photo": {
+  "message": "Merci Jésus pour cette année qui se termine.",
+  "legende": "Au bord de la lagune, je prends le temps de regarder l'année qui s'en va. Il y a eu des jours faciles et des jours où j'ai failli lâcher.\n\nMais quand je regarde en arrière, je vois une chose : Jésus ne m'a jamais lâché la main, même quand moi je doutais.\n\nAlors ce soir, je veux juste lui dire merci, simplement. 🙏\n\nEt toi, de quoi veux-tu remercier Jésus aujourd'hui ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#gratitude",
+   "#abidjan"
+  ],
+  "decor": "bord de la lagune à Marcory, fin d'après-midi, eau calme et ciel orangé",
+  "attitude": "debout, de profil, regard apaisé vers l'horizon, léger sourire, mains dans les poches",
+  "tenue": "chemise en lin beige aux manches retroussées, pantalon chino sombre, baskets blanches simples",
+  "theme": "remercier Jésus pour l'année"
+ },
+ "video": {
+  "sujet": "Se sentir seul au milieu de l'église : Jésus voit ce que personne ne voit",
+  "titre": "Seul au milieu de l'église",
+  "titre_ecran": "SEUL MAIS PAS OUBLIÉ",
+  "legende": "Tu n'es pas invisible 🤍",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#solitude",
+   "#eglise"
+  ],
+  "miniature": {
+   "haut": "SEUL À L'ÉGLISE ?",
+   "bas": "Jésus voit ce que personne ne voit"
+  },
+  "lignes": [
+   {
+    "voix": "Pourquoi certains jeunes se sentent-ils si seuls justement au milieu de l'église ?",
+    "scene": "Un jeune homme ivoirien d'environ 25 ans assis seul au bout d'un banc d'église, des gens souriants autour de lui, lumière douce du matin",
+    "jaune": [
+     "seuls"
+    ]
+   },
+   {
+    "voix": "Tu peux chanter fort, sourire à tout le monde, et pourtant te sentir complètement invisible.",
+    "scene": "Le même jeune homme, mains levées et sourire fatigué dans une assemblée qui chante, regard un peu vide, lumière chaude",
+    "jaune": [
+     "invisible"
+    ]
+   },
+   {
+    "voix": "Le dimanche, tout le monde se salue, puis chacun rentre sans demander comment tu vas.",
+    "scene": "Parvis d'une église d'Abidjan après le culte, des groupes qui se saluent et partent, le jeune homme reste seul sur les marches",
+    "jaune": [
+     "comment tu vas"
+    ]
+   },
+   {
+    "voix": "Après les fêtes, la solitude pèse plus lourd quand tout le monde semble entouré.",
+    "scene": "Le jeune homme marche seul dans une rue d'Abidjan le soir, fenêtres éclairées d'où l'on voit des familles réunies, ambiance de guirlandes",
+    "jaune": [
+     "solitude"
+    ]
+   },
+   {
+    "voix": "Tu te dis que quelque chose ne va pas chez toi, alors tu fais semblant.",
+    "scene": "Gros plan sur le jeune homme qui force un sourire devant un miroir dans une petite chambre, regard triste, lumière de lampe",
+    "jaune": [
+     "fais semblant"
+    ]
+   },
+   {
+    "voix": "La vérité : ce n'est pas un manque de foi, c'est un cœur fatigué.",
+    "scene": "Le jeune homme assis sur son lit, la main sur la poitrine, lumière dorée du soir entrant par la fenêtre",
+    "jaune": [
+     "cœur fatigué"
+    ]
+   },
+   {
+    "voix": "Premier conseil : choisis une personne mûre de ton église et dis-lui que tu vas mal.",
+    "scene": "Le jeune homme parle avec un homme mûr et bienveillant sur un banc dans la cour d'une église, l'aîné l'écoute attentivement",
+    "jaune": [
+     "une seule personne"
+    ]
+   },
+   {
+    "voix": "Deuxième conseil : propose à quelqu'un de seul de partager un repas cette semaine.",
+    "scene": "Deux jeunes ivoiriens partagent un plat d'attiéké poisson à une table simple sous un auvent, ils sourient, lumière de midi",
+    "jaune": [
+     "un repas"
+    ]
+   },
+   {
+    "voix": "Troisième conseil : chaque soir, dis à Jésus avec tes mots ce que tu caches.",
+    "scene": "Le jeune homme assis au bord de son lit, mains jointes, parle à voix basse, petite lampe allumée, nuit calme",
+    "jaune": [
+     "chaque soir"
+    ]
+   },
+   {
+    "voix": "Jésus ne t'a jamais laissé seul : il connaît ton prénom, ta fatigue, et il reste là.",
+    "scene": "Silhouette lumineuse et douce d'une présence derrière le jeune homme qui prie, rayon de lumière chaude sur son épaule, sans visage précis",
+    "jaune": [
+     "Jésus"
+    ]
+   },
+   {
+    "voix": "Jésus ne te demande pas de faire semblant : viens à lui comme tu es.",
+    "scene": "Le jeune homme pose enfin son sac lourd au pied d'une grande porte ouverte baignée de lumière dorée, vue de dos",
+    "jaune": [
+     "comme tu es"
+    ]
+   },
+   {
+    "voix": "Tu n'es pas invisible : tu es connu, aimé, et attendu par Jésus.",
+    "scene": "Le jeune homme dans la foule d'un marché d'Abidjan lève les yeux, un rayon de soleil l'éclaire seul, expression de paix",
+    "jaune": [
+     "aimé"
+    ]
+   },
+   {
+    "voix": "Respire, dépose ce poids ce soir, parce que Jésus tient déjà ta main.",
+    "scene": "Le jeune homme au coucher du soleil sur la lagune d'Abidjan, épaules relâchées, sourire paisible, ciel orangé",
+    "jaune": [
+     "Jésus"
+    ]
+   }
+  ]
+ }
+}
