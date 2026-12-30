@@ -15636,7 +15636,7 @@
  {
   "id": "JC-M02",
   "titre": "Sortir de la dépression quand on est chrétien",
-  "statut": "programmee",
+  "statut": "echec_publication",
   "creneau": "2026-12-30T18:00:00+00:00",
   "legende": "La 3e clé 🙏",
   "hashtags": "#jeunechretien #jesus #depression #foi #espoir",
@@ -15647,7 +15647,11 @@
   "prevision": 99,
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-7745531696526373804",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "v": 1,
+  "statut_le": "2026-12-30T18:01:03+00:00",
+  "erreur_publication": "HTTPSConnectionPool(host='hook.eu1.make.com', port=443): Read timed out. (read timeout=60)"
  },
  {
   "id": "JC-M03",
