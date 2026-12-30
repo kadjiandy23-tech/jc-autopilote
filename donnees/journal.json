@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:22:33+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:23:36+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-30T18:13:35+00:00",
   "niveau": "alerte",
   "message": "JC-M02 : nouvel échec d'envoi à Make (HTTPSConnectionPool(host='hook.eu1.make.com', port=443): Read timed out. (read timeout=60))"
+ },
+ {
+  "t": "2026-12-30T18:18:50+00:00",
+  "niveau": "erreur",
+  "message": "JC-M02 : 3 envois à Make échoués, vidéo reprogrammée au prochain créneau. Vérifie Make (connexion Facebook ?)"
  }
 ]
