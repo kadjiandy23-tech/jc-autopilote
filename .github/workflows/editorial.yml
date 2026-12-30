@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "jc-autopilote-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add contenus_jour donnees/editorial.json donnees/veille_titres.json voix images contenus_mara donnees/ia_sante.json || true
+          for f in contenus_jour donnees/editorial.json donnees/veille_titres.json voix images contenus_mara donnees/ia_sante.json; do [ -e "$f" ] && git add "$f"; done; true
           git commit -m "Cerveau editorial : publications a valider" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
       - name: Lancer la voix des videos preparees (images.yml fera images puis montage)
