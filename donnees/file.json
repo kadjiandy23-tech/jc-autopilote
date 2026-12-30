@@ -15632,5 +15632,31 @@
    "le": "2026-12-29T16:36:05+00:00"
   },
   "prevision": -0.21
+ },
+ {
+  "id": "JC-M02",
+  "titre": "Sortir de la dépression quand on est chrétien",
+  "statut": "programmee",
+  "creneau": "2026-12-30T18:00:00+00:00",
+  "legende": "La 3e clé 🙏",
+  "hashtags": "#jeunechretien #jesus #depression #foi #espoir",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-M02_compresse.mp4",
+  "commentaire": "Qu'est-ce qui t'a le plus parlé ? 🙏",
+  "format": "mara",
+  "nouvelle_da": true,
+  "prevision": 99
+ },
+ {
+  "id": "JC-M03",
+  "titre": "Pourquoi 2027 risque de ressembler à 2026",
+  "statut": "programmee",
+  "creneau": "2026-12-31T18:00:00+00:00",
+  "legende": "Ce soir, tu décides ✍️",
+  "hashtags": "#jeunechretien #jesus #nouvelan #2027 #foi",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-M03_compresse.mp4",
+  "commentaire": "Qu'est-ce qui t'a le plus parlé ? 🙏",
+  "format": "mara",
+  "nouvelle_da": true,
+  "prevision": 99
  }
 ]
