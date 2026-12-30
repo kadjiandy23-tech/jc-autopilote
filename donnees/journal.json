@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:16:15+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:17:19+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-30T12:22:14+00:00",
   "niveau": "info",
   "message": "Commentaires : 5 réponse(s) publiée(s) sur la Page"
+ },
+ {
+  "t": "2026-12-30T12:41:57+00:00",
+  "niveau": "info",
+  "message": "Nouvelle DA : texte de 09:00 envoyé à Make (Facebook + Instagram)"
  }
 ]
