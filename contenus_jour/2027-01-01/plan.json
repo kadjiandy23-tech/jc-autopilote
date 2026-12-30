@@ -61,29 +61,15 @@
   },
   {
    "heure": "12:00",
-   "format": "photo_admin",
-   "prive": true,
-   "brief": {
-    "message": "Je commence l'année avec Jésus",
-    "legende": "1er janvier. Je ne vais pas faire de grandes promesses que je ne tiendrai pas 🙏\n\nCe matin, je veux juste dire à Jésus que je compte sur lui pour cette année. Pas sur ma force, pas sur mes bonnes résolutions, sur lui.\n\nSi c'est aussi ton cas, on avance ensemble, un jour à la fois.\n\nQu'est-ce que tu veux lui demander pour cette nouvelle année ?",
-    "hashtags": [
-     "#jeunechretien",
-     "#jesus",
-     "#bonneannee",
-     "#foi"
-    ],
-    "decor": "un trottoir calme de Cocody Angré, tôt le matin, murs clairs et quelques palmiers",
-    "attitude": "debout, léger sourire, regard serein tourné vers l'objectif, mains dans les poches",
-    "tenue": "chemise blanche simple et jean bleu foncé",
-    "theme": "commencer l'année avec Jésus"
-   },
-   "etiquette_ia": true,
-   "legende": "1er janvier. Je ne vais pas faire de grandes promesses que je ne tiendrai pas 🙏\n\nCe matin, je veux juste dire à Jésus que je compte sur lui pour cette année. Pas sur ma force, pas sur mes bonnes résolutions, sur lui.\n\nSi c'est aussi ton cas, on avance ensemble, un jour à la fois.\n\nQu'est-ce que tu veux lui demander pour cette nouvelle année ?",
+   "format": "texte",
+   "remplace": "photo_admin (jc-studio bloqué)",
+   "fichier": "M270101_01_question_publication.png",
+   "legende": "Le calendrier a changé cette nuit. Ce qui changera ta vie, c'est ce que tu feras chaque matin avec Jésus. 🙏 Quelle décision prends-tu pour ce premier jour ?",
    "hashtags": [
     "#jeunechretien",
     "#jesus",
-    "#bonneannee",
-    "#foi"
+    "#nouvelleannee",
+    "#discipline"
    ]
   },
   {

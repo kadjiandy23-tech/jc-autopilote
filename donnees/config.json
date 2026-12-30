@@ -170,5 +170,7 @@
   "extras_max_jour": 2,
   "lecture_commentaires": "seulement si le défi demande des réponses",
   "note": "Plan Make gratuit : 1000 crédits/mois. Commentaire + J'aime coûtent 2 crédits par publication (3 pour un Reel)."
- }
+ },
+ "photo_admin_active": false,
+ "photo_admin_note": "30/12 : Actions du dépôt privé jc-studio bloquées par la facturation GitHub -> carte texte à 12h. Remettre true (et réactiver photo_du_jour.yml) quand GitHub est réglé."
 }

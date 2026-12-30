@@ -326,6 +326,11 @@ def main():
         {"heure": "18:00", "format": "video_mara", "id": vid, "titre": p["video"]["titre"], "legende": p["video"]["legende"],
          "hashtags": p["video"]["hashtags"]}]}
     n = besoin_extras(jour)
+    creneaux = list(CRENEAUX_EXTRA)
+    if not json.loads((ROOT / "donnees" / "config.json").read_text(encoding="utf-8")).get("photo_admin_active", True):
+        plan["publications"] = [x for x in plan["publications"] if x["format"] != "photo_admin"]
+        creneaux.insert(0, "12:00")  # photo de l'admin en pause : une carte de plus à midi
+        n += 1
     if n:
         ex = cartes_extra(n, p, jour, hist)
         if ex:
@@ -338,9 +343,9 @@ def main():
             dessiner(fx, dossier)
             for i, c in enumerate(ex):
                 hs = [h for h in c.get("hashtags", []) if h.lower() != "#jeunechretien"][:3]
-                plan["publications"].append({"heure": CRENEAUX_EXTRA[i], "format": "texte", "defi": "publications",
+                plan["publications"].append({"heure": creneaux[i], "format": "texte", "defi": "publications",
                                              "fichier": f"X{jour:%y%m%d}_{i + 1:02d}_question_publication.png",
-                                             "legende": c["legende"], "hashtags": ["#jeunechretien"] + hs, "instagram": False})
+                                             "legende": c["legende"], "hashtags": ["#jeunechretien"] + hs, "instagram": creneaux[i] == "12:00"})
             plan["publications"].sort(key=lambda x: x["heure"])
             print(len(ex), "cartes en plus pour le défi de la semaine")
     (dossier / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")

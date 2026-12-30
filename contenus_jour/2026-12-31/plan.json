@@ -45,9 +45,16 @@
   },
   {
    "heure": "12:00",
-   "format": "photo_admin",
-   "prive": true,
-   "note": "photo et légende dans le dépôt privé jc-studio"
+   "format": "texte",
+   "remplace": "photo_admin (jc-studio bloqué)",
+   "fichier": "M261231_01_question_publication.png",
+   "legende": "Avant de faire tes valises pour 2027, regarde ce que tu ne veux plus transporter. Jésus ne te demande pas d'être fort tout seul. 🙏 Qu'est-ce que tu lui remets aujourd'hui ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#foi",
+    "#2027"
+   ]
   },
   {
    "heure": "15:00",
