@@ -15648,10 +15648,11 @@
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-7745531696526373804",
   "stories": "programme",
-  "instagram": "envoye",
-  "v": 1,
-  "statut_le": "2026-12-30T18:01:03+00:00",
-  "erreur_publication": "HTTPSConnectionPool(host='hook.eu1.make.com', port=443): Read timed out. (read timeout=60)"
+  "instagram": "non (test 1/jour)",
+  "v": 2,
+  "statut_le": "2026-12-30T18:07:19+00:00",
+  "erreur_publication": "HTTPSConnectionPool(host='hook.eu1.make.com', port=443): Read timed out. (read timeout=60)",
+  "essais_envoi": 2
  },
  {
   "id": "JC-M03",
