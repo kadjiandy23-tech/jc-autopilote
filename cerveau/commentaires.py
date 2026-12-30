@@ -17,6 +17,7 @@ import requests
 import etat
 
 PAGE_ID = "580484165146240"
+ADMIN = ("koudou guy armel", "andy-k")  # comptes de l'administrateur : jamais de réponse
 
 
 def _reste_defi():
@@ -32,21 +33,21 @@ def lister(nb_posts=None):
     quand le défi demande plus de réponses que la réserve de commentaires déjà trouvés."""
     ancien = etat.lire("commentaires.json", {}).get("a_examiner", [])
     faits = {x["comment_id"] for x in etat.lire("reponses.json", []) if x.get("statut") in ("envoye", "a_envoyer")}
-    reserve = [c for c in ancien if c["comment_id"] not in faits]
+    reserve = [c for c in ancien if c["comment_id"] not in faits and not any(a in c.get("auteur", "").lower() for a in ADMIN)]
     reste = _reste_defi()
     grand = nb_posts is None and reste > len(reserve)
     nb = nb_posts or (60 if grand else 8)
     r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=300,
                       json={"type": "lister_commentaires", "nb_posts": str(nb)})
     r.raise_for_status()
-    limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=183 if grand else 30)).isoformat()
+    limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=183 if (grand or nb > 8) else 30)).isoformat()
     vus = {c["comment_id"] for c in reserve}
     for ligne in r.text.splitlines():
         p = ligne.split("§", 5)
         if len(p) < 6 or not p[1]:
             continue
         post, cid, de_id, de, quand, texte = p
-        if de_id == PAGE_ID or cid in faits or cid in vus or (quand and quand < limite) or not texte.strip():
+        if de_id == PAGE_ID or any(a in de.lower() for a in ADMIN) or cid in faits or cid in vus or (quand and quand < limite) or not texte.strip():
             continue
         vus.add(cid)
         reserve.append({"comment_id": cid, "post_id": post, "auteur": de, "date": quand, "commentaire": texte.strip()})
