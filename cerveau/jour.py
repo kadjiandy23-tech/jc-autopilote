@@ -107,8 +107,21 @@ def publier(cfg):
                 continue
             h, m = map(int, pub["heure"].split(":"))
             moment = now.replace(hour=h, minute=m, second=0, microsecond=0)
-            if not moment <= now < moment + timedelta(minutes=90):
+            if now < moment:
                 continue
+            if now >= moment + timedelta(minutes=90):
+                # Rattrapage (30/12) : un créneau du jour manqué n'est jamais perdu. Il part dès que possible,
+                # mais jamais plus d'une publication par heure, pas après 22 h, et pas juste avant un autre créneau.
+                faits = [datetime.fromisoformat(v["le"]) for v in envois.values() if v.get("etat") == "envoye" and v.get("le")]
+                if now.hour >= 22 or (faits and now - max(faits) < timedelta(minutes=60)):
+                    continue
+                proche = False
+                for autre in plan["publications"]:
+                    ah, am = map(int, autre["heure"].split(":"))
+                    if now <= now.replace(hour=ah, minute=am, second=0, microsecond=0) < now + timedelta(minutes=45):
+                        proche = True
+                if proche:
+                    continue
             essais = envois.get(cle, {}).get("essais", 0)
             if essais >= 3:
                 continue
