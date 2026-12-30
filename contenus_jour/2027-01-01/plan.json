@@ -20,6 +20,20 @@
  ],
  "publications": [
   {
+   "heure": "07:00",
+   "format": "texte",
+   "fichier": "X270101_01_question_publication.png",
+   "legende": "Bonne et heureuse année à toi et à toute ta famille ! 🎉🙏 Quelle est la première chose que tu confies à Jésus cette année ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#bonneannee",
+    "#2027"
+   ],
+   "instagram": false,
+   "defi": "publications"
+  },
+  {
    "heure": "09:00",
    "format": "texte",
    "fichier": "J270101_01_question_publication.png",
@@ -30,6 +44,20 @@
     "#1erjanvier",
     "#bonneannee"
    ]
+  },
+  {
+   "heure": "10:30",
+   "format": "texte",
+   "fichier": "X270101_02_question_publication.png",
+   "legende": "Les grandes résolutions s'effondrent souvent en février. Les petites décisions tenues avec Jésus durent. 💪 Quelle petite habitude commences-tu aujourd'hui ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#resolutions",
+    "#2027"
+   ],
+   "instagram": false,
+   "defi": "publications"
   },
   {
    "heure": "12:00",
@@ -71,6 +99,20 @@
    ]
   },
   {
+   "heure": "16:30",
+   "format": "texte",
+   "fichier": "X270101_03_question_publication.png",
+   "legende": "Personne n'est condamné à refaire la même année. En Jésus, il y a toujours un nouveau départ. 🙏 Qu'est-ce que tu laisses derrière toi avec 2026 ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#nouveaudepart",
+    "#foi"
+   ],
+   "instagram": false,
+   "defi": "publications"
+  },
+  {
    "heure": "18:00",
    "format": "video_mara",
    "id": "JC-J270101",
@@ -82,6 +124,20 @@
     "#resolutions",
     "#2027"
    ]
+  },
+  {
+   "heure": "21:00",
+   "format": "texte",
+   "fichier": "X270101_04_question_publication.png",
+   "legende": "Le 1er janvier, tout le monde est motivé. Le vrai test commence demain matin. 🙏 Comment vas-tu garder ta flamme ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#foi",
+    "#2027"
+   ],
+   "instagram": false,
+   "defi": "publications"
   }
  ]
 }

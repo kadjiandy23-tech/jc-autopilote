@@ -1,0 +1,26 @@
+{
+ "semaine": "2026-12-27",
+ "fin": "2027-01-02",
+ "lu_le": "2026-12-30T11:47Z",
+ "source": "facebook.com/professional_dashboard/status (profil de la Page)",
+ "focus": "Toucher plus de monde",
+ "taches": {
+  "publications": {
+   "objectif": 29,
+   "fait": 8
+  },
+  "reels": {
+   "objectif": 2,
+   "fait": 2
+  },
+  "stories": {
+   "objectif": 7,
+   "fait": 7
+  },
+  "reponses_commentaires": {
+   "objectif": 12,
+   "fait": 0
+  }
+ },
+ "note": "Défis lus à la main (Meta ne les donne par aucune API). Sans nouvelle lecture, les objectifs de la semaine précédente sont reconduits."
+}

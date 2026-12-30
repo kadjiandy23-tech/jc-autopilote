@@ -34,6 +34,20 @@
    ]
   },
   {
+   "heure": "17:00",
+   "format": "texte",
+   "fichier": "X261230_01_question_publication.png",
+   "legende": "Avant de juger ton année, regarde qui est resté à tes côtés du début à la fin. 🙏 Qu'est-ce que Jésus t'a appris cette année ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#foi",
+    "#bilan2026"
+   ],
+   "instagram": false,
+   "defi": "publications"
+  },
+  {
    "heure": "18:00",
    "format": "video_mara",
    "id": "JC-M02",
@@ -46,6 +60,20 @@
     "#foi",
     "#espoir"
    ]
+  },
+  {
+   "heure": "20:30",
+   "format": "texte",
+   "fichier": "X261230_02_question_publication.png",
+   "legende": "On pleure souvent ce qu'on n'a pas eu, sans savoir ce qu'on a évité. 🙏 Quelle porte fermée t'a finalement fait du bien ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#confiance",
+    "#foi"
+   ],
+   "instagram": false,
+   "defi": "publications"
   }
  ]
 }

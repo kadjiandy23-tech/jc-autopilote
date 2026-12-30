@@ -65,7 +65,7 @@ def _envoyer_photo(pub, plan, cfg):
         "type": "photo", "id": f"{plan['date']}_{pub['heure']}", "image_url": url,
         "nom_fichier": Path(pub.get("fichier") or "carte.jpg").name,
         "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
-        "facebook": True, "instagram": bool(cfg.get("plateformes", {}).get("instagram", True)),
+        "facebook": True, "instagram": bool(pub.get("instagram", cfg.get("plateformes", {}).get("instagram", True))),
         "commentaire": pub.get("commentaire") or ""})
     if r.status_code >= 300:
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")

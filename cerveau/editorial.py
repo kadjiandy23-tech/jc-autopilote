@@ -211,6 +211,59 @@ def video(p, jour):
     return vid
 
 
+CRENEAUX_EXTRA = ["07:00", "21:00", "10:30", "16:30"]
+
+
+def besoin_extras(jour):
+    """Cartes en plus de la grille pour atteindre le défi « publications » de la semaine (donnees/defis.json)."""
+    f = ROOT / "donnees" / "defis.json"
+    if not f.exists():
+        return 0
+    d = json.loads(f.read_text(encoding="utf-8"))
+    t = d.get("taches", {}).get("publications") or {}
+    obj = int(t.get("objectif") or 0)
+    debut = dt.date.fromisoformat(d["semaine"])
+    fin = debut + dt.timedelta(days=6)
+    if not debut <= jour <= fin:  # nouvelle semaine pas encore relue : on reconduit l'objectif moyen
+        return max(0, min(4, -(-obj // 7) - 3))
+    lu = dt.datetime.fromisoformat(d["lu_le"].replace("Z", "+00:00"))
+    prevues, j = 0, lu.date()
+    while j < jour:
+        fp = ROOT / "contenus_jour" / j.isoformat() / "plan.json"
+        if fp.exists():
+            for x in json.loads(fp.read_text(encoding="utf-8"))["publications"]:
+                if x["format"] in ("texte", "photo_admin") and (j > lu.date() or x["heure"] > f"{lu:%H:%M}"):
+                    prevues += 1
+        j += dt.timedelta(days=1)
+    reste = obj - int(t.get("fait") or 0) - prevues
+    jours = (fin - jour).days + 1
+    return max(0, min(4, -(-(reste + 1) // jours) - 3))  # +1 : marge si une publication échoue
+
+
+def cartes_extra(n, p, jour, hist):
+    """n cartes texte supplémentaires (rédigées par Claude dans redaction.json si présentes, sinon IA gratuite)."""
+    ex = [c for c in p.get("cartes_extra", []) if c.get("texte")][:n]
+    deja = [p[k]["theme"] for k in ("texte_matin", "photo", "texte_apres_midi")] + [p["video"]["sujet"]]
+    for _ in range(3):
+        if len(ex) >= n:
+            break
+        try:
+            r = llm.lire_json(llm.demander(regles(), f"""Date : {jour:%A %d %B %Y}. Thèmes déjà pris ce jour-là : {deja}.
+Déjà publié récemment : {json.dumps([h.get('themes') for h in hist[-7:]], ensure_ascii=False)}.
+Écris {n - len(ex)} cartes texte supplémentaires, chacune sur un thème DIFFÉRENT de tout ce qui précède, utiles pour la vie
+réelle d'un jeune chrétien (travail, argent, famille, solitude, études, couple, discipline, foi au quotidien), Jésus nommé.
+JSON exact : {{"cartes": [{{"surtitre": "2 à 4 mots", "texte": "12 à 25 mots", "sous_titre": "6 à 12 mots",
+"legende": "120 à 250 caractères, 1 emoji, finit par une vraie question", "hashtags": ["#jeunechretien", "..."], "theme": "..."}}]}}""",
+                                           json_attendu=True))
+            for c in r.get("cartes", []):
+                txt = " ".join(str(c.get(k, "")) for k in ("surtitre", "texte", "sous_titre", "legende")).lower()
+                if c.get("texte") and "jésus" in txt and not any(m in txt for m in INTERDITS):
+                    ex.append(c)
+        except Exception as e:
+            print("cartes extra :", str(e)[:150])
+    return ex[:n]
+
+
 def main():
     if len(sys.argv) > 2 and sys.argv[1] == "--controle":  # utilisé par la tâche Claude du soir avant d'enregistrer
         pb = controle(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")))
@@ -271,6 +324,24 @@ def main():
          "legende": p["texte_apres_midi"]["legende"], "hashtags": p["texte_apres_midi"]["hashtags"]},
         {"heure": "18:00", "format": "video_mara", "id": vid, "titre": p["video"]["titre"], "legende": p["video"]["legende"],
          "hashtags": p["video"]["hashtags"]}]}
+    n = besoin_extras(jour)
+    if n:
+        ex = cartes_extra(n, p, jour, hist)
+        if ex:
+            from cartes import main as dessiner
+            lot = {"id": f"X{jour:%y%m%d}", "theme": "blanc", "accent": "#c8101e", "cartes": [
+                {"type": "question", "surtitre": c["surtitre"], "texte": c["texte"], "sous_titre": c.get("sous_titre", ""),
+                 "formats": ["publication"], "legende": c["legende"], "hashtags": c.get("hashtags", [])} for c in ex]}
+            fx = dossier / "cartes_extra.json"
+            fx.write_text(json.dumps(lot, ensure_ascii=False, indent=1), encoding="utf-8")
+            dessiner(fx, dossier)
+            for i, c in enumerate(ex):
+                hs = [h for h in c.get("hashtags", []) if h.lower() != "#jeunechretien"][:3]
+                plan["publications"].append({"heure": CRENEAUX_EXTRA[i], "format": "texte", "defi": "publications",
+                                             "fichier": f"X{jour:%y%m%d}_{i + 1:02d}_question_publication.png",
+                                             "legende": c["legende"], "hashtags": ["#jeunechretien"] + hs, "instagram": False})
+            plan["publications"].sort(key=lambda x: x["heure"])
+            print(len(ex), "cartes en plus pour le défi de la semaine")
     (dossier / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     hist.append({"date": jour.isoformat(), "sujet_video": p["video"]["sujet"], "decor": decor,
                  "accroches": [p["texte_matin"]["surtitre"], p["texte_apres_midi"]["surtitre"]],
