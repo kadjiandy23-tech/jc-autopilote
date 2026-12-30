@@ -1,0 +1,39 @@
+{
+ "id": "J270101",
+ "theme": "blanc",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Écoute ça",
+   "texte": "Le 1er janvier ne te rend pas meilleur, mais Jésus, lui, peut commencer à te refaire dès ce matin.",
+   "sous_titre": "Une date ne change rien, lui change tout",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Nouvelle année, nouvelle page ? Une date sur le calendrier ne change pas ton cœur 🙏\n\nTu peux te réveiller ce matin avec les mêmes poids que hier : la fatigue, les dettes, les regrets, l'envie de recommencer sans savoir comment.\n\nMais Jésus n'attend pas que tu sois prêt. Il te rejoint exactement là où tu es, avec ce que tu portes, et il commence à travailler en toi dès aujourd'hui.\n\nQu'est-ce que tu veux lui confier en premier ce matin ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#1erjanvier",
+    "#bonneannee"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Petit rappel",
+   "texte": "Tu n'as pas besoin de tout planifier pour 2027. Jésus te demande juste de marcher avec lui aujourd'hui.",
+   "sous_titre": "Un jour à la fois, avec lui",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Pas besoin d'avoir les douze mois de l'année bien rangés dans ta tête ✨\n\nCertains se mettent la pression dès le premier jour : les projets, l'argent, le mariage, le travail. Tout veut être réglé tout de suite.\n\nJésus, lui, parle d'un pas à la fois. Il te demande de lui faire confiance pour aujourd'hui, et demain il sera encore là.\n\nRespire un moment. Il tient ton année mieux que toi.\n\nC'est quoi, le seul pas que tu peux faire aujourd'hui avec lui ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#confiance",
+    "#2027"
+   ]
+  }
+ ]
+}

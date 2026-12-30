@@ -1,0 +1,72 @@
+{
+ "style": "peinture à l'huile sombre et cinématographique, clair-obscur, lumière chaude dorée, tons bruns et ambrés, personnage : jeune homme noir ivoirien d'environ 25 ans, cheveux courts bouclés, barbe légère, t-shirt brun foncé, pantalon cargo ; décors d'Abidjan quand la scène est d'aujourd'hui ; aucun texte dans l'image",
+ "largeur": 720,
+ "hauteur": 1280,
+ "scenes": [
+  {
+   "nom": "00",
+   "image": "un jeune homme assis seul sur son lit au petit matin, un carnet de résolutions ouvert devant lui, lumière grise douce",
+   "graine": 11
+  },
+  {
+   "nom": "01",
+   "image": "le même jeune homme fixe la page de son carnet, le visage pensif, rideau qui laisse passer le jour",
+   "graine": 12
+  },
+  {
+   "nom": "02",
+   "image": "gros plan sur un téléphone qui affiche de nombreux messages de vœux, main d'un jeune homme noir ivoirien, lumière du matin",
+   "graine": 13
+  },
+  {
+   "nom": "03",
+   "image": "le jeune homme écrit une liste à la main sur une table en bois dans une maison d'Abidjan, lumière chaude",
+   "graine": 14
+  },
+  {
+   "nom": "04",
+   "image": "le jeune homme épuisé rentre le soir dans une rue d'Abidjan, sac sur l'épaule, lampadaires allumés",
+   "graine": 15
+  },
+  {
+   "nom": "05",
+   "image": "un lever de soleil doré sur la lagune d'Abidjan, le jeune homme de dos regarde l'horizon",
+   "graine": 16
+  },
+  {
+   "nom": "06",
+   "image": "le jeune homme assis au bord de son lit, mains jointes, téléphone posé retourné sur la table de nuit, lumière d'aube",
+   "graine": 17
+  },
+  {
+   "nom": "07",
+   "image": "deux jeunes ivoiriens assis sur un banc devant une église, ils discutent sérieusement avec un sourire, lumière douce",
+   "graine": 18
+  },
+  {
+   "nom": "08",
+   "image": "le jeune homme se relève d'un genou sur un chemin de terre rouge après être tombé, soleil de fin de journée",
+   "graine": 19
+  },
+  {
+   "nom": "09",
+   "image": "une main tendue vers le jeune homme, silhouette lumineuse en contre-jour, chemin de campagne ivoirienne",
+   "graine": 20
+  },
+  {
+   "nom": "10",
+   "image": "le jeune homme les yeux fermés, un rayon de lumière dorée sur son visage, ambiance paisible",
+   "graine": 21
+  },
+  {
+   "nom": "11",
+   "image": "le jeune homme ouvre grand la fenêtre sur un matin lumineux de quartier d'Abidjan, sourire apaisé",
+   "graine": 22
+  },
+  {
+   "nom": "12",
+   "image": "le jeune homme marche tranquillement sur un chemin bordé de palmiers au coucher du soleil, une seconde silhouette lumineuse à ses côtés",
+   "graine": 23
+  }
+ ]
+}
