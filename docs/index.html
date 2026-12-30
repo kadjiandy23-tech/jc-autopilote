@@ -62,6 +62,17 @@
   .etapes span.ok { background: #e3f4ea; color: #17733f; } .etapes span.encours { background: #fff1d6; color: #8a5a00; font-weight: 700; }
   .etapes span.ko { background: #fde4e6; color: var(--rouge); font-weight: 700; }
   .ligne-video { border-top: 1px solid var(--ligne); padding: 10px 0; }
+  .creneau { border-top: 1px solid var(--ligne); padding: 12px 0; }
+  .creneau:first-of-type { border-top: 0; padding-top: 4px; }
+  .creneau .tete { display: flex; align-items: baseline; gap: 8px; }
+  .creneau .tete b { font-size: 18px; color: var(--rouge); min-width: 52px; }
+  .creneau .apercu { margin-top: 8px; }
+  .creneau img.apercu, .creneau video.apercu { width: 100%; max-width: 360px; border-radius: 10px; display: block; background: #000; }
+  .creneau details { margin-top: 6px; font-size: 13.5px; }
+  .creneau details summary { color: var(--rouge); cursor: pointer; font-weight: 600; }
+  .creneau pre { white-space: pre-wrap; font-family: inherit; margin: 6px 0 0; background: #f6f6f7; padding: 8px; border-radius: 8px; }
+  .liens-reseaux { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+  .liens-reseaux a { font-size: 13px; padding: 6px 10px; border-radius: 9px; background: #eeeef1; color: var(--texte); text-decoration: none; }
   .ligne-video:first-of-type { border-top: 0; }
   .ligne-video .t { font-weight: 600; font-size: 14.5px; }
   .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; text-align: center; margin-top: 8px; }
@@ -138,7 +149,11 @@ async function charger(force = true) {
     lire("kits_partage.json", {}), lire("file.json", []), lire("stats_metricool.json", []), lire("journal.json", []),
     lire("en_direct.json", {}), lire("config.json", {}), lire("sources.json", {})]);
   const [veille, concurrents] = await Promise.all([lire("veille_concurrence.json", {}), lire("concurrents.json", {})]);
-  donnees = {kits, file, stats, journal, direct, config, sources, veille, concurrents};
+  const jours = [-3, -2, -1, 0, 1, 2, 3].map(n => new Date(Date.now() + n * 864e5).toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"}));
+  const racine = SOURCE.replace("/donnees/", "/contenus_jour/");
+  const plans = (await Promise.all(jours.map(j => fetch(racine + j + "/plan.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null)))).filter(Boolean);
+  const envois = await lire("jour_envois.json", {});
+  donnees = {kits, file, stats, journal, direct, config, sources, veille, concurrents, plans, envois};
   document.getElementById("etat").innerHTML = "En direct";
   if (onglet.startsWith("video/")) return;  // ne pas couper une vidéo en cours de lecture
   afficher();
@@ -212,7 +227,8 @@ function accueil() {
   const proche = aVenir.find(i => i.statut === "programmee" && i.creneau && i.creneau > now);
   const histo = file.filter(i => i.statut === "publiee").sort((a, b) => (b.envoye_le || b.creneau || "") < (a.envoye_le || a.creneau || "") ? -1 : 1).slice(0, 8);
   const st = d.stock || {};
-  return `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
+  const aujPlan = (donnees.plans || []).find(p => p.date === new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"}));
+  return (aujPlan ? rendreJour(aujPlan) : "") + `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
       <div class="meta" style="margin:6px 0 0">Dernier contrôle du robot à ${d.maj ? hhs(d.maj) + " (" + ilya(d.maj) + ")" : "—"} · il vérifie tout chaque minute</div>
       ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
       <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => i.statut === "montee").length}</b>prêtes (heure à venir)</div><div><b>${file.filter(i => i.statut === "fiche").length}</b>passage choisi, à monter</div>
@@ -360,7 +376,77 @@ async function envoyer(id, i) {
 }
 function cocher(id, i, oui) { faits[id + ":" + i] = oui; localStorage.setItem("faits", JSON.stringify(faits)); afficher(); }
 
+// ---------------------------------------------------------------- 📅 Planning de la nouvelle formule (30/12) :
+// chaque jour, chaque créneau, avec l'aperçu de la carte ou le lecteur vidéo, la légende et l'état réel.
+const REL = `https://github.com/${DEPOT}/releases/download/videos/`;
+const PAGE_FB = "https://www.facebook.com/profile.php?id=61573213146140";
+const PAGE_IG = "https://www.instagram.com/jeunechretiens225/";
+const PAGE_TT = "https://www.tiktok.com/@jeunechretien6";
+const nomFormat = {texte: "📝 Carte texte", citation: "💬 Citation", photo_admin: "📸 Ta photo", video_mara: "🎬 Vidéo"};
+function legendeDe(p) {
+  const h = Array.isArray(p.hashtags) ? p.hashtags.join(" ") : (p.hashtags || "");
+  return [p.legende || "", h].filter(Boolean).join("\n\n");
+}
+function etatCreneau(plan, p) {
+  const quand = new Date(`${plan.date}T${p.heure}:00Z`), now = Date.now();
+  const puces = [];
+  if (p.format === "video_mara") {
+    const i = (donnees.file || []).find(x => x.id === p.id) || {};
+    const fait = i.statut === "publiee";
+    const ko = i.statut === "echec_publication";
+    puces.push(ko ? `<span class="ko">⚠️ Envoi échoué (nouvel essai auto)</span>` : `<span class="${fait ? "ok" : "encours"}">${fait ? "✓ Envoyée" : "🕒 Programmée"} : Facebook + Instagram</span>`);
+    puces.push(i.tiktok === "programme" ? `<span class="${fait ? "ok" : "encours"}">${fait ? "✓" : "🕒"} TikTok${i.stories ? " + stories" : ""}</span>`
+      : i.tiktok === "echec" ? `<span class="ko">⚠️ TikTok non programmé</span>` : `<span>TikTok : programmé le matin même (6 h 30)</span>`);
+    if (!i.id) puces.push(`<span class="ko">Vidéo pas encore dans la file</span>`);
+    return puces.join("");
+  }
+  if (p.prive) {
+    const passe = now > quand.getTime() + 50 * 60e3;
+    return `<span class="${passe ? "ok" : "encours"}">${passe ? "✓ Envoi automatique passé (dépôt privé)" : "🕒 Programmée"} : Facebook + Instagram</span>`;
+  }
+  const e = (donnees.envois || {})[`${plan.date} ${p.heure}`];
+  if (e?.etat === "envoye") return `<span class="ok">✓ Envoyée à ${hh(e.le)} : Facebook + Instagram</span>`;
+  if (e?.etat === "echec") return `<span class="ko">⚠️ Échec (${e.essais || 1} essai(s)) : ${echap((e.erreur || "").slice(0, 90))}</span>`;
+  if (now > quand.getTime() + 90 * 60e3) return `<span class="ko">⏭️ Créneau manqué, non publiée</span>`;
+  return `<span class="encours">🕒 Programmée : Facebook + Instagram</span>`;
+}
+function rendreCreneau(plan, p) {
+  const src = p.fichier ? SOURCE.replace("/donnees/", `/contenus_jour/${plan.date}/`) + encodeURIComponent(p.fichier) : "";
+  let apercu = "";
+  if (p.format === "video_mara") {
+    const i = (donnees.file || []).find(x => x.id === p.id) || {};
+    const url = i.video_url || (p.id ? REL + p.id + "_compresse.mp4" : "");
+    apercu = url ? `<video class="apercu" controls preload="none" playsinline src="${echap(url)}"></video>` : "";
+  } else if (p.prive) {
+    apercu = `<div class="meta" style="margin:4px 0 0">🔒 Photo et légende gardées dans ton dépôt privé (jamais sur le site public). Elles sont visibles sur la Page une fois publiées.</div>`;
+  } else if (src) {
+    apercu = `<a href="${src}" target="_blank"><img class="apercu" loading="lazy" src="${src}" alt="carte"></a>`;
+  }
+  const leg = legendeDe(p);
+  return `<div class="creneau"><div class="tete"><b>${echap(p.heure)}</b><div><div class="t" style="font-weight:600">${nomFormat[p.format] || echap(p.format)}${p.titre ? " · " + echap(p.titre) : ""}</div></div></div>
+    <div class="etapes">${etatCreneau(plan, p)}</div>
+    <div class="apercu">${apercu}</div>
+    ${leg ? `<details><summary>Légende</summary><pre>${echap(leg)}</pre></details>` : ""}</div>`;
+}
+function rendreJour(plan) {
+  const auj = new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"});
+  const titre = plan.date === auj ? "Aujourd'hui" : new Date(plan.date + "T12:00:00Z").toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"});
+  const statut = plan.statut === "auto" || plan.statut === "valide" ? "" : ` · <span style="color:var(--rouge)">${echap(plan.statut)}</span>`;
+  return `<div class="carte"><h2>📅 ${titre}</h2><div class="meta">${echap(plan.date)}${statut}</div>
+    ${(plan.publications || []).map(p => rendreCreneau(plan, p)).join("")}</div>`;
+}
+const liensReseaux = () => `<div class="carte"><h2>👀 Voir en ligne</h2><div class="liens-reseaux">
+    <a href="${PAGE_FB}" target="_blank">Page Facebook</a><a href="${PAGE_IG}" target="_blank">Instagram</a><a href="${PAGE_TT}" target="_blank">TikTok</a></div></div>`;
 function programme() {
+  const auj = new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"});
+  const plans = donnees.plans || [];
+  const avenir = plans.filter(p => p.date >= auj), passes = plans.filter(p => p.date < auj).reverse();
+  return liensReseaux() + (avenir.length ? avenir.map(rendreJour).join("") : `<div class="carte vide">Aucun jour planifié pour l'instant.</div>`)
+    + (passes.length ? `<h3 style="margin:18px 4px 8px">Déjà publié</h3>` + passes.map(rendreJour).join("") : "")
+    + `<details class="carte"><summary>Anciennes vidéos (avant le 30/12)</summary>${programmeAncien()}</details>`;
+}
+
+function programmeAncien() {
   const libelle = {fiche: "En montage", montee: "Prête", programmee: "Programmée", publiee: "Publiée", rejetee: "Écartée", echec_publication: "⚠️ Envoi échoué"};
   const items = [...(donnees.file || [])].filter(i => !["rejetee", "echec"].includes(i.statut))
     .sort((a, b) => (b.creneau || "9") < (a.creneau || "9") ? -1 : 1).slice(0, 30);
