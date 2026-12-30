@@ -1,18 +1,22 @@
 {
  "veille": {
-  "debut": "2026-12-29T18:29:53+00:00",
-  "fin_prevue": "2026-12-29T23:59:53+00:00"
+  "debut": "2026-12-29T23:59:57+00:00",
+  "fin_prevue": "2026-12-30T05:29:57+00:00"
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 0,
-  "programmees": 0,
+  "creneaux_restants": 4,
+  "programmees": 2,
   "pretes": 0,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 8
+  "besoin": 12
  },
- "prochaine": null,
- "derniere_reparation": "2026-12-29T04:13:46+00:00",
- "maj": "2026-12-29T23:57:25+00:00"
+ "prochaine": {
+  "id": "JC-M02",
+  "titre": "Sortir de la dépression quand on est chrétien",
+  "creneau": "2026-12-30T18:00:00+00:00"
+ },
+ "derniere_reparation": null,
+ "maj": "2026-12-30T00:00:06+00:00"
 }
