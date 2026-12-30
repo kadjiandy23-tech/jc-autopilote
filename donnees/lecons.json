@@ -1,14 +1,7 @@
 {
  "date": "2026-12-30",
- "mediane_14j": 353,
- "gagnants": [
-  {
-   "id": "JC-AUTO-0077",
-   "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
-   "theme": "découragement",
-   "score": 1256
-  }
- ],
+ "mediane_14j": 358,
+ "gagnants": [],
  "experiences": {
   "theme": [
    {
@@ -18,16 +11,16 @@
     "statut": "mesuré"
    },
    {
-    "option": "peur",
-    "essais": 3,
-    "moyenne": 0.25,
-    "statut": "mesuré"
+    "option": "famille",
+    "essais": 2,
+    "moyenne": 0.26,
+    "statut": "en test"
    },
    {
-    "option": "famille",
-    "essais": 1,
-    "moyenne": 0.15,
-    "statut": "en test"
+    "option": "peur",
+    "essais": 4,
+    "moyenne": 0.23,
+    "statut": "mesuré"
    },
    {
     "option": "pardon",
@@ -81,8 +74,8 @@
    },
    {
     "option": "émotion (phrase qui touche le cœur)",
-    "essais": 9,
-    "moyenne": -0.08,
+    "essais": 10,
+    "moyenne": -0.05,
     "statut": "mesuré"
    },
    {
@@ -107,8 +100,8 @@
    },
    {
     "option": "courte (30-45 s)",
-    "essais": 26,
-    "moyenne": -0.22,
+    "essais": 29,
+    "moyenne": -0.18,
     "statut": "mesuré"
    },
    {
@@ -121,8 +114,8 @@
   "legende": [
    {
     "option": "affirmation forte",
-    "essais": 9,
-    "moyenne": 0.03,
+    "essais": 10,
+    "moyenne": 0.04,
     "statut": "mesuré"
    },
    {
@@ -133,8 +126,8 @@
    },
    {
     "option": "mini-histoire",
-    "essais": 7,
-    "moyenne": -0.58,
+    "essais": 8,
+    "moyenne": -0.46,
     "statut": "mesuré"
    }
   ],
@@ -148,7 +141,7 @@
    {
     "option": "plein écran",
     "essais": 40,
-    "moyenne": -0.28,
+    "moyenne": -0.27,
     "statut": "mesuré"
    }
   ]
@@ -157,7 +150,7 @@
   {
    "titre": "COMMENT ÊTRE RICHE POUR DIEU ?",
    "legende": "As-tu déjà réalisé que ta réussite sert à impacter des vies en Christ ? ✨",
-   "score": 1966,
+   "score": 1969,
    "etiquettes": {
     "theme": "peur",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -169,7 +162,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON CŒUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🙏",
-   "score": 1256,
+   "score": 1261,
    "etiquettes": {
     "theme": "découragement",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -181,7 +174,7 @@
   {
    "titre": "QU'EST-CE QUI PREND TON COEUR ?",
    "legende": "Jésus te libère des soucis qui étouffent ta foi. 🕊️",
-   "score": 1224,
+   "score": 1228,
    "etiquettes": {
     "theme": "travail",
     "accroche": "promesse (écoute jusqu'au bout)",
@@ -216,10 +209,14 @@
  ],
  "moins_bons": [
   {
-   "titre": "Pourquoi adorer Jésus?",
-   "legende": "Adore Jésus et laisse‑Il marcher sur ton cœur 🙏",
+   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
+   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
    "score": 94,
    "etiquettes": {
+    "theme": "identité en Christ",
+    "accroche": "émotion (phrase qui touche le cœur)",
+    "duree": "courte (30-45 s)",
+    "legende": "affirmation forte",
     "format_visuel": "plein écran"
    }
   },
@@ -234,7 +231,7 @@
   {
    "titre": "COMMENT RELEVER TON ÂME ABATTUE ?",
    "legende": "Rappelle à ton cœur la fidélité de Jésus. 🙏",
-   "score": 79,
+   "score": 81,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
@@ -254,17 +251,17 @@
   {
    "titre": "ARRÊTE DE METTRE TA FAMILLE AU DESSUS DE DIEU !",
    "legende": "Place Jésus au centre de ton cœur ❤️",
-   "score": 68,
+   "score": 75,
    "etiquettes": {
     "format_visuel": "plein écran"
    }
   }
  ],
  "conseils": [
-  "1️⃣ Le thème « découragement » reste le plus performant (score 1256) ; augmente la fréquence de ce thème de 20 % pour capter les utilisateurs en crise, car il génère 1 256 points, soit 0,46 % de la moyenne des essais.",
-  "2️⃣ L’accroche « promesse (écoute jusqu’au bout) » est la plus efficace (moyenne 0,21 % sur 11 essais) ; applique‑la systématiquement dans les 3 premières secondes pour maintenir l’attention, car elle augmente le score de 0,21 % par vidéo.",
-  "3️⃣ La durée moyenne (45‑60 s) est optimale (moyenne -0,12 % sur 10 essais) ; limite les vidéos à 60 s pour éviter la perte de 0,22 % observée en version courte, tout en conservant la valeur ajoutée de la promesse.",
-  "4️⃣ Les légendes « affirmation forte » (moyenne 0,03 %) et « question sur une situation vécue » (moyenne -0,11 %) fonctionnent bien ; alterne ces deux formats pour maintenir l’engagement, car ils couvrent 0,12 % de la moyenne globale.",
-  "5️⃣ Le format visuel « plein écran » domine (moyenne -0,28 % sur 40 essais) ; continue d’utiliser ce format, mais teste un cadre rouge supplémentaire sur 10 % des vidéos pour tester un léger boost de 0,07 % observé dans les essais de cadre rouge."
+  "Prioriser le thème du 'découragement' pour les 5 prochains posts, qui affiche la meilleure moyenne des essais (+0.46), en évitant absolument la discipline (-2.05) et le couple (-0.81).",
+  "Utiliser systématiquement l'accroche par 'question directe' qui obtient une moyenne positive de +0.21, et proscrire définitivement la 'phrase-choc du pasteur' qui plombe l'attention (-0.83).",
+  "Retester d'urgence le format visuel 'cadre rouge' (moyenne de +0.07 sur 3 essais) pour contrer la fatigue visuelle du 'plein écran' qui stagne à -0.27 sur 40 essais.",
+  "Rédiger les légendes sous forme d'affirmation forte (moyenne de +0.04) ou de question sur une situation vécue, en éliminant les mini-histoires qui sous-performent à -0.46.",
+  "Maintenir les durées de vidéos entre 30 et 60 secondes (courte ou moyenne) car les tests sur les formats longs (60-80s) n'ont pas encore fait leurs preuves et les formats courts totalisent 29 essais de calibration."
  ]
 }
