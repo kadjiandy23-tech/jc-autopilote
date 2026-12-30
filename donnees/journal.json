@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T03:42:09+00:00",
-  "niveau": "info",
-  "message": "Analyse du jour : 56 Reels mesurés, médiane 353, 1 gagnant(s)"
- },
- {
   "t": "2026-12-30T03:42:10+00:00",
   "niveau": "info",
   "message": "Veille concurrentielle : 332 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-30T08:49:17+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-30T08:50:20+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
