@@ -3,7 +3,18 @@
   "debut": "2026-12-30T19:21:37+00:00",
   "fin_prevue": "2026-12-31T00:51:37+00:00"
  },
- "travaux": [],
+ "travaux": [
+  {
+   "id": 52862496217,
+   "nom": "Analyse des résultats",
+   "fichier": "analyse.yml",
+   "depuis": "2026-12-30T23:30:58Z",
+   "url": "https://github.com/kadjiandy23-tech/jc-autopilote/actions/runs/52862496217",
+   "etape": "En attente de démarrage",
+   "n": 0,
+   "total": 1
+  }
+ ],
  "stock": {
   "creneaux_restants": 0,
   "programmees": 1,
@@ -18,5 +29,5 @@
   "creneau": "2026-12-31T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2026-12-30T23:28:54+00:00"
+ "maj": "2026-12-30T23:31:00+00:00"
 }
