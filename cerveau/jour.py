@@ -81,7 +81,8 @@ def _envoyer_photo(pub, plan, cfg):
         "nom_fichier": Path(pub.get("fichier") or "carte.jpg").name,
         "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
         "facebook": True, "instagram": bool(pub.get("instagram", cfg.get("plateformes", {}).get("instagram", True))),
-        "commentaire": pub.get("commentaire") or _commentaire(plan, pub)})
+        "commentaire": (pub.get("commentaire") or _commentaire(plan, pub))
+        if "cartes" in cfg.get("budget_make", {}).get("commentaire_like_sur", ["cartes"]) else ""})
     if r.status_code >= 300:
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 

@@ -35,8 +35,11 @@ def lister(nb_posts=None):
     faits = {x["comment_id"] for x in etat.lire("reponses.json", []) if x.get("statut") in ("envoye", "a_envoyer")}
     reserve = [c for c in ancien if c["comment_id"] not in faits and not any(a in c.get("auteur", "").lower() for a in ADMIN)]
     reste = _reste_defi()
-    grand = nb_posts is None and reste > len(reserve)
-    nb = nb_posts or (60 if grand else 8)
+    if nb_posts is None and reste <= len(reserve):
+        print("défi déjà couvert par la réserve (", len(reserve), ") : pas de lecture, crédits Make économisés")
+        return
+    grand = False  # les grandes lectures coûtent ~1 crédit Make par publication : seulement à la main (nb explicite)
+    nb = nb_posts or 6
     r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=300,
                       json={"type": "lister_commentaires", "nb_posts": str(nb)})
     r.raise_for_status()

@@ -161,5 +161,14 @@
   "plein écran": 1.0
  },
  "formats_visuels_note": "16/12 : décision de l'utilisateur, 100 % plein écran (logo + avatar). Cadre rouge abandonné : 15/12, plein écran 364 vues contre 190-245 au cadre rouge.",
- "make_photos": true
+ "make_photos": true,
+ "budget_make": {
+  "credits_mois": 1000,
+  "commentaire_like_sur": [
+   "video"
+  ],
+  "extras_max_jour": 2,
+  "lecture_commentaires": "seulement si le défi demande des réponses",
+  "note": "Plan Make gratuit : 1000 crédits/mois. Commentaire + J'aime coûtent 2 crédits par publication (3 pour un Reel)."
+ }
 }

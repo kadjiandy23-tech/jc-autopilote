@@ -225,7 +225,7 @@ def besoin_extras(jour):
     debut = dt.date.fromisoformat(d["semaine"])
     fin = debut + dt.timedelta(days=6)
     if not debut <= jour <= fin:  # nouvelle semaine pas encore relue : on reconduit l'objectif moyen
-        return max(0, min(4, -(-obj // 7) - 3))
+        return max(0, min(2, -(-obj // 7) - 3))
     lu = dt.datetime.fromisoformat(d["lu_le"].replace("Z", "+00:00"))
     prevues, j = 0, lu.date()
     while j < jour:
@@ -237,7 +237,8 @@ def besoin_extras(jour):
         j += dt.timedelta(days=1)
     reste = obj - int(t.get("fait") or 0) - prevues
     jours = (fin - jour).days + 1
-    return max(0, min(4, -(-(reste + 1) // jours) - 3))  # +1 : marge si une publication échoue
+    plafond = json.loads((ROOT / "donnees" / "config.json").read_text(encoding="utf-8")).get("budget_make", {}).get("extras_max_jour", 4)
+    return max(0, min(plafond, -(-(reste + 1) // jours) - 3))  # +1 : marge si une publication échoue
 
 
 def cartes_extra(n, p, jour, hist):
