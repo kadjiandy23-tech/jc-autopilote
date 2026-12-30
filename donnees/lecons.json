@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "mediane_14j": 353,
  "gagnants": [
   {
@@ -261,10 +261,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème du découragement (moyenne de 0,46) et de la peur, en évitant totalement la discipline (-2,05) et le couple/pureté (-0,81).",
-  "Utiliser exclusivement l'accroche par 'question directe' (moyenne de 0,21 sur 5 essais) au détriment des phrases-chocs de pasteurs (-0,83).",
-  "Garder une durée moyenne comprise entre 45 et 60 secondes, format le plus stable, et bannir tout extrait de moins de 20 secondes.",
-  "Accompagner les vidéos d'une légende sous forme d' 'affirmation forte' (moyenne de 0,03), qui surperforme légèrement face aux mini-histoires (-0,58).",
-  "Réintroduire le format visuel 'cadre rouge' (moyenne de 0,07 contre -0,28 pour le plein écran) pour stopper l'érosion de l'attention dans le fil d'actualité."
+  "1️⃣ Le thème « découragement » reste le plus performant (score 1256) ; augmente la fréquence de ce thème de 20 % pour capter les utilisateurs en crise, car il génère 1 256 points, soit 0,46 % de la moyenne des essais.",
+  "2️⃣ L’accroche « promesse (écoute jusqu’au bout) » est la plus efficace (moyenne 0,21 % sur 11 essais) ; applique‑la systématiquement dans les 3 premières secondes pour maintenir l’attention, car elle augmente le score de 0,21 % par vidéo.",
+  "3️⃣ La durée moyenne (45‑60 s) est optimale (moyenne -0,12 % sur 10 essais) ; limite les vidéos à 60 s pour éviter la perte de 0,22 % observée en version courte, tout en conservant la valeur ajoutée de la promesse.",
+  "4️⃣ Les légendes « affirmation forte » (moyenne 0,03 %) et « question sur une situation vécue » (moyenne -0,11 %) fonctionnent bien ; alterne ces deux formats pour maintenir l’engagement, car ils couvrent 0,12 % de la moyenne globale.",
+  "5️⃣ Le format visuel « plein écran » domine (moyenne -0,28 % sur 40 essais) ; continue d’utiliser ce format, mais teste un cadre rouge supplémentaire sur 10 % des vidéos pour tester un léger boost de 0,07 % observé dans les essais de cadre rouge."
  ]
 }
