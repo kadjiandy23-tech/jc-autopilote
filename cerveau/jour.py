@@ -50,6 +50,21 @@ def _video_dans_la_file(plan, pub, cfg):
     return True
 
 
+COMMENTAIRES = [
+    "Si ce message t'a parlé, partage-le à quelqu'un qui en a besoin aujourd'hui 🙏",
+    "Ta réponse en commentaire peut encourager quelqu'un qui passe par là 🙏",
+    "Un message comme celui-ci chaque jour sur Jeune Chrétien : suis la Page pour ne rien manquer 🙏",
+    "Envoie-le à un ami qui traverse une période difficile en ce moment 🙏",
+    "Garde-le pour le relire ce soir, et partage-le si Jésus t'a parlé à travers 🙏",
+]
+
+
+def _commentaire(plan, pub):
+    """Premier commentaire de la Page sous chaque publication (varie d'un créneau à l'autre)."""
+    k = sum(map(ord, plan["date"] + pub["heure"]))
+    return COMMENTAIRES[k % len(COMMENTAIRES)]
+
+
 def _envoyer_photo(pub, plan, cfg):
     url = pub.get("image_url") or BRUT + f"contenus_jour/{plan['date']}/{pub['fichier']}"
     import base64
@@ -66,7 +81,7 @@ def _envoyer_photo(pub, plan, cfg):
         "nom_fichier": Path(pub.get("fichier") or "carte.jpg").name,
         "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
         "facebook": True, "instagram": bool(pub.get("instagram", cfg.get("plateformes", {}).get("instagram", True))),
-        "commentaire": pub.get("commentaire") or ""})
+        "commentaire": pub.get("commentaire") or _commentaire(plan, pub)})
     if r.status_code >= 300:
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 

@@ -1,0 +1,38 @@
+name: Commentaires (lecture chaque matin, reponses choisies par Claude)
+
+# Lecture : chaque matin avant la tâche Claude de 06:30 (Abidjan = UTC).
+# Réponses : dès que Claude pousse donnees/reponses.json (statut "a_envoyer").
+on:
+  schedule: [{cron: "40 5 * * *"}]
+  push: {paths: ["donnees/reponses.json"]}
+  workflow_dispatch:
+    inputs:
+      action: {description: "lister ou repondre", required: false, default: "lister"}
+
+concurrency: {group: etat, cancel-in-progress: false}
+permissions: {contents: write}
+
+jobs:
+  commentaires:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - name: Lire ou repondre
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        run: |
+          cd cerveau
+          if [ "${{ github.event_name }}" = "push" ]; then python commentaires.py repondre
+          else python commentaires.py "${{ inputs.action || 'lister' }}"; fi
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "jc-autopilote-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in donnees/commentaires.json donnees/reponses.json donnees/defis.json donnees/journal.json; do [ -e "$f" ] && git add "$f"; done; true
+          git commit -m "Commentaires : lecture / reponses" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
