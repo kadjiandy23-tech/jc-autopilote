@@ -160,5 +160,6 @@
  "formats_visuels": {
   "plein écran": 1.0
  },
- "formats_visuels_note": "16/12 : décision de l'utilisateur, 100 % plein écran (logo + avatar). Cadre rouge abandonné : 15/12, plein écran 364 vues contre 190-245 au cadre rouge."
+ "formats_visuels_note": "16/12 : décision de l'utilisateur, 100 % plein écran (logo + avatar). Cadre rouge abandonné : 15/12, plein écran 364 vues contre 190-245 au cadre rouge.",
+ "make_photos": true
 }

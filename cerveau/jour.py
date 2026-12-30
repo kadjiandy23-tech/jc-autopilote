@@ -52,8 +52,19 @@ def _video_dans_la_file(plan, pub, cfg):
 
 def _envoyer_photo(pub, plan, cfg):
     url = pub.get("image_url") or BRUT + f"contenus_jour/{plan['date']}/{pub['fichier']}"
-    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
-        "type": "photo", "id": f"{plan['date']}_{pub['heure']}", "image_url": url, "legende": _texte(pub),
+    import base64
+    from pathlib import Path
+    local = Path(__file__).resolve().parent.parent / "contenus_jour" / plan["date"] / pub.get("fichier", "")
+    if local.is_file():
+        donnees = local.read_bytes()
+    else:
+        rep = requests.get(url, timeout=60)
+        rep.raise_for_status()
+        donnees = rep.content
+    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=120, json={
+        "type": "photo", "id": f"{plan['date']}_{pub['heure']}", "image_url": url,
+        "nom_fichier": Path(pub.get("fichier") or "carte.jpg").name,
+        "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
         "facebook": True, "instagram": bool(cfg.get("plateformes", {}).get("instagram", True)),
         "commentaire": pub.get("commentaire") or ""})
     if r.status_code >= 300:
