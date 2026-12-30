@@ -5,11 +5,6 @@
   "message": "Veille concurrentielle : 332 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
  },
  {
-  "t": "2026-12-29T23:30:43+00:00",
-  "niveau": "info",
-  "message": "Quotas du mois : Make ≈ 219 crédits utilisés, projection 429/1000 au 14/01 (4 Reels/jour) : OK"
- },
- {
   "t": "2026-12-29T23:31:22+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1496,6 +1491,11 @@
  },
  {
   "t": "2026-12-30T04:37:15+00:00",
+  "niveau": "erreur",
+  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
+ },
+ {
+  "t": "2026-12-30T04:38:18+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
  }
