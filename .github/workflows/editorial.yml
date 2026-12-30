@@ -55,6 +55,12 @@ jobs:
           for t in voix/texte_JC-J*.txt; do
             [ -e "$t" ] || continue
             id=$(basename "$t" .txt); id=${id#texte_}
-            [ -f "voix/$id.wav" ] && continue
+            if [ -f "voix/$id.wav" ]; then
+              # voix à refaire seulement si le texte est plus récent que la voix (texte réécrit)
+              tv=$(git log -1 --format=%ct -- "voix/$id.wav"); tt=$(git log -1 --format=%ct -- "$t")
+              [ "${tt:-0}" -le "${tv:-0}" ] && continue
+              git rm -rq "voix/$id.wav" "voix/$id.wav_phrases" 2>/dev/null || true
+              git commit -qm "Voix $id : texte réécrit, voix à refaire" && git push -q || true
+            fi
             gh workflow run voix.yml -f texte="$t" -f sortie="voix/$id.wav" -f vitesse=0.95 -f exag=0.6 -f cfg=0.4 -f essais=4
           done
