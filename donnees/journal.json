@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:25:41+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:26:44+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,15 @@
   "t": "2026-12-30T23:04:08+00:00",
   "niveau": "info",
   "message": "Rédaction Claude : 2027-01-02 écrit (vidéo : Se sentir seul au milieu de l'église)"
+ },
+ {
+  "t": "2026-12-30T23:06:54+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 193 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 2 opportunité(s)."
+ },
+ {
+  "t": "2026-12-30T23:06:54+00:00",
+  "niveau": "info",
+  "message": "Metricool : 60 Reels Facebook, 17 Reels Instagram, 1 vidéos de Sanogo nouvelles (dont 1 clips), 193 publications de 4 pages concurrentes (fenêtre réduite à 18 jours 13-30/12, réponses trop volumineuses ; textes tronqués), notre page : 21166 abonnés"
  }
 ]
