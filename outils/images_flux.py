@@ -103,7 +103,7 @@ def main(cfg_path, sortie):
                 msg = str(e)
                 print(f"   échec {k + 1} {sc['nom']} : {msg[:150]}", flush=True)
                 if "ZeroGPU" in msg and "limit" in msg:
-                    if secours(prompt, lw, lh, dest) or (proche(cfg_path) and secours_pollinations(prompt, lw, lh, dest, sc.get("graine", 7))):
+                    if secours(prompt, lw, lh, dest) or (proche(cfg_path) and secours_pollinations(sc.get("image_en") or prompt, lw, lh, dest, sc.get("graine", 7))):
                         ok += 1
                         break
                     print(f"Quota épuisé et secours indisponibles. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
