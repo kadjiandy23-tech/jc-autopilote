@@ -131,12 +131,20 @@ def pour_instagram(item, cfg):
 def envoyer_a_make(item, cfg):
     ig = pour_instagram(item, cfg)
     item["instagram"] = "envoye" if ig else "non (test 1/jour)"
-    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=60, json={
-        "id": item["id"], "titre": item["titre"], "video_url": item["video_url"],
-        "legende": legende(item, cfg),
-        "commentaire": item.get("commentaire") or f"Quelle phrase t'a le plus touché ? 🙏 {cfg['legende']['appel']}",
-        "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": ig,
-    })
+    if item.get("envoye_le"):
+        raise RuntimeError("déjà envoyée une fois : jamais de second envoi (doublon évité)")
+    try:
+        r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=(15, 240), json={
+            "id": item["id"], "titre": item["titre"], "video_url": item["video_url"],
+            "legende": legende(item, cfg),
+            "commentaire": item.get("commentaire") or f"Quelle phrase t'a le plus touché ? 🙏 {cfg['legende']['appel']}",
+            "facebook": bool(cfg["plateformes"].get("facebook")), "instagram": ig,
+        })
+    except requests.exceptions.ReadTimeout:
+        # 31/12/2026 : le 30/12, Make a publié le Reel mais répondu après 60 s ; pris pour un échec, il a été
+        # renvoyé 2 fois (3 publications). Une réponse lente veut dire que Make a REÇU la vidéo : c'est un envoi.
+        etat.journal(f"{item['id']} : Make a reçu la vidéo mais a répondu lentement — considérée comme envoyée (pas de renvoi)", "alerte")
+        return
     if r.status_code >= 300:
         raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 
@@ -201,6 +209,8 @@ def publier_dus(cfg):
     for item in file:
         if item["statut"] != "echec_publication":
             continue
+        if item.get("envoye_le"):
+            etat.changer_statut(item, "publiee"); etat.ecrire("file.json", file); continue
         essais = item.get("essais_envoi", 1)
         dernier = datetime.fromisoformat(item.get("statut_le") or item.get("creneau") or etat.maintenant().isoformat())
         if (etat.maintenant() - dernier).total_seconds() < 300:

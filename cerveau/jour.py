@@ -76,15 +76,25 @@ def _envoyer_photo(pub, plan, cfg):
         rep = requests.get(url, timeout=60)
         rep.raise_for_status()
         donnees = rep.content
-    r = requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=120, json={
+    try:
+        r = _poster_photo(pub, plan, cfg, url, donnees)
+    except requests.exceptions.ReadTimeout:
+        etat.journal(f"Carte {plan['date']} {pub['heure']} : Make l'a reçue mais a répondu lentement — considérée comme envoyée", "alerte")
+        return
+    if r.status_code >= 300:
+        raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
+
+
+def _poster_photo(pub, plan, cfg, url, donnees):
+    import base64
+    from pathlib import Path
+    return requests.post(etat.secret("MAKE_WEBHOOK_URL"), timeout=(15, 240), json={
         "type": "photo", "id": f"{plan['date']}_{pub['heure']}", "image_url": url,
         "nom_fichier": Path(pub.get("fichier") or "carte.jpg").name,
         "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
         "facebook": True, "instagram": bool(pub.get("instagram", cfg.get("plateformes", {}).get("instagram", True))),
         "commentaire": (pub.get("commentaire") or _commentaire(plan, pub))
         if "cartes" in cfg.get("budget_make", {}).get("commentaire_like_sur", ["cartes"]) else ""})
-    if r.status_code >= 300:
-        raise RuntimeError(f"Make a répondu {r.status_code} : {r.text[:200]}")
 
 
 def publier(cfg):

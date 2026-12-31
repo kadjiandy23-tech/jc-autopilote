@@ -29,6 +29,35 @@ def secours(prompt, lw, lh, dest):
         return False
 
 
+def secours_pollinations(prompt, lw, lh, dest, graine=7):
+    """31/12/2026 — 2e secours gratuit, sans compte ni clé (Pollinations, modèle FLUX) quand le quota gratuit de
+    Hugging Face est épuisé. Le service ajoute un petit logo en bas à droite : on le retire en recadrant le bas
+    de l'image (10 %), puis on remet au format 9:16 demandé."""
+    import io
+    import urllib.parse
+    import requests
+    from PIL import Image
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:900])
+           + f"?width={lw}&height={lh}&model=flux&nologo=true&seed={graine}")
+    for k in range(3):
+        try:
+            r = requests.get(url, timeout=180)
+            r.raise_for_status()
+            img = Image.open(io.BytesIO(r.content)).convert("RGB")
+            w, h = img.size
+            hc = int(h * 0.90)                      # sans le logo du bas
+            wc = min(w, int(hc * lw / lh))          # garde le rapport 9:16
+            x = (w - wc) // 2
+            img = img.crop((x, 0, x + wc, hc)).resize((lw, lh), Image.LANCZOS)
+            img.save(dest, "WEBP", quality=92)
+            print("OK (secours Pollinations)", dest, flush=True)
+            return True
+        except Exception as e:
+            print(f"   Pollinations échec {k + 1} : {str(e)[:150]}", flush=True)
+            time.sleep(20 * (k + 1))
+    return False
+
+
 def main(cfg_path, sortie):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
     out = Path(sortie)
@@ -53,10 +82,10 @@ def main(cfg_path, sortie):
                 msg = str(e)
                 print(f"   échec {k + 1} {sc['nom']} : {msg[:150]}", flush=True)
                 if "ZeroGPU" in msg and "limit" in msg:
-                    if secours(prompt, lw, lh, dest):
+                    if secours(prompt, lw, lh, dest) or secours_pollinations(prompt, lw, lh, dest, sc.get("graine", 7)):
                         ok += 1
                         break
-                    print(f"Quota épuisé. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
+                    print(f"Quota épuisé et secours indisponibles. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
                     return
                 time.sleep(15 * (k + 1))
     print(f"{ok}/{len(cfg['scenes'])} images prêtes", flush=True)
