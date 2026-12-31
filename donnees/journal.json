@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:31:58+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:33:01+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-30T23:31:35+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 219 crédits utilisés, projection 415/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2026-12-31T00:00:52+00:00",
+  "niveau": "info",
+  "message": "Plan du jour : 12h00 JC-M02 « Sortir de la dépression quand on est chrétien » (note +0.00)"
  }
 ]
