@@ -15670,5 +15670,18 @@
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-3544730651026374463",
   "stories": "programme"
+ },
+ {
+  "id": "JC-J270101",
+  "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
+  "statut": "programmee",
+  "creneau": "2027-01-01T18:00:00+00:00",
+  "legende": "Commence avec lui 🙏",
+  "hashtags": "#jeunechretien #jesus #resolutions #2027",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-J270101_compresse.mp4",
+  "commentaire": "Qu'est-ce qui t'a le plus parlé ? 🙏",
+  "format": "mara",
+  "nouvelle_da": true,
+  "prevision": 99
  }
 ]
