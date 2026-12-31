@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:55:02+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
-  "t": "2026-12-30T06:56:05+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:57:07+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1488,15 @@
   "t": "2026-12-31T23:04:27+00:00",
   "niveau": "info",
   "message": "Rédaction Claude : 2027-01-03 écrit (vidéo : Pierre marche sur l'eau puis coule : garder les yeux sur Jésus)"
+ },
+ {
+  "t": "2026-12-31T23:08:28+00:00",
+  "niveau": "info",
+  "message": "Metricool : 59 Reels Facebook, 16 Reels Instagram, 0 vidéos de Sanogo nouvelles (dont 0 clips), 330 publications de 4 pages concurrentes (textes tronqués), notre page : 21168 abonnés"
+ },
+ {
+  "t": "2026-12-31T23:08:32+00:00",
+  "niveau": "info",
+  "message": "Veille concurrentielle : 330 publications de 4 pages analysées, 25 au-dessus de 2,5× leur habitude, 3 opportunité(s)."
  }
 ]
