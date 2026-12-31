@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T06:48:45+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T06:49:48+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2026-12-31T16:30:49+00:00",
   "niveau": "info",
   "message": "Nouvelle DA : texte de 16:30 envoyé à Make (Facebook + Instagram)"
+ },
+ {
+  "t": "2026-12-31T17:52:10+00:00",
+  "niveau": "info",
+  "message": "Préparation : vidéo(s) pas encore montée(s) (JC-J270102) → fabrication des images et du montage relancée"
  }
 ]
