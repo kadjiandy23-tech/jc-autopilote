@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T09:52:22+00:00",
+ "maj": "2026-12-31T10:01:40+00:00",
  "jours": {
   "2026-12-31": {
    "plan": true,
@@ -182,12 +182,12 @@
      "montee": false,
      "apercu": false,
      "images": [
-      3,
+      13,
       13
      ],
      "voix": true,
      "etat": "fabrication",
-     "detail": "Images 3/13"
+     "detail": "Montage en cours"
     }
    ],
    "pretes": 4,
