@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "mediane_14j": 358,
  "gagnants": [],
  "experiences": {
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "Prioriser le thème du 'découragement' pour les 5 prochains posts, qui affiche la meilleure moyenne des essais (+0.46), en évitant absolument la discipline (-2.05) et le couple (-0.81).",
-  "Utiliser systématiquement l'accroche par 'question directe' qui obtient une moyenne positive de +0.21, et proscrire définitivement la 'phrase-choc du pasteur' qui plombe l'attention (-0.83).",
-  "Retester d'urgence le format visuel 'cadre rouge' (moyenne de +0.07 sur 3 essais) pour contrer la fatigue visuelle du 'plein écran' qui stagne à -0.27 sur 40 essais.",
-  "Rédiger les légendes sous forme d'affirmation forte (moyenne de +0.04) ou de question sur une situation vécue, en éliminant les mini-histoires qui sous-performent à -0.46.",
-  "Maintenir les durées de vidéos entre 30 et 60 secondes (courte ou moyenne) car les tests sur les formats longs (60-80s) n'ont pas encore fait leurs preuves et les formats courts totalisent 29 essais de calibration."
+  "Prioriser systématiquement le thème du découragement ou de la peur, qui affichent respectivement 0,46 et 0,23 de moyenne, en éliminant temporairement la discipline (-2,05).",
+  "Utiliser l'accroche de type 'question directe' (5 essais, moyenne positive de 0,21) au détriment de la phrase-choc du pasteur qui plombe l'engagement à -0,83.",
+  "Conserver un format de durée moyen (45-60 s) qui obtient de meilleurs retours indicatifs que les formats courts trop expéditifs pour poser une réflexion spirituelle.",
+  "Rédiger les légendes sous forme d'affirmation forte (moyenne de 0,04) ou de question ancrée dans une situation vécue pour stimuler l'identification.",
+  "Tester massivement le format visuel 'cadre rouge' qui montre un frémissement positif (moyenne 0,07) par rapport au plein écran standard (-0,27)."
  ]
 }
