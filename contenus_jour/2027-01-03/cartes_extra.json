@@ -1,0 +1,56 @@
+{
+ "id": "X270103",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Gestion sage",
+   "texte": "De précieux trésors et de l'huile sont dans la demeure du sage; Mais l'homme insensé les engloutit.",
+   "sous_titre": "Apprendre à épargner selon les principes de Jésus",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Gérer son argent avec sagesse demande de la discipline au quotidien. Jésus nous enseigne la modération et la prévoyance dans nos choix financiers de chaque jour. Comment fais-tu pour économiser un peu malgré les dépenses ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#argent",
+    "#sagesse",
+    "#abidjan"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Effort constant",
+   "texte": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+   "sous_titre": "Persévérer dans le travail avec Jésus",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Le travail acharné finit toujours par porter du fruit quand nous plaçons nos efforts entre les mains de Jésus. Ne baissons pas les bras face aux difficultés professionnelles. Quel domaine de ton travail demande le plus de patience actuellement ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#travail",
+    "#perseverance",
+    "#foi"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Honnêteté financière",
+   "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+   "sous_titre": "Bâtir sa vie professionnelle dans l'intégrité",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Marcher dans la vérité avec Jésus implique de refuser les raccourcis malhonnêtes pour gagner de l'argent. Le travail honnête, même petit, dure plus longtemps. As-tu déjà dû refuser une facilité pour garder ta conscience pure ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#integrite",
+    "#travail",
+    "#verite"
+   ]
+  }
+ ]
+}

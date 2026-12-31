@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-03",
+ "statut": "auto",
+ "veille": [
+  "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti - Le Monde.fr",
+  "🇨🇮 Côte d’Ivoire : le chef de l’État annonce une prime de fin d’année et des mesures de clémence - Brut",
+  "Appels sur l'actualité - Haïti: pourquoi la Côte d’Ivoire déploie ses militaires contre les gangs? - RFI",
+  "Haïti : après le Salvador, pourquoi la Côte d’Ivoire envoie-t-elle aussi des soldats pour lutter contre les gangs ? - CNews",
+  "Côte d'Ivoire : Ouattara annonce le 13e mois pour les fonctionnaires et les retraités et dévoile ses grandes ambitions pour 2027 - Koaci",
+  "Champagne en Afrique : Côte d’Ivoire et Afrique du Sud champions - Mondafrique",
+  "Haïti: les 300 premiers militaires ivoiriens envoyés pour lutter contre les gangs sont arrivés - tv5monde",
+  "Côte d’Ivoire : ADO en père Noël, le SMIG à 82 500 FCFA et un 13e mois - Financial Afrik",
+  "Air Côte d’Ivoire veut relier Abidjan à quatre nouvelles capitales en 2027 - La Nouvelle Tribune",
+  "Côte d’Ivoire : 750 soldats ivoiriens renforcent la force anti-gangs en Haïti - Africa24 TV",
+  "En images: Miimii KDS, 1T1 et Théomaa sur scène en Côte d'Ivoire - guadeloupe.franceantilles.fr",
+  "La Côte d’Ivoire va déployer plus de 700 militaires pour lutter contre les gangs en Haïti - Le Devoir",
+  "Haïti: 750 soldats des forces armées de Côte d'Ivoire envoyés pour lutter contre les gangs - tv5monde",
+  "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation - Le Monde.fr",
+  "COTE D'IVOIRE: Abidjan dugu be k'a labɛn ni yeelenw ye ka san kura kunbɛn - RFI"
+ ],
+ "publications": [
+  {
+   "heure": "07:00",
+   "format": "texte",
+   "defi": "publications",
+   "fichier": "X270103_02_question_publication.png",
+   "legende": "Le travail acharné finit toujours par porter du fruit quand nous plaçons nos efforts entre les mains de Jésus. Ne baissons pas les bras face aux difficultés professionnelles. Quel domaine de ton travail demande le plus de patience actuellement ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#travail",
+    "#perseverance",
+    "#foi"
+   ],
+   "instagram": false
+  },
+  {
+   "heure": "09:00",
+   "format": "texte",
+   "fichier": "J270103_01_question_publication.png",
+   "legende": "Premier dimanche de l'année, et la question est simple : pourquoi tu y vas ?\n\nPour être vu, par habitude, parce que la famille y va ? Ou parce que Jésus est ton vrai rendez-vous, celui où tu déposes tout ?\n\nUn culte peut te fatiguer ou te remettre debout. Ça dépend de qui tu cherches en entrant. Cherche Jésus, il est toujours là. 🙏\n\nEt toi, qu'est-ce que tu viens chercher ce dimanche ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#dimanche",
+    "#culte"
+   ]
+  },
+  {
+   "heure": "12:00",
+   "format": "texte",
+   "defi": "publications",
+   "fichier": "X270103_01_question_publication.png",
+   "legende": "Gérer son argent avec sagesse demande de la discipline au quotidien. Jésus nous enseigne la modération et la prévoyance dans nos choix financiers de chaque jour. Comment fais-tu pour économiser un peu malgré les dépenses ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#argent",
+    "#sagesse",
+    "#abidjan"
+   ],
+   "instagram": true
+  },
+  {
+   "heure": "15:00",
+   "format": "texte",
+   "fichier": "J270103_02_question_publication.png",
+   "legende": "Après les fêtes, beaucoup de jeunes comptent leurs pièces en silence : les cadeaux, les sorties, la famille à aider. Et la honte arrive vite.\n\nMais regarde Jésus : il n'a jamais demandé à quelqu'un combien il avait avant de l'aimer. Ta valeur ne bouge pas avec ton solde.\n\nAvance doucement, un pas à la fois, et parle-lui de ton budget comme à un ami. 💛\n\nQu'est-ce qui te pèse le plus en ce début d'année ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#finances",
+    "#nouvelannee"
+   ]
+  },
+  {
+   "heure": "18:00",
+   "format": "video_mara",
+   "id": "JC-J270103",
+   "titre": "Pierre et la tempête",
+   "legende": "Regarde Jésus, pas le vent ⛵",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#foi",
+    "#histoirebiblique"
+   ]
+  },
+  {
+   "heure": "21:00",
+   "format": "texte",
+   "defi": "publications",
+   "fichier": "X270103_03_question_publication.png",
+   "legende": "Marcher dans la vérité avec Jésus implique de refuser les raccourcis malhonnêtes pour gagner de l'argent. Le travail honnête, même petit, dure plus longtemps. As-tu déjà dû refuser une facilité pour garder ta conscience pure ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#integrite",
+    "#travail",
+    "#verite"
+   ],
+   "instagram": false
+  }
+ ]
+}

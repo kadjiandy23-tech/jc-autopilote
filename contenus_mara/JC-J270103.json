@@ -1,0 +1,148 @@
+{
+ "id": "JC-J270103",
+ "titre": "Pierre et la tempête",
+ "voix_fichier": "voix/JC-J270103.wav",
+ "legende": "Regarde Jésus, pas le vent ⛵",
+ "hashtags": [
+  "#jeunechretien",
+  "#jesus",
+  "#foi",
+  "#histoirebiblique"
+ ],
+ "theme": "Pierre marche sur l'eau puis coule : garder les yeux sur Jésus dans les tempêtes de l'année",
+ "titre_ecran": "GARDE LES YEUX SUR JÉSUS",
+ "miniature": {
+  "image": "images/JC-J270103/00.webp",
+  "haut": "PIERRE A COULÉ",
+  "bas": "Voilà ce qu'il a regardé de travers"
+ },
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "niveau": 0.08,
+  "baisse": 0.7,
+  "debut": 20
+ },
+ "plans": [
+  {
+   "voix": "Pourquoi Pierre a-t-il marché sur l'eau, puis commencé à couler en pleine nuit ?",
+   "images": [
+    "images/JC-J270103/00.webp"
+   ],
+   "jaune": [
+    "couler"
+   ]
+  },
+  {
+   "voix": "Il a osé sortir de la barque, les yeux fixés sur Jésus.",
+   "images": [
+    "images/JC-J270103/01.webp"
+   ],
+   "jaune": [
+    "les yeux fixés"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Une nuit de tempête, les disciples ramaient fatigués, quand Jésus est venu vers eux sur l'eau.",
+   "images": [
+    "images/JC-J270103/02.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  },
+  {
+   "voix": "Pierre a demandé de venir vers lui, et Jésus a répondu : Viens.",
+   "images": [
+    "images/JC-J270103/03.webp"
+   ],
+   "jaune": [
+    "Viens"
+   ]
+  },
+  {
+   "voix": "Tant qu'il regardait Jésus, il marchait ; dès qu'il a regardé le vent, la peur est montée.",
+   "images": [
+    "images/JC-J270103/04.webp"
+   ],
+   "jaune": [
+    "la peur"
+   ]
+  },
+  {
+   "voix": "Ce qui te fera couler, ce n'est pas la tempête, c'est l'endroit où tu regardes.",
+   "images": [
+    "images/JC-J270103/05.webp"
+   ],
+   "jaune": [
+    "l'endroit où tu regardes"
+   ]
+  },
+  {
+   "voix": "Premier conseil : chaque matin de janvier, parle à Jésus avant de regarder ton téléphone.",
+   "images": [
+    "images/JC-J270103/06.webp"
+   ],
+   "jaune": [
+    "parle à Jésus"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Deuxième conseil : quand la peur monte, dis le nom de Jésus à voix haute.",
+   "images": [
+    "images/JC-J270103/07.webp"
+   ],
+   "jaune": [
+    "voix haute"
+   ]
+  },
+  {
+   "voix": "Troisième conseil : ne reste pas seul, trouve un frère ou une sœur qui prie avec toi.",
+   "images": [
+    "images/JC-J270103/08.webp"
+   ],
+   "jaune": [
+    "ne reste pas seul"
+   ]
+  },
+  {
+   "voix": "Quand Pierre a commencé à couler, il a crié, et Jésus a tendu la main aussitôt.",
+   "images": [
+    "images/JC-J270103/09.webp"
+   ],
+   "jaune": [
+    "tendu la main"
+   ]
+  },
+  {
+   "voix": "Jésus ne te laisse pas couler : même ton plus petit cri, il l'entend.",
+   "images": [
+    "images/JC-J270103/10.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Alors cette année, garde les yeux sur Jésus, crie vers lui quand tu as peur, et avance.",
+   "images": [
+    "images/JC-J270103/11.webp"
+   ],
+   "jaune": [
+    "garde les yeux"
+   ]
+  },
+  {
+   "voix": "Respire, la tempête n'a pas le dernier mot : Jésus est dans ta barque.",
+   "images": [
+    "images/JC-J270103/12.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  }
+ ]
+}

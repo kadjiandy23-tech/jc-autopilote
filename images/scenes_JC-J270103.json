@@ -1,0 +1,72 @@
+{
+ "style": "peinture à l'huile sombre et cinématographique, clair-obscur, lumière chaude dorée, tons bruns et ambrés, personnage : jeune homme noir ivoirien d'environ 25 ans, cheveux courts bouclés, barbe légère, t-shirt brun foncé, pantalon cargo ; décors d'Abidjan quand la scène est d'aujourd'hui ; aucun texte dans l'image",
+ "largeur": 720,
+ "hauteur": 1280,
+ "scenes": [
+  {
+   "nom": "00",
+   "image": "Une barque secouée par le vent sur le lac de Galilée, de nuit, des vagues sombres, et au loin une silhouette lumineuse sur l'eau, peinture sombre et dorée",
+   "graine": 11
+  },
+  {
+   "nom": "01",
+   "image": "Un homme barbu du ier siècle enjambe le bord d'une barque de pêcheurs, le regard tourné vers une lueur chaude sur l'eau, nuit de tempête",
+   "graine": 12
+  },
+  {
+   "nom": "02",
+   "image": "Des disciples épuisés aux rames dans une grande barque, trempés, vagues hautes, une figure calme et lumineuse marche sur l'eau au loin",
+   "graine": 13
+  },
+  {
+   "nom": "03",
+   "image": "Gros plan sur Pierre dans la barque, la main tendue vers l'eau, face à Jésus qui lui fait signe d'approcher, lumière dorée sur son visage",
+   "graine": 14
+  },
+  {
+   "nom": "04",
+   "image": "Pierre debout sur l'eau, un pied déjà qui s'enfonce, son regard quitte Jésus et se tourne vers une vague immense, ciel noir",
+   "graine": 15
+  },
+  {
+   "nom": "05",
+   "image": "Le jeune homme ivoirien d'environ 25 ans debout sur le pont d'une passerelle d'Abidjan, la nuit, vent dans sa chemise, il fixe l'horizon sombre",
+   "graine": 16
+  },
+  {
+   "nom": "06",
+   "image": "Le jeune homme ivoirien assis sur son lit au réveil, téléphone posé retourné sur la table de nuit, mains jointes, lumière douce du matin",
+   "graine": 17
+  },
+  {
+   "nom": "07",
+   "image": "Le jeune homme dans un gbaka bondé d'Abidjan, les yeux fermés, il murmure une prière, lumière chaude à travers la vitre",
+   "graine": 18
+  },
+  {
+   "nom": "08",
+   "image": "Deux jeunes ivoiriens, un homme et une femme, assis côte à côte sur un banc dans la cour d'une église, têtes inclinées en prière, fin d'après-midi",
+   "graine": 19
+  },
+  {
+   "nom": "09",
+   "image": "Pierre enfoncé dans l'eau jusqu'à la poitrine, bras levés, et la main forte de Jésus qui attrape la sienne, éclat de lumière dorée dans la tempête",
+   "graine": 20
+  },
+  {
+   "nom": "10",
+   "image": "Le jeune homme ivoirien seul sur la plage de Grand-Bassam au crépuscule, un rayon de lumière dorée sur son visage levé, vagues calmes",
+   "graine": 21
+  },
+  {
+   "nom": "11",
+   "image": "Le jeune homme marche d'un pas décidé sur une grande avenue d'Abidjan au lever du soleil, le regard levé vers la lumière devant lui",
+   "graine": 22
+  },
+  {
+   "nom": "12",
+   "image": "Une barque de pêcheur sur une lagune calme au coucher du soleil, le jeune homme assis à bord, épaules relâchées, ciel orangé, une douce lumière à ses côtés",
+   "graine": 23
+  }
+ ]
+}

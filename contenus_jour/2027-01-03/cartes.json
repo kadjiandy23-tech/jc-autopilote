@@ -1,0 +1,40 @@
+{
+ "id": "J270103",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Sois honnête",
+   "texte": "Premier dimanche de 2027 : tu vas au culte par habitude ou parce que Jésus t'attend vraiment là-bas ?",
+   "sous_titre": "Il t'attend avant tout le monde",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Premier dimanche de l'année, et la question est simple : pourquoi tu y vas ?\n\nPour être vu, par habitude, parce que la famille y va ? Ou parce que Jésus est ton vrai rendez-vous, celui où tu déposes tout ?\n\nUn culte peut te fatiguer ou te remettre debout. Ça dépend de qui tu cherches en entrant. Cherche Jésus, il est toujours là. 🙏\n\nEt toi, qu'est-ce que tu viens chercher ce dimanche ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#dimanche",
+    "#culte"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Écoute ça",
+   "texte": "Les fêtes sont finies, le porte-monnaie est vide, et tu as honte ? Jésus ne mesure pas ta valeur à ton compte.",
+   "sous_titre": "Ta valeur ne se compte pas en francs",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Après les fêtes, beaucoup de jeunes comptent leurs pièces en silence : les cadeaux, les sorties, la famille à aider. Et la honte arrive vite.\n\nMais regarde Jésus : il n'a jamais demandé à quelqu'un combien il avait avant de l'aimer. Ta valeur ne bouge pas avec ton solde.\n\nAvance doucement, un pas à la fois, et parle-lui de ton budget comme à un ami. 💛\n\nQu'est-ce qui te pèse le plus en ce début d'année ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#finances",
+    "#nouvelannee"
+   ]
+  }
+ ]
+}
