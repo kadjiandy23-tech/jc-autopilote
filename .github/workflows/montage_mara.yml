@@ -38,8 +38,8 @@ jobs:
           git add -A docs/apercus || true
           git add "$d" || true
           git commit -m "Video : ${{ inputs.id }}" || exit 0
-          git pull --rebase
-          git push
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((i*7)); done
+          [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || exit 1
       - name: Version compressee pour Make (asset de la release "videos")
         if: success()
         env: {GH_TOKEN: "${{ github.token }}"}

@@ -45,8 +45,8 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add images || true
           git commit -m "Images IA" || exit 0
-          git pull --rebase
-          git push
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((i*7)); done
+          [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || exit 1
       - name: Lancer le montage des videos dont toutes les images sont pretes
         env:
           GH_TOKEN: ${{ github.token }}
