@@ -5,6 +5,8 @@ on:
     inputs:
       id: {description: "Identifiant (contenus_mara/<id>.json)", required: true}
 
+concurrency: {group: "montage-${{ inputs.id }}", cancel-in-progress: false}  # 31/12 : jamais deux fabrications en même temps
+
 permissions:
   contents: write
 

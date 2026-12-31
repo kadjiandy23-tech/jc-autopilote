@@ -8,6 +8,8 @@ on:
   schedule:
     - cron: "17 */3 * * *"   # reessaie toutes les 3 h tant que le quota gratuit bloque
 
+concurrency: {group: "images", cancel-in-progress: false}  # 31/12 : jamais deux fabrications en même temps
+
 permissions:
   contents: write
   actions: write
