@@ -20,7 +20,7 @@
   "reponses_commentaires": {
    "objectif": 12,
    "fait": 0,
-   "fait_par_le_systeme": 6
+   "fait_par_le_systeme": 7
   }
  },
  "note": "Défis lus à la main (Meta ne les donne par aucune API). Sans nouvelle lecture, les objectifs de la semaine précédente sont reconduits."
