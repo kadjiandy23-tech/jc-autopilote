@@ -1,0 +1,151 @@
+{
+ "texte_matin": {
+  "surtitre": "Sois honnête",
+  "texte": "Premier dimanche de 2027 : tu vas au culte par habitude ou parce que Jésus t'attend vraiment là-bas ?",
+  "sous_titre": "Il t'attend avant tout le monde",
+  "legende": "Premier dimanche de l'année, et la question est simple : pourquoi tu y vas ?\n\nPour être vu, par habitude, parce que la famille y va ? Ou parce que Jésus est ton vrai rendez-vous, celui où tu déposes tout ?\n\nUn culte peut te fatiguer ou te remettre debout. Ça dépend de qui tu cherches en entrant. Cherche Jésus, il est toujours là. 🙏\n\nEt toi, qu'est-ce que tu viens chercher ce dimanche ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#dimanche",
+   "#culte"
+  ],
+  "theme": "premier dimanche de 2027, chercher Jésus au culte"
+ },
+ "texte_apres_midi": {
+  "surtitre": "Écoute ça",
+  "texte": "Les fêtes sont finies, le porte-monnaie est vide, et tu as honte ? Jésus ne mesure pas ta valeur à ton compte.",
+  "sous_titre": "Ta valeur ne se compte pas en francs",
+  "legende": "Après les fêtes, beaucoup de jeunes comptent leurs pièces en silence : les cadeaux, les sorties, la famille à aider. Et la honte arrive vite.\n\nMais regarde Jésus : il n'a jamais demandé à quelqu'un combien il avait avant de l'aimer. Ta valeur ne bouge pas avec ton solde.\n\nAvance doucement, un pas à la fois, et parle-lui de ton budget comme à un ami. 💛\n\nQu'est-ce qui te pèse le plus en ce début d'année ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#finances",
+   "#nouvelannee"
+  ],
+  "theme": "honte du porte-monnaie vide après les fêtes"
+ },
+ "photo": {
+  "message": "Dimanche : je m'arrête et je parle à Jésus.",
+  "legende": "Dimanche matin, je prends un moment dans un coin calme avant que la journée ne commence à courir.\n\nCette année, je ne veux pas faire plus de bruit, je veux faire plus de place à Jésus. Un temps simple, sans téléphone, juste lui et moi.\n\nC'est là que je retrouve ma paix. 🙏\n\nEt toi, où est ton endroit pour parler à Jésus ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#dimanche",
+   "#abidjan"
+  ],
+  "decor": "petit parc de Treichville, bancs sous les arbres, lumière douce du matin",
+  "attitude": "assis sur un banc, mains posées sur les genoux, regard paisible vers les arbres, léger sourire",
+  "tenue": "polo bleu marine simple, jean clair, baskets blanches",
+  "theme": "dimanche, un moment de silence avec Jésus"
+ },
+ "video": {
+  "sujet": "Pierre marche sur l'eau puis coule : garder les yeux sur Jésus dans les tempêtes de l'année",
+  "titre": "Pierre et la tempête",
+  "titre_ecran": "GARDE LES YEUX SUR JÉSUS",
+  "legende": "Regarde Jésus, pas le vent ⛵",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#foi",
+   "#histoirebiblique"
+  ],
+  "miniature": {
+   "haut": "PIERRE A COULÉ",
+   "bas": "Voilà ce qu'il a regardé de travers"
+  },
+  "lignes": [
+   {
+    "voix": "Pourquoi Pierre a-t-il marché sur l'eau, puis commencé à couler en pleine nuit ?",
+    "scene": "Une barque secouée par le vent sur le lac de Galilée, de nuit, des vagues sombres, et au loin une silhouette lumineuse sur l'eau, peinture sombre et dorée",
+    "jaune": [
+     "couler"
+    ]
+   },
+   {
+    "voix": "Il a osé sortir de la barque, les yeux fixés sur Jésus.",
+    "scene": "Un homme barbu du ier siècle enjambe le bord d'une barque de pêcheurs, le regard tourné vers une lueur chaude sur l'eau, nuit de tempête",
+    "jaune": [
+     "les yeux fixés"
+    ]
+   },
+   {
+    "voix": "Une nuit de tempête, les disciples ramaient fatigués, quand Jésus est venu vers eux sur l'eau.",
+    "scene": "Des disciples épuisés aux rames dans une grande barque, trempés, vagues hautes, une figure calme et lumineuse marche sur l'eau au loin",
+    "jaune": [
+     "Jésus"
+    ]
+   },
+   {
+    "voix": "Pierre a demandé de venir vers lui, et Jésus a répondu : Viens.",
+    "scene": "Gros plan sur Pierre dans la barque, la main tendue vers l'eau, face à Jésus qui lui fait signe d'approcher, lumière dorée sur son visage",
+    "jaune": [
+     "Viens"
+    ]
+   },
+   {
+    "voix": "Tant qu'il regardait Jésus, il marchait ; dès qu'il a regardé le vent, la peur est montée.",
+    "scene": "Pierre debout sur l'eau, un pied déjà qui s'enfonce, son regard quitte Jésus et se tourne vers une vague immense, ciel noir",
+    "jaune": [
+     "la peur"
+    ]
+   },
+   {
+    "voix": "Ce qui te fera couler, ce n'est pas la tempête, c'est l'endroit où tu regardes.",
+    "scene": "Le jeune homme ivoirien d'environ 25 ans debout sur le pont d'une passerelle d'Abidjan, la nuit, vent dans sa chemise, il fixe l'horizon sombre",
+    "jaune": [
+     "l'endroit où tu regardes"
+    ]
+   },
+   {
+    "voix": "Premier conseil : chaque matin de janvier, parle à Jésus avant de regarder ton téléphone.",
+    "scene": "Le jeune homme ivoirien assis sur son lit au réveil, téléphone posé retourné sur la table de nuit, mains jointes, lumière douce du matin",
+    "jaune": [
+     "parle à Jésus"
+    ]
+   },
+   {
+    "voix": "Deuxième conseil : quand la peur monte, dis le nom de Jésus à voix haute.",
+    "scene": "Le jeune homme dans un gbaka bondé d'Abidjan, les yeux fermés, il murmure une prière, lumière chaude à travers la vitre",
+    "jaune": [
+     "voix haute"
+    ]
+   },
+   {
+    "voix": "Troisième conseil : ne reste pas seul, trouve un frère ou une sœur qui prie avec toi.",
+    "scene": "Deux jeunes ivoiriens, un homme et une femme, assis côte à côte sur un banc dans la cour d'une église, têtes inclinées en prière, fin d'après-midi",
+    "jaune": [
+     "ne reste pas seul"
+    ]
+   },
+   {
+    "voix": "Quand Pierre a commencé à couler, il a crié, et Jésus a tendu la main aussitôt.",
+    "scene": "Pierre enfoncé dans l'eau jusqu'à la poitrine, bras levés, et la main forte de Jésus qui attrape la sienne, éclat de lumière dorée dans la tempête",
+    "jaune": [
+     "tendu la main"
+    ]
+   },
+   {
+    "voix": "Jésus ne te laisse pas couler : même ton plus petit cri, il l'entend.",
+    "scene": "Le jeune homme ivoirien seul sur la plage de Grand-Bassam au crépuscule, un rayon de lumière dorée sur son visage levé, vagues calmes",
+    "jaune": [
+     "Jésus"
+    ]
+   },
+   {
+    "voix": "Alors cette année, garde les yeux sur Jésus, crie vers lui quand tu as peur, et avance.",
+    "scene": "Le jeune homme marche d'un pas décidé sur une grande avenue d'Abidjan au lever du soleil, le regard levé vers la lumière devant lui",
+    "jaune": [
+     "garde les yeux"
+    ]
+   },
+   {
+    "voix": "Respire, la tempête n'a pas le dernier mot : Jésus est dans ta barque.",
+    "scene": "Une barque de pêcheur sur une lagune calme au coucher du soleil, le jeune homme assis à bord, épaules relâchées, ciel orangé, une douce lumière à ses côtés",
+    "jaune": [
+     "Jésus"
+    ]
+   }
+  ]
+ }
+}

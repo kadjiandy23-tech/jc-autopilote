@@ -1498,5 +1498,10 @@
   "t": "2026-12-31T21:52:50+00:00",
   "niveau": "info",
   "message": "Préparation : vidéo(s) pas encore montée(s) (JC-J270102) → fabrication des images et du montage relancée"
+ },
+ {
+  "t": "2026-12-31T23:04:27+00:00",
+  "niveau": "info",
+  "message": "Rédaction Claude : 2027-01-03 écrit (vidéo : Pierre marche sur l'eau puis coule : garder les yeux sur Jésus)"
  }
 ]
