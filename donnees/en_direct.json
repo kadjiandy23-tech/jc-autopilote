@@ -6,17 +6,17 @@
  "travaux": [],
  "stock": {
   "creneaux_restants": 3,
-  "programmees": 2,
+  "programmees": 1,
   "pretes": 0,
   "en_montage": 0,
   "conformes": 0,
   "besoin": 11
  },
  "prochaine": {
-  "id": "JC-M02",
-  "titre": "Sortir de la dépression quand on est chrétien",
-  "creneau": "2026-12-31T12:00:00+00:00"
+  "id": "JC-M03",
+  "titre": "Pourquoi 2027 risque de ressembler à 2026",
+  "creneau": "2026-12-31T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2026-12-31T09:36:29+00:00"
+ "maj": "2026-12-31T09:40:35+00:00"
 }
