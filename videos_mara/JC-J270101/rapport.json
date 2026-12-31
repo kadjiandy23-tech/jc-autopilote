@@ -1,6 +1,6 @@
 {
  "duree_reelle": 78.53,
- "taille_mo": 215.4,
+ "taille_mo": 232.3,
  "loudness_lufs": -11.4,
  "controles": {
   "format_1080x1920": true,
@@ -14,5 +14,5 @@
  "id": "JC-J270101",
  "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
  "moteur": "mara",
- "temps_de_rendu_s": 324
+ "temps_de_rendu_s": 262
 }
