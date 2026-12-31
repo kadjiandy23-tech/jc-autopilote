@@ -29,6 +29,23 @@ def secours(prompt, lw, lh, dest):
         return False
 
 
+PERSO_EN = ("Show exactly this scene and action. The young man is a 25-year-old Black Ivorian (West African, dark skin, "
+            "short curly hair, light beard, dark brown t-shirt, cargo pants). All people are Black Africans, fully clothed. "
+            "Dark cinematic oil painting, chiaroscuro, warm golden light, amber tones. No nudity, no text.")
+
+
+def proche(cfg_path, heures=36):
+    """Pollinations seulement si la vidéo passe bientôt (id JC-JAAMMJJ) : sinon on attend le quota Hugging Face,
+    qui donne de meilleures images."""
+    import re
+    from datetime import datetime, timezone
+    m = re.search(r"J(\d{2})(\d{2})(\d{2})", Path(cfg_path).name)
+    if not m:
+        return True
+    quand = datetime(2000 + int(m[1]), int(m[2]), int(m[3]), 18, tzinfo=timezone.utc)
+    return (quand - datetime.now(timezone.utc)).total_seconds() < heures * 3600
+
+
 def secours_pollinations(prompt, lw, lh, dest, graine=7):
     """31/12/2026 — 2e secours gratuit, sans compte ni clé (Pollinations, modèle FLUX) quand le quota gratuit de
     Hugging Face est épuisé. Le service ajoute un petit logo en bas à droite : on le retire en recadrant le bas
@@ -37,10 +54,14 @@ def secours_pollinations(prompt, lw, lh, dest, graine=7):
     import urllib.parse
     import requests
     from PIL import Image
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:900])
+    # Ce modèle comprend mal le français : la description du personnage et du style est donnée en anglais, en tête.
+    scene = prompt.split(", peinture à l'huile")[0]  # la scène seule, sans le long style en français
+    prompt = ("Scene: " + scene + ". " + PERSO_EN)[:1200]
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt)
            + f"?width={lw}&height={lh}&model=flux&nologo=true&seed={graine}")
-    for k in range(3):
+    for k in range(5):
         try:
+            time.sleep(12)
             r = requests.get(url, timeout=180)
             r.raise_for_status()
             img = Image.open(io.BytesIO(r.content)).convert("RGB")
@@ -54,7 +75,7 @@ def secours_pollinations(prompt, lw, lh, dest, graine=7):
             return True
         except Exception as e:
             print(f"   Pollinations échec {k + 1} : {str(e)[:150]}", flush=True)
-            time.sleep(20 * (k + 1))
+            time.sleep(40 * (k + 1))  # service gratuit limité : on espace les demandes
     return False
 
 
@@ -82,7 +103,7 @@ def main(cfg_path, sortie):
                 msg = str(e)
                 print(f"   échec {k + 1} {sc['nom']} : {msg[:150]}", flush=True)
                 if "ZeroGPU" in msg and "limit" in msg:
-                    if secours(prompt, lw, lh, dest) or secours_pollinations(prompt, lw, lh, dest, sc.get("graine", 7)):
+                    if secours(prompt, lw, lh, dest) or (proche(cfg_path) and secours_pollinations(prompt, lw, lh, dest, sc.get("graine", 7))):
                         ok += 1
                         break
                     print(f"Quota épuisé et secours indisponibles. {ok}/{len(cfg['scenes'])} images prêtes", flush=True)
