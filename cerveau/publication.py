@@ -297,6 +297,12 @@ def main():
                 if not cfg.get("pause"):
                     publier_dus(cfg)
                 surveillance.tour(debut_veille=debut, budget=budget)
+                try:  # 31/12 : état de préparation de la journée + relance de la fabrication dès 1 h
+                    import preparation
+                    if preparation.mettre_a_jour(lancer_workflow if os.environ.get("CI") and os.environ.get("GITHUB_TOKEN") else None):
+                        synchroniser("Préparation de la journée")
+                except Exception as e:
+                    etat.journal(f"Préparation : erreur ({str(e)[:150]})", "alerte")
             except Exception as e:
                 etat.journal(f"Veille : erreur pendant un tour, reprise dans 1 min ({str(e)[:200]})", "alerte")
             n += 1

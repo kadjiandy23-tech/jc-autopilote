@@ -152,10 +152,11 @@ async function charger(force = true) {
   const jours = [-3, -2, -1, 0, 1, 2, 3].map(n => new Date(Date.now() + n * 864e5).toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"}));
   const racine = SOURCE.replace("/donnees/", "/contenus_jour/");
   const plans = (await Promise.all(jours.map(j => fetch(racine + j + "/plan.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null)))).filter(Boolean);
-  const envois = await lire("jour_envois.json", {});
-  donnees = {kits, file, stats, journal, direct, config, sources, veille, concurrents, plans, envois};
+  const [envois, prep] = await Promise.all([lire("jour_envois.json", {}), lire("preparation.json", {})]);
+  donnees = {kits, file, stats, journal, direct, config, sources, veille, concurrents, plans, envois, prep};
   document.getElementById("etat").innerHTML = "En direct";
   if (onglet.startsWith("video/")) return;  // ne pas couper une vidéo en cours de lecture
+  if ([...document.querySelectorAll("video")].some(v => !v.paused && !v.ended)) return;  // idem sur l'accueil et le programme
   afficher();
 }
 
@@ -222,27 +223,52 @@ function accueil() {
       <div class="progression"><div style="width:${Math.round(100 * t.n / t.total)}%"></div></div>
       <div class="meta" style="margin:0">Étape ${Math.min(t.n + 1, t.total)}/${t.total} · commencé ${ilya(t.depuis)} · <b style="color:var(--rouge)">toucher pour voir le détail</b></div></div>`).join("");
   const now = new Date().toISOString();
-  const aVenir = file.filter(i => ["fiche", "montee", "programmee", "echec_publication"].includes(i.statut))
-    .sort((a, b) => (a.creneau || "9") < (b.creneau || "9") ? -1 : 1).slice(0, 8);
-  const proche = aVenir.find(i => i.statut === "programmee" && i.creneau && i.creneau > now);
-  const histo = file.filter(i => i.statut === "publiee").sort((a, b) => (b.envoye_le || b.creneau || "") < (a.envoye_le || a.creneau || "") ? -1 : 1).slice(0, 8);
-  const st = d.stock || {};
-  const aujPlan = (donnees.plans || []).find(p => p.date === new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"}));
-  return (aujPlan ? rendreJour(aujPlan) : "") + `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
+  const auj = new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"});
+  const aujPlan = (donnees.plans || []).find(p => p.date === auj);
+  return carteProchaine() + `<div class="carte"><div class="sante"><span class="point ${couleur}"></span>${phrase}</div>
       <div class="meta" style="margin:6px 0 0">Dernier contrôle du robot à ${d.maj ? hhs(d.maj) + " (" + ilya(d.maj) + ")" : "—"} · il vérifie tout chaque minute</div>
-      ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}
-      <div class="chiffres"><div><b>${file.filter(i => i.statut === "programmee" && i.creneau > now).length}</b>programmées</div><div><b>${file.filter(i => i.statut === "montee").length}</b>prêtes (heure à venir)</div><div><b>${file.filter(i => i.statut === "fiche").length}</b>passage choisi, à monter</div>
-        <div><b>${file.filter(i => i.statut === "publiee" && (i.envoye_le || "").slice(0, 10) === now.slice(0, 10)).length}</b>publiées aujourd'hui</div></div></div>
-    <div class="carte"><h2>⏭️ Prochaine publication</h2>${proche ? `<div class="cliquable" onclick="ouvrir('${proche.id}')"><div class="t" style="font-weight:600">${echap(proche.titre)}</div></div>
-      <div class="meta" style="margin:2px 0 0">${hh(proche.creneau)} (${dans(proche.creneau)}) · Facebook + Instagram${proche.tiktok ? " + TikTok" + (proche.stories ? " + stories" : "") : ""}</div>`
-      : `<div class="meta">Aucune vidéo programmée pour l'instant — la fabrication est relancée automatiquement.</div>`}</div>
-    <div class="carte"><h2>⚙️ En cours maintenant</h2>${enCours || `<div class="meta" style="margin:0">Aucune fabrication en cours. La veille publie aux heures prévues.</div>`}</div>
-    <div class="carte"><h2>🗓️ Programmées et en préparation</h2>${aVenir.length ? aVenir.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
-      <div class="t">${echap(i.titre)}</div><div class="meta" style="margin:0">${i.creneau ? (jourDe(i.creneau) === jourDe(now) ? "Aujourd'hui " : heure(i.creneau).split(" ").slice(0, 3).join(" ") + " ") + hh(i.creneau) : (i.statut === "montee" ? "Prête · passera demain (heure fixée cette nuit à minuit)" : "Passage choisi · montage à la fin de la fabrication en cours")}</div>
-      ${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Rien en préparation.</div>`}</div>
-    <div class="carte"><h2>📜 Historique</h2>${histo.length ? histo.map(i => `<div class="ligne-video cliquable" onclick="ouvrir('${i.id}')">
-      <div class="t">${echap(i.titre)}</div>
-      <div class="meta" style="margin:0">Publiée ${heure(i.envoye_le || i.creneau)}</div>${etapesVideo(i)}</div>`).join("") : `<div class="meta" style="margin:0">Aucune publication encore.</div>`}</div>`;
+      ${pbs.length ? `<div class="meta" style="margin:6px 0 0">⚠️ ${echap(pbs[0].message)} <a href="#alertes" onclick="onglet='alertes';afficher()">voir</a></div>` : ""}</div>`
+    + cartePreparation()
+    + (aujPlan ? rendreJour(aujPlan) : `<div class="carte vide">Pas de programme pour aujourd'hui.</div>`)
+    + (enCours ? `<div class="carte"><h2>⚙️ Fabrication en cours</h2>${enCours}</div>` : "");
+}
+
+// 31/12 : la prochaine publication (carte, photo ou vidéo), avec son aperçu et le compte à rebours.
+function prochaines(n = 1) {
+  const now = Date.now(), l = [];
+  for (const plan of [...(donnees.plans || [])].sort((a, b) => a.date < b.date ? -1 : 1))
+    for (const p of plan.publications || []) {
+      const t = new Date(`${plan.date}T${p.heure}:00Z`).getTime();
+      const envoye = (donnees.envois || {})[`${plan.date} ${p.heure}`]?.etat === "envoye"
+        || (p.format === "video_mara" && (donnees.file || []).find(x => x.id === p.id)?.statut === "publiee");
+      if (t > now - 5 * 60e3 && !envoye) l.push({plan, p, t});
+    }
+  return l.sort((a, b) => a.t - b.t).slice(0, n);
+}
+function carteProchaine() {
+  const [x] = prochaines(1);
+  if (!x) return `<div class="carte"><h2>⏭️ Prochaine publication</h2><div class="meta" style="margin:0">Rien de programmé pour l'instant.</div></div>`;
+  const iso = new Date(x.t).toISOString();
+  const auj = new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"});
+  const jour = x.plan.date === auj ? "Aujourd'hui" : new Date(x.plan.date + "T12:00:00Z").toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"});
+  return `<div class="carte" style="border:2px solid var(--rouge)"><h2>⏭️ Prochaine publication</h2>
+    <div class="meta" style="margin:0 0 6px;font-size:15px;color:var(--texte)"><b>${jour} à ${echap(x.p.heure)}</b> · ${dans(iso)}</div>
+    ${rendreCreneau(x.plan, x.p).replace('<div class="creneau">', '<div class="creneau" style="border:0;padding-top:0">')}</div>`;
+}
+function cartePreparation() {
+  const jours = Object.entries(donnees.prep?.jours || {});
+  if (!jours.length) return "";
+  const auj = new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Abidjan"});
+  const nomJ = j => j === auj ? "Aujourd'hui" : new Date(j + "T12:00:00Z").toLocaleDateString("fr-FR", {weekday: "long", day: "numeric"});
+  const lignes = jours.map(([j, r]) => {
+    if (!r.plan) return `<div class="ligne-video"><div class="t">${nomJ(j)}</div><div class="meta" style="margin:0">📝 Programme pas encore écrit (rédigé la veille vers 23 h)</div></div>`;
+    const ok = r.pretes === r.total;
+    const soucis = (r.publications || []).filter(x => x.etat !== "prete").map(x => `${x.heure} ${x.format === "video_mara" ? "vidéo" : "carte"} : ${echap(x.detail)}`);
+    return `<div class="ligne-video"><div class="t">${ok ? "✅" : "🛠️"} ${nomJ(j)} — ${r.pretes}/${r.total} prêtes</div>
+      <div class="progression"><div style="width:${Math.round(100 * r.pretes / Math.max(1, r.total))}%;background:${ok ? "#1f9d55" : "#d98a00"}"></div></div>
+      ${soucis.length ? `<div class="meta" style="margin:0">${soucis.join("<br>")}</div>` : ""}</div>`;
+  }).join("");
+  return `<div class="carte"><h2>🧰 Préparation</h2><div class="meta">Tout ce qui sera publié est fabriqué à l'avance ; dès 1 h du matin, ce qui manque pour la journée est relancé automatiquement. Contrôlé ${donnees.prep?.maj ? ilya(donnees.prep.maj) : "—"}.</div>${lignes}</div>`;
 }
 
 // ---------------------------------------------------------------- 🎬 Fiche d'une vidéo : lecture, textes, bilan algorithme.
@@ -280,8 +306,8 @@ function detail(id) {
                  i.envoye_le && `Envoyée : ${heure(i.envoye_le)}`, i.duree && `Durée : ${Math.round(i.duree)} s`].filter(Boolean).join(" · ");
   return `<button class="retour" onclick="history.length > 1 ? history.back() : (onglet='accueil', afficher())">‹ Retour</button>
     <div class="carte"><h2>${echap(i.titre)}</h2><div class="meta" style="margin:2px 0 6px">${echap(id)} · ${quand}</div>${etapesVideo(i)}</div>
-    <div class="carte">${i.video_url ? `<video controls playsinline preload="metadata" src="${echap(i.apercu_url || i.video_url)}"></video>
-      <div class="actions"><a class="btn btn-clair petit" href="${echap(i.apercu_url || i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
+    <div class="carte">${i.video_url ? (i.nouvelle_da ? lecteur(id, "") : `<video controls playsinline preload="metadata" src="${echap(i.apercu_url || i.video_url)}"></video>`) + `
+      <div class="actions"><a class="btn btn-clair petit" href="${i.nouvelle_da ? apercuVideo(id) : echap(i.apercu_url || i.video_url)}" target="_blank" rel="noopener">Ouvrir la vidéo seule</a>
       ${kit?.lien ? `<a class="btn btn-rouge petit" href="${echap(kit.lien)}" target="_blank" rel="noopener">▶ Voir sur Facebook</a>` : ""}</div>`
       : apercuSource(i)}</div>
     <div class="carte"><h2>🎯 Critères de l'algorithme</h2>${a ? `
@@ -382,12 +408,33 @@ const REL = `https://github.com/${DEPOT}/releases/download/videos/`;
 const PAGE_FB = "https://www.facebook.com/profile.php?id=61573213146140";
 const PAGE_IG = "https://www.instagram.com/jeunechretiens225/";
 const PAGE_TT = "https://www.tiktok.com/@jeunechretien6";
+// 31/12 : les vidéos de la « release » GitHub sont des fichiers à télécharger, que les téléphones refusent de lire.
+// Chaque vidéo a donc un aperçu léger (480p) servi par le site lui-même : apercus/<id>.mp4.
+const prepDe = (date, heure) => ((donnees.prep?.jours || {})[date]?.publications || []).find(x => x.heure === heure) || null;
+const apercuVideo = id => `apercus/${encodeURIComponent(id)}.mp4`;
+const posterVideo = id => SOURCE.replace("/donnees/", `/videos_mara/${encodeURIComponent(id)}/miniature.jpg`);
+function lecteur(id, classe = "apercu") {
+  return `<video class="${classe}" controls playsinline preload="metadata" poster="${posterVideo(id)}" src="${apercuVideo(id)}"
+    onerror="this.outerHTML='<div class=&quot;meta&quot;>Aperçu pas encore disponible : il apparaît quelques minutes après le montage.</div>'"></video>`;
+}
 const nomFormat = {texte: "📝 Carte texte", citation: "💬 Citation", photo_admin: "📸 Ta photo", video_mara: "🎬 Vidéo"};
 function legendeDe(p) {
   const h = Array.isArray(p.hashtags) ? p.hashtags.join(" ") : (p.hashtags || "");
   return [p.legende || "", h].filter(Boolean).join("\n\n");
 }
+function pucePrep(plan, p) {
+  const pr = prepDe(plan.date, p.heure);
+  if (!pr) return "";
+  const deja = (donnees.envois || {})[`${plan.date} ${p.heure}`]?.etat === "envoye" || (p.format === "video_mara" && (donnees.file || []).find(x => x.id === p.id)?.statut === "publiee");
+  if (deja) return "";
+  return pr.etat === "prete" ? `<span class="ok">✅ Prête</span>`
+    : pr.etat === "fabrication" ? `<span class="encours">🛠️ En fabrication : ${echap(pr.detail)}</span>`
+    : `<span class="ko">❌ ${echap(pr.detail || "Manquante")}</span>`;
+}
 function etatCreneau(plan, p) {
+  return pucePrep(plan, p) + etatEnvoi(plan, p);
+}
+function etatEnvoi(plan, p) {
   const quand = new Date(`${plan.date}T${p.heure}:00Z`), now = Date.now();
   const puces = [];
   if (p.format === "video_mara") {
@@ -415,8 +462,9 @@ function rendreCreneau(plan, p) {
   let apercu = "";
   if (p.format === "video_mara") {
     const i = (donnees.file || []).find(x => x.id === p.id) || {};
-    const url = i.video_url || (p.id ? REL + p.id + "_compresse.mp4" : "");
-    apercu = url ? `<video class="apercu" controls preload="none" playsinline src="${echap(url)}"></video>` : "";
+    const pr = prepDe(plan.date, p.heure) || {};
+    apercu = pr.apercu || pr.montee ? lecteur(p.id)
+      : `<div class="meta" style="margin:4px 0 0">🛠️ Vidéo en fabrication${pr.detail ? " : " + echap(pr.detail) : ""}. Elle sera lisible ici dès qu'elle est montée.</div>`;
   } else if (p.prive) {
     apercu = `<div class="meta" style="margin:4px 0 0">🔒 Photo et légende gardées dans ton dépôt privé (jamais sur le site public). Elles sont visibles sur la Page une fois publiées.</div>`;
   } else if (src) {

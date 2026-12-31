@@ -29,6 +29,11 @@ jobs:
           ffmpeg -v error -y -i "sorties/$id/$id.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$d/$id.mp4"
           cp sorties/$id/miniature.jpg sorties/$id/planche.jpg sorties/$id/legende.txt sorties/$id/rapport.json "$d/" 2>/dev/null || true
           ls -la "$d"
+          # 31/12 : aperçu léger lisible sur le site (téléphone), servi par GitHub Pages ; effacé après 10 jours
+          mkdir -p docs/apercus
+          ffmpeg -v error -y -i "sorties/$id/$id.mp4" -vf "scale=480:-2" -c:v libx264 -preset slow -crf 30 -maxrate 900k -bufsize 1800k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "docs/apercus/$id.mp4" || true
+          python -c "import json,glob,os,datetime as D;lim=(D.date.today()-D.timedelta(days=10)).isoformat();garde={p['id'] for f in glob.glob('contenus_jour/*/plan.json') if f.split('/')[1]>=lim for p in json.load(open(f,encoding='utf-8'))['publications'] if p.get('id')};[os.remove(f) for f in glob.glob('docs/apercus/*.mp4') if os.path.basename(f)[:-4] not in garde and os.path.basename(f)[:-4]!='$id']" || true
+          git add -A docs/apercus || true
           git add "$d" || true
           git commit -m "Video : ${{ inputs.id }}" || exit 0
           git pull --rebase
