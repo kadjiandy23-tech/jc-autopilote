@@ -15658,7 +15658,7 @@
  {
   "id": "JC-M03",
   "titre": "Pourquoi 2027 risque de ressembler à 2026",
-  "statut": "programmee",
+  "statut": "publiee",
   "creneau": "2026-12-31T18:00:00+00:00",
   "legende": "Ce soir, tu décides ✍️",
   "hashtags": "#jeunechretien #jesus #nouvelan #2027 #foi",
@@ -15669,7 +15669,11 @@
   "prevision": 99,
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-3544730651026374463",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "v": 1,
+  "statut_le": "2026-12-31T18:03:05+00:00",
+  "envoye_le": "2026-12-31T18:00:04+00:00"
  },
  {
   "id": "JC-J270101",
