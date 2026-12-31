@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T09:44:35+00:00",
+ "maj": "2026-12-31T09:49:14+00:00",
  "jours": {
   "2026-12-31": {
    "plan": true,
@@ -52,7 +52,7 @@
      "format": "video_mara",
      "id": "JC-M03",
      "montee": true,
-     "apercu": false,
+     "apercu": true,
      "images": [
       14,
       14
