@@ -15636,7 +15636,7 @@
  {
   "id": "JC-M02",
   "titre": "Sortir de la dépression quand on est chrétien",
-  "statut": "programmee",
+  "statut": "publiee",
   "legende": "La 3e clé 🙏",
   "hashtags": "#jeunechretien #jesus #depression #foi #espoir",
   "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-M02_compresse.mp4",
@@ -15649,10 +15649,11 @@
   "stories": "programme",
   "instagram": "envoye",
   "v": 5,
-  "statut_le": "2026-12-31T00:00:52+00:00",
+  "statut_le": "2026-12-31T09:45:00+00:00",
   "erreur_publication": "HTTPSConnectionPool(host='hook.eu1.make.com', port=443): Read timed out. (read timeout=60)",
   "essais_envoi": 3,
-  "creneau": "2026-12-31T12:00:00+00:00"
+  "envoye_le": "2026-12-30T18:00:04+00:00",
+  "note": "Publié 3 fois le 30/12 (Make répondait après 60 s, pris pour un échec) : ne jamais renvoyer."
  },
  {
   "id": "JC-M03",
