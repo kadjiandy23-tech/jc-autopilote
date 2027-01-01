@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T07:13:17+00:00",
+ "maj": "2027-01-01T13:33:35+00:00",
  "jours": {
   "2027-01-01": {
    "plan": true,
@@ -92,10 +92,10 @@
     },
     {
      "heure": "12:00",
-     "format": "texte",
+     "format": "photo_admin",
      "id": null,
      "etat": "prete",
-     "detail": "Carte dessinée"
+     "detail": "Dans le dépôt privé"
     },
     {
      "heure": "15:00",
@@ -142,10 +142,10 @@
     },
     {
      "heure": "12:00",
-     "format": "texte",
+     "format": "photo_admin",
      "id": null,
      "etat": "prete",
-     "detail": "Carte dessinée"
+     "detail": "Dans le dépôt privé"
     },
     {
      "heure": "15:00",
