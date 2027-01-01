@@ -94,8 +94,8 @@ def notifier(titre, corps):
     except Exception as e:
         print("Notification impossible :", e)
     jeton = os.environ.get("GITHUB_TOKEN")
-    if not jeton:
-        return None
+    if not jeton or not config().get("tickets_github", False):
+        return None  # 01/01/2027 : plus de tickets GitHub (ils envoyaient des e-mails), seulement l'appli JC Pilote
     depot = os.environ.get("GITHUB_REPOSITORY", "kadjiandy23-tech/jc-autopilote")
     qui = config().get("notification_github", "")
     r = requests.post(f"https://api.github.com/repos/{depot}/issues", timeout=30,

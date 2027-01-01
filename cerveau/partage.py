@@ -19,12 +19,12 @@ def notifier(item, kit, cfg):
         import push
         push.notifier(f"✅ Publiée : {item['titre']}"[:80],
                       "La vidéo vient de partir sur Facebook et Instagram. Touche ici pour la partager dans les groupes.",
-                      "https://kadjiandy23-tech.github.io/jc-autopilote/", tag=item["id"])
+                      "https://kadjiandy23-tech.github.io/jc-autopilote/#partager", tag=item["id"])
     except Exception as e:
         print("Notification impossible :", e)
     jeton = os.environ.get("GITHUB_TOKEN")
-    if not jeton:
-        return
+    if not jeton or not cfg.get("tickets_github", False):
+        return  # 01/01/2027 : plus de tickets GitHub (e-mails) ; le kit est dans l'onglet Partager de JC Pilote
     qui = cfg.get("notification_github", "")
     lignes = [f"@{qui} une nouvelle vidéo vient d'être publiée sur Facebook, Instagram et TikTok.", "",
               f"**Lien de la vidéo :** {kit['lien']}", "",
