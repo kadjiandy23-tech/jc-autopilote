@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T07:03:55+00:00",
+ "maj": "2027-01-01T07:13:17+00:00",
  "jours": {
   "2027-01-01": {
    "plan": true,
@@ -108,18 +108,18 @@
      "heure": "18:00",
      "format": "video_mara",
      "id": "JC-J270102",
-     "montee": false,
-     "apercu": false,
+     "montee": true,
+     "apercu": true,
      "images": [
       13,
       13
      ],
      "voix": true,
-     "etat": "fabrication",
-     "detail": "Montage en cours"
+     "etat": "prete",
+     "detail": "Vidéo montée"
     }
    ],
-   "pretes": 4,
+   "pretes": 5,
    "total": 5
   },
   "2027-01-03": {
