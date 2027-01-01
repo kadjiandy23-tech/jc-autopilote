@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "mediane_14j": 354,
  "gagnants": [],
  "experiences": {
@@ -258,10 +258,10 @@
   }
  ],
  "conseils": [
-  "Miser prioritairement sur le thème du 'découragement' (moyenne de 0.46 sur 3 essais) et de la 'famille' (0.26) pour maximiser l'empathie et la rétention dès les premières secondes.",
-  "Privilégier systématiquement l'accroche par 'question directe' (moyenne positive de 0.21 sur 7 essais) au détriment des phrases-chocs de pasteurs qui plombent l'engagement (-0.83).",
-  "Abandonner immédiatement les sujets hyper-sensibles ou moralisateurs comme le 'couple et pureté' (-0.81) et la 'discipline' (-2.05) qui font chuter la portée algorithmique.",
-  "Utiliser des formats de durée 'moyenne (45-60 s)' ou 'courte (30-45 s)' en évitant les tunnels narratifs, sachant que la médiane actuelle des 14 derniers jours plafonne à 354.",
-  "Accompagner les publications d'une légende de type 'affirmation forte' (seule option à moyenne positive, 0.06) pour stimuler les partages, plutôt que des mini-histoires trop longues (-0.46)."
+  "Miser en priorité sur le thème du 'découragement' (moyenne de 0,46) pour les 5 prochains scripts, en l'associant à une accroche de type 'question directe' qui obtient la meilleure efficacité (0,21 de moyenne).",
+  "Bannir immédiatement les thèmes 'discipline' (moyenne de -2,05) et 'couple et pureté' (-0,81) qui plombent l'algorithme et génèrent un rejet manifeste de l'audience.",
+  "Utiliser systématiquement l'accroche en 'question directe' (7 essais, moyenne 0,21) au détriment de la 'phrase-choc du pasteur' (-0,83) pour franchir la barrière critique de la première seconde.",
+  "Maintenir une durée moyenne de 45 à 60 secondes (11 essais, moyenne -0,1) tout en testant activement les formats longs (>60s) pour améliorer la rétention globale, les formats courts (<45s) montrant des rendements baissiers (-0,17).",
+  "Associer aux publications une légende sous forme d''affirmation forte' (moyenne de 0,06 sur 11 essais) plutôt qu'une mini-histoire (-0,46) pour maximiser l'impact textuel sous la vidéo."
  ]
 }
