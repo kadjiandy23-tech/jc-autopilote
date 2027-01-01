@@ -175,7 +175,7 @@
    "12:00"
   ]
  },
- "photo_admin_active": false,
- "photo_admin_note": "30/12 : Actions du dépôt privé jc-studio bloquées par la facturation GitHub -> carte texte à 12h. Remettre true (et réactiver photo_du_jour.yml) quand GitHub est réglé.",
+ "photo_admin_active": true,
+ "photo_admin_note": "01/01/2027 : Actions de jc-studio de nouveau disponibles (quota du mois renouvelé) -> photo de l'admin réactivée à 12h.",
  "tickets_github": false
 }

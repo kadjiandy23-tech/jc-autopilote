@@ -47,17 +47,30 @@
   },
   {
    "heure": "12:00",
-   "format": "texte",
-   "defi": "publications",
-   "fichier": "X270102_01_question_publication.png",
-   "legende": "Apprendre à économiser demande de la discipline dans notre vie de tous les jours. Jésus nous enseigne la patience dans la gestion de nos biens. 💰 Comment gères-tu ton budget ce mois-ci ?",
+   "format": "photo_admin",
+   "prive": true,
+   "brief": {
+    "message": "Nouvelle année : je marche avec Jésus.",
+    "legende": "Deux jours dans la nouvelle année, et une seule chose que je veux garder : marcher avec Jésus, un pas après l'autre. 🙏\n\nEt toi, quelle est ta priorité pour 2027 ?",
+    "hashtags": [
+     "#jeunechretien",
+     "#jesus",
+     "#gratitude",
+     "#abidjan"
+    ],
+    "decor": "bord de la lagune à Marcory, fin d'après-midi, eau calme et ciel orangé",
+    "attitude": "debout, de profil, regard apaisé vers l'horizon, léger sourire, mains dans les poches",
+    "tenue": "chemise en lin beige aux manches retroussées, pantalon chino sombre, baskets blanches simples",
+    "theme": "priorité 2027 : marcher avec Jésus"
+   },
+   "etiquette_ia": true,
+   "legende": "Deux jours dans la nouvelle année, et une seule chose que je veux garder : marcher avec Jésus, un pas après l'autre. 🙏\n\nEt toi, quelle est ta priorité pour 2027 ?",
    "hashtags": [
     "#jeunechretien",
-    "#gestion",
-    "#sagesse",
+    "#jesus",
+    "#gratitude",
     "#abidjan"
-   ],
-   "instagram": true
+   ]
   },
   {
    "heure": "15:00",

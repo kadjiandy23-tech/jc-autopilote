@@ -47,17 +47,30 @@
   },
   {
    "heure": "12:00",
-   "format": "texte",
-   "defi": "publications",
-   "fichier": "X270103_01_question_publication.png",
-   "legende": "Gérer son argent avec sagesse demande de la discipline au quotidien. Jésus nous enseigne la modération et la prévoyance dans nos choix financiers de chaque jour. Comment fais-tu pour économiser un peu malgré les dépenses ?",
+   "format": "photo_admin",
+   "prive": true,
+   "brief": {
+    "message": "Dimanche : je m'arrête et je parle à Jésus.",
+    "legende": "Dimanche matin, je prends un moment dans un coin calme avant que la journée ne commence à courir.\n\nCette année, je ne veux pas faire plus de bruit, je veux faire plus de place à Jésus. Un temps simple, sans téléphone, juste lui et moi.\n\nC'est là que je retrouve ma paix. 🙏\n\nEt toi, où est ton endroit pour parler à Jésus ?",
+    "hashtags": [
+     "#jeunechretien",
+     "#jesus",
+     "#dimanche",
+     "#abidjan"
+    ],
+    "decor": "petit parc de Treichville, bancs sous les arbres, lumière douce du matin",
+    "attitude": "assis sur un banc, mains posées sur les genoux, regard paisible vers les arbres, léger sourire",
+    "tenue": "polo bleu marine simple, jean clair, baskets blanches",
+    "theme": "dimanche, un moment de silence avec Jésus"
+   },
+   "etiquette_ia": true,
+   "legende": "Dimanche matin, je prends un moment dans un coin calme avant que la journée ne commence à courir.\n\nCette année, je ne veux pas faire plus de bruit, je veux faire plus de place à Jésus. Un temps simple, sans téléphone, juste lui et moi.\n\nC'est là que je retrouve ma paix. 🙏\n\nEt toi, où est ton endroit pour parler à Jésus ?",
    "hashtags": [
     "#jeunechretien",
-    "#argent",
-    "#sagesse",
+    "#jesus",
+    "#dimanche",
     "#abidjan"
-   ],
-   "instagram": true
+   ]
   },
   {
    "heure": "15:00",
