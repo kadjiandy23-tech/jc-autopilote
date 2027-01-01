@@ -209,18 +209,6 @@
  ],
  "moins_bons": [
   {
-   "titre": "COMMENT SE LIBÉRER DES BLESSURES DE LA FAMILLE ?",
-   "legende": "Jésus guérit les blessures de famille et restaure ton identité en Lui. 🤍",
-   "score": 94,
-   "etiquettes": {
-    "theme": "identité en Christ",
-    "accroche": "émotion (phrase qui touche le cœur)",
-    "duree": "courte (30-45 s)",
-    "legende": "affirmation forte",
-    "format_visuel": "plein écran"
-   }
-  },
-  {
    "titre": "Pourquoi protéger nos enfants?",
    "legende": "Jésus nous appelle à défendre les faibles 🌿",
    "score": 84,
@@ -255,13 +243,19 @@
    "etiquettes": {
     "format_visuel": "plein écran"
    }
+  },
+  {
+   "titre": "Pourquoi 2027 risque de ressembler à 2026",
+   "legende": "Ce soir, tu décides ✍️",
+   "score": 44,
+   "etiquettes": {}
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème du 'découragement' (moyenne de 0,46) pour les 5 prochains scripts, en l'associant à une accroche de type 'question directe' qui obtient la meilleure efficacité (0,21 de moyenne).",
-  "Bannir immédiatement les thèmes 'discipline' (moyenne de -2,05) et 'couple et pureté' (-0,81) qui plombent l'algorithme et génèrent un rejet manifeste de l'audience.",
-  "Utiliser systématiquement l'accroche en 'question directe' (7 essais, moyenne 0,21) au détriment de la 'phrase-choc du pasteur' (-0,83) pour franchir la barrière critique de la première seconde.",
-  "Maintenir une durée moyenne de 45 à 60 secondes (11 essais, moyenne -0,1) tout en testant activement les formats longs (>60s) pour améliorer la rétention globale, les formats courts (<45s) montrant des rendements baissiers (-0,17).",
-  "Associer aux publications une légende sous forme d''affirmation forte' (moyenne de 0,06 sur 11 essais) plutôt qu'une mini-histoire (-0,46) pour maximiser l'impact textuel sous la vidéo."
+  "Miser en priorité sur le thème du découragement (moyenne de 0,46) et de la famille pour les prochains scripts, en abandonnant temporairement les sujets lourds comme la discipline (-2,05) qui font chuter l'engagement.",
+  "Utiliser systématiquement l'accroche par 'question directe' (moyenne de 0,21 sur 7 essais) dès la première seconde pour capter l'attention, en évitant absolument les phrases-chocs de pasteurs qui affichent un score catastrophique de -0,83.",
+  "Privilégier la structure d'une légende basée sur l'affirmation forte (moyenne de 0,06) plutôt que les mini-histoires (-0,46) qui diluent l'attention de l'audience sur Facebook.",
+  "Tester davantage le format visuel 'cadre rouge' qui montre un premier signal positif (moyenne de 0,07 sur 3 essais) comparé au plein écran saturé (-0,24 sur 40 essais).",
+  "Maintenir des durées courtes ou moyennes (30 à 60 secondes) puisque les essais longs (60-80 s) n'ont pas encore prouvé leur valeur, afin de maximiser le taux de fin de vidéo exigé par l'algorithme."
  ]
 }

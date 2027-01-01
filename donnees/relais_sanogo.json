@@ -68,18 +68,6 @@
    "statut": "à valider"
   }
  ],
- "evenements": [
-  {
-   "id": "207689899338299_1730327341876816",
-   "lien": "https://www.facebook.com/207689899338299/posts/1730327341876816",
-   "publie_le": "20261223",
-   "debut": "2027-02-23",
-   "fin": "2027-03-05",
-   "villes": [],
-   "score": 6,
-   "reactions": 5639,
-   "extrait": "🇨🇲🔥 C’EST OFFICIEL… JE SERAI BIENTÔT AU CAMEROUN ! Campagne Jésus Sauve Afrique, du 23 février au 5 mars 2027"
-  }
- ],
+ "evenements": [],
  "mis_a_jour": "2027-01-01"
 }
