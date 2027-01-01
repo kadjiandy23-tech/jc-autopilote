@@ -176,6 +176,10 @@
   ]
  },
  "photo_admin_active": true,
- "photo_admin_note": "01/01/2027 : Actions de jc-studio de nouveau disponibles (quota du mois renouvelé) -> photo de l'admin réactivée à 12h.",
- "tickets_github": false
+ "photo_admin_note": "01/01/2027 : Actions de jc-studio de nouveau disponibles (quota du mois renouvelé) -> photo de l'admin réactivée à 12h. Seulement 2 portraits respectent les règles (seul, sans Bible) : photo le mercredi et le samedi pour éviter la répétition ; ajouter des portraits validés dans jc-studio/rendus/portraits_publiables puis élargir photo_admin_jours.",
+ "tickets_github": false,
+ "photo_admin_jours": [
+  2,
+  5
+ ]
 }

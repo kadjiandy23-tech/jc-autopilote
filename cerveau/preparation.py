@@ -112,4 +112,20 @@ def mettre_a_jour(lancer_workflow=None):
             etat.ecrire("orchestre.json", memo)
             etat.journal(f"Préparation : la vidéo de {p['heure']} ({p['id']}) n'est pas encore prête — fabrication relancée", "erreur")
             change = True
+    # Lundi 8 h : les défis Facebook de la semaine (Tableau de bord > Progression hebdomadaire) ne sont lisibles par
+    # aucune API. Si donnees/defis.json n'a pas été relu pour cette semaine, on le rappelle une fois sur le téléphone.
+    if now.weekday() == 0 and now.hour >= 8:
+        defis = etat.lire("defis.json", {})
+        cle = f"rappel_defis {now.date()}"
+        memo = etat.lire("orchestre.json", {})
+        if not memo.get(cle) and (defis.get("fin") or "") < now.date().isoformat():
+            memo[cle] = True
+            etat.ecrire("orchestre.json", memo)
+            etat.notifier_court("📊 Défis Facebook de la semaine",
+                                "Envoie à Claude une capture de Tableau de bord > Progression hebdomadaire : "
+                                "le programme de la semaine sera recalé dessus. En attendant, les objectifs de la "
+                                "semaine dernière sont reconduits.")
+            etat.journal("Défis de la semaine à relire (capture du Tableau de bord demandée) ; objectifs précédents "
+                         "reconduits en attendant", "alerte")
+            change = True
     return change

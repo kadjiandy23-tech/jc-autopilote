@@ -327,7 +327,9 @@ def main():
          "hashtags": p["video"]["hashtags"]}]}
     n = besoin_extras(jour)
     creneaux = list(CRENEAUX_EXTRA)
-    if not json.loads((ROOT / "donnees" / "config.json").read_text(encoding="utf-8")).get("photo_admin_active", True):
+    _cfg = json.loads((ROOT / "donnees" / "config.json").read_text(encoding="utf-8"))
+    # photo de l'admin : seulement les jours prévus (0 = lundi), tant qu'il y a peu de portraits validés
+    if not _cfg.get("photo_admin_active", True) or jour.weekday() not in _cfg.get("photo_admin_jours", range(7)):
         plan["publications"] = [x for x in plan["publications"] if x["format"] != "photo_admin"]
         creneaux.insert(0, "12:00")  # photo de l'admin en pause : une carte de plus à midi
         n += 1

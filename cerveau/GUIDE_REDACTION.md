@@ -36,6 +36,8 @@ Chaque jour = 4 publications, sur 4 thèmes différents, toutes ORIGINALES :
 ## Photo de l'administrateur
 - `legende` 250 à 500 caractères à la 1re personne (« je »), sincère : son regard de croyant sur la vie ou l'actualité.
   Aucun fait inventé (pas de « hier j'ai… », pas de « ce panneau »).
+  La photo publiée est choisie parmi les portraits validés de l'admin : la légende ne décrit JAMAIS le lieu, la tenue
+  ni ce qu'il fait sur la photo (pas de « au bord de la lagune », « sur ce banc »…), seulement une pensée.
 - `decor` : un lieu d'Abidjan DIFFÉRENT des 14 derniers jours ; `attitude` et `tenue` : jeune, simple, naturel, il est
   SEUL sur la photo, pas de Bible en main, pas de look pasteur.
 
