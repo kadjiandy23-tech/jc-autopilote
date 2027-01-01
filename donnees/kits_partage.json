@@ -1,90 +1,4 @@
 {
- "JC-AUTO-0005": {
-  "titre": "COMMENT JÉSUS EFFACE TON PASSÉ ?",
-  "lien": "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab",
-  "date": "2026-12-15",
-  "partages": [
-   {
-    "groupe": "Groupe chrétiens",
-    "url_groupe": "",
-    "message": "Savais-tu que Jésus peut effacer tout ton passé en un seul instant ? Regarde cette belle vidéo pour découvrir Sa grâce infinie.",
-    "fait": false
-   },
-   {
-    "groupe": "Actualité Gospel",
-    "url_groupe": "",
-    "message": "Comment tourner la page quand tout le monde te tourne le dos ? Cette méditation va t'encourager profondément !",
-    "fait": false
-   },
-   {
-    "groupe": "LES AMOUREUX DE JÉSUS-CHRIST",
-    "url_groupe": "",
-    "message": "As-tu déjà ressenti ce poids du passé dont tu n'arrives pas à te libérer ? Regarde comment Jésus a transformé sa vie.",
-    "fait": false
-   },
-   {
-    "groupe": "Les amis qui aiment pasteur mohamed sanogo",
-    "url_groupe": "",
-    "message": "Il n'est jamais trop tard pour faire l'expérience de l'amour royal de Jésus, qu'en penses-tu en voyant cette vidéo ?",
-    "fait": false
-   },
-   {
-    "groupe": "Jesus christ",
-    "url_groupe": "",
-    "message": "Et si ton passé ne dictait plus ton avenir ? Prends quelques minutes pour écouter ce magnifique message d'espérance.",
-    "fait": false
-   },
-   {
-    "groupe": "CHRÉTIENS DE TOUTES LES NATIONS",
-    "url_groupe": "",
-    "message": "Comment réagirais-tu si le Roi des rois effaçait toutes tes erreurs d'un seul regard ? Une histoire bouleversante à découvrir !",
-    "fait": false
-   },
-   {
-    "groupe": "L'Évangile de Dieu",
-    "url_groupe": "",
-    "message": "Tu te sens parfois rejeté ou incompris ? Regarde ce que Jésus a fait pour elle, Il peut faire de même pour toi.",
-    "fait": false
-   },
-   {
-    "groupe": "Prêcher l'Évangile du Royaume",
-    "url_groupe": "",
-    "message": "Quelle est la plus belle preuve de grâce que tu aies reçue ? Cette vidéo nous rappelle l'immensité de Son pardon.",
-    "fait": false
-   },
-   {
-    "groupe": "Pasteur Marcello Tunasi",
-    "url_groupe": "",
-    "message": "Prêt(e) à laisser Jésus effacer tes fardeaux ? Laisse-toi toucher par ce témoignage vibrant de Sa miséricorde.",
-    "fait": false
-   },
-   {
-    "groupe": "JÉSUS-CHRIST notre Seigneur et Sauveur personnel",
-    "url_groupe": "",
-    "message": "On pense souvent que nos fautes sont trop grandes, mais regarde comment Sa grâce surpasse tout !",
-    "fait": false
-   },
-   {
-    "groupe": "Trace Gospel praise worship",
-    "url_groupe": "",
-    "message": "As-tu besoin d'un nouveau départ aujourd'hui ? Cette vidéo t'invite à plonger dans le regard aimant de Jésus.",
-    "fait": false
-   },
-   {
-    "groupe": "TOP CHRÉTIEN",
-    "url_groupe": "",
-    "message": "Comment la grâce peut-elle tout effacer en un instant ? Viens découvrir cette magnifique illustration de Son amour.",
-    "fait": false
-   },
-   {
-    "groupe": "Ami du pasteur marcello tunasi en cote d'ivoire",
-    "url_groupe": "",
-    "message": "Et si aujourd'hui était le jour de ta libération intérieure ? Regarde cette vidéo et reçois Sa paix.",
-    "fait": false
-   }
-  ],
-  "notification": "https://github.com/kadjiandy23-tech/jc-autopilote/issues/4"
- },
  "JC-AUTO-0008": {
   "titre": "POURQUOI LE TRAVAIL NE SUFFIT PAS ?",
   "lien": "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab",
@@ -5158,5 +5072,90 @@
    }
   ],
   "notification": "https://github.com/kadjiandy23-tech/jc-autopilote/issues/96"
+ },
+ "JC-J270101": {
+  "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
+  "lien": "https://www.facebook.com/profile.php?id=61573213146140&sk=reels_tab",
+  "date": "2027-01-01",
+  "partages": [
+   {
+    "groupe": "Groupe chrétiens",
+    "url_groupe": "",
+    "message": "Et si cette année, au lieu de compter sur tes propres forces, tu laissais Dieu guider tes pas ? Tu fais quoi pour que tes résolutions tiennent enfin ?",
+    "fait": false
+   },
+   {
+    "groupe": "Actualité Gospel",
+    "url_groupe": "",
+    "message": "On prend tous de super résolutions le 1er janvier, et souvent elles s'envolent en février... Et si le secret c'était d'impliquer Jésus dès le départ ?",
+    "fait": false
+   },
+   {
+    "groupe": "LES AMOUREUX DE JÉSUS-CHRIST",
+    "url_groupe": "",
+    "message": "Tu te demandes pourquoi tes bonnes intentions s'épuisent si vite ? Cette vidéo met le doigt sur ce qui change vraiment tout quand on marche avec Lui.",
+    "fait": false
+   },
+   {
+    "groupe": "Les amis qui aiment pasteur mohamed sanogo",
+    "url_groupe": "",
+    "message": "Et si ton plus beau départ cette année ne venait pas de ta volonté, mais de Sa présence ? Regarde un peu cette réflexion, ça change la perspective !",
+    "fait": false
+   },
+   {
+    "groupe": "Jesus christ",
+    "url_groupe": "",
+    "message": "Fatigué(e) de recommencer les mêmes erreurs malgré tes promesses du 1er janvier ? Viens voir comment lâcher prise et avancer avec Lui.",
+    "fait": false
+   },
+   {
+    "groupe": "CHRÉTIENS DE TOUTES LES NATIONS",
+    "url_groupe": "",
+    "message": "On essaie souvent de tout changer par nous-mêmes, non ? Et si tu prenais un moment pour voir ce que ça donne quand Il prend les rênes avec toi ?",
+    "fait": false
+   },
+   {
+    "groupe": "L'Évangile de Dieu",
+    "url_groupe": "",
+    "message": "Tes résolutions ont du mal à survivre au mois de janvier ? Regarde cette vidéo, elle propose une approche tellement plus douce et profonde.",
+    "fait": false
+   },
+   {
+    "groupe": "Prêcher l'Évangile du Royaume",
+    "url_groupe": "",
+    "message": "Et si le problème n'était pas ton manque de discipline, mais la place qu'on laisse à Dieu dans nos projets ? Qu'en penses-tu ?",
+    "fait": false
+   },
+   {
+    "groupe": "Pasteur Marcello Tunasi",
+    "url_groupe": "",
+    "message": "Commencer l'année avec ses propres forces, c'est épuisant. Et si tu décidais de commencer avec Lui cette fois-ci ? Tu regardes la vidéo avec moi ?",
+    "fait": false
+   },
+   {
+    "groupe": "JÉSUS-CHRIST notre Seigneur et Sauveur personnel",
+    "url_groupe": "",
+    "message": "On court après nos objectifs sans trop regarder en haut... Prends 2 minutes pour écouter ça, ça remet les priorités au bon endroit !",
+    "fait": false
+   },
+   {
+    "groupe": "Trace Gospel praise worship",
+    "url_groupe": "",
+    "message": "Pourquoi nos belles promesses de début d'année volent-elles toujours enéclats ? Cette vidéo offre une réponse qui fait vraiment du bien au cœur.",
+    "fait": false
+   },
+   {
+    "groupe": "TOP CHRÉTIEN",
+    "url_groupe": "",
+    "message": "Et si cette année était celle où tu arrêtes de lutter seul(e) pour tes projets ? Viens découvrir ce conseil qui change tout.",
+    "fait": false
+   },
+   {
+    "groupe": "Ami du pasteur marcello tunasi en cote d'ivoire",
+    "url_groupe": "",
+    "message": "On recommence tous les mêmes listes chaque 1er janvier... Et si on changeait de méthode en l'invitant vraiment au cœur de nos défis ?",
+    "fait": false
+   }
+  ]
  }
 }

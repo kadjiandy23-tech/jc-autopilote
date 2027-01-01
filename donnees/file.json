@@ -15678,7 +15678,7 @@
  {
   "id": "JC-J270101",
   "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
-  "statut": "programmee",
+  "statut": "publiee",
   "creneau": "2027-01-01T18:00:00+00:00",
   "legende": "Commence avec lui 🙏",
   "hashtags": "#jeunechretien #jesus #resolutions #2027",
@@ -15689,7 +15689,11 @@
   "prevision": 99,
   "tiktok": "programme",
   "tiktok_url": "https://app.metricool.com/planner/calendar?blogId=5332372&openWithPostUuid=-6287416460570899578",
-  "stories": "programme"
+  "stories": "programme",
+  "instagram": "envoye",
+  "v": 1,
+  "statut_le": "2027-01-01T18:03:04+00:00",
+  "envoye_le": "2027-01-01T18:00:04+00:00"
  },
  {
   "id": "JC-J270102",
