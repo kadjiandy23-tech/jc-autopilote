@@ -5,18 +5,18 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 1,
-  "programmees": 2,
+  "creneaux_restants": 0,
+  "programmees": 1,
   "pretes": 0,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 9
+  "besoin": 8
  },
  "prochaine": {
-  "id": "JC-J270101",
-  "titre": "Pourquoi tes résolutions du 1er janvier ne tiennent pas",
-  "creneau": "2027-01-01T18:00:00+00:00"
+  "id": "JC-J270102",
+  "titre": "Seul au milieu de l'église",
+  "creneau": "2027-01-02T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2027-01-01T17:58:14+00:00"
+ "maj": "2027-01-01T18:03:13+00:00"
 }
