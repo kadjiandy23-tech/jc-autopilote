@@ -29,7 +29,11 @@ def notifier(item, kit, cfg):
     lignes = [f"@{qui} une nouvelle vidéo vient d'être publiée sur Facebook, Instagram et TikTok.", "",
               f"**Lien de la vidéo :** {kit['lien']}", "",
               "**À partager dans les groupes** (un message différent par groupe, 15 à 20 min d'écart) :", ""]
-    for p in kit["partages"]:
+    for k, p in enumerate(kit["partages"]):
+        if k == 0:
+            lignes += ["### ⚡ Tout de suite (5 groupes)", ""]
+        elif k == 5:
+            lignes += ["### ⏳ Plus tard dans la journée (15 à 20 min d'écart)", ""]
         lignes += [f"- **{p['groupe'] or 'Groupe au choix'}** :", f"  > {p['message']}", ""]
     lignes += ["_Ferme ce ticket quand les partages sont faits._"]
     h = {"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"}
