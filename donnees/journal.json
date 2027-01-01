@@ -1498,5 +1498,10 @@
   "t": "2027-01-01T21:59:22+00:00",
   "niveau": "info",
   "message": "Préparation : vidéo(s) pas encore montée(s) (JC-J270103) → fabrication des images et du montage relancée"
+ },
+ {
+  "t": "2027-01-01T23:03:43+00:00",
+  "niveau": "info",
+  "message": "Rédaction Claude : 2027-01-04 écrit (vidéo : Premier lundi de 2027, avancer pas à pas avec Jésus)"
  }
 ]

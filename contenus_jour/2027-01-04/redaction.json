@@ -1,0 +1,151 @@
+{
+ "texte_matin": {
+  "surtitre": "Question du jour",
+  "texte": "Premier lundi de 2027 : tu reprends le travail ou les cours avec le souffle court ? Jésus ne te demande pas de courir.",
+  "sous_titre": "Il marche déjà devant toi cette semaine",
+  "legende": "Ce lundi, beaucoup d'entre nous reprennent la route : le bureau, les cours, le petit commerce, après des fêtes qui ont vidé les forces.\n\nSi tu te sens à la traîne dès le premier jour, respire. Tu n'as pas à rattraper toute l'année avant ce soir. Jésus ne t'attend pas au bout de l'année avec un bilan, il est là avec toi dans chaque heure de ce lundi. 🙏\n\nDonne-lui ta journée avant de donner ta réponse à tout le monde.\n\nQu'est-ce qui te pèse le plus en reprenant aujourd'hui ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#lundi",
+   "#reprise"
+  ],
+  "theme": "premier lundi de 2027, reprise du travail et des cours"
+ },
+ "texte_apres_midi": {
+  "surtitre": "Personne ne te le dit",
+  "texte": "Tu n'es pas en retard sur ta vie. Jésus fait mûrir les choses à son rythme, et son rythme est bon pour toi.",
+  "sous_titre": "Ce qui est lent n'est pas perdu",
+  "legende": "Sur les réseaux, on voit des jeunes qui annoncent déjà leurs réussites de 2027, leurs voyages, leurs projets. Et toi, tu regardes en te disant que tu es à la traîne.\n\nMais personne ne montre les longues semaines où rien ne bougeait. Jésus, lui, ne compare jamais ton chemin à celui d'un autre. Il te connaît par ton nom et il sait où tu vas. 💛\n\nQuelle comparaison te vole ta paix en ce moment ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#patience",
+   "#confiance"
+  ],
+  "theme": "ne pas se comparer sur les réseaux, le rythme de Jésus"
+ },
+ "photo": {
+  "message": "Je ne demande pas une année facile, je demande Jésus.",
+  "legende": "Au début de l'année, j'ai longtemps cru qu'il fallait tout planifier pour que ça marche. Aujourd'hui je préfère une autre prière : Jésus, reste avec moi.\n\nLes projets changent, les semaines fatiguent, les plans tombent parfois. Lui ne change pas, et c'est ma vraie sécurité. 🙏\n\nEt toi, quelle est ta prière pour cette semaine de reprise ?",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#abidjan",
+   "#priere"
+  ],
+  "decor": "terrasse de café de la Riviera Palmeraie, table en bois, Abidjan en fin de matinée",
+  "attitude": "assis à la terrasse d'un café, tasse devant lui, sourire naturel et détendu vers l'objectif",
+  "tenue": "chemise en lin beige à manches retroussées, jean foncé, baskets blanches",
+  "theme": "une prière simple pour la semaine de reprise"
+ },
+ "video": {
+  "sujet": "Premier lundi de 2027 : pourquoi avancer pas à pas avec Jésus plutôt que tout vouloir d'un coup",
+  "titre": "Premier lundi de 2027",
+  "titre_ecran": "AVANCE PAS À PAS",
+  "legende": "Un pas à la fois 🚶",
+  "hashtags": [
+   "#jeunechretien",
+   "#jesus",
+   "#foi",
+   "#lundi"
+  ],
+  "miniature": {
+   "haut": "PREMIER LUNDI",
+   "bas": "Ne porte pas toute l'année aujourd'hui"
+  },
+  "lignes": [
+   {
+    "voix": "Pourquoi le premier lundi de l'année pèse-t-il autant sur les épaules des jeunes d'Abidjan ?",
+    "scene": "Jeune homme ivoirien d'environ 25 ans assis au bord de son lit à l'aube, lumière grise du matin, chemise de travail posée à côté",
+    "jaune": [
+     "lundi"
+    ]
+   },
+   {
+    "voix": "Reprendre le travail ou les cours après les fêtes donne envie de rester couché.",
+    "scene": "Le jeune homme ivoirien au réveil, yeux fatigués, téléphone qui sonne sur la table de nuit, petite chambre simple d'Abidjan",
+    "jaune": [
+     "rester sous la couverture"
+    ]
+   },
+   {
+    "voix": "Le porte-monnaie est léger, la fatigue des fêtes reste là, et l'année semble trop longue.",
+    "scene": "Le jeune homme ivoirien compte quelques billets de francs CFA sur une table en bois, lumière chaude d'une lampe, visage pensif",
+    "jaune": [
+     "l'année semble trop longue"
+    ]
+   },
+   {
+    "voix": "Dans le gbaka, les visages sont fermés, chacun porte ses dettes et ses peurs en silence.",
+    "scene": "Intérieur d'un gbaka d'Abidjan au petit matin, passagers silencieux, le jeune homme ivoirien regarde par la vitre, lumière dorée",
+    "jaune": [
+     "ses peurs"
+    ]
+   },
+   {
+    "voix": "Tu te mets la pression pour tout réussir dès cette semaine, alors que personne ne l'exige.",
+    "scene": "Le jeune homme ivoirien debout devant un bureau chargé de papiers, épaules tendues, lumière froide de néon, open space d'Abidjan",
+    "jaune": [
+     "la pression"
+    ]
+   },
+   {
+    "voix": "La vérité, c'est qu'une année ne se gagne pas en un jour, elle se construit pas à pas.",
+    "scene": "Le jeune homme ivoirien marche sur un trottoir du Plateau au lever du soleil, immeubles derrière, un pas après l'autre, lumière dorée",
+    "jaune": [
+     "pas à pas"
+    ]
+   },
+   {
+    "voix": "Premier conseil : regarde seulement les vingt-quatre heures devant toi, pas les douze mois entiers.",
+    "scene": "Le jeune homme ivoirien écrit une seule ligne dans un petit cahier à une table de café, tasse fumante, lumière douce du matin",
+    "jaune": [
+     "vingt-quatre heures"
+    ]
+   },
+   {
+    "voix": "Deuxième conseil : fais une seule chose bien aujourd'hui, plutôt que dix choses à moitié.",
+    "scene": "Gros plan sur les mains du jeune homme ivoirien qui range soigneusement un dossier sur un bureau, lumière chaude de fin de matinée",
+    "jaune": [
+     "une seule chose"
+    ]
+   },
+   {
+    "voix": "Troisième conseil : avant de te lancer, donne deux minutes à Jésus, même dans le bruit.",
+    "scene": "Le jeune homme ivoirien debout à un arrêt de bus d'Abidjan, yeux fermés, mains jointes, foule floue autour, rayon de soleil sur son visage",
+    "jaune": [
+     "deux minutes à Jésus"
+    ]
+   },
+   {
+    "voix": "Jésus ne te demande pas d'être fort, il marche déjà devant toi cette semaine.",
+    "scene": "Silhouette lumineuse et paisible de Jésus qui marche devant le jeune homme ivoirien sur une rue d'Abidjan baignée de lumière dorée, vue de dos",
+    "jaune": [
+     "Jésus"
+    ]
+   },
+   {
+    "voix": "La Bible dit : La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+    "scene": "Le jeune homme ivoirien lit une Bible ouverte posée sur une table, lumière dorée qui tombe d'une fenêtre, mains calmes sur la page",
+    "jaune": [
+     "peu à peu"
+    ]
+   },
+   {
+    "voix": "Retiens-le : un petit pas avec Jésus vaut mieux qu'un grand saut dans la peur.",
+    "scene": "Le jeune homme ivoirien franchit le seuil d'une porte ouverte vers une lumière chaude, un seul pas décidé, rue d'Abidjan derrière",
+    "jaune": [
+     "un petit pas"
+    ]
+   },
+   {
+    "voix": "Respire, ce lundi n'est que le début : Jésus t'attend à chaque étape et ne te lâchera pas.",
+    "scene": "Le jeune homme ivoirien sourit doucement sur un toit-terrasse d'Abidjan au coucher du soleil, ciel orangé, paix et soulagement",
+    "jaune": [
+     "Jésus t'attend"
+    ]
+   }
+  ]
+ }
+}
