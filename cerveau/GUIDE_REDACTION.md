@@ -39,7 +39,8 @@ Chaque jour = 4 publications, sur 4 thèmes différents, toutes ORIGINALES :
   La photo publiée est choisie parmi les portraits validés de l'admin : la légende ne décrit JAMAIS le lieu, la tenue
   ni ce qu'il fait sur la photo (pas de « au bord de la lagune », « sur ce banc »…), seulement une pensée.
 - `decor` : un lieu d'Abidjan DIFFÉRENT des 14 derniers jours ; `attitude` et `tenue` : jeune, simple, naturel, il est
-  SEUL sur la photo, pas de Bible en main, pas de look pasteur.
+  pas de Bible en main, pas de look pasteur. STYLE VALIDÉ PAR L'ADMIN (01/01/2027) : photos de vie à Abidjan, dans la
+  rue ou assis au café/restaurant, tenue décontractée, sourire naturel ; JAMAIS de fond de studio uni.
 
 ## Vidéo (18 h)
 - Catégorie selon le jour : lundi/mercredi/vendredi = actualité ; mardi/samedi = vécu caché des chrétiens (dépression,
