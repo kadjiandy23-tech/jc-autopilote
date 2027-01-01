@@ -1,0 +1,53 @@
+{
+ "id": "X270104",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Gérer son argent",
+   "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+   "sous_titre": "La sagesse de Jésus dans la gestion financière",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Apprendre à économiser demande de la discipline au quotidien. Jésus nous enseigne la patience dans nos finances pour éviter les pièges de la précipitation. Comment gères-tu ton budget ce mois-ci ? 📉",
+   "hashtags": [
+    "#jeunechretien",
+    "#abidjan",
+    "#finances"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Persévérer ensemble",
+   "texte": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+   "sous_titre": "Marcher fidèlement avec Jésus chaque jour",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Face aux difficultés du travail ou des études, la tentation d'abandonner est grande. Jésus nous invite à persévérer dans l'intégrité et l'amour fraternel sans se décourager. Qu'est-ce qui t'encourage à tenir bon aujourd'hui ? 🌱",
+   "hashtags": [
+    "#jeunechretien",
+    "#perseverance",
+    "#foi"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Confiance et prudence",
+   "texte": "De précieux trésors et de l'huile sont dans la demeure du sage; Mais l'homme insensé les engloutit.",
+   "sous_titre": "Bâtir sa vie avec le secours de Jésus",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Prendre de bonnes décisions demande de écouter les conseils de Jésus plutôt que de suivre nos envies passagères. Construire son avenir se fait pas à pas. As-tu pris un temps pour confier tes projets au Seigneur ? 💡",
+   "hashtags": [
+    "#jeunechretien",
+    "#sagesse",
+    "#coteivoire"
+   ]
+  }
+ ]
+}

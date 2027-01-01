@@ -1,0 +1,146 @@
+{
+ "id": "JC-J270104",
+ "titre": "Premier lundi de 2027",
+ "voix_fichier": "voix/JC-J270104.wav",
+ "legende": "Un pas à la fois 🚶",
+ "hashtags": [
+  "#jeunechretien",
+  "#jesus",
+  "#foi",
+  "#lundi"
+ ],
+ "theme": "Premier lundi de 2027 : pourquoi avancer pas à pas avec Jésus plutôt que tout vouloir d'un coup",
+ "titre_ecran": "AVANCE PAS À PAS",
+ "miniature": {
+  "image": "images/JC-J270104/00.webp",
+  "haut": "PREMIER LUNDI",
+  "bas": "Ne porte pas toute l'année aujourd'hui"
+ },
+ "musique": {
+  "url": "https://cdn.pixabay.com/audio/2026/08/16/audio_0d5da259e8.mp3",
+  "titre": "Savanna Chants - LunarBoomMusic (Pixabay, licence Pixabay)",
+  "niveau": 0.08,
+  "baisse": 0.7,
+  "debut": 45
+ },
+ "plans": [
+  {
+   "voix": "Pourquoi le premier lundi de l'année pèse-t-il autant sur les épaules des jeunes d'Abidjan ?",
+   "images": [
+    "images/JC-J270104/00.webp"
+   ],
+   "jaune": [
+    "lundi"
+   ]
+  },
+  {
+   "voix": "Reprendre le travail ou les cours après les fêtes donne envie de rester couché.",
+   "images": [
+    "images/JC-J270104/01.webp"
+   ],
+   "jaune": [],
+   "impact": true
+  },
+  {
+   "voix": "Le porte-monnaie est léger, la fatigue des fêtes reste là, et l'année semble trop longue.",
+   "images": [
+    "images/JC-J270104/02.webp"
+   ],
+   "jaune": [
+    "l'année semble trop longue"
+   ]
+  },
+  {
+   "voix": "Dans le gbaka, les visages sont fermés, chacun porte ses dettes et ses peurs en silence.",
+   "images": [
+    "images/JC-J270104/03.webp"
+   ],
+   "jaune": [
+    "ses peurs"
+   ]
+  },
+  {
+   "voix": "Tu te mets la pression pour tout réussir dès cette semaine, alors que personne ne l'exige.",
+   "images": [
+    "images/JC-J270104/04.webp"
+   ],
+   "jaune": [
+    "la pression"
+   ]
+  },
+  {
+   "voix": "La vérité, c'est qu'une année ne se gagne pas en un jour, elle se construit pas à pas.",
+   "images": [
+    "images/JC-J270104/05.webp"
+   ],
+   "jaune": [
+    "pas à pas"
+   ]
+  },
+  {
+   "voix": "Premier conseil : regarde seulement les vingt-quatre heures devant toi, pas les douze mois entiers.",
+   "images": [
+    "images/JC-J270104/06.webp"
+   ],
+   "jaune": [
+    "vingt-quatre heures"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Deuxième conseil : fais une seule chose bien aujourd'hui, plutôt que dix choses à moitié.",
+   "images": [
+    "images/JC-J270104/07.webp"
+   ],
+   "jaune": [
+    "une seule chose"
+   ]
+  },
+  {
+   "voix": "Troisième conseil : avant de te lancer, donne deux minutes à Jésus, même dans le bruit.",
+   "images": [
+    "images/JC-J270104/08.webp"
+   ],
+   "jaune": [
+    "deux minutes à Jésus"
+   ]
+  },
+  {
+   "voix": "Jésus ne te demande pas d'être fort, il marche déjà devant toi cette semaine.",
+   "images": [
+    "images/JC-J270104/09.webp"
+   ],
+   "jaune": [
+    "Jésus"
+   ]
+  },
+  {
+   "voix": "La Bible dit : La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+   "images": [
+    "images/JC-J270104/10.webp"
+   ],
+   "jaune": [
+    "peu à peu"
+   ],
+   "impact": true
+  },
+  {
+   "voix": "Retiens-le : un petit pas avec Jésus vaut mieux qu'un grand saut dans la peur.",
+   "images": [
+    "images/JC-J270104/11.webp"
+   ],
+   "jaune": [
+    "un petit pas"
+   ]
+  },
+  {
+   "voix": "Respire, ce lundi n'est que le début : Jésus t'attend à chaque étape et ne te lâchera pas.",
+   "images": [
+    "images/JC-J270104/12.webp"
+   ],
+   "jaune": [
+    "Jésus t'attend"
+   ]
+  }
+ ]
+}

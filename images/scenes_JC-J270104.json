@@ -1,0 +1,72 @@
+{
+ "style": "peinture à l'huile sombre et cinématographique, clair-obscur, lumière chaude dorée, tons bruns et ambrés, personnage : jeune homme noir ivoirien d'environ 25 ans, cheveux courts bouclés, barbe légère, t-shirt brun foncé, pantalon cargo ; décors d'Abidjan quand la scène est d'aujourd'hui ; aucun texte dans l'image",
+ "largeur": 720,
+ "hauteur": 1280,
+ "scenes": [
+  {
+   "nom": "00",
+   "image": "Jeune homme ivoirien d'environ 25 ans assis au bord de son lit à l'aube, lumière grise du matin, chemise de travail posée à côté",
+   "graine": 11
+  },
+  {
+   "nom": "01",
+   "image": "Le jeune homme ivoirien au réveil, yeux fatigués, téléphone qui sonne sur la table de nuit, petite chambre simple d'Abidjan",
+   "graine": 12
+  },
+  {
+   "nom": "02",
+   "image": "Le jeune homme ivoirien compte quelques billets de francs CFA sur une table en bois, lumière chaude d'une lampe, visage pensif",
+   "graine": 13
+  },
+  {
+   "nom": "03",
+   "image": "Intérieur d'un gbaka d'Abidjan au petit matin, passagers silencieux, le jeune homme ivoirien regarde par la vitre, lumière dorée",
+   "graine": 14
+  },
+  {
+   "nom": "04",
+   "image": "Le jeune homme ivoirien debout devant un bureau chargé de papiers, épaules tendues, lumière froide de néon, open space d'Abidjan",
+   "graine": 15
+  },
+  {
+   "nom": "05",
+   "image": "Le jeune homme ivoirien marche sur un trottoir du Plateau au lever du soleil, immeubles derrière, un pas après l'autre, lumière dorée",
+   "graine": 16
+  },
+  {
+   "nom": "06",
+   "image": "Le jeune homme ivoirien écrit une seule ligne dans un petit cahier à une table de café, tasse fumante, lumière douce du matin",
+   "graine": 17
+  },
+  {
+   "nom": "07",
+   "image": "Gros plan sur les mains du jeune homme ivoirien qui range soigneusement un dossier sur un bureau, lumière chaude de fin de matinée",
+   "graine": 18
+  },
+  {
+   "nom": "08",
+   "image": "Le jeune homme ivoirien debout à un arrêt de bus d'Abidjan, yeux fermés, mains jointes, foule floue autour, rayon de soleil sur son visage",
+   "graine": 19
+  },
+  {
+   "nom": "09",
+   "image": "Silhouette lumineuse et paisible de Jésus qui marche devant le jeune homme ivoirien sur une rue d'Abidjan baignée de lumière dorée, vue de dos",
+   "graine": 20
+  },
+  {
+   "nom": "10",
+   "image": "Le jeune homme ivoirien lit une Bible ouverte posée sur une table, lumière dorée qui tombe d'une fenêtre, mains calmes sur la page",
+   "graine": 21
+  },
+  {
+   "nom": "11",
+   "image": "Le jeune homme ivoirien franchit le seuil d'une porte ouverte vers une lumière chaude, un seul pas décidé, rue d'Abidjan derrière",
+   "graine": 22
+  },
+  {
+   "nom": "12",
+   "image": "Le jeune homme ivoirien sourit doucement sur un toit-terrasse d'Abidjan au coucher du soleil, ciel orangé, paix et soulagement",
+   "graine": 23
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "J270104",
+ "theme": "blanc",
+ "style": "fond",
+ "accent": "#c8101e",
+ "cartes": [
+  {
+   "type": "question",
+   "surtitre": "Question du jour",
+   "texte": "Premier lundi de 2027 : tu reprends le travail ou les cours avec le souffle court ? Jésus ne te demande pas de courir.",
+   "sous_titre": "Il marche déjà devant toi cette semaine",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Ce lundi, beaucoup d'entre nous reprennent la route : le bureau, les cours, le petit commerce, après des fêtes qui ont vidé les forces.\n\nSi tu te sens à la traîne dès le premier jour, respire. Tu n'as pas à rattraper toute l'année avant ce soir. Jésus ne t'attend pas au bout de l'année avec un bilan, il est là avec toi dans chaque heure de ce lundi. 🙏\n\nDonne-lui ta journée avant de donner ta réponse à tout le monde.\n\nQu'est-ce qui te pèse le plus en reprenant aujourd'hui ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#lundi",
+    "#reprise"
+   ]
+  },
+  {
+   "type": "question",
+   "surtitre": "Personne ne te le dit",
+   "texte": "Tu n'es pas en retard sur ta vie. Jésus fait mûrir les choses à son rythme, et son rythme est bon pour toi.",
+   "sous_titre": "Ce qui est lent n'est pas perdu",
+   "formats": [
+    "publication"
+   ],
+   "legende": "Sur les réseaux, on voit des jeunes qui annoncent déjà leurs réussites de 2027, leurs voyages, leurs projets. Et toi, tu regardes en te disant que tu es à la traîne.\n\nMais personne ne montre les longues semaines où rien ne bougeait. Jésus, lui, ne compare jamais ton chemin à celui d'un autre. Il te connaît par ton nom et il sait où tu vas. 💛\n\nQuelle comparaison te vole ta paix en ce moment ?",
+   "hashtags": [
+    "#jeunechretien",
+    "#jesus",
+    "#patience",
+    "#confiance"
+   ]
+  }
+ ]
+}
