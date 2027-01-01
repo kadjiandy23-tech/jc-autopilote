@@ -94,7 +94,8 @@ def _poster_photo(pub, plan, cfg, url, donnees):
         "image_base64": base64.b64encode(donnees).decode(), "legende": _texte(pub),
         "facebook": True, "instagram": bool(pub.get("instagram", cfg.get("plateformes", {}).get("instagram", True))),
         "commentaire": (pub.get("commentaire") or _commentaire(plan, pub))
-        if "cartes" in cfg.get("budget_make", {}).get("commentaire_like_sur", ["cartes"]) else ""})
+        if "cartes" in cfg.get("budget_make", {}).get("commentaire_like_sur", ["cartes"])
+        or pub.get("heure") in cfg.get("budget_make", {}).get("commentaire_cartes_heures", []) else ""})
 
 
 def publier(cfg):
