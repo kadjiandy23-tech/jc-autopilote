@@ -1498,5 +1498,15 @@
   "t": "2027-01-01T05:54:03+00:00",
   "niveau": "info",
   "message": "Préparation : vidéo(s) pas encore montée(s) (JC-J270102, JC-J270103) → fabrication des images et du montage relancée"
+ },
+ {
+  "t": "2027-01-01T06:35:00Z",
+  "niveau": "info",
+  "message": "TikTok + stories : JC-J270101 « Pourquoi tes résolutions du 1er janvier ne tiennent pas » programmé à 18:00 (1/20 ce mois)"
+ },
+ {
+  "t": "2027-01-01T06:35:00Z",
+  "niveau": "info",
+  "message": "Commentaires : aucun à répondre aujourd'hui (défi restant 5)"
  }
 ]
