@@ -196,10 +196,15 @@ def alertes_du_jour(file):
     graves = [x for x in j if x.get("niveau") in ("erreur", "alerte")
               and now - datetime.fromisoformat(x["t"]) < timedelta(hours=24)]
     demain = (now + timedelta(days=1)).date()
-    pretes = [i for i in file if i.get("statut") in ("montee", "programmee")]
-    if len(pretes) < len(etat.config()["creneaux"]):
-        graves.append({"t": now.isoformat(), "message": f"Seulement {len(pretes)} vidéo(s) prête(s) pour "
-                       f"demain ({demain:%d/%m}) : il en faut {len(etat.config()['creneaux'])}."})
+    # Nouvelle DA : on compare au plan réel de demain (donnees/preparation.json), pas à l'ancien « 4 Reels/jour ».
+    jour = etat.lire("preparation.json", {}).get("jours", {}).get(demain.isoformat()) or {}
+    manquent = [p for p in jour.get("publications", []) if p.get("etat") != "prete"]
+    if not jour.get("plan"):
+        graves.append({"t": now.isoformat(), "message": f"Aucun plan de publications pour demain ({demain:%d/%m})."})
+    elif manquent:
+        graves.append({"t": now.isoformat(), "message": f"Demain ({demain:%d/%m}) : {len(manquent)} publication(s) "
+                       "pas encore prête(s) (" + ", ".join(f"{p['heure']} {p.get('detail', '')}" for p in manquent) +
+                       "). La fabrication continue seule."})
     stats = etat.lire("stats.json", {"reels": {}}).get("reels", {})
     for i in file:
         if i.get("statut") == "publiee" and i.get("envoye_le"):
