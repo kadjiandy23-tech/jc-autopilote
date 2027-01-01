@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-30T07:07:36+00:00",
-  "niveau": "erreur",
-  "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
- },
- {
   "t": "2026-12-30T07:08:39+00:00",
   "niveau": "erreur",
   "message": "Réparation automatique impossible (422 {\"message\":\"Cannot trigger a 'workflow_dispatch' on a disabled workflow\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#creat)"
@@ -1498,5 +1493,10 @@
   "t": "2027-01-01T03:55:41+00:00",
   "niveau": "info",
   "message": "Quotas du mois : Make ≈ 229 crédits utilisés, projection 397/1000 au 14/01 (4 Reels/jour) : OK"
+ },
+ {
+  "t": "2027-01-01T05:54:03+00:00",
+  "niveau": "info",
+  "message": "Préparation : vidéo(s) pas encore montée(s) (JC-J270102, JC-J270103) → fabrication des images et du montage relancée"
  }
 ]
