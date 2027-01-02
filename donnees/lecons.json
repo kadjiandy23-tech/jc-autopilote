@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "mediane_14j": 354,
  "gagnants": [],
  "experiences": {
@@ -252,10 +252,10 @@
   }
  ],
  "conseils": [
-  "Miser en priorité sur le thème du découragement (moyenne de 0,46) et de la famille pour les prochains scripts, en abandonnant temporairement les sujets lourds comme la discipline (-2,05) qui font chuter l'engagement.",
-  "Utiliser systématiquement l'accroche par 'question directe' (moyenne de 0,21 sur 7 essais) dès la première seconde pour capter l'attention, en évitant absolument les phrases-chocs de pasteurs qui affichent un score catastrophique de -0,83.",
-  "Privilégier la structure d'une légende basée sur l'affirmation forte (moyenne de 0,06) plutôt que les mini-histoires (-0,46) qui diluent l'attention de l'audience sur Facebook.",
-  "Tester davantage le format visuel 'cadre rouge' qui montre un premier signal positif (moyenne de 0,07 sur 3 essais) comparé au plein écran saturé (-0,24 sur 40 essais).",
-  "Maintenir des durées courtes ou moyennes (30 à 60 secondes) puisque les essais longs (60-80 s) n'ont pas encore prouvé leur valeur, afin de maximiser le taux de fin de vidéo exigé par l'algorithme."
+  "1. Concentrer 80% des prochains scripts sur le thème du 'découragement' ou de la 'peur', qui affichent les meilleures moyennes (respectivement 0.46 et 0.23), en éliminant temporairement la 'discipline' (moyenne de -2.05).",
+  "2. Utiliser prioritairement l'accroche en 'question directe' (moyenne de 0.21 sur 7 essais) dès la première seconde pour stimuler l'engagement immédiat, plutôt que la 'phrase-choc du pasteur' qui chute à -0.83.",
+  "3. Maintenir une durée de vidéo entre 30 et 60 secondes (moyenne à -0.10 et -0.17), et lancer enfin des tests sur le format 'longue (60-80 s)' qui affiche actuellement 0 essai pour diversifier la rétention.",
+  "4. Privilégier les légendes de type 'affirmation forte' (moyenne de 0.06) pour accompagner la publication, celles-ci surperformant face aux 'mini-histoires' qui plombent la moyenne à -0.46.",
+  "5. Répliquer la structure du meilleur contenu (score 1974 : thème 'peur', accroche 'promesse', durée 45-60 s) en l'adaptant au top sujet du moment pour viser au-dessus de la médiane actuelle de 354."
  ]
 }
