@@ -5,12 +5,12 @@
  },
  "travaux": [],
  "stock": {
-  "creneaux_restants": 3,
+  "creneaux_restants": 2,
   "programmees": 2,
   "pretes": 0,
   "en_montage": 0,
   "conformes": 0,
-  "besoin": 11
+  "besoin": 10
  },
  "prochaine": {
   "id": "JC-J270102",
@@ -18,5 +18,5 @@
   "creneau": "2027-01-02T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2027-01-02T11:55:03+00:00"
+ "maj": "2027-01-02T12:00:11+00:00"
 }
