@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T00:00:43+00:00",
+ "maj": "2027-01-02T06:07:21+00:00",
  "jours": {
   "2027-01-02": {
    "plan": true,
@@ -90,12 +90,12 @@
      "montee": false,
      "apercu": false,
      "images": [
-      8,
+      13,
       13
      ],
      "voix": true,
      "etat": "fabrication",
-     "detail": "Images 8/13"
+     "detail": "Montage en cours"
     },
     {
      "heure": "21:00",
