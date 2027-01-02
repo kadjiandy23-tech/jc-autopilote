@@ -6,7 +6,7 @@
  "travaux": [],
  "stock": {
   "creneaux_restants": 4,
-  "programmees": 1,
+  "programmees": 2,
   "pretes": 0,
   "en_montage": 0,
   "conformes": 0,
@@ -18,5 +18,5 @@
   "creneau": "2027-01-02T18:00:00+00:00"
  },
  "derniere_reparation": null,
- "maj": "2027-01-02T06:15:01+00:00"
+ "maj": "2027-01-02T06:16:08+00:00"
 }
