@@ -1498,5 +1498,15 @@
   "t": "2027-01-02T06:16:06+00:00",
   "niveau": "info",
   "message": "Nouvelle DA : vidéo JC-J270103 prête, programmée à 18:00 le 2027-01-03"
+ },
+ {
+  "t": "2027-01-02T06:36:00+00:00",
+  "niveau": "info",
+  "message": "TikTok/stories : quota du mois respecté (1/20), rien aujourd'hui"
+ },
+ {
+  "t": "2027-01-02T06:36:00+00:00",
+  "niveau": "info",
+  "message": "Commentaires : aucun à répondre aujourd'hui (défi restant 5)"
  }
 ]
