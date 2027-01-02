@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T06:07:21+00:00",
+ "maj": "2027-01-02T06:16:10+00:00",
  "jours": {
   "2027-01-02": {
    "plan": true,
@@ -87,15 +87,15 @@
      "heure": "18:00",
      "format": "video_mara",
      "id": "JC-J270103",
-     "montee": false,
-     "apercu": false,
+     "montee": true,
+     "apercu": true,
      "images": [
       13,
       13
      ],
      "voix": true,
-     "etat": "fabrication",
-     "detail": "Montage en cours"
+     "etat": "prete",
+     "detail": "Vidéo montée"
     },
     {
      "heure": "21:00",
@@ -105,7 +105,7 @@
      "detail": "Carte dessinée"
     }
    ],
-   "pretes": 5,
+   "pretes": 6,
    "total": 6
   },
   "2027-01-04": {
