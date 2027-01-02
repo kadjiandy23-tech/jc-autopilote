@@ -1,0 +1,18 @@
+{
+ "duree_reelle": 74.3,
+ "taille_mo": 242.2,
+ "loudness_lufs": -11.8,
+ "controles": {
+  "format_1080x1920": true,
+  "piste_audio": true,
+  "duree_ok": true,
+  "decodage_sans_erreur": true,
+  "volume_-14_lufs": false,
+  "accroche_visible_image_0": true
+ },
+ "ok": false,
+ "id": "JC-J270103",
+ "titre": "Pierre et la tempête",
+ "moteur": "mara",
+ "temps_de_rendu_s": 264
+}
