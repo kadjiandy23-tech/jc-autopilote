@@ -15707,5 +15707,18 @@
   "format": "mara",
   "nouvelle_da": true,
   "prevision": 99
+ },
+ {
+  "id": "JC-J270103",
+  "titre": "Pierre et la tempête",
+  "statut": "programmee",
+  "creneau": "2027-01-03T18:00:00+00:00",
+  "legende": "Regarde Jésus, pas le vent ⛵",
+  "hashtags": "#jeunechretien #jesus #foi #histoirebiblique",
+  "video_url": "https://github.com/kadjiandy23-tech/jc-autopilote/releases/download/videos/JC-J270103_compresse.mp4",
+  "commentaire": "Qu'est-ce qui t'a le plus parlé ? 🙏",
+  "format": "mara",
+  "nouvelle_da": true,
+  "prevision": 99
  }
 ]
