@@ -1,77 +1,6 @@
 {
- "maj": "2027-01-01T17:29:06+00:00",
+ "maj": "2027-01-02T00:00:43+00:00",
  "jours": {
-  "2027-01-01": {
-   "plan": true,
-   "statut": "auto",
-   "publications": [
-    {
-     "heure": "07:00",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "09:00",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "10:30",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "12:00",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "15:00",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "16:30",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    },
-    {
-     "heure": "18:00",
-     "format": "video_mara",
-     "id": "JC-J270101",
-     "montee": true,
-     "apercu": true,
-     "images": [
-      13,
-      13
-     ],
-     "voix": true,
-     "etat": "prete",
-     "detail": "Vidéo montée"
-    },
-    {
-     "heure": "21:00",
-     "format": "texte",
-     "id": null,
-     "etat": "prete",
-     "detail": "Carte dessinée"
-    }
-   ],
-   "pretes": 8,
-   "total": 8
-  },
   "2027-01-02": {
    "plan": true,
    "statut": "auto",
@@ -167,6 +96,63 @@
      "voix": true,
      "etat": "fabrication",
      "detail": "Images 8/13"
+    },
+    {
+     "heure": "21:00",
+     "format": "texte",
+     "id": null,
+     "etat": "prete",
+     "detail": "Carte dessinée"
+    }
+   ],
+   "pretes": 5,
+   "total": 6
+  },
+  "2027-01-04": {
+   "plan": true,
+   "statut": "auto",
+   "publications": [
+    {
+     "heure": "07:00",
+     "format": "texte",
+     "id": null,
+     "etat": "prete",
+     "detail": "Carte dessinée"
+    },
+    {
+     "heure": "09:00",
+     "format": "texte",
+     "id": null,
+     "etat": "prete",
+     "detail": "Carte dessinée"
+    },
+    {
+     "heure": "12:00",
+     "format": "texte",
+     "id": null,
+     "etat": "prete",
+     "detail": "Carte dessinée"
+    },
+    {
+     "heure": "15:00",
+     "format": "texte",
+     "id": null,
+     "etat": "prete",
+     "detail": "Carte dessinée"
+    },
+    {
+     "heure": "18:00",
+     "format": "video_mara",
+     "id": "JC-J270104",
+     "montee": false,
+     "apercu": false,
+     "images": [
+      0,
+      13
+     ],
+     "voix": true,
+     "etat": "fabrication",
+     "detail": "Images 0/13"
     },
     {
      "heure": "21:00",
